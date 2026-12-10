@@ -779,36 +779,6 @@ flag = "GR"
 "Delete directories with everything in them" = "Διαγραφή καταλόγων με ό,τι περιέχουν"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Διαγραφή"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Κρυπτογράφηση αρχείων"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Π~ρ~όγραμμα"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~Μ~έθοδος"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~Φ~ράση πρόσβασης"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~Κ~λειδιά παραληπτών"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Φρά~σ~η πρόσβασης"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~Ε~πιβεβαίωση"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~Π~αραλήπτες"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Κ~λ~ειδιά..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Διαγραφή ~α~ρχικών"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Εγγραφή των κρυπτογραφημένων αρχείων ως κείμενο (το gpg τα λέει .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Διαγραφή κάθε αρχείου μόλις γραφτεί το κρυπτογραφημένο αντίγραφό του"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Επιβεβαίωση"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "GR"
 "Keep root open ~w~hile idle" = "R~o~ot ανοιχτό σε αδράνεια"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "λεπτά (0: κάθε φορά)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Αρχεία ταυτότητας ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Λίστα ~δ~ιεργασιών κάθε"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "GR"
 "~V~erify" = "Ε~π~αλήθευση"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Νέος κατακερματισμός των αρχείων μιας λίστας αθροισμάτων και έλεγχός τους"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Κ~ρ~υπτογράφηση"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~Κ~ρυπτογράφηση..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Κρυπτογράφηση των επισημασμένων αρχείων με gpg ή age, το καθένα δίπλα του"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~Α~ποκρυπτογράφηση"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Αποκρυπτογράφηση των επισημασμένων αρχείων gpg ή age, το καθένα δίπλα του"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Μετατροπή ~κ~ειμένου..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "GR"
 "Not a regular file" = "Δεν είναι κανονικό αρχείο"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "κλειδωμένο από άλλο πρόγραμμα"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "κανένα αρχείο ταυτότητας age: ορίστε ένα στο Επιλογές > Ρυθμίσεις > Εργαλεία"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "Το {name} δεν είναι εγκατεστημένο"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "GR"
 "File > Checksums > Calculate (not DN's)" = "Αρχείο > Αθροίσματα ελέγχου > Υπολογισμός (όχι του DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Αρχείο > Κωδικοποίηση > Μετατροπή κειμένου (όχι του DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Αρχείο > Κρυπτογράφηση (όχι του DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Πλαίσιο > Σύγκριση καταλόγων > Συγχρονισμός (όχι του DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "GR"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} από {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Κλειδιά"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Ορίστε τουλάχιστον έναν παραλήπτη."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Πληκτρολογήστε μια φράση πρόσβασης."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Οι φράσεις πρόσβασης δεν ταιριάζουν."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "Το {program} δεν είναι εγκατεστημένο"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "Το gpg δεν έχει κλειδί για κρυπτογράφηση."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "Το {program} δεν είναι εγκατεστημένο: εγκαταστήστε το πακέτο {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Ο κατάλογος {name}\nδεν είναι κενός.\nΘέλετε να τον διαγράψετε;"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "GR"
 "Cannot print {name}: {reason}" = "Δεν είναι δυνατή η εκτύπωση του {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Υπολογισμός αθροισμάτων ελέγχου"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Κρυπτογράφηση"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Αποκρυπτογράφηση"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Μετατροπή"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "GR"
 "{n} file already so" = ["{n} αρχείο ήταν ήδη έτσι", "{n} αρχεία ήταν ήδη έτσι"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Μετατροπή κειμένου"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "λάθος φράση πρόσβασης"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "κανένα μυστικό κλειδί γι' αυτό"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Κωδικοποίηση {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "GR"
 "{n} checksum file could not be written:" = ["{n} αρχείο αθροισμάτων δεν γράφτηκε:", "{n} αρχεία αθροισμάτων δεν γράφτηκαν:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Επαλήθευση αθροισμάτων ελέγχου"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Κρυπτογράφηση τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} αρχείο δεν κρυπτογραφήθηκε:", "{n} αρχεία δεν κρυπτογραφήθηκαν:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Αποκρυπτογράφηση τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Η φράση πρόσβασης είναι λάθος. Πληκτρολογήστε την ξανά:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} αρχείο χρειάζεται φράση πρόσβασης:", "{n} αρχεία χρειάζονται φράση πρόσβασης:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} αρχείο δεν αποκρυπτογραφήθηκε:", "{n} αρχεία δεν αποκρυπτογραφήθηκαν:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Διαίρεση {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Εγγραφή των αρχείων αθροισμάτων τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Φράση πρόσβασης"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "η κωδικοποίηση δεν μπορεί να γράψει χαρακτήρα στο {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Συνένωση {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Κανένα κρυπτογραφημένο αρχείο δεν είναι επισημασμένο ή στον δρομέα"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Μετακίνηση {n} αρχείου στον κάδο;", "Μετακίνηση {n} αρχείων στον κάδο;"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "GR"
 "Neither GIO nor KIO is installed" = "Ούτε το GIO ούτε το KIO είναι εγκατεστημένο"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Δεν υπάρχει γραφική επιφάνεια εργασίας για άνοιγμα"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Ούτε το gpg ούτε το age είναι εγκατεστημένο"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Αυτή η μονάδα δεν μπορεί να έχει συνδέσμους"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "GR"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Πώς διαβάζεται ένα αρχείο που δεν είναι UTF-8: το utf-8 το αφήνει, ή μια κωδικοσελίδα"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Ένα αρχείο που μετατράπηκε κρατά τον χρόνο τροποποίησής του"
-# navigator/settings.py
-"The program Encrypt runs" = "Το πρόγραμμα που εκτελεί η Κρυπτογράφηση"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Κρυπτογράφηση με φράση πρόσβασης, ή για κλειδιά παραληπτών"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Τα κρυπτογραφημένα αρχεία είναι κείμενο ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Η κρυπτογράφηση αφαιρεί κάθε αρχείο μόλις γραφτεί το κρυπτογραφημένο αντίγραφό του"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Οι τελευταίοι παραλήπτες: ID κλειδιών gpg, ή κλειδιά age ή αρχεία τους, χωρισμένα με κενά"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Αρχεία ταυτότητας age που δοκιμάζει η Αποκρυπτογράφηση, χωρισμένα με κενά· κενό: $XDG_CONFIG_HOME/age/keys.txt αν υπάρχει"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Ποια αρχεία και κατάλογοι (που τελειώνουν σε /) συγκρίνονται· ένα - μπροστά εξαιρεί"
 # navigator/settings.py

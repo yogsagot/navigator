@@ -778,36 +778,6 @@ name = "Kurmancî"
 "Delete directories with everything in them" = "Peldankan bi hemû tiştên tê de jê bibe"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Jêbirin"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Pelan şîfre bike"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~B~ername"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~Ş~îfre bike bi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~R~ista şîfreyê"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~K~ilîtên wergiran"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "R~i~sta şîfreyê"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~P~iştrast bike"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~W~ergir"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Ki~l~ît..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "Nivîsa ~A~SCII"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Eslan ~j~ê bibe"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Pelên şîfrekirî wekî nivîs binivîse (gpg wan .asc bi nav dike)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Piştî nivîsandina kopiya şîfrekirî her pelî jê bibe"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Piştrast bike"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1982,8 +1952,6 @@ name = "Kurmancî"
 "Keep root open ~w~hile idle" = "Bêk~a~r: root vekirî bimîne"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "deqe (0: her car)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Pelên nasnameyê yên ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Lîsteya ~p~rosesan dixwîne, her"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2402,16 +2370,6 @@ name = "Kurmancî"
 "~V~erify" = "~K~ontrol bike"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Haşa pelên ku lîsteya kontrolan bi nav dike dîsa hesab bike û kontrol bike"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~Ş~îfrekirin"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~Ş~îfre bike..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Pelên nîşankirî bi gpg an age şîfre bike, her yek li kêleka xwe"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "Şîfreyê ~v~eke"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Pelên gpg an age yên nîşankirî veke, her yek li kêleka xwe"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Nivîsê ~v~eguherîne..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3182,8 +3140,6 @@ name = "Kurmancî"
 "Not a regular file" = "Ne pelekî asayî ye"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "ji aliyê bernameyeke din ve hatiye kilîtkirin"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "pelê nasnameyê yê age tune: wî di Vebijark > Mîheng > Amûr de saz bike"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ne sazkirî ye"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3742,8 +3698,6 @@ name = "Kurmancî"
 "File > Checksums > Calculate (not DN's)" = "Pel > Kontrolên hesabê > Hesab bike (ne ya DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Pel > Kodkirin > Nivîsê veguherîne (ne ya DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Pel > Şîfrekirin (ne ya DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Peldankan berhev bike > Hevdem bike (ne ya DN)"
 # navigator/settings.py:1216
@@ -4522,18 +4476,6 @@ name = "Kurmancî"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} ji {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Kilît"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Herî kêm wergirekî bi nav bike."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Ristekê şîfreyê binivîse."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Ristên şîfreyê li hev nayên."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} ne sazkirî ye"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg kilîteke ji bo şîfrekirinê tune."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} ne sazkirî ye: pakêta {package} saz bike"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Peldanka {name}\nne vala ye.\nTu dixwazî jê bibî?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4786,10 +4728,6 @@ name = "Kurmancî"
 "Cannot print {name}: {reason}" = "{name} nayê çapkirin: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kontrolên hesabê tên hesabkirin"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Şîfrekirin"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Vekirina şîfreyê"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Veguherandin"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4802,10 +4740,6 @@ name = "Kurmancî"
 "{n} file already so" = ["{n} pel jixwe wisa ye", "{n} pel jixwe wisa ne"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Nivîsê veguherîne"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "rista şîfreyê çewt e"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "kilîta wê ya veşartî tune"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} tê kodkirin"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4832,30 +4766,14 @@ name = "Kurmancî"
 "{n} checksum file could not be written:" = ["{n} pelê kontrolê nehat nivîsandin:", "{n} pelên kontrolê nehatin nivîsandin:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Kontrolên hesabê tên kontrolkirin"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Wan wek root şîfre bike?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} pel nehat şîfrekirin:", "{n} pel nehatin şîfrekirin:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Şîfreya wan wek root veke?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Rista şîfreyê çewt e. Dîsa binivîse:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} pel rista şîfreyê dixwaze:", "{n} pel rista şîfreyê dixwazin:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["Şîfreya {n} pelî venebû:", "Şîfreya {n} pelan venebû:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} tê parçekirin"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Pelên kontrolê yên wan wek root binivîse?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Rista şîfreyê"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodkirin nikare tîpa li {place} binivîse"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} tê yekkirin"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Tu pelê şîfrekirî nehatiye nîşankirin an li cem nîşankerê nîne"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Bi rastî {n} pelî bibe selika çopê?", "Bi rastî {n} pelan bibe selika çopê?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4994,8 +4912,6 @@ name = "Kurmancî"
 "Neither GIO nor KIO is installed" = "Ne GIO û ne jî KIO sazkirî ye"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Sermaseyeke grafîkî ji bo vekirina wê tune"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Ne gpg û ne jî age sazkirî ye"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Ev dîsk nikare girêdanan bihewîne"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6924,18 +6840,6 @@ name = "Kurmancî"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Pelekî ne UTF-8 wekî çi tê xwendin: utf-8 wê wekî xwe dihêle, an rûpeleke kodê"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Pelê veguherandî dema guhertina xwe dihêle"
-# navigator/settings.py
-"The program Encrypt runs" = "Bernameya ku Şîfre bike dixebitîne"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Bi rista şîfreyê, an bi kilîtên wergiran şîfre bike"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Pelên şîfrekirî nivîsa ASCII ne (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Şîfre bike her pelî piştî nivîsandina kopiya şîfrekirî jê dibe"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Wergirên dawî: nasnameyên kilîtên gpg, an kilîtên age an pelên wan, bi valahiyan"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Pelên nasnameyê yên age ku Şîfreyê veke diceribîne, bi valahiyan; vala: $XDG_CONFIG_HOME/age/keys.txt heke hebe"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Kîjan pel û peldank (bi / diqedin) tên berhevkirin; - li pêşiya yekê wê derdixe"
 # navigator/settings.py

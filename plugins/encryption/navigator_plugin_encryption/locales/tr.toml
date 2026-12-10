@@ -1,0 +1,102 @@
+[meta]
+name = "Türkçe"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Dosyaları şifrele"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~Ş~ifreleme"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~P~arola"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Alıcı a~n~ahtarları"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Pa~r~ola"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "Onay~l~a"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "~A~lıcılar"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Anah~t~ar..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII ~z~ırhı"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Özgünleri ~s~il"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Şifreli dosyaları metin olarak yaz (gpg .asc adını verir)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Şifreli kopyası yazılınca her dosyayı sil"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge kimlik dosyaları"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Açık dosya yöneticisi yok"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ne gpg ne age kurulu"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "İşaretli dosya yok ve imleç bir dosyada değil"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "İşaretli ya da imleçte şifreli dosya yok"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Şi~f~releme"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Ş~ifrele..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "İşaretli dosyaları gpg ya da age ile, her birini yanına şifrele"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "Şifreyi ~ç~öz"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "İşaretli gpg ya da age dosyalarının şifresini, her birini yanına çöz"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age kimlik dosyası yok: Seçenekler > Ayarlar > Şifreleme içinde ayarlayın"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} kurulu değil"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Anahtarlar"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "En az bir alıcı belirtin."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Bir parola yazın."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Parolalar eşleşmiyor."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} kurulu değil"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg'de şifrelenecek anahtar yok."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} kurulu değil: {package} paketini kurun"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Şifreleniyor"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Şifre çözülüyor"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "yanlış parola"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "bunun için gizli anahtar yok"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Root olarak şifrelensin mi?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} dosya şifrelenemedi:", "{n} dosya şifrelenemedi:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Root olarak şifreleri çözülsün mü?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Parola yanlış. Yeniden yazın:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} dosya parola istiyor:", "{n} dosya parola istiyor:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} dosyanın şifresi çözülemedi:", "{n} dosyanın şifresi çözülemedi:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Silme"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Parola"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Şifreleme"

@@ -1,0 +1,102 @@
+[meta]
+name = "Қазақ тілі"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Файлдарды шифрлау"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~Б~ағдарлама"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~К~імге шифрлау"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~Қ~ұпия фраза"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~А~лушылардың кілттері"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Құпия ~ф~раза"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~Р~астау"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "А~л~ушылар"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Кіл~т~тер..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII сауыт"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Түпнұсқаларды ~ж~ою"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Шифрланған файлдарды мәтін ретінде жазу (gpg оларды .asc деп атайды)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Шифрланған көшірмесі жазылған соң әр файлды жою"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge сәйкестендіру файлдары"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Ашық файл басқарушысы жоқ"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "gpg те, age те орнатылмаған"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Ешбір файл белгіленбеген және курсор ешқайсысында емес"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Ешбір шифрланған файл белгіленбеген немесе курсорда емес"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Ши~ф~рлау"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "Ши~ф~рлау..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Белгіленген файлдарды gpg немесе age арқылы шифрлау, әрқайсысы өз жанында"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "Шифрды ~ш~ешу"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Белгіленген gpg немесе age файлдарының шифрын шешу, әрқайсысы өз жанында"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age сәйкестендіру файлы жоқ: оны Параметрлер > Баптаулар > Шифрлау ішінде орнатыңыз"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} орнатылмаған"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Кілттер"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Кемінде бір алушыны көрсетіңіз."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Құпия фразаны жазыңыз."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Құпия фразалар сәйкес емес."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} орнатылмаған"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg-де шифрлайтын кілт жоқ."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} орнатылмаған: {package} пакетін орнатыңыз"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Шифрлануда"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Шифр шешілуде"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "құпия фраза қате"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "оған құпия кілт жоқ"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Оларды root ретінде шифрлау керек пе?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} файлды шифрлау мүмкін болмады:", "{n} файлды шифрлау мүмкін болмады:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Олардың шифрын root ретінде шешу керек пе?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Құпия фраза қате. Қайта жазыңыз:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} файлға құпия фраза қажет:", "{n} файлға құпия фраза қажет:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} файлдың шифрын шешу мүмкін болмады:", "{n} файлдың шифрын шешу мүмкін болмады:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Жою"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Құпия фраза"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Шифрлау"

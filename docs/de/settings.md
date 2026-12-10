@@ -250,7 +250,6 @@ erhält, wird in `highlight.ini` festgelegt ([Syntaxhervorhebung](editor.md#synt
 
 ![Das Dialogfeld Einstellungen auf seiner Seite Werkzeuge: die Identitätsdateien von age und wie oft Prozessliste, Dienste und Systemmonitor lesen](shots/settings-tools.svg)
 
-- *age-Identitätsdateien*: die Schlüsseldateien, mit denen `age` entschlüsselt.
 - *Prozessliste liest alle*, *Dienste lesen alle*, *Systemmonitor liest alle*: wie oft sich diese Fenster
   auffrischen.
 - *Dienstverwaltung*: mit welcher Dienstverwaltung das Fenster Dienste spricht.

@@ -34,7 +34,7 @@ Filer och kataloger:
 - [Paneler](panels.md): förflyttning, vyer, sortering, markering, informationspanelen, kolumner, filtret, att
   hitta filer och dubbletter, listfiler
 - [Filåtgärder](file-operations.md): kopiera och flytta, byta namn, radera, ångra, attribut, länkar, dela och
-  slå ihop, UU, kontrollsummor, kryptering, konvertera text, öppna med ett annat program, utskrift
+  slå ihop, UU, kontrollsummor, konvertera text, öppna med ett annat program, utskrift
 - [Arkiv](archives.md): formaten, att öppna, testa, skapa ett arkiv och packa upp ur ett
 - [Jämföra](compare.md): kataloger, fönstret Synkronisera, två filer
 - [Katalogträd](trees.md): trädet bredvid en panel, byta katalog, trädfönstret

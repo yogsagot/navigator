@@ -1,0 +1,102 @@
+[meta]
+name = "Eesti"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Failide krüpteerimine"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gramm"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~M~eetod"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~P~arool"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Saajate ~v~õtmed"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Pa~r~ool"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "K~i~nnitus"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "~S~aajad"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Võ~t~med..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "K~u~stuta originaalid"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Kirjuta krüpteeritud failid tekstina (gpg nimetab neid .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Kustuta iga fail, kui selle krüpteeritud koopia on kirjutatud"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge identiteedifailid"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Ükski failihaldur pole avatud"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ei gpg ega age pole paigaldatud"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Ükski fail pole märgitud ja kursor pole ühelgi"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Ükski krüpteeritud fail pole märgitud ega kursori all"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Krüpte~e~rimine"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~K~rüpteeri..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Krüpteeri märgitud failid gpg või age abil, igaüks enda kõrvale"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ekrüpteeri"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Dekrüpteeri märgitud gpg- või age-failid, igaüks enda kõrvale"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age identiteedifaili pole: määrake see menüüs Valikud > Seaded > Krüpteerimine"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} pole paigaldatud"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Võtmed"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Nimetage vähemalt üks saaja."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Tippige parool."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Paroolid ei klapi."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} pole paigaldatud"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg-l pole krüpteerimiseks võtit."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} pole paigaldatud: paigaldage pakett {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Krüpteerimine"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Dekrüpteerimine"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "vale parool"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "selle jaoks pole salajast võtit"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Kas krüpteerida need rootina?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} faili ei saanud krüpteerida:", "{n} faili ei saanud krüpteerida:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Kas dekrüpteerida need rootina?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Parool on vale. Tippige see uuesti:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} fail vajab parooli:", "{n} faili vajavad parooli:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} faili ei saanud dekrüpteerida:", "{n} faili ei saanud dekrüpteerida:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Kustuta"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Parool"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Krüpteerimine"

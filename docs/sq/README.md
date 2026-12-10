@@ -34,7 +34,7 @@ Skedarët dhe dosjet:
 - [Panelet](panels.md): lëvizja, pamjet, renditja, shënimi, paneli i informacionit, kolonat, filtri, gjetja e
   skedarëve dhe e dublikatave, skedarët e listës
 - [Veprimet me skedarë](file-operations.md): kopjimi dhe zhvendosja, riemërtimi, fshirja, zhbërja, atributet,
-  lidhjet, ndarja dhe bashkimi, UU, shumat e kontrollit, enkriptimi, shndërrimi i tekstit, hapja me një aplikacion
+  lidhjet, ndarja dhe bashkimi, UU, shumat e kontrollit, shndërrimi i tekstit, hapja me një aplikacion
   tjetër, printimi
 - [Arkivat](archives.md): formatet, hapja, testimi, krijimi i një arkivi dhe nxjerrja prej tij
 - [Krahasimi](compare.md): dosjet, dritarja Synchronize, dy skedarë

@@ -241,7 +241,6 @@ w `highlight.ini` ([Podświetlanie składni](editor.md#podświetlanie-składni))
 
 ![Okno Ustawienia na stronie Narzędzia: pliki tożsamości age oraz jak często odświeżają się lista procesów, usługi i monitor systemu](shots/settings-tools.svg)
 
-- *Pliki tożsamości age*: pliki kluczy, którymi `age` odszyfrowuje.
 - *Lista procesów odświeżana co*, *Usługi odświeżane co*, *Monitor systemu odświeżany co*: jak często te okna się
   odświeżają.
 - *Menedżer usług*: z którym menedżerem usług rozmawia okno Usługi.

@@ -419,7 +419,7 @@ class Listings(_Base):
         if answer is None:
             return
         name, action, options = answer
-        self._keep_section("make_list", {"store_paths": bool(options & STORE_PATHS),
+        self.keep_section("make_list", {"store_paths": bool(options & STORE_PATHS),
                                          "auto_paths": bool(options & AUTO_PATHS)}, app)
         if not panel.location.is_local:
             await self._make_list_elsewhere(panel, entries, name, action, options)

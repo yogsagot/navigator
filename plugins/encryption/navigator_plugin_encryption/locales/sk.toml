@@ -1,0 +1,102 @@
+[meta]
+name = "Slovenčina"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Šifrovať súbory"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~P~rogram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Š~i~frovať pre"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~H~eslová fráza"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~K~ľúče príjemcov"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Heslová ~f~ráza"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "Po~t~vrdiť"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Prí~j~emcovia"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Kľú~č~e..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "~O~dstrániť originály"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Zapísať šifrované súbory ako text (gpg ich nazýva .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Odstrániť každý súbor po zapísaní jeho šifrovanej kópie"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Súbory identít ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Nie je otvorený žiadny správca súborov"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Nie je nainštalované gpg ani age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Nie sú označené žiadne súbory a kurzor nie je na žiadnom"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Nie je označený žiadny šifrovaný súbor ani pod kurzorom"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Ši~f~rovanie"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "Š~i~frovať..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Zašifrovať označené súbory cez gpg alebo age, každý vedľa seba"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ešifrovať"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Dešifrovať označené súbory gpg alebo age, každý vedľa seba"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "žiadny súbor identity age: nastavte ho v Možnosti > Nastavenia > Šifrovanie"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} nie je nainštalovaný"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Kľúče"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Uveďte aspoň jedného príjemcu."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Napíšte heslovú frázu."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Heslové frázy sa nezhodujú."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} nie je nainštalovaný"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg nemá kľúč, pre ktorý by šifroval."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} nie je nainštalovaný: nainštalujte balík {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Šifrovanie"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Dešifrovanie"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "nesprávna heslová fráza"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "nemá preň tajný kľúč"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Zašifrovať ich ako root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} súbor nebolo možné zašifrovať:", "{n} súbory nebolo možné zašifrovať:", "{n} súborov nebolo možné zašifrovať:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Dešifrovať ich ako root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Heslová fráza je nesprávna. Napíšte ju znova:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} súbor potrebuje heslovú frázu:", "{n} súbory potrebujú heslovú frázu:", "{n} súborov potrebuje heslovú frázu:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} súbor nebolo možné dešifrovať:", "{n} súbory nebolo možné dešifrovať:", "{n} súborov nebolo možné dešifrovať:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Mazanie"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Heslová fráza"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Šifrovanie"

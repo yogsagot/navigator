@@ -33,7 +33,7 @@ Súbory a adresáre:
 - [Panely](panels.md): pohyb, zobrazenia, zoraďovanie, označovanie, informačný panel, stĺpce, filter,
   hľadanie súborov a duplikátov, súbory zoznamov
 - [Operácie so súbormi](file-operations.md): kopírovanie a presun, premenovanie, odstránenie, späť, atribúty,
-  odkazy, rozdelenie a spojenie, UU, kontrolné súčty, šifrovanie, prevod textu, otvorenie v inej aplikácii,
+  odkazy, rozdelenie a spojenie, UU, kontrolné súčty, prevod textu, otvorenie v inej aplikácii,
   tlač
 - [Archívy](archives.md): formáty, otvorenie, testovanie, vytvorenie archívu a rozbalenie z neho
 - [Porovnávanie](compare.md): adresáre, okno Synchronizovať, dva súbory

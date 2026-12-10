@@ -84,7 +84,7 @@ class Links(_Base):
         asked = await HOOKS.before("file.link", sources=list(request.sources), target=request.target,
                                    hard=request.hard, panel=panel)
         if asked.vetoed:
-            self._refused(asked, tr("Create link"))
+            self.say_refused(asked, tr("Create link"))
             return
         request.sources, request.target = list(asked["sources"]), asked["target"]
         from navigator.lib.system.elevate import ELEVATION, refused

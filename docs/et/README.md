@@ -33,7 +33,7 @@ Failid ja kataloogid:
 - [Paneelid](panels.md): liikumine, vaated, sorteerimine, märkimine, teabepaneel, veerud, filter, failide ja
   duplikaatide otsimine, loendifailid
 - [Failitoimingud](file-operations.md): kopeerimine ja teisaldamine, ümbernimetamine, kustutamine, tagasivõtmine,
-  atribuudid, lingid, tükeldamine ja ühendamine, UU, kontrollsummad, krüptimine, teksti teisendamine, avamine
+  atribuudid, lingid, tükeldamine ja ühendamine, UU, kontrollsummad, teksti teisendamine, avamine
   muu rakendusega, printimine
 - [Arhiivid](archives.md): vormingud, avamine, testimine, arhiivi loomine ja sellest lahtipakkimine
 - [Võrdlemine](compare.md): kataloogid, sünkroonimise aken, kaks faili

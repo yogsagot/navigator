@@ -34,7 +34,7 @@ Fayllar va jildlar:
 - [Panellar](panels.md): yurish, koʻrinishlar, saralash, belgilash, maʼlumot paneli, ustunlar, filtr, fayllar va
   dublikatlarni topish, roʻyxat fayllari
 - [Fayl amallari](file-operations.md): nusxalash va koʻchirish, nomini oʻzgartirish, oʻchirish, bekor qilish,
-  atributlar, havolalar, boʻlish va birlashtirish, UU, nazorat yigʻindilari, shifrlash, matnni oʻzgartirish,
+  atributlar, havolalar, boʻlish va birlashtirish, UU, nazorat yigʻindilari, matnni oʻzgartirish,
   boshqa dastur bilan ochish, chop etish
 - [Arxivlar](archives.md): formatlar, ochish, tekshirish, arxiv yaratish va undan chiqarib olish
 - [Solishtirish](compare.md): jildlar, Sinxronlash oynasi, ikki fayl

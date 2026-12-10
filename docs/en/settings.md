@@ -237,7 +237,6 @@ is set in `highlight.ini` ([Syntax highlighting](editor.md#syntax-highlighting))
 
 ![The Settings box on its Tools page: age's identity files, and how often the process list, services and system monitor read](shots/settings-tools.svg)
 
-- *Age identity files*: the key files `age` decrypts with.
 - *Process list reads every*, *Services read every*, *System monitor reads every*: how often those windows
   refresh.
 - *Service manager*: which service manager the Services window talks to.

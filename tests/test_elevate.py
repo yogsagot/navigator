@@ -2636,44 +2636,6 @@ def test_split_into_a_refused_directory_goes_on_as_root(helper, desk, monkeypatc
 
 
 @pytest.mark.skipif(IS_ROOT, reason="root is refused nothing")
-def test_encrypting_in_a_refused_directory_asks_once_and_goes_on_as_root(helper, desk, monkeypatch):
-    from conftest import Until, run_app
-    from navigator.lib.file_ops import encrypt
-
-    app, here, shut = desk
-    for name in ("a.txt", "b.txt"):
-        (shut / name).write_text(name)
-    os.chmod(shut, 0o500)
-    asked = granting(monkeypatch, shut)
-
-    def fake(plan, options, job):
-        # The tool's place: its output written as the real one's is, through the job's drive.
-        with encrypt._drive(plan.target, job).open_write(plan.target) as out:
-            out.write(b"sealed")
-
-    monkeypatch.setattr(encrypt, "encrypt_one", fake)
-
-    async def answer(self, app_):
-        return {"tool": "gpg", "method": "passphrase", "passphrase": "p", "recipients": [], "armor": False,
-                "delete_originals": False}
-
-    monkeypatch.setattr("navigator.widgets.file_ops.encrypt_dialog.EncryptDialog.execute", answer)
-
-    def tag(a):
-        panel = a.manager.left
-        panel.marked = frozenset({"a.txt", "b.txt"})
-
-    run_app(app, [
-        lambda a: setattr(a.manager.left, "location", Location.of(shut)),
-        Until(lambda a: "a.txt" in [e.name for e in a.manager.left.items]), tag,
-        lambda a: a.manager.spawn(a.manager.encrypt_files(a.manager.left)),
-        Until(lambda a: (shut / "b.txt.gpg").exists(), timeout=10),
-    ])
-    assert len(asked) == 1 and "2 files were refused permission" in asked[0]
-    assert (shut / "a.txt.gpg").read_bytes() == b"sealed"
-
-
-@pytest.mark.skipif(IS_ROOT, reason="root is refused nothing")
 def test_replacing_in_a_read_only_file_goes_on_as_root(helper, tmp_path, monkeypatch):
     from navigator.lib.file_ops.filefind import FindRequest
     from navigator.lib.file_ops.filereplace import ReplaceJob, ReplaceRequest, replace

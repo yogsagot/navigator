@@ -779,36 +779,6 @@ flag = "KE"
 "Delete directories with everything in them" = "Futa folda pamoja na kila kitu kilichomo"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Futa"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Simba faili kwa fiche"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~P~rogramu"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Simba ~k~wenda"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Kau~l~isiri"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~F~unguo za wapokeaji"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "K~a~ulisiri"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~T~hibitisha"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~W~apokeaji"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "F~u~nguo..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~D~eraya ya ASCII"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Futa a~s~ili"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Andika faili zilizosimbwa kama maandishi (gpg huzipa jina .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Ondoa kila faili mara nakala yake iliyosimbwa inapoandikwa"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Thibitisha"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "KE"
 "Keep root open ~w~hile idle" = "Root ~w~azi bila kazi"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "dakika (0: kila mara)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Faili za utambulisho za ~A~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~M~ichakato husomwa kila"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "KE"
 "~V~erify" = "~T~hibitisha"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Kokotoa tena hashi za faili ambazo orodha ya checksum inazitaja na uzikague"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Usimbaji ~f~iche"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~S~imba fiche..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Simba fiche faili zenye alama kwa gpg au age, kila moja kando yake"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "Si~m~bua"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Simbua faili za gpg au age zenye alama, kila moja kando yake"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "~B~adilisha maandishi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "KE"
 "Not a regular file" = "Si faili ya kawaida"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "imefungwa na programu nyingine"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "hakuna faili ya utambulisho ya age: weka moja katika Chaguo > Mipangilio > Zana"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} haijasakinishwa"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "KE"
 "File > Checksums > Calculate (not DN's)" = "Faili > Checksum > Kokotoa (si cha DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Faili > Usimbaji > Badilisha maandishi (si cha DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Faili > Usimbaji fiche (si cha DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneli > Linganisha folda > Sawazisha (si cha DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "KE"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} kati ya {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Funguo"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Taja angalau mpokeaji mmoja."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Andika kaulisiri."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Kaulisiri hazilingani."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} haijasakinishwa"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg haina ufunguo wa kusimba fiche kwa ajili yake."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} haijasakinishwa: sakinisha kifurushi {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Folda {name}\nsi tupu.\nUnataka kuifuta?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "KE"
 "Cannot print {name}: {reason}" = "Haiwezi kuchapisha {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Inakokotoa checksum"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Inasimba fiche"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Inasimbua"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Inabadilisha"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "KE"
 "{n} file already so" = ["Faili {n} tayari iko hivyo", "Faili {n} tayari ziko hivyo"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Badilisha maandishi"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "kaulisiri si sahihi"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "hakuna ufunguo wa siri kwa ajili yake"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Inasimba {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "KE"
 "{n} checksum file could not be written:" = ["Faili {n} ya checksum haikuweza kuandikwa:", "Faili {n} za checksum hazikuweza kuandikwa:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Inathibitisha checksum"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Zisimbe fiche kama root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["Faili {n} haikuweza kusimbwa fiche:", "Faili {n} hazikuweza kusimbwa fiche:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Zisimbue kama root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Kaulisiri si sahihi. Iandike tena:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["Faili {n} inahitaji kaulisiri:", "Faili {n} zinahitaji kaulisiri:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["Faili {n} haikuweza kusimbuliwa:", "Faili {n} hazikuweza kusimbuliwa:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Inagawanya {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Andika faili zao za checksum kama root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Kaulisiri"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "usimbaji hauwezi kuandika herufi katika {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Inaunganisha {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Hakuna faili iliyosimbwa fiche iliyowekwa alama au iliyo kwenye kishale"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Hamisha faili {n} kwenye Pipa la taka?", "Hamisha faili {n} kwenye Pipa la taka?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "KE"
 "Neither GIO nor KIO is installed" = "Wala GIO wala KIO haijasakinishwa"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Hakuna eneo-kazi la michoro la kuifungulia"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Wala gpg wala age haijasakinishwa"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Hifadhi hii haiwezi kuwa na viungo"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "KE"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Faili isiyo ya UTF-8 husomwa kama nini: utf-8 huiacha ilivyo, au ukurasa wa msimbo"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Faili iliyobadilishwa huhifadhi wakati wake wa kurekebishwa"
-# navigator/settings.py
-"The program Encrypt runs" = "Programu ambayo Simba fiche huendesha"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Simba fiche kwa kaulisiri, au kwa funguo za wapokeaji"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Faili zilizosimbwa fiche ni maandishi ya ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Simba fiche huondoa kila faili mara nakala yake iliyosimbwa fiche inapoandikwa"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Wapokeaji wa mwisho: vitambulisho vya funguo za gpg, au funguo za age au faili zake, kwa nafasi"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Faili za utambulisho za age ambazo Simbua hujaribu, kwa nafasi; tupu: $XDG_CONFIG_HOME/age/keys.txt ikiwa ipo"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Faili na folda zipi (zinazoishia na /) hulinganishwa; - kabla ya moja huiacha nje"
 # navigator/settings.py

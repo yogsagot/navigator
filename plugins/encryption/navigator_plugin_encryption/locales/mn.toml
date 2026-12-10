@@ -1,0 +1,102 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Файл шифрлэх"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~П~рограм"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~Ш~ифрлэх арга"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "Нууц ~х~эллэг"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Х~ү~лээн авагчийн түлхүүр"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Нууц хэ~л~лэг"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~Б~аталгаажуулах"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Хүлээн ~а~вагчид"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "~Т~үлхүүр..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII текст"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Эхийг ~у~стгах"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Шифрлэсэн файлуудыг текстээр бичих (gpg тэдгээрийг .asc гэж нэрлэнэ)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Шифрлэсэн хуулбар бичигдсэний дараа файл бүрийг устгах"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Age ~т~аних файлууд"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Файлын менежер нээлттэй биш"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "gpg ч, age ч суулгаагүй"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Тэмдэглэсэн файл алга, курсор ч файл дээр биш"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Шифрлэсэн файл тэмдэглээгүй эсвэл курсорт алга"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~Ш~ифрлэлт"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Ш~ифрлэх..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Тэмдэглэсэн файлыг gpg эсвэл age-ээр шифрлэх, тус бүрийг хажууд нь"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "Шифр ~т~айлах"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Тэмдэглэсэн gpg эсвэл age файлын шифрийг тайлах, тус бүрийг хажууд нь"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age таних файл алга: Сонголтууд > Тохиргоо > Шифрлэлт-д тохируулна уу"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} суулгаагүй"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Түлхүүр"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Дор хаяж нэг хүлээн авагчийг нэрлэнэ үү."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Нууц хэллэг бичнэ үү."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Нууц хэллэг тохирохгүй."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} суулгаагүй"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg-д шифрлэх түлхүүр алга."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} суулгаагүй: {package} багцыг суулгана уу"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Шифрлэж байна"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Шифр тайлж байна"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "нууц хэллэг буруу"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "үүнд нууц түлхүүр алга"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Тэдгээрийг root-ээр шифрлэх үү?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} файлыг шифрлэж чадсангүй:", "{n} файлыг шифрлэж чадсангүй:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Тэдгээрийн шифрийг root-ээр тайлах уу?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Нууц хэллэг буруу. Дахин бичнэ үү:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} файлд нууц хэллэг хэрэгтэй:", "{n} файлд нууц хэллэг хэрэгтэй:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} файлын шифрийг тайлж чадсангүй:", "{n} файлын шифрийг тайлж чадсангүй:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Устгал"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Нууц хэллэг"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Шифрлэлт"

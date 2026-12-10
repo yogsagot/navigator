@@ -33,7 +33,7 @@ Failai ir katalogai:
 - [Skydeliai](panels.md): judėjimas, rodiniai, rikiavimas, žymėjimas, informacijos skydelis, stulpeliai, filtras,
   failų ir dublikatų paieška, sąrašo failai
 - [Failų operacijos](file-operations.md): kopijavimas ir perkėlimas, pervadinimas, šalinimas, atšaukimas,
-  atributai, nuorodos, skaidymas ir jungimas, UU, kontrolinės sumos, šifravimas, teksto konvertavimas, atvėrimas
+  atributai, nuorodos, skaidymas ir jungimas, UU, kontrolinės sumos, teksto konvertavimas, atvėrimas
   kita programa, spausdinimas
 - [Archyvai](archives.md): formatai, atvėrimas, tikrinimas, archyvo kūrimas ir išskleidimas
 - [Palyginimas](compare.md): katalogai, langas Sinchronizavimas, du failai

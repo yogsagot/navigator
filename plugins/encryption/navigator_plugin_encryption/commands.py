@@ -14,8 +14,6 @@ class EncryptFiles(Command):
     no ``cm*`` to name it after.  Not bound: the key is the user's to give.
     """
 
-    title = "Encrypt"
-
 
 class DecryptFiles(Command):
     """File > Encoding > Encryption > Decrypt: the tagged encrypted files -- or the one at
@@ -24,8 +22,6 @@ class DecryptFiles(Command):
 
     **A departure**, asked for, as :class:`EncryptFiles` is.  Not bound.
     """
-
-    title = "Decrypt"
 
 
 __all__ = ["DecryptFiles", "EncryptFiles"]

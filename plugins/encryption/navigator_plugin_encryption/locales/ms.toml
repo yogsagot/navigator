@@ -1,0 +1,102 @@
+[meta]
+name = "Bahasa Melayu"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Sulitkan Fail"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~P~rogram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "~a~ge"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~S~ulitkan untuk"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~F~rasa laluan"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~K~unci penerima"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "~F~rasa laluan"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "P~e~ngesahan"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Pe~n~erima"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "K~u~nci..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "AS~C~II armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Pa~d~am asalnya"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Tulis fail yang disulitkan sebagai teks (gpg menamakannya .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Padam setiap fail selepas salinan tersulitnya ditulis"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~F~ail identiti age"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Tiada pengurus fail terbuka"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Baik gpg mahupun age tidak dipasang"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Tiada fail bertanda, dan kursor tidak di atas fail"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Tiada fail disulitkan yang ditandai atau di kursor"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~P~enyulitan"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~S~ulitkan..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Sulitkan fail bertanda dengan gpg atau age, masing-masing di sebelahnya"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~N~yahsulit"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Nyahsulit fail gpg atau age bertanda, masing-masing di sebelahnya"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "tiada fail identiti age: tetapkan di Pilihan > Tetapan > Penyulitan"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} tidak dipasang"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Kunci"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Namakan sekurang-kurangnya satu penerima."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Taip frasa laluan."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Frasa laluan tidak sepadan."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} tidak dipasang"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg tiada kunci untuk penyulitan."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} tidak dipasang: pasang pakej {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Menyulitkan"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Menyahsulit"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "frasa laluan salah"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "tiada kunci rahsia untuknya"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Sulitkan sebagai root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} fail tidak dapat disulitkan:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Nyahsulit sebagai root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Frasa laluan salah. Taip lagi:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} fail memerlukan frasa laluan:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} fail tidak dapat dinyahsulit:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Padam"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Frasa laluan"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Penyulitan"

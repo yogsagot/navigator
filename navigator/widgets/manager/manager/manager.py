@@ -104,8 +104,6 @@ from navigator.widgets.manager.commands import (
     SplitCombine,
     CalculateChecksums,
     VerifyChecksums,
-    EncryptFiles,
-    DecryptFiles,
     ConvertText,
     OpenWith,
 )
@@ -168,7 +166,7 @@ class Manager(Encoding, Archives, Listings, Navigation, PanelOptions, Renaming, 
 
     #: Handled here and bound to no key, but listed in Key bindings so one can
     #: be given: Ctrl+C, DN's for *Compare directories*, is the clipboard's.
-    keyless_commands = (CompareDir, DiffFiles, SplitCombine, CalculateChecksums, VerifyChecksums, EncryptFiles, DecryptFiles,
+    keyless_commands = (CompareDir, DiffFiles, SplitCombine, CalculateChecksums, VerifyChecksums,
                         ConvertText, EditLinkTarget, LinkRelative, LinkAbsolute, SelectBrokenLinks, SelectBadNames, ShowHardLinks)
 
     #: The Gray keys, merged with the markup's ``keys:`` block, which names a
@@ -517,18 +515,6 @@ class Manager(Encoding, Archives, Listings, Navigation, PanelOptions, Renaming, 
             if desktop.program() is None:
                 return tr("Neither GIO nor KIO is installed")
             return unless(desktop.graphical(), tr("No graphical desktop to open it on"))
-        if isinstance(command, (EncryptFiles, DecryptFiles)):
-            from navigator.lib.file_ops import encrypt
-
-            if not encrypt.available():
-                return tr("Neither gpg nor age is installed")
-            chosen = self.selection(panel)
-            if not chosen:
-                return nothing
-            if isinstance(command, DecryptFiles):
-                return unless(any(entry.is_dir or encrypt.suffix_tool(entry.name) for entry in chosen),
-                              tr("No encrypted file is tagged or at the cursor"))
-            return ""
         if isinstance(command, ConvertText):
             return "" if self.selection(panel) else nothing
         if isinstance(command, ToggleMiller):

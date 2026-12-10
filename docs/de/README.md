@@ -35,7 +35,7 @@ Dateien und Verzeichnisse:
 - [Panels](panels.md): Bewegen, Ansichten, Sortieren, Markieren, das Infopanel, Spalten, der Filter, Dateien und
   Duplikate suchen, Listendateien
 - [Dateioperationen](file-operations.md): Kopieren und Verschieben, Umbenennen, Löschen, Rückgängig, Attribute,
-  Verknüpfungen, Teilen und Zusammenfügen, UU, Prüfsummen, Verschlüsselung, Text umwandeln, Öffnen mit einer anderen
+  Verknüpfungen, Teilen und Zusammenfügen, UU, Prüfsummen, Text umwandeln, Öffnen mit einer anderen
   Anwendung, Drucken
 - [Archive](archives.md): die Formate, Öffnen, Testen, ein Archiv erstellen und daraus entpacken
 - [Vergleichen](compare.md): Verzeichnisse, das Fenster Synchronisieren, zwei Dateien

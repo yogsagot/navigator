@@ -1,0 +1,102 @@
+[meta]
+name = "Norsk bokmål"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Krypter filer"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Krypter ~t~il"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~P~assfrase"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~M~ottakernes nøkler"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Pass~f~rase"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~B~ekreft"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Mott~a~kere"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "N~ø~kler..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "A~S~CII-armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "S~l~ett originaler"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Skriv de krypterte filene som tekst (gpg kaller dem .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Slett hver fil når den krypterte kopien er skrevet"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge-identitetsfiler"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Ingen filbehandler er åpen"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Verken gpg eller age er installert"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Ingen filer er merket, og markøren står ikke på noen"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Ingen kryptert fil er merket eller ved markøren"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Kr~y~ptering"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~K~rypter..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Krypter de merkede filene med gpg eller age, hver ved siden av seg selv"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ekrypter"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Dekrypter de merkede gpg- eller age-filene, hver ved siden av seg selv"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "ingen age-identitetsfil: angi en i Alternativer > Innstillinger > Kryptering"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} er ikke installert"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Nøkler"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Oppgi minst én mottaker."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Skriv en passfrase."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Passfrasene stemmer ikke overens."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} er ikke installert"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg har ingen nøkkel å kryptere til."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} er ikke installert: installer pakken {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Krypterer"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Dekrypterer"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "feil passfrase"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "ingen hemmelig nøkkel for den"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Kryptere dem som root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} fil kunne ikke krypteres:", "{n} filer kunne ikke krypteres:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Dekryptere dem som root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Passfrasen er feil. Skriv den igjen:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} fil trenger en passfrase:", "{n} filer trenger en passfrase:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} fil kunne ikke dekrypteres:", "{n} filer kunne ikke dekrypteres:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Slett"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Passfrase"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Kryptering"

@@ -1204,15 +1204,6 @@ async def _split(app: Any) -> Any:
     return dialog
 
 
-async def _encryption(app: Any) -> Any:
-    from navigator.lib.file_ops import encrypt
-    from navigator.widgets.file_ops.encrypt_dialog import EncryptDialog
-
-    # Both programs to be had, whatever is installed here.
-    encrypt.available = lambda: encrypt.TOOLS
-    return _dialog(app, EncryptDialog())
-
-
 async def _file_attributes(app: Any) -> Any:
     from navigator.lib.file_ops import fileattr
     from navigator.widgets.file_ops.attr_dialog import AttrDialog
@@ -1584,7 +1575,6 @@ SCENES: tuple[Scene, ...] = (
     Scene("checksums", _checksums),
     Scene("links", _links),
     Scene("split", _split),
-    Scene("encryption", _encryption),
     Scene("file-attributes", _file_attributes),
     Scene("uu-encode", _uu_encode),
     Scene("convert-text", _convert_text),

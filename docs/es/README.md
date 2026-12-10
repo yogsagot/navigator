@@ -35,7 +35,7 @@ Archivos y directorios:
 - [Paneles](panels.md): desplazarse, vistas, ordenación, marcado, el panel de información, columnas, el filtro,
   buscar archivos y duplicados, archivos de lista
 - [Operaciones con archivos](file-operations.md): copiar y mover, renombrar, eliminar, deshacer, atributos,
-  enlaces, dividir y unir, UU, sumas de comprobación, cifrado, conversión de texto, abrir con otra aplicación,
+  enlaces, dividir y unir, UU, sumas de comprobación, conversión de texto, abrir con otra aplicación,
   imprimir
 - [Archivos comprimidos](archives.md): los formatos, abrir, comprobar, crear un archivo comprimido y extraer de él
 - [Comparar](compare.md): directorios, la ventana Sincronizar, dos archivos

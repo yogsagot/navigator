@@ -28,7 +28,7 @@ Jokainen komento on valikoissa, ja sen näppäin on vieressä. `Alt+Shift+P` ets
 Tiedostot ja hakemistot:
 
 - [Paneelit](panels.md): liikkuminen, näkymät, lajittelu, merkitseminen, tietopaneeli, sarakkeet, suodatin, tiedostojen ja kaksoiskappaleiden haku, luettelotiedostot
-- [Tiedostotoiminnot](file-operations.md): kopiointi ja siirto, uudelleennimeäminen, poisto, kumoaminen, määritteet, linkit, jakaminen ja yhdistäminen, UU, tarkistussummat, salaus, tekstin muuntaminen, avaaminen toisella sovelluksella, tulostus
+- [Tiedostotoiminnot](file-operations.md): kopiointi ja siirto, uudelleennimeäminen, poisto, kumoaminen, määritteet, linkit, jakaminen ja yhdistäminen, UU, tarkistussummat, tekstin muuntaminen, avaaminen toisella sovelluksella, tulostus
 - [Arkistot](archives.md): muodot, avaaminen, testaaminen, arkiston luominen ja purkaminen
 - [Vertailu](compare.md): hakemistot, Synkronoi-ikkuna, kaksi tiedostoa
 - [Hakemistopuut](trees.md): paneelin vieressä oleva puu, hakemiston vaihto, puuikkuna

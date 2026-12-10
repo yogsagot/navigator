@@ -33,7 +33,7 @@ Faili un direktorijas:
 - [Paneļi](panels.md): pārvietošanās, skati, kārtošana, atzīmēšana, informācijas panelis, kolonnas, filtrs, failu
   un dublikātu meklēšana, saraksta faili
 - [Failu darbības](file-operations.md): kopēšana un pārvietošana, pārdēvēšana, dzēšana, atsaukšana, atribūti,
-  saites, sadalīšana un apvienošana, UU, kontrolsummas, šifrēšana, teksta pārveidošana, atvēršana ar citu
+  saites, sadalīšana un apvienošana, UU, kontrolsummas, teksta pārveidošana, atvēršana ar citu
   lietotni, drukāšana
 - [Arhīvi](archives.md): formāti, atvēršana, pārbaude, arhīva izveide un izvilkšana no tā
 - [Salīdzināšana](compare.md): direktorijas, sinhronizācijas logs, divi faili

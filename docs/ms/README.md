@@ -34,7 +34,7 @@ Fail dan direktori:
 - [Panel](panels.md): bergerak, paparan, isihan, penandaan, panel maklumat, lajur, penapis,
   mencari fail dan pendua, fail senarai
 - [Operasi fail](file-operations.md): salin dan alih, menamakan semula, padam, buat asal, atribut, pautan, pisah dan
-  gabung, UU, hasil semak, penyulitan, penukaran teks, membuka dengan aplikasi lain, mencetak
+  gabung, UU, hasil semak, penukaran teks, membuka dengan aplikasi lain, mencetak
 - [Arkib](archives.md): format, membuka, menguji, mencipta arkib dan mengekstrak daripadanya
 - [Perbandingan](compare.md): direktori, tetingkap Segerakkan, dua fail
 - [Pepohon direktori](trees.md): pepohon di sebelah panel, menukar direktori, tetingkap pepohon

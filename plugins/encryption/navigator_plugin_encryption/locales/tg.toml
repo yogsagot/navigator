@@ -1,0 +1,102 @@
+[meta]
+name = "Тоҷикӣ"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Рамзгузории файлҳо"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~Б~арнома"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~Р~амзгузорӣ бо"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "Ибораи ~п~арол"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~К~алидҳои гирандагон"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "~И~бораи парол"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~Т~асдиқ"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "~Г~ирандагон"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "К~а~лидҳо..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~М~атни ASCII"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Аслҳоро ~н~ест кардан"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Файлҳои рамзшударо ҳамчун матн навиштан (gpg онҳоро .asc меномад)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Пас аз навиштани нусхаи рамзшуда ҳар файлро нест кардан"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~Ф~айлҳои шахсияти age"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Ягон мудири файл кушода нест"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "На gpg ва на age насб нашудааст"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Ягон файл қайд нашудааст ва курсор дар ягон файл нест"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Ягон файли рамзшуда қайд нашудааст ё дар курсор нест"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Р~а~мзгузорӣ"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Р~амзгузорӣ..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Файлҳои қайдшударо бо gpg ё age рамзгузорӣ кардан, ҳар якро дар паҳлӯи худ"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "Рамз~к~ушоӣ"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Файлҳои gpg ё age-и қайдшударо рамзкушоӣ кардан, ҳар якро дар паҳлӯи худ"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "файли шахсияти age нест: онро дар Параметрҳо > Танзимот > Рамзгузорӣ гузоред"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} насб нашудааст"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Калидҳо"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Ақаллан як гирандаро номбар кунед."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Ибораи паролро нависед."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Ибораҳои парол мувофиқ нестанд."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} насб нашудааст"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg калид барои рамзгузорӣ надорад."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} насб нашудааст: бастаи {package}-ро насб кунед"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Рамзгузорӣ"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Рамзкушоӣ"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "ибораи пароли нодуруст"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "барои он калиди махфӣ нест"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Онҳоро ҳамчун root рамзгузорӣ кунед?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} файлро рамзгузорӣ кардан нашуд:", "{n} файлро рамзгузорӣ кардан нашуд:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Онҳоро ҳамчун root рамзкушоӣ кунед?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Ибораи парол нодуруст аст. Боз нависед:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} файл ба ибораи парол ниёз дорад:", "{n} файл ба ибораи парол ниёз дорад:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} файлро рамзкушоӣ кардан нашуд:", "{n} файлро рамзкушоӣ кардан нашуд:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Нест кардан"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Ибораи парол"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Рамзгузорӣ"

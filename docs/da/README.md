@@ -34,7 +34,7 @@ Filer og mapper:
 - [Paneler](panels.md): at flytte rundt, visninger, sortering, markering, informationspanelet, kolonner, filteret,
   søgning efter filer og dubletter, listefiler
 - [Filhandlinger](file-operations.md): kopiering og flytning, omdøbning, sletning, fortryd, attributter, links,
-  deling og sammenlægning, UU, kontrolsummer, kryptering, konvertering af tekst, åbning med et andet program,
+  deling og sammenlægning, UU, kontrolsummer, konvertering af tekst, åbning med et andet program,
   udskrivning
 - [Arkiver](archives.md): formaterne, åbning, test, oprettelse af et arkiv og udpakning fra et
 - [Sammenligning](compare.md): mapper, vinduet Synkronisér, to filer

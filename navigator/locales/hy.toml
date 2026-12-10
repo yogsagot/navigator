@@ -779,36 +779,6 @@ flag = "AM"
 "Delete directories with everything in them" = "Ջնջել թղթապանակներն ամբողջ պարունակությամբ"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Ջնջել"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Գաղտնագրել ֆայլերը"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~Ծ~րագիր"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~Ո~ւմ համար"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~Գ~աղտնաֆրազ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~Ս~տացողների բանալիներ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Գաղտ~ն~աֆրազ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~Հ~աստատել"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Ստ~ա~ցողներ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "~Բ~անալի..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII զրահ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "~Ջ~նջել բնօրինակները"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Գրել գաղտնագրված ֆայլերը որպես տեքստ (gpg-ն դրանք կոչում է .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Ջնջել ամեն ֆայլ, երբ դրա գաղտնագրված պատճենը գրվի"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Հաստատում"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "AM"
 "Keep root open ~w~hile idle" = "Root-ը ~բ~աց անգործ"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "րոպե (0՝ ամեն անգամ)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge ինքնության ֆայլեր"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~Պ~րոցեսները ամեն"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "AM"
 "~V~erify" = "~Ս~տուգել"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Վերահեշավորել գումարների ցանկի ֆայլերը և ստուգել"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Գ~ա~ղտնագրում"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~Գ~աղտնագրել..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Գաղտնագրել նշված ֆայլերը gpg-ով կամ age-ով, յուրաքանչյուրը իր կողքին"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~Վ~երծանել"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Վերծանել նշված gpg կամ age ֆայլերը, յուրաքանչյուրը իր կողքին"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Փոխակերպել ~տ~եքստը..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "AM"
 "Not a regular file" = "Սովորական ֆայլ չէ"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "կողպված է այլ ծրագրի կողմից"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age ինքնության ֆայլ չկա՝ նշեք այն Ընտրանքներ > Կարգավորումներ > Միջոցներում"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name}-ը տեղադրված չէ"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "AM"
 "File > Checksums > Calculate (not DN's)" = "Ֆայլ > Ստուգիչ գումարներ > Հաշվել (DN-ում չկար)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Ֆայլ > Կոդավորում > Փոխակերպել տեքստը (DN-ում չկար)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Ֆայլ > Գաղտնագրում (DN-ում չկար)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Վահանակ > Համեմատել թղթապանակները > Համաժամեցնել (DN-ում չկար)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "AM"
 "{done:,} of {total:,} ({percent}%)" = "{done:,}-ը {total:,}-ից ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Բանալիներ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Նշեք առնվազն մեկ ստացող։"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Մուտքագրեք գաղտնաֆրազ։"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Գաղտնաֆրազերը չեն համընկնում։"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program}-ը տեղադրված չէ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg-ն գաղտնագրելու բանալի չունի։"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program}-ը տեղադրված չէ՝ տեղադրեք {package} փաթեթը"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "{name} թղթապանակը\nդատարկ չէ։\nՑանկանո՞ւմ եք ջնջել"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "AM"
 "Cannot print {name}: {reason}" = "Հնարավոր չէ տպել {name}-ը՝ {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Ստուգիչ գումարների հաշվարկ"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Գաղտնագրում"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Վերծանում"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Փոխակերպում"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "AM"
 "{n} file already so" = ["{n} ֆայլ արդեն այդպես է", "{n} ֆայլ արդեն այդպես է"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Փոխակերպել տեքստը"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "սխալ գաղտնաֆրազ"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "դրա համար գաղտնի բանալի չկա"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name}-ի կոդավորում"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "AM"
 "{n} checksum file could not be written:" = ["{n} ստուգիչ ֆայլ հնարավոր չեղավ գրել՝", "{n} ստուգիչ ֆայլ հնարավոր չեղավ գրել՝"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Ստուգիչ գումարների ստուգում"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Գաղտնագրե՞լ դրանք root-ով"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} ֆայլ հնարավոր չեղավ գաղտնագրել՝", "{n} ֆայլ հնարավոր չեղավ գաղտնագրել՝"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Վերծանե՞լ դրանք root-ով"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Գաղտնաֆրազը սխալ է։ Մուտքագրեք կրկին՝"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} ֆայլին պետք է գաղտնաֆրազ՝", "{n} ֆայլին պետք է գաղտնաֆրազ՝"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} ֆայլ հնարավոր չեղավ վերծանել՝", "{n} ֆայլ հնարավոր չեղավ վերծանել՝"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name}-ի բաժանում"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Գրե՞լ դրանց ստուգիչ ֆայլերը root-ով"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Գաղտնաֆրազ"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "կոդավորումը չի կարող գրել նիշը {place}-ում"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name}-ի միավորում"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Գաղտնագրված ֆայլ նշված չէ կամ կուրսորում չէ"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Տեղափոխե՞լ {n} ֆայլ Աղբարկղ", "Տեղափոխե՞լ {n} ֆայլ Աղբարկղ"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "AM"
 "Neither GIO nor KIO is installed" = "Ոչ GIO, ոչ KIO տեղադրված չեն"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Բացելու գրաֆիկական աշխատասեղան չկա"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Ոչ gpg, ոչ age տեղադրված չեն"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Այս սկավառակը չի կարող պահել հղումներ"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "AM"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Ինչպես է կարդացվում ոչ UTF-8 ֆայլը՝ utf-8-ը թողնում է այն, կամ կոդային էջ"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Փոխակերպված ֆայլը պահում է փոփոխման ժամը"
-# navigator/settings.py
-"The program Encrypt runs" = "Ծրագիրը, որը գործարկում է Գաղտնագրելը"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Գաղտնագրել գաղտնաֆրազով, կամ ստացողների բանալիներով"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Գաղտնագրված ֆայլերը ASCII տեքստ են (gpg՝ .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Գաղտնագրելը ջնջում է ամեն ֆայլ, երբ դրա գաղտնագրված պատճենը գրվում է"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Վերջին ստացողները՝ gpg բանալիների ID-ներ, կամ age բանալիներ կամ դրանց ֆայլեր, բացատներով"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age ինքնության ֆայլեր, որոնք փորձում է Վերծանելը, բացատներով, դատարկ՝ $XDG_CONFIG_HOME/age/keys.txt, եթե կա"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Որ ֆայլերն ու թղթապանակներն են (/-ով ավարտվող) համեմատվում, առջևում -՝ բացառում է"
 # navigator/settings.py

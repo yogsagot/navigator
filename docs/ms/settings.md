@@ -244,7 +244,6 @@ Kumpulan ini mewarnakan nama dalam panel; warna teks di dalam fail pada pemapar 
 
 ![Kotak Tetapan pada halaman Alat: fail identiti age, dan kekerapan senarai proses, perkhidmatan dan pemantau sistem membaca](shots/settings-tools.svg)
 
-- *Fail identiti age*: fail kunci yang digunakan `age` untuk menyahsulit.
 - *Senarai proses dibaca setiap*, *Perkhidmatan dibaca setiap*, *Pemantau sistem dibaca setiap*: kekerapan
   tetingkap itu disegarkan.
 - *Pengurus perkhidmatan*: pengurus perkhidmatan mana yang dihubungi oleh tetingkap Perkhidmatan.

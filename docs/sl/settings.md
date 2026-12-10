@@ -198,7 +198,6 @@ Te skupine obarvajo imena v ploščah; katere barve dobi besedilo v datoteki v p
 
 ![Okno Nastavitve na strani Orodja: datoteke identitete age ter kako pogosto berejo seznam procesov, storitve in nadzor sistema](shots/settings-tools.svg)
 
-- *Datoteke identitete age*: datoteke ključev, s katerimi `age` dešifrira.
 - *Seznam procesov bere vsakih*, *Storitve berejo vsakih*, *Nadzor sistema bere vsakih*: kako pogosto se ta okna osvežijo.
 - *Upravitelj storitev*: s katerim upraviteljem storitev se pogovarja okno Storitve.
 - *Vrstice dnevnika za F3*: koliko dnevnika storitve `F3` odpre najprej.

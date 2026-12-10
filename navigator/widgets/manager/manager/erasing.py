@@ -145,7 +145,7 @@ class Erasing(_Base):
         if record:
             asked = await HOOKS.before("file.erase", sources=list(request.sources), trash=request.trash)
             if asked.vetoed:
-                self._refused(asked, tr("Erase"))
+                self.say_refused(asked, tr("Erase"))
                 return []
             request.sources = list(asked["sources"])
         job = fileerase.EraseJob()

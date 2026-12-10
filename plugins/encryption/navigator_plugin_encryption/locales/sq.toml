@@ -1,0 +1,102 @@
+[meta]
+name = "Shqip"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Enkripto skedarët"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "P~r~ogrami"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Enkripto ~p~ër"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~F~raza-kalim"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Çelësat e ~m~arrësve"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Fraza-~k~alim"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "Ko~n~firmo"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Marrë~s~it"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Çe~l~ësat..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Fshi ~o~rigjinalet"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Shkruaji skedarët e enkriptuar si tekst (gpg i quan .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Hiq çdo skedar sapo të shkruhet kopja e tij e enkriptuar"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Skedarët e identitetit ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Nuk ka menaxher skedarësh të hapur"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "As gpg as age nuk janë të instaluar"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Nuk ka skedarë të shënuar dhe kursori nuk është mbi asnjë"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Nuk ka skedar të enkriptuar të shënuar ose te kursori"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~E~nkriptimi"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~E~nkripto..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Enkripto skedarët e shënuar me gpg ose age, secilin pranë vetes"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ekripto"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Dekripto skedarët gpg ose age të shënuar, secilin pranë vetes"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "nuk ka skedar identiteti age: caktoni një te Opsione > Cilësimet > Enkriptimi"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} nuk është i instaluar"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Çelësat"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Emërtoni të paktën një marrës."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Shkruani një frazë-kalim."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Frazat-kalim nuk përputhen."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} nuk është i instaluar"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg nuk ka çelës për të enkriptuar."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} nuk është i instaluar: instaloni paketën {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Po enkriptohet"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Po dekriptohet"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "frazë-kalim e gabuar"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "nuk ka çelës sekret për të"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "T'i enkriptoj si root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} skedar nuk u enkriptua:", "{n} skedarë nuk u enkriptuan:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "T'i dekriptoj si root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Fraza-kalim është e gabuar. Shkruajeni sërish:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} skedar kërkon frazë-kalim:", "{n} skedarë kërkojnë frazë-kalim:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} skedar nuk u dekriptua:", "{n} skedarë nuk u dekriptuan:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Fshirje"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Fraza-kalim"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Enkriptimi"

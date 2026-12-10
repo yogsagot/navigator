@@ -1,6 +1,5 @@
-"""What OK means in *Tools*: ``[encryption] age_identities``, and the
-Process list's, Services' and the System monitor's settings -- four
-sections, answered by name."""
+"""What OK means in *Tools*: the Process list's, Services' and the System
+monitor's settings -- three sections, answered by name."""
 
 from __future__ import annotations
 
@@ -20,15 +19,12 @@ def manager_names() -> dict[str, str]:
 
 
 class ToolsPage(SettingsPage):
-    """Encryption's identities and Utilities' windows' intervals.  The
-    intervals say what they edit (``key:``); the identities and the service
-    manager are read here."""
+    """Utilities' windows' intervals.  The intervals say what they edit
+    (``key:``); the service manager is read here."""
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
-        encryption, services = SETTINGS.encryption, SETTINGS.services
-        self.age_identities.value = encryption.age_identities
-        self.age_identities.entry.tooltip = encryption.tooltip("age_identities")
+        services = SETTINGS.services
         self.managers = manager_names()
         self.services_manager.choices = list(self.managers)
         self.services_manager.value = next(
@@ -39,6 +35,5 @@ class ToolsPage(SettingsPage):
 
     def accept(self) -> dict[str, dict[str, Any]]:
         values = super().accept()
-        values["encryption"] = {"age_identities": " ".join(self.age_identities.value.split())}
         values["services"]["manager"] = self.managers.get(self.services_manager.value, SETTINGS.services.manager)
         return values

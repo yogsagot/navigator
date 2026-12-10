@@ -779,36 +779,6 @@ flag = "VN"
 "Delete directories with everything in them" = "Xóa thư mục cùng mọi thứ bên trong"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Xóa"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Mã hóa tệp"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~C~hương trình"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Mã hóa ~t~heo"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Cụm ~m~ật khẩu"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~K~hóa người nhận"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Mật khẩu (~s~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~X~ác nhận"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Người ~n~hận"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "K~h~óa..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Xóa ~b~ản gốc"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Ghi các tệp đã mã hóa dưới dạng văn bản (gpg đặt đuôi .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Xóa từng tệp ngay khi bản mã hóa của nó đã được ghi"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Xác nhận"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "VN"
 "Keep root open ~w~hile idle" = "Giữ root khi nhàn rỗi (~w~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "phút (0: mỗi lần)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Tệp định danh ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Đọc tiến trình mỗi (~p~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "VN"
 "~V~erify" = "~X~ác minh"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Băm lại các tệp mà danh sách tổng kiểm tra nêu và kiểm tra chúng"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Mật mã (~y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~M~ã hóa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Mã hóa các tệp đã đánh dấu bằng gpg hoặc age, mỗi tệp bên cạnh chính nó"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~G~iải mã"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Giải mã các tệp gpg hoặc age đã đánh dấu, mỗi tệp bên cạnh chính nó"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Chuyển đổi văn bản (~t~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "VN"
 "Not a regular file" = "Không phải tệp thường"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "bị chương trình khác khóa"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "không có tệp định danh age: hãy đặt trong Tùy chọn > Cài đặt > Công cụ"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} chưa được cài"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "VN"
 "File > Checksums > Calculate (not DN's)" = "Tệp > Tổng kiểm tra > Tính (không có trong DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Tệp > Mã hóa > Chuyển đổi văn bản (không có trong DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Tệp > Mật mã (không có trong DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > So sánh thư mục > Đồng bộ (không có trong DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "VN"
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Khóa"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Hãy nêu ít nhất một người nhận."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Gõ cụm mật khẩu."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Cụm mật khẩu không khớp."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "Chưa cài {program}"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg không có khóa nào để mã hóa."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "Chưa cài {program}: hãy cài gói {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Thư mục {name}\nkhông trống.\nBạn có muốn xóa nó?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "VN"
 "Cannot print {name}: {reason}" = "Không thể in {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Đang tính tổng kiểm tra"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Đang mã hóa"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Đang giải mã"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Đang chuyển đổi"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "VN"
 "{n} file already so" = ["{n} tệp vốn đã như vậy"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Chuyển đổi văn bản"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "sai cụm mật khẩu"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "không có khóa bí mật cho nó"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Đang mã hóa {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "VN"
 "{n} checksum file could not be written:" = ["{n} tệp tổng kiểm tra không ghi được:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Đang xác minh tổng kiểm tra"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Mã hóa chúng với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} tệp không mã hóa được:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Giải mã chúng với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Sai cụm mật khẩu. Gõ lại:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} tệp cần cụm mật khẩu:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} tệp không giải mã được:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Đang chia {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Ghi các tệp tổng kiểm tra với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Cụm mật khẩu"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "bảng mã không ghi được một ký tự tại {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Đang ghép {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Không có tệp mã hóa nào được đánh dấu hoặc ở con trỏ"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Chuyển {n} tệp vào Thùng rác?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "VN"
 "Neither GIO nor KIO is installed" = "Chưa cài cả GIO lẫn KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Không có desktop đồ họa để mở"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Chưa cài cả gpg lẫn age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Ổ này không chứa được liên kết"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "VN"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Đọc tệp không phải UTF-8 thế nào: utf-8 để nguyên, hoặc một trang mã"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Tệp đã chuyển đổi giữ thời gian sửa đổi"
-# navigator/settings.py
-"The program Encrypt runs" = "Chương trình mà Mã hóa chạy"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Mã hóa theo cụm mật khẩu, hoặc theo khóa người nhận"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Tệp đã mã hóa là văn bản ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Mã hóa xóa từng tệp ngay khi bản mã hóa của nó đã được ghi"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Người nhận gần nhất: ID khóa gpg, hoặc khóa age hay tệp của chúng, ngăn cách bằng khoảng trắng"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Các tệp định danh age mà Giải mã thử, ngăn cách bằng khoảng trắng; để trống: $XDG_CONFIG_HOME/age/keys.txt nếu có"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Những tệp và thư mục (kết thúc bằng /) nào được so sánh; dấu - phía trước để loại trừ"
 # navigator/settings.py

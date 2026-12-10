@@ -198,7 +198,6 @@ Tieto skupiny farbia názvy v paneloch; farby textu vnútri súboru v prehliada�
 
 ![Okno Nastavenia na stránke Nástroje: súbory identít age a ako často čítajú zoznam procesov, služby a monitor systému](shots/settings-tools.svg)
 
-- *Súbory identít age*: súbory kľúčov, ktorými `age` dešifruje.
 - *Zoznam procesov číta každých*, *Služby čítajú každých*, *Monitor systému číta každých*: ako často sa tieto okná obnovujú.
 - *Správca služieb*: s ktorým správcom služieb okno Služby komunikuje.
 - *Riadky žurnálu, ktoré F3 ukáže*: koľko záznamu služby `F3` otvorí.

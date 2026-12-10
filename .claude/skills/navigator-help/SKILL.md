@@ -86,7 +86,7 @@ Rules:
 |---|---|
 | `README.md` | `file-menu` (an 80x34 screen: at 24 rows the File menu scrolls) |
 | `panels.md` | `panel`, `panel-detailed`, `find-file`, `select-group`, `filter`, `make-list`, `columns-setup`, `info-panel` (80x30, so nothing scrolls), `miller`, `find-duplicates`, `panelize`, `directory-history` |
-| `file-operations.md` | `copy`, `make-directory`, `multi-rename`, `erase`, `file-attributes`, `links`, `split`, `uu-encode`, `checksums`, `encryption`, `convert-text` |
+| `file-operations.md` | `copy`, `make-directory`, `multi-rename`, `erase`, `file-attributes`, `links`, `split`, `uu-encode`, `checksums`, `convert-text` (`encryption` is the encryption plugin's) |
 | `archives.md`, `compare.md` | `create-archive`, `open-archive` (120x24, a zip the stage writes, detailed), `extract`; `compare-directories`, `synchronize`, `compare-files` |
 | `viewer.md`, `editor.md` | `viewer`, `viewer-hex`, `viewer-find`, `markup-view`, `quick-view`, `filter-lines`, `data-tree`, `table-view`; `editor`, `editor-replace`, `margins`, `go-to-line` |
 | `trees.md`, `drives.md`, `bookmarks.md` | `tree-panel`, `change-directory`, `tree-window`; `volumes`, `trash` (120x24); `bookmarks` |
@@ -119,7 +119,7 @@ help page never makes it stale. `clipboard.md`, `macros.md`, `command-line.md` a
 - **A scene of what is the machine's replaces the function its test replaces**, with rows written out:
   `processes.Sampler.__call__`, `services.gather` (and `[services] manager`, before the window is made),
   `monitor.Monitor.__call__`, `volumes.gather_all` with `desktop.volume_program`, the dirsizes plugin's `dirusage.scan`
-  (sizes on the disk are the file system's), `bookmarks.mounted_places`, `encrypt.available`, `AttrDialog`'s `facts`,
+  (sizes on the disk are the file system's), `bookmarks.mounted_places`, `AttrDialog`'s `facts`,
   `SystemFacts`, a dict for the environment. The game seeds `game.rng` and stops `tick`. The trees are rooted on
   the scratch directory as `/project` (`_pin_tree`: `directory_root` and `_walk_down`), not on `/`.
 - **Which go stale with what**: `key-bindings` with `TABLES` or a global default key, `command-palette` with a

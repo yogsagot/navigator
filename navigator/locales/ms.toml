@@ -779,36 +779,6 @@ flag = "MY"
 "Delete directories with everything in them" = "Padam direktori berserta seluruh kandungannya"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Padam"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Sulitkan Fail"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~P~rogram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "~a~ge"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~S~ulitkan untuk"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~F~rasa laluan"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~K~unci penerima"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "~F~rasa laluan"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "P~e~ngesahan"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Pe~n~erima"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "K~u~nci..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "AS~C~II armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Pa~d~am asalnya"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Tulis fail yang disulitkan sebagai teks (gpg menamakannya .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Padam setiap fail selepas salinan tersulitnya ditulis"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Pengesahan"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "MY"
 "Keep root open ~w~hile idle" = "~R~oot tetap terbuka"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minit (0: setiap kali)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~F~ail identiti age"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~S~enarai proses dibaca setiap"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "MY"
 "~V~erify" = "~S~ahkan"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Hash lagi fail yang disebut senarai checksum dan semak"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~P~enyulitan"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~S~ulitkan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Sulitkan fail bertanda dengan gpg atau age, masing-masing di sebelahnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~N~yahsulit"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Nyahsulit fail gpg atau age bertanda, masing-masing di sebelahnya"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "~T~ukar teks..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "MY"
 "Not a regular file" = "Bukan fail biasa"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "dikunci oleh program lain"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "tiada fail identiti age: tetapkan di Pilihan > Tetapan > Alat"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} tidak dipasang"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "MY"
 "File > Checksums > Calculate (not DN's)" = "Fail > Checksum > Kira (bukan dari DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fail > Pengekodan > Tukar teks (bukan dari DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fail > Penyulitan (bukan dari DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Bandingkan direktori > Penyegerakan (bukan dari DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "MY"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} daripada {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Kunci"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Namakan sekurang-kurangnya satu penerima."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Taip frasa laluan."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Frasa laluan tidak sepadan."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} tidak dipasang"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg tiada kunci untuk penyulitan."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} tidak dipasang: pasang pakej {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Direktori {name}\ntidak kosong.\nAnda mahu memadamnya?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "MY"
 "Cannot print {name}: {reason}" = "Tidak dapat mencetak {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Mengira checksum"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Menyulitkan"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Menyahsulit"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Menukar"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "MY"
 "{n} file already so" = ["{n} fail sudah demikian"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Tukar teks"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "frasa laluan salah"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "tiada kunci rahsia untuknya"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Mengekod {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "MY"
 "{n} checksum file could not be written:" = ["{n} fail checksum tidak dapat ditulis:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Mengesahkan checksum"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Sulitkan sebagai root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} fail tidak dapat disulitkan:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Nyahsulit sebagai root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Frasa laluan salah. Taip lagi:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fail memerlukan frasa laluan:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} fail tidak dapat dinyahsulit:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Memisah {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Tulis fail checksumnya sebagai root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Frasa laluan"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "pengekodan tidak dapat menulis aksara di {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Menggabungkan {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Tiada fail disulitkan yang ditandai atau di kursor"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Alihkan {n} fail ke Tong Sampah?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "MY"
 "Neither GIO nor KIO is installed" = "Baik GIO mahupun KIO tidak dipasang"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Tiada desktop grafik untuk membukanya"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Baik gpg mahupun age tidak dipasang"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Pemacu ini tidak dapat mengandungi pautan"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "MY"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Cara membaca fail yang bukan UTF-8: utf-8 membiarkannya, atau halaman kod"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Fail yang ditukar mengekalkan masa modifikasinya"
-# navigator/settings.py
-"The program Encrypt runs" = "Program yang dijalankan oleh Sulitkan"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Sulitkan kepada frasa laluan, atau kepada kunci penerima"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Fail disulitkan ialah teks ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Sulitkan memadam setiap fail selepas salinan tersulitnya ditulis"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Penerima terakhir: ID kunci gpg, atau kunci age atau failnya, dipisah ruang"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Fail identiti age yang dicuba Nyahsulit, dipisah ruang; kosong: $XDG_CONFIG_HOME/age/keys.txt apabila ada"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Fail dan direktori (diakhiri /) mana yang dibandingkan; - di depannya mengecualikannya"
 # navigator/settings.py

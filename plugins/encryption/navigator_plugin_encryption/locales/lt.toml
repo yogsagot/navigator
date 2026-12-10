@@ -1,0 +1,102 @@
+[meta]
+name = "Lietuvių"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Failų šifravimas"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "P~r~ograma"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Šifruoti ~k~am"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~S~laptafrazė"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Ga~v~ėjų raktai"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Sl~a~ptafrazė"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~P~atvirtinimas"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Gavė~j~ai"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Rak~t~ai..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "AS~C~II armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Šalinti ~o~riginalus"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Šifruotų failų rašymas tekstu (gpg vadina juos .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Kiekvieno failo šalinimas, kai jo šifruota kopija įrašyta"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge tapatybės failai"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Neatverta jokia failų tvarkytuvė"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Neįdiegtas nei gpg, nei age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Nepažymėtas joks failas, o žymeklis ne ant failo"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Nepažymėtas ar ne po žymekliu joks šifruotas failas"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Šif~r~avimas"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "Šif~r~uoti..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Pažymėtų failų šifravimas gpg arba age, kiekvienas šalia savęs"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~I~šifruoti"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Pažymėtų gpg ar age failų iššifravimas, kiekvienas šalia savęs"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "nėra age tapatybės failo: nustatykite jį Parinktys > Nustatymai > Šifravimas"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} neįdiegtas"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Raktai"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Nurodykite bent vieną gavėją."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Įveskite slaptafrazę."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Slaptafrazės nesutampa."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} neįdiegta"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg neturi rakto šifravimui."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} neįdiegta: įdiekite paketą {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Šifravimas"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Iššifravimas"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "neteisinga slaptafrazė"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "nėra jam slaptojo rakto"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Šifruoti juos kaip root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["Nepavyko užšifruoti {n} failo:", "Nepavyko užšifruoti {n} failų:", "Nepavyko užšifruoti {n} failų:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Iššifruoti juos kaip root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Slaptafrazė neteisinga. Įveskite ją dar kartą:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} failui reikia slaptafrazės:", "{n} failams reikia slaptafrazės:", "{n} failų reikia slaptafrazės:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["Nepavyko iššifruoti {n} failo:", "Nepavyko iššifruoti {n} failų:", "Nepavyko iššifruoti {n} failų:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Šalinti"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Slaptafrazė"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Šifravimas"

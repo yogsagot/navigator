@@ -779,36 +779,6 @@ flag = "BD"
 "Delete directories with everything in them" = "ডিরেক্টরি ভেতরের সবকিছুসহ মুছুন"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "মোছা"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "ফাইল এনক্রিপ্ট"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "প্রোগ্রাম(~O~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "GnuPG (gpg)(~G~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "কীভাবে(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "পাসফ্রেজ(~P~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "প্রাপকদের কী(~R~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "পাসফ্রেজ(~S~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "নিশ্চিত করুন(~C~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "প্রাপক(~I~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "কী(~Y~)..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "ASCII armor(~A~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "মূল মুছুন(~D~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "এনক্রিপ্ট করা ফাইল লেখা হিসেবে লিখুন (gpg নাম দেয় .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "এনক্রিপ্ট করা কপি লেখা হলেই প্রতিটি ফাইল সরান"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "নিশ্চিত করুন"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "BD"
 "Keep root open ~w~hile idle" = "অলসেও root খোলা রাখুন(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "মিনিট (0: প্রতিবার)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "age পরিচয় ফাইল(~A~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "প্রসেস তালিকা পড়ে প্রতি(~P~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "BD"
 "~V~erify" = "যাচাই(~V~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "চেকসাম তালিকার ফাইল আবার হ্যাশ করে যাচাই করুন"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "এনক্রিপশন(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "এনক্রিপ্ট(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "চিহ্নিত ফাইল gpg বা age দিয়ে এনক্রিপ্ট করুন, প্রতিটি নিজের পাশে"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "ডিক্রিপ্ট(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "চিহ্নিত gpg বা age ফাইল ডিক্রিপ্ট করুন, প্রতিটি নিজের পাশে"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "লেখা রূপান্তর(~T~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "BD"
 "Not a regular file" = "সাধারণ ফাইল নয়"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "অন্য প্রোগ্রাম লক করেছে"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age পরিচয় ফাইল নেই: বিকল্প > সেটিংস > সরঞ্জামে সেট করুন"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ইনস্টল করা নেই"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "BD"
 "File > Checksums > Calculate (not DN's)" = "ফাইল > চেকসাম > হিসাব (DN-এ নেই)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "ফাইল > এনকোডিং > লেখা রূপান্তর (DN-এ নেই)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "ফাইল > এনক্রিপশন (DN-এ নেই)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "প্যানেল > ডিরেক্টরি তুলনা > সিঙ্ক (DN-এ নেই)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "BD"
 "{done:,} of {total:,} ({percent}%)" = "{total:,}-এর {done:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "কী"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "অন্তত একজন প্রাপকের নাম দিন।"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "একটি পাসফ্রেজ লিখুন।"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "পাসফ্রেজ মেলে না।"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} ইনস্টল করা নেই"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg-এর এনক্রিপ্ট করার মতো কী নেই।"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} ইনস্টল করা নেই: {package} প্যাকেজ ইনস্টল করুন"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "ডিরেক্টরি {name}\nখালি নয়।\nআপনি কি এটি মুছতে চান?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "BD"
 "Cannot print {name}: {reason}" = "{name} মুদ্রণ করা যায়নি: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "চেকসাম হিসাব হচ্ছে"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "এনক্রিপ্ট হচ্ছে"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "ডিক্রিপ্ট হচ্ছে"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "রূপান্তর হচ্ছে"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "BD"
 "{n} file already so" = ["{n}টি ফাইল আগে থেকেই তেমন", "{n}টি ফাইল আগে থেকেই তেমন"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "লেখা রূপান্তর"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "ভুল পাসফ্রেজ"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "এর কোনো গোপন কী নেই"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} এনকোড হচ্ছে"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "BD"
 "{n} checksum file could not be written:" = ["{n}টি চেকসাম ফাইল লেখা যায়নি:", "{n}টি চেকসাম ফাইল লেখা যায়নি:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "চেকসাম যাচাই হচ্ছে"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "এগুলো root হিসেবে এনক্রিপ্ট করবেন?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n}টি ফাইল এনক্রিপ্ট করা যায়নি:", "{n}টি ফাইল এনক্রিপ্ট করা যায়নি:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "এগুলো root হিসেবে ডিক্রিপ্ট করবেন?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "পাসফ্রেজ ভুল। আবার লিখুন:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n}টি ফাইলের পাসফ্রেজ দরকার:", "{n}টি ফাইলের পাসফ্রেজ দরকার:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n}টি ফাইল ডিক্রিপ্ট করা যায়নি:", "{n}টি ফাইল ডিক্রিপ্ট করা যায়নি:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} ভাগ হচ্ছে"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "এদের চেকসাম ফাইল root হিসেবে লিখবেন?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "পাসফ্রেজ"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "এনকোডিং {place}-এ একটি অক্ষর লিখতে পারে না"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} জোড়া হচ্ছে"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "কোনো এনক্রিপ্ট করা ফাইল চিহ্নিত বা কার্সরে নেই"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n}টি ফাইল ট্র্যাশে সরাবেন?", "{n}টি ফাইল ট্র্যাশে সরাবেন?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "BD"
 "Neither GIO nor KIO is installed" = "GIO বা KIO কোনোটিই ইনস্টল নেই"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "খোলার মতো কোনো গ্রাফিক্যাল ডেস্কটপ নেই"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "gpg বা age কোনোটিই ইনস্টল নেই"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "এই ড্রাইভ লিংক রাখতে পারে না"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "BD"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "UTF-8 নয় এমন ফাইল কী হিসেবে পড়া হয়: utf-8 সেটি রেখে দেয়, বা একটি কোড পেজ"
 # navigator/settings.py
 "A converted file keeps its modification time" = "রূপান্তরিত ফাইল তার পরিবর্তনের সময় রাখে"
-# navigator/settings.py
-"The program Encrypt runs" = "এনক্রিপ্ট যে প্রোগ্রাম চালায়"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "পাসফ্রেজ দিয়ে, বা প্রাপকদের কী দিয়ে এনক্রিপ্ট"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "এনক্রিপ্ট করা ফাইল ASCII লেখা (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "এনক্রিপ্ট করা কপি লেখা হলে এনক্রিপ্ট প্রতিটি ফাইল সরায়"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "শেষ প্রাপক: gpg কী ID, বা age কী বা তাদের ফাইল, ফাঁকা দিয়ে"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "ডিক্রিপ্ট যে age পরিচয় ফাইল চেষ্টা করে, ফাঁকা দিয়ে; খালি: থাকলে $XDG_CONFIG_HOME/age/keys.txt"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "কোন ফাইল ও ডিরেক্টরি (/ দিয়ে শেষ) তুলনা হয়; আগে - থাকলে বাদ যায়"
 # navigator/settings.py

@@ -198,7 +198,6 @@ Disse grupper farver navne i panelerne. Hvilke farver teksten inde i en fil får
 
 ![Dialogboksen Indstillinger på siden Værktøjer: ages identitetsfiler og hvor ofte proceslisten, tjenester og systemmonitoren læser](shots/settings-tools.svg)
 
-- *Age-identitetsfiler*: de nøglefiler, `age` dekrypterer med.
 - *Proceslisten læser hvert*, *Tjenester læser hvert*, *Systemmonitoren læser hvert*: hvor ofte disse vinduer opdateres.
 - *Tjenestehåndtering*: hvilken tjenestehåndtering vinduet Tjenester taler med.
 - *Journallinjer F3 viser først*: hvor meget af en tjenestes log `F3` åbner på.

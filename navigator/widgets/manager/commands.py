@@ -590,25 +590,6 @@ class VerifyChecksums(Command):
     """
 
 
-class EncryptFiles(Command):
-    """File > Encoding > Encryption > Encrypt: the tagged files -- a tagged directory's to
-    the bottom -- encrypted by gpg or age, each beside itself
-    (:mod:`navigator.lib.file_ops.encrypt`).
-
-    **A departure**, asked for: DOS Navigator encrypted nothing, so there is
-    no ``cm*`` to name it after.  Not bound: the key is the user's to give.
-    """
-
-
-class DecryptFiles(Command):
-    """File > Encoding > Encryption > Decrypt: the tagged encrypted files -- or the one at
-    the cursor -- decrypted beside themselves, the passphrase asked only when
-    one is wanted.
-
-    **A departure**, asked for, as :class:`EncryptFiles` is.  Not bound.
-    """
-
-
 class ConvertText(Command):
     """File > Encoding > Convert text: the tagged text files -- a tagged
     directory's to the bottom, or the one at the cursor -- written again in
@@ -983,8 +964,6 @@ __all__ = [
     "UuDecode",
     "CalculateChecksums",
     "VerifyChecksums",
-    "EncryptFiles",
-    "DecryptFiles",
     "ConvertText",
     "CompareDir",
     "DiffFiles",

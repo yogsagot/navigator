@@ -4,11 +4,11 @@
 
 Source: [`navigator/widgets/setup/tools_page/__init__.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/tools_page/__init__.py)
 
-Options > Settings > Tools: Encryption's identities, Utilities' windows.
+Options > Settings > Tools: Utilities' windows.
 
 ## Modules
 
-- [`tools_page`](tools_page.md) -- What OK means in *Tools*: `[encryption] age_identities`, and the Process list's, Services' and the System monitor's settings -- four sections, answered by name.
+- [`tools_page`](tools_page.md) -- What OK means in *Tools*: the Process list's, Services' and the System monitor's settings -- three sections, answered by name.
 
 ## Exports
 

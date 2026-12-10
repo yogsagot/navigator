@@ -33,7 +33,7 @@ Fitxers i directoris:
 - [Plafons](panels.md): moure's, vistes, ordenació, marcar, el plafó d'informació, columnes, el filtre, cerca de
   fitxers i de duplicats, fitxers de llista
 - [Operacions amb fitxers](file-operations.md): copiar i moure, canviar el nom, esborrar, desfer, atributs, enllaços,
-  dividir i combinar, UU, sumes de verificació, xifratge, convertir text, obrir amb una altra aplicació, imprimir
+  dividir i combinar, UU, sumes de verificació, convertir text, obrir amb una altra aplicació, imprimir
 - [Arxius](archives.md): els formats, obrir, provar, crear un arxiu i extreure'n
 - [Comparació](compare.md): directoris, la finestra Sincronitza, dos fitxers
 - [Arbres de directoris](trees.md): l'arbre al costat d'un plafó, canviar de directori, la finestra d'arbre

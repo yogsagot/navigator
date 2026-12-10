@@ -234,7 +234,6 @@ valið fyrir spjaldið. Litirnir sjálfir tilheyra þemanu og er breytt undir *V
 
 ![Stillingagluggi á síðunni Tól: auðkennisskrár age, og hve oft ferlalistinn, þjónusturnar og kerfisvakinn lesa](shots/settings-tools.svg)
 
-- *Age-auðkennisskrár*: lyklaskrárnar sem `age` afkóðar með.
 - *Ferlalisti les á*, *Þjónustur lesa á*, *Kerfisvaki les á*: hve oft þeir gluggar uppfærast.
 - *Þjónustustjóri*: við hvaða þjónustustjóra glugginn Þjónustur talar.
 - *Dagbókarlínur í F3*: hve mikið af dagbók þjónustu `F3` opnar á.

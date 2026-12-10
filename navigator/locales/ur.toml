@@ -780,36 +780,6 @@ direction = "rtl"
 "Delete directories with everything in them" = "ڈائریکٹریاں ان کے اندر کی ہر چیز سمیت حذف کریں"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "مٹائیں"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "فائلیں خفیہ کریں"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~پ~روگرام"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "خفیہ ~ب~طرف"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "پاس ~ف~ریز"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~و~صول کنندگان کی کلیدیں"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "پا~س~ فریز"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~ت~صدیق"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "وصو~ل~ کنندگان"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "~ک~لیدیں..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "~ا~صل حذف"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "خفیہ فائلیں متن کے طور پر لکھیں (gpg انہیں .asc نام دیتا ہے)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "خفیہ نقل لکھ جانے کے بعد ہر فائل ہٹائیں"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "تصدیق"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1984,8 +1954,6 @@ direction = "rtl"
 "Keep root open ~w~hile idle" = "r~o~ot بیکاری میں کھلا رکھیں"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "منٹ (0: ہر بار)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge شناختی فائلیں"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~پ~روسیس فہرست ہر"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2404,16 +2372,6 @@ direction = "rtl"
 "~V~erify" = "~ج~انچیں"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "چیک سم فہرست کی فائلوں کا دوبارہ ہیش لیں اور جانچیں"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "خفیہ ~ک~اری"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "خفیہ ~ک~ریں..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "نشان زدہ فائلیں gpg یا age سے خفیہ کریں، ہر ایک اپنے ساتھ"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "کھ~و~لیں (ڈی کرپٹ)"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "نشان زدہ gpg یا age فائلیں کھولیں، ہر ایک اپنے ساتھ"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "~م~تن تبدیل..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3184,8 +3142,6 @@ direction = "rtl"
 "Not a regular file" = "عام فائل نہیں"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "کسی اور پروگرام نے لاک کی ہے"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age شناختی فائل نہیں: اختیارات > ترتیبات > اوزار میں ایک مقرر کریں"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} انسٹال نہیں"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3744,8 +3700,6 @@ direction = "rtl"
 "File > Checksums > Calculate (not DN's)" = "فائل > چیک سم > شمار (DN میں نہیں)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "فائل > انکوڈنگ > متن تبدیل (DN میں نہیں)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "فائل > خفیہ کاری (DN میں نہیں)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "پینل > ڈائریکٹریوں کا موازنہ > ہم آہنگی (DN میں نہیں)"
 # navigator/settings.py:1216
@@ -4524,18 +4478,6 @@ direction = "rtl"
 "{done:,} of {total:,} ({percent}%)" = "{total:,} میں سے {done:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "کلیدیں"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "کم از کم ایک وصول کنندہ کا نام دیں۔"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "پاس فریز لکھیں۔"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "پاس فریز نہیں ملتے۔"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} انسٹال نہیں"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg کے پاس خفیہ کرنے کو کلید نہیں۔"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} انسٹال نہیں: {package} پیکیج انسٹال کریں"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "ڈائریکٹری {name}\nخالی نہیں۔\nکیا آپ اسے حذف کرنا چاہتے ہیں؟"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4788,10 +4730,6 @@ direction = "rtl"
 "Cannot print {name}: {reason}" = "{name} پرنٹ نہیں ہو سکا: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "چیک سم شمار ہو رہے ہیں"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "خفیہ کاری"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "ڈی کرپٹ"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "تبدیلی"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4804,10 +4742,6 @@ direction = "rtl"
 "{n} file already so" = ["{n} فائل پہلے ہی ایسی ہے", "{n} فائلیں پہلے ہی ایسی ہیں"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "متن تبدیل"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "غلط پاس فریز"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "اس کی خفیہ کلید نہیں"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} انکوڈ ہو رہا ہے"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4834,30 +4768,14 @@ direction = "rtl"
 "{n} checksum file could not be written:" = ["{n} چیک سم فائل نہیں لکھی جا سکی:", "{n} چیک سم فائلیں نہیں لکھی جا سکیں:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "چیک سم جانچے جا رہے ہیں"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "انہیں بطور root خفیہ کریں؟"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} فائل خفیہ نہیں ہو سکی:", "{n} فائلیں خفیہ نہیں ہو سکیں:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "انہیں بطور root ڈی کرپٹ کریں؟"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "پاس فریز غلط ہے۔ دوبارہ لکھیں:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} فائل کو پاس فریز چاہیے:", "{n} فائلوں کو پاس فریز چاہیے:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} فائل ڈی کرپٹ نہیں ہو سکی:", "{n} فائلیں ڈی کرپٹ نہیں ہو سکیں:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} تقسیم ہو رہا ہے"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "ان کی چیک سم فائلیں بطور root لکھیں؟"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "پاس فریز"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "انکوڈنگ {place} پر ایک حرف نہیں لکھ سکتی"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} جوڑا جا رہا ہے"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "کوئی خفیہ فائل نشان زد یا کرسر پر نہیں"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n} فائل کوڑے دان میں منتقل کریں؟", "{n} فائلیں کوڑے دان میں منتقل کریں؟"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4996,8 +4914,6 @@ direction = "rtl"
 "Neither GIO nor KIO is installed" = "نہ GIO انسٹال ہے نہ KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "کھولنے کو گرافیکل ڈیسک ٹاپ نہیں"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "نہ gpg انسٹال ہے نہ age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "یہ ڈرائیو لنک نہیں رکھ سکتی"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6926,18 +6842,6 @@ direction = "rtl"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "غیر UTF-8 فائل کیسے پڑھی جائے: utf-8 اسے چھوڑ دیتا ہے، یا کوئی کوڈ پیج"
 # navigator/settings.py
 "A converted file keeps its modification time" = "تبدیل شدہ فائل اپنا ترمیمی وقت رکھتی ہے"
-# navigator/settings.py
-"The program Encrypt runs" = "وہ پروگرام جو خفیہ کاری چلاتی ہے"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "پاس فریز سے خفیہ کریں، یا وصول کنندگان کی کلیدوں سے"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "خفیہ فائلیں ASCII متن ہیں (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "خفیہ کاری خفیہ نقل لکھ جانے کے بعد ہر فائل ہٹاتی ہے"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "آخری وصول کنندگان: gpg کلید ID، یا age کلیدیں یا ان کی فائلیں، خالی جگہ سے الگ"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age شناختی فائلیں جنہیں ڈی کرپٹ آزماتا ہے، خالی جگہ سے الگ؛ خالی: $XDG_CONFIG_HOME/age/keys.txt اگر ہو"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "کون سی فائلیں اور ڈائریکٹریاں (/ پر ختم) موازنہ ہوں؛ کسی سے پہلے - اسے نکالتا ہے"
 # navigator/settings.py

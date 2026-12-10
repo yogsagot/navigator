@@ -230,7 +230,6 @@ Te skupine boje nazive u pločama; koje boje dobiva tekst unutar datoteke u preg
 
 ![Okvir Postavke na stranici Alati: datoteke identiteta age te koliko često čitaju popis procesa, usluge i nadzor sustava](shots/settings-tools.svg)
 
-- *Datoteke identiteta age*: datoteke ključeva kojima `age` dešifrira.
 - *Popis procesa čita svakih*, *Usluge čitaju svakih*, *Nadzor sustava čita svakih*: koliko se često ti prozori
   osvježavaju.
 - *Upravitelj usluga*: s kojim upraviteljem usluga razgovara prozor Usluge.

@@ -1,0 +1,102 @@
+[meta]
+name = "Galego"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Cifrar ficheiros"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~grama"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Cifrar ~p~ara"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~F~rase de paso"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Claves dos ~d~estinatarios"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Fra~s~e de paso"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~C~onfirmar"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Dest~i~natarios"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "C~l~aves..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "Armadura ~A~SCII"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Eli~m~inar orixinais"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Escribir os ficheiros cifrados como texto (gpg chámaos .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Retirar cada ficheiro unha vez escrita a súa copia cifrada"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Ficheiros de identidade de ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Non hai ningún xestor de ficheiros aberto"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Non están instalados nin gpg nin age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Non hai ficheiros marcados e o cursor non está en ningún"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Non hai ningún ficheiro cifrado marcado nin no cursor"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Cifr~a~do"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~C~ifrar..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Cifrar os ficheiros marcados con gpg ou age, cada un ao seu carón"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~escifrar"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Descifrar os ficheiros gpg ou age marcados, cada un ao seu carón"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "sen ficheiro de identidade age: indique un en Opcións > Configuración > Cifrado"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} non está instalado"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Claves"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Indique polo menos un destinatario."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Escriba unha frase de paso."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "As frases de paso non coinciden."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} non está instalado"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg non ten ningunha clave para cifrar."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} non está instalado: instale o paquete {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Cifrando"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Descifrando"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "frase de paso incorrecta"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "non hai clave secreta para el"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Cifralos como root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["Non se puido cifrar {n} ficheiro:", "Non se puideron cifrar {n} ficheiros:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Descifralos como root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "A frase de paso é incorrecta. Escríbaa de novo:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} ficheiro precisa unha frase de paso:", "{n} ficheiros precisan unha frase de paso:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["Non se puido descifrar {n} ficheiro:", "Non se puideron descifrar {n} ficheiros:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Borrar"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Frase de paso"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Cifrado"

@@ -1,9 +1,9 @@
 from navigator.widgets.manager.commands import AdvancedFilter, AlternateEdit, AlternateView, ArcTest, ArchiveFiles
 from navigator.widgets.manager.commands import CalculateChecksums, Calculator, ChangeAttributes, ChangeDirectory
 from navigator.widgets.manager.commands import ChangeDrive, ChangeInactive, ChangeLeft, ChangeRight, ClearClipboard
-from navigator.widgets.manager.commands import CompareDir, ConvertText, Copy, CountLength, CutToClipboard, DecryptFiles
+from navigator.widgets.manager.commands import CompareDir, ConvertText, Copy, CountLength, CutToClipboard
 from navigator.widgets.manager.commands import Delete, DeleteSingle, DiffFiles, DirBranch, DirHistory, DiskInfo, Edit
-from navigator.widgets.manager.commands import EditLinkTarget, EditNamed, EncryptFiles, EnterWithoutArchive
+from navigator.widgets.manager.commands import EditLinkTarget, EditNamed, EnterWithoutArchive
 from navigator.widgets.manager.commands import EqualizePanels, ExtractArchive, ExtractTo, FastRename, FindDuplicates
 from navigator.widgets.manager.commands import FindFile, GoInto, GoRoot, GoToFile, GoToTreeDirectory, HideInactive
 from navigator.widgets.manager.commands import HideRight, InvertSelection, JumpToDirectory, LinkAbsolute, LinkRelative
@@ -151,8 +151,6 @@ Manager(Window):
         SplitCombine: root.spawn(root.split_combine(root.active_panel))
         CalculateChecksums: root.spawn(root.calculate_checksums(root.active_panel))
         VerifyChecksums: root.spawn(root.verify_checksums(root.active_panel))
-        EncryptFiles: root.spawn(root.encrypt_files(root.active_panel))
-        DecryptFiles: root.spawn(root.decrypt_files(root.active_panel))
         ConvertText: root.spawn(root.convert_text(root.active_panel))
         ExtractTo: root.spawn(root.extract_files(root.active_panel))
         ArcTest: root.spawn(root.test_archive(root.active_panel))

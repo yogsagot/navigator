@@ -34,7 +34,7 @@ Berkas dan direktori:
 - [Panel](panels.md): berpindah-pindah, tampilan, pengurutan, menandai, panel informasi, kolom, filter, mencari
   berkas dan duplikat, berkas daftar
 - [Operasi berkas](file-operations.md): menyalin dan memindahkan, mengganti nama, menghapus, mengurungkan,
-  atribut, tautan, memecah dan menggabungkan, UU, checksum, enkripsi, konversi teks, membuka dengan aplikasi lain,
+  atribut, tautan, memecah dan menggabungkan, UU, checksum, konversi teks, membuka dengan aplikasi lain,
   mencetak
 - [Arsip](archives.md): format, membuka, menguji, membuat arsip dan mengekstrak darinya
 - [Membandingkan](compare.md): direktori, jendela Sinkronisasi, dua berkas

@@ -237,7 +237,6 @@ i `highlight.ini` ([Syntaxfärgning](editor.md#syntaxfärgning)).
 
 ![Dialogrutan Inställningar på sidan Verktyg: age-identitetsfilerna, och hur ofta processlistan, tjänsterna och systemmonitorn läser](shots/settings-tools.svg)
 
-- *Age-identitetsfiler*: nyckelfilerna som `age` dekrypterar med.
 - *Processlistan läser var*, *Tjänster läser var*, *Systemmonitorn läser var*: hur ofta de fönstren uppdateras.
 - *Tjänsthanterare*: vilken tjänsthanterare fönstret Tjänster talar med.
 - *Journalrader F3 visar först*: hur mycket av en tjänsts logg `F3` öppnar med.

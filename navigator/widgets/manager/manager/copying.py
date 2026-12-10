@@ -338,7 +338,7 @@ class Copying(_Base):
                 hook, panel=panel, target=request.target, pairs=pairs,
                 sources=[source for source, _ in pairs] if pairs is not None else list(request.sources))
             if asked.vetoed:
-                self._refused(asked, tr("Move") if move else tr("Copy"))
+                self.say_refused(asked, tr("Move") if move else tr("Copy"))
                 return False
             if pairs is None:
                 request.sources, request.target = list(asked["sources"]), asked["target"]
@@ -410,7 +410,7 @@ class Copying(_Base):
             app.bell()
         return not job.stopped
 
-    def _refused(self, call: Any, title: str) -> None:
+    def say_refused(self, call: Any, title: str) -> None:
         """What a plugin's refusal (``call``, a vetoed ``before``) says, in a
         toast under *title*: the plugin's own words, or its name when it gave
         none -- a refusal is never silent."""

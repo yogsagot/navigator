@@ -241,7 +241,6 @@ Bu qruplar panellərdə adları rəngləndirir; baxışda və redaktorda faylın
 
 ![Parametrlər pəncərəsi Alətlər səhifəsində: age-in identifikasiya faylları və proses siyahısının, xidmətlərin və sistem monitorunun nə tez-tez oxuduğu](shots/settings-tools.svg)
 
-- *Age identifikasiya faylları*: `age`-in şifrəni açdığı açar faylları.
 - *Proses siyahısı oxuyur hər*, *Xidmətlər oxunur hər*, *Sistem monitoru oxuyur hər*: bu pəncərələrin nə tez-tez
   yeniləndiyi.
 - *Xidmət meneceri*: Xidmətlər pəncərəsinin hansı xidmət meneceri ilə danışdığı.

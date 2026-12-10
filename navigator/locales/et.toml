@@ -779,36 +779,6 @@ flag = "EE"
 "Delete directories with everything in them" = "Kustuta kataloogid koos kõigega, mis neis on"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Kustuta"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Failide krüpteerimine"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~gramm"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~M~eetod"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~P~arool"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Saajate ~v~õtmed"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Pa~r~ool"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "K~i~nnitus"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~S~aajad"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Võ~t~med..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "K~u~stuta originaalid"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Kirjuta krüpteeritud failid tekstina (gpg nimetab neid .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Kustuta iga fail, kui selle krüpteeritud koopia on kirjutatud"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Kinnitus"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "EE"
 "Keep root open ~w~hile idle" = "Root avatud j~õ~udeolekus"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minutit (0: iga kord)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge identiteedifailid"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~rotsesside loend loeb iga"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "EE"
 "~V~erify" = "~K~ontrolli"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Räsi kontrollsummade loendis nimetatud failid uuesti ja kontrolli neid"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Krüpte~e~rimine"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~K~rüpteeri..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Krüpteeri märgitud failid gpg või age abil, igaüks enda kõrvale"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~ekrüpteeri"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Dekrüpteeri märgitud gpg- või age-failid, igaüks enda kõrvale"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Teisenda ~t~ekst..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "EE"
 "Not a regular file" = "Pole tavaline fail"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "lukustatud teise programmi poolt"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age identiteedifaili pole: määrake see menüüs Valikud > Seaded > Tööriistad"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} pole paigaldatud"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "EE"
 "File > Checksums > Calculate (not DN's)" = "Fail > Kontrollsummad > Arvuta (pole DN-ist)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fail > Kodeerimine > Teisenda tekst (pole DN-ist)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fail > Krüpteerimine (pole DN-ist)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneel > Võrdle katalooge > Sünkrooni (pole DN-ist)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "EE"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} / {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Võtmed"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Nimetage vähemalt üks saaja."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Tippige parool."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Paroolid ei klapi."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} pole paigaldatud"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg-l pole krüpteerimiseks võtit."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} pole paigaldatud: paigaldage pakett {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Kataloog {name}\npole tühi.\nKas soovite selle kustutada?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "EE"
 "Cannot print {name}: {reason}" = "{name} ei saa printida: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kontrollsummade arvutamine"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Krüpteerimine"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Dekrüpteerimine"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Teisendamine"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "EE"
 "{n} file already so" = ["{n} fail juba selline", "{n} faili juba sellised"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Teksti teisendamine"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "vale parool"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "selle jaoks pole salajast võtit"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Kodeerimine: {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "EE"
 "{n} checksum file could not be written:" = ["{n} kontrollsummafaili ei saanud kirjutada:", "{n} kontrollsummafaili ei saanud kirjutada:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Kontrollsummade kontroll"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Kas krüpteerida need rootina?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} faili ei saanud krüpteerida:", "{n} faili ei saanud krüpteerida:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Kas dekrüpteerida need rootina?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Parool on vale. Tippige see uuesti:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fail vajab parooli:", "{n} faili vajavad parooli:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} faili ei saanud dekrüpteerida:", "{n} faili ei saanud dekrüpteerida:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Tükeldamine: {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Kas kirjutada nende kontrollsummafailid rootina?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Parool"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodeering ei saa kirjutada märki kohas {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Ühendamine: {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Ükski krüpteeritud fail pole märgitud ega kursori all"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Kas teisaldada {n} fail prügikasti?", "Kas teisaldada {n} faili prügikasti?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "EE"
 "Neither GIO nor KIO is installed" = "Ei GIO ega KIO pole paigaldatud"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Avamiseks pole graafilist töölauda"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Ei gpg ega age pole paigaldatud"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "See ketas ei saa linke sisaldada"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "EE"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Kuidas loetakse faili, mis pole UTF-8: utf-8 jätab selle rahule või koodileht"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Teisendatud fail hoiab oma muutmisaega"
-# navigator/settings.py
-"The program Encrypt runs" = "Programm, mille Krüpteeri käivitab"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Krüpteeri parooliga või saajate võtmetega"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Krüpteeritud failid on ASCII-tekst (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Krüpteerimine eemaldab iga faili, kui selle krüpteeritud koopia on kirjutatud"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Viimased saajad: gpg võtme ID-d või age võtmed või nende failid, tühikutega eraldatud"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age identiteedifailid, mida Dekrüpteeri proovib, tühikutega eraldatud; tühi: $XDG_CONFIG_HOME/age/keys.txt, kui see on olemas"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Milliseid faile ja katalooge (lõpevad /-ga) võrreldakse; - ühe ees jätab selle välja"
 # navigator/settings.py

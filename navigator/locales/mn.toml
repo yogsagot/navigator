@@ -779,36 +779,6 @@ flag = "MN"
 "Delete directories with everything in them" = "Хавтаснуудыг дотор байгаа бүхэнтэй нь устгах"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Устгал"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Файл шифрлэх"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~П~рограм"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~Ш~ифрлэх арга"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Нууц ~х~эллэг"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Х~ү~лээн авагчийн түлхүүр"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Нууц хэ~л~лэг"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~Б~аталгаажуулах"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Хүлээн ~а~вагчид"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "~Т~үлхүүр..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII текст"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Эхийг ~у~стгах"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Шифрлэсэн файлуудыг текстээр бичих (gpg тэдгээрийг .asc гэж нэрлэнэ)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Шифрлэсэн хуулбар бичигдсэний дараа файл бүрийг устгах"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Баталгаажуулах"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "MN"
 "Keep root open ~w~hile idle" = "Сул үед r~o~ot нээлттэй байх"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "минут (0: удаа бүр)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Age ~т~аних файлууд"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~П~роцесс унших, тутам"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "MN"
 "~V~erify" = "~Ш~алгах"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Шалгах нийлбэрийн жагсаалтад нэрлэсэн файлын хэшийг дахин тооцож шалгах"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~Ш~ифрлэлт"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~Ш~ифрлэх..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Тэмдэглэсэн файлыг gpg эсвэл age-ээр шифрлэх, тус бүрийг хажууд нь"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "Шифр ~т~айлах"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Тэмдэглэсэн gpg эсвэл age файлын шифрийг тайлах, тус бүрийг хажууд нь"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Текст ~х~өрвүүлэх..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "MN"
 "Not a regular file" = "Энгийн файл биш"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "өөр програм түгжсэн"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age таних файл алга: Сонголтууд > Тохиргоо > Хэрэгсэл-д тохируулна уу"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} суулгаагүй"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "MN"
 "File > Checksums > Calculate (not DN's)" = "Файл > Шалгах нийлбэр > Тооцох (DN-д байгаагүй)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Файл > Кодчлол > Текст хөрвүүлэх (DN-д байгаагүй)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Файл > Шифрлэлт (DN-д байгаагүй)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Самбар > Хавтас харьцуулах > Синк (DN-д байгаагүй)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "MN"
 "{done:,} of {total:,} ({percent}%)" = "{total:,}-аас {done:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Түлхүүр"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Дор хаяж нэг хүлээн авагчийг нэрлэнэ үү."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Нууц хэллэг бичнэ үү."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Нууц хэллэг тохирохгүй."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} суулгаагүй"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg-д шифрлэх түлхүүр алга."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} суулгаагүй: {package} багцыг суулгана уу"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "{name} хавтас\nхоосон биш.\nУстгах уу?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "MN"
 "Cannot print {name}: {reason}" = "{name}-г хэвлэх боломжгүй: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Шалгах нийлбэр тооцож байна"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Шифрлэж байна"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Шифр тайлж байна"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Хөрвүүлж байна"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "MN"
 "{n} file already so" = ["{n} файл аль хэдийн тийм", "{n} файл аль хэдийн тийм"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Текст хөрвүүлэх"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "нууц хэллэг буруу"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "үүнд нууц түлхүүр алга"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name}-г кодлож байна"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "MN"
 "{n} checksum file could not be written:" = ["{n} шалгах нийлбэрийн файлыг бичиж чадсангүй:", "{n} шалгах нийлбэрийн файлыг бичиж чадсангүй:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Шалгах нийлбэр шалгаж байна"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Тэдгээрийг root-ээр шифрлэх үү?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} файлыг шифрлэж чадсангүй:", "{n} файлыг шифрлэж чадсангүй:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Тэдгээрийн шифрийг root-ээр тайлах уу?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Нууц хэллэг буруу. Дахин бичнэ үү:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} файлд нууц хэллэг хэрэгтэй:", "{n} файлд нууц хэллэг хэрэгтэй:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} файлын шифрийг тайлж чадсангүй:", "{n} файлын шифрийг тайлж чадсангүй:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name}-г хувааж байна"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Шалгах нийлбэрийн файлыг root-ээр бичих үү?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Нууц хэллэг"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "кодчлол {place} дахь тэмдэгтийг бичиж чадахгүй"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name}-г нэгтгэж байна"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Шифрлэсэн файл тэмдэглээгүй эсвэл курсорт алга"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n} файлыг хогийн сав руу зөөх үү?", "{n} файлыг хогийн сав руу зөөх үү?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "MN"
 "Neither GIO nor KIO is installed" = "GIO ч, KIO ч суулгаагүй"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Нээх график ажлын талбар алга"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "gpg ч, age ч суулгаагүй"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Энэ диск холбоос хадгалж чадахгүй"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "MN"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "UTF-8 биш файлыг юу гэж унших: utf-8 хүрэхгүй, эсвэл кодын хуудас"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Хөрвүүлсэн файл өөрчилсөн хугацаагаа хадгална"
-# navigator/settings.py
-"The program Encrypt runs" = "Шифрлэх-ийн ажиллуулах програм"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Нууц хэллэгээр эсвэл хүлээн авагчийн түлхүүрээр шифрлэх"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Шифрлэсэн файл ASCII текст (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Шифрлэх нь шифрлэсэн хуулбар бичигдсэний дараа файл бүрийг устгана"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Сүүлийн хүлээн авагч: gpg түлхүүрийн ID, эсвэл age түлхүүр эсвэл тэдгээрийн файл, зайгаар"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Шифр тайлах-ын оролдох age таних файл, зайгаар; хоосон: байвал $XDG_CONFIG_HOME/age/keys.txt"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Аль файл, хавтсыг (/-ээр төгссөн) харьцуулах; өмнөх - түүнийг хасна"
 # navigator/settings.py

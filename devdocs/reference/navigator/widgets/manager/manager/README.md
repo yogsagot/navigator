@@ -12,7 +12,7 @@ The Navigator desktop.
 - [`compare`](compare.md) -- Compare directories, the recursive Synchronize window and Compare files.
 - [`copying`](copying.md) -- Copying and moving: F5/F6, the clipboard, dragging and dropping, Print, and watching a job.
 - [`directories`](directories.md) -- Making directories (F7), in a panel or in the directory tree.
-- [`encoding`](encoding.md) -- File > Encoding: UU encode and decode, split/combine, checksums, encryption, convert text.
+- [`encoding`](encoding.md) -- File > Encoding: UU encode and decode, split/combine, checksums, convert text.
 - [`erasing`](erasing.md) -- Deleting (F8/Del), into the Trash or for good.
 - [`helpers`](helpers.md) -- What the Manager's mixins share: module-level helpers of [`navigator.widgets.manager.manager.manager`](manager.md).
 - [`links`](links.md) -- Symbolic and hard links (Shift+F5), and changing them: Show hard links, broken links, bad names, Edit link target, relative/absolute.

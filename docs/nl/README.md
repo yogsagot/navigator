@@ -35,7 +35,7 @@ Bestanden en mappen:
 - [Panelen](panels.md): verplaatsen, weergaven, sorteren, markeren, het infopaneel, kolommen, het filter,
   bestanden en duplicaten zoeken, lijstbestanden
 - [Bestandsbewerkingen](file-operations.md): kopiëren en verplaatsen, hernoemen, wissen, ongedaan maken,
-  kenmerken, koppelingen, splitsen en samenvoegen, UU, controlesommen, versleuteling, tekst omzetten, openen met
+  kenmerken, koppelingen, splitsen en samenvoegen, UU, controlesommen, tekst omzetten, openen met
   een andere toepassing, afdrukken
 - [Archieven](archives.md): de formaten, openen, testen, een archief maken en eruit uitpakken
 - [Vergelijken](compare.md): mappen, het venster Synchroniseren, twee bestanden

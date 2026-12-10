@@ -237,7 +237,6 @@ huwekwa katika `highlight.ini` ([Kuangazia sintaksia](editor.md#uangaziaji-wa-si
 
 ![Kisanduku cha Mipangilio kwenye ukurasa wa Zana: faili za utambulisho za age, na mara ngapi orodha ya michakato, huduma na kifuatiliaji cha mfumo husoma](shots/settings-tools.svg)
 
-- *Faili za utambulisho za Age*: faili za funguo ambazo `age` hutumia kusimbua.
 - *Michakato husomwa kila*, *Huduma husoma kila*, *Kifuatiliaji husoma kila*: ni mara ngapi madirisha hayo
   husasishwa.
 - *Kidhibiti huduma*: kidhibiti huduma kipi dirisha la Huduma huzungumza nacho.

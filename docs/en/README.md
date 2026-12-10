@@ -33,7 +33,7 @@ Files and directories:
 - [Panels](panels.md): moving around, views, sorting, tagging, the information panel, columns, the filter,
   finding files and duplicates, list files
 - [File operations](file-operations.md): copy and move, renaming, erase, undo, attributes, links, split and
-  combine, UU, checksums, encryption, converting text, opening with another application, printing
+  combine, UU, checksums, converting text, opening with another application, printing
 - [Archives](archives.md): the formats, opening, testing, creating an archive and extracting from one
 - [Comparing](compare.md): directories, the Synchronize window, two files
 - [Directory trees](trees.md): the tree beside a panel, changing directory, the tree window

@@ -779,36 +779,6 @@ flag = "PH"
 "Delete directories with everything in them" = "Burahin ang mga direktoryo kasama ang lahat ng laman"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Pagbura"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "I-encrypt ang mga File"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~grama"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "I-encrypt ~s~a"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~P~assphrase"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Mga key ng ~t~atanggap"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Passp~h~rase"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~K~umpirmahin"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~M~ga tatanggap"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Mga ke~y~..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "~B~urahin ang mga orihinal"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Isulat ang mga naka-encrypt na file bilang teksto (pinangangalanan ng gpg na .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Alisin ang bawat file kapag naisulat na ang naka-encrypt na kopya nito"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Kumpirmahin"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "PH"
 "Keep root open ~w~hile idle" = "~B~ukas ang root habang idle"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuto (0: bawat beses)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Mga identity file ng ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~rocess list bawat"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "PH"
 "~V~erify" = "~S~uriin"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "I-hash muli ang mga file na binabanggit ng checksum list at suriin"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Encr~y~ption"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~I~-encrypt..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "I-encrypt ang mga minarkahang file gamit ang gpg o age, bawat isa sa tabi nito"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "I-~d~ecrypt"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "I-decrypt ang mga minarkahang gpg o age file, bawat isa sa tabi nito"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "I-convert ang ~t~eksto..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "PH"
 "Not a regular file" = "Hindi ordinaryong file"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "naka-lock ng ibang programa"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "walang age identity file: magtakda nito sa Mga Opsyon > Mga Setting > Mga tool"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "Hindi naka-install ang {name}"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "PH"
 "File > Checksums > Calculate (not DN's)" = "File > Mga checksum > Kuwentahin (hindi sa DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "File > Encoding > I-convert ang teksto (hindi sa DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "File > Encryption (hindi sa DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Ihambing ang mga direktoryo > I-sync (hindi sa DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "PH"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} sa {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Mga key"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Pangalanan ang kahit isang tatanggap."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Mag-type ng passphrase."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Hindi tugma ang mga passphrase."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "Hindi naka-install ang {program}"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "Walang key ang gpg na mapag-e-encrypt-an."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "Hindi naka-install ang {program}: i-install ang package na {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Hindi walang laman ang direktoryong {name}.\nGusto mo bang burahin ito?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "PH"
 "Cannot print {name}: {reason}" = "Hindi ma-print ang {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kinukuwenta ang mga checksum"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Ine-encrypt"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Dine-decrypt"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Kinokonvert"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "PH"
 "{n} file already so" = ["{n} file ang ganoon na", "{n} file ang ganoon na"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "I-convert ang teksto"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "maling passphrase"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "walang secret key para dito"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Ine-encode ang {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "PH"
 "{n} checksum file could not be written:" = ["{n} checksum file ang hindi maisulat:", "{n} checksum file ang hindi maisulat:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Sinusuri ang mga checksum"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "I-encrypt ang mga ito bilang root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} file ang hindi ma-encrypt:", "{n} file ang hindi ma-encrypt:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "I-decrypt ang mga ito bilang root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Mali ang passphrase. I-type muli:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} file ang kailangan ng passphrase:", "{n} file ang kailangan ng passphrase:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} file ang hindi ma-decrypt:", "{n} file ang hindi ma-decrypt:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Hinahati ang {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Isulat ang mga checksum file bilang root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Passphrase"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "hindi maisulat ng encoding ang isang karakter sa {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Pinagsasama ang {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Walang naka-encrypt na file na minarkahan o nasa cursor"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Ilipat sa Basurahan ang {n} file?", "Ilipat sa Basurahan ang {n} file?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "PH"
 "Neither GIO nor KIO is installed" = "Hindi naka-install ang GIO o KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Walang graphical desktop na mapagbubuksan"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Hindi naka-install ang gpg o age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Hindi kaya ng drive na ito ang mga link"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "PH"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Paano binabasa ang file na hindi UTF-8: hinahayaan ito ng utf-8, o isang code page"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Pinapanatili ng na-convert na file ang oras ng pagbabago nito"
-# navigator/settings.py
-"The program Encrypt runs" = "Ang programang pinapatakbo ng I-encrypt"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "I-encrypt para sa passphrase, o para sa mga key ng tatanggap"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "ASCII text ang mga naka-encrypt na file (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Inaalis ng I-encrypt ang bawat file kapag naisulat na ang naka-encrypt na kopya nito"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Ang mga huling tatanggap: mga key ID ng gpg, o mga age key o file nila, hinihiwalay ng space"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Mga age identity file na sinusubukan ng I-decrypt, hinihiwalay ng space; kung walang laman: $XDG_CONFIG_HOME/age/keys.txt kung mayroon"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Aling mga file at direktoryo (nagtatapos sa /) ang inihahambing; inaalis ng - sa unahan"
 # navigator/settings.py

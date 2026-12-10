@@ -245,7 +245,6 @@ olishi `highlight.ini` da belgilanadi ([Sintaksisni ajratish](editor.md#sintaksi
 
 ![Sozlamalar oynasi Vositalar sahifasida: age identifikatsiya fayllari hamda jarayonlar roʻyxati, xizmatlar va tizim monitori qanchalik tez-tez oʻqiydi](shots/settings-tools.svg)
 
-- *Age identifikatsiya fayllari*: `age` shifrni ochadigan kalit fayllari.
 - *Jarayonlar oʻqiladi har*, *Xizmatlar oʻqiladi har*, *Tizim monitori oʻqiydi har*: bu oynalar qanchalik
   tez-tez yangilanadi.
 - *Xizmatlar menejeri*: Xizmatlar oynasi qaysi xizmatlar menejeri bilan gaplashadi.

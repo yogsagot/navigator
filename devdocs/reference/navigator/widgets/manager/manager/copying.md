@@ -164,10 +164,10 @@ A copy or a move off and onto anything but an archive goes on File >
 Undo's history, unless *record* is false (Undo's own); *done_into* is
 given the sources done in full.
 
-#### `Copying._refused()`
+#### `Copying.say_refused()`
 
 ```python
-def _refused(call: Any, title: str) -> None
+def say_refused(call: Any, title: str) -> None
 ```
 
 What a plugin's refusal (`call`, a vetoed `before`) says, in a

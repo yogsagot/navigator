@@ -34,7 +34,7 @@ Fișiere și directoare:
 - [Panouri](panels.md): deplasarea, modurile de afișare, sortarea, marcarea, panoul de informații, coloanele,
   filtrul, căutarea fișierelor și a duplicatelor, fișierele listă
 - [Operații cu fișiere](file-operations.md): copiere și mutare, redenumire, ștergere, anulare, atribute, legături,
-  divizare și combinare, UU, sume de control, criptare, conversia textului, deschiderea cu altă aplicație,
+  divizare și combinare, UU, sume de control, conversia textului, deschiderea cu altă aplicație,
   tipărire
 - [Arhive](archives.md): formatele, deschiderea, testarea, crearea unei arhive și extragerea din ea
 - [Comparare](compare.md): directoare, fereastra Sincronizare, două fișiere

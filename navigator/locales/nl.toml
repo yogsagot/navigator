@@ -779,36 +779,6 @@ flag = "NL"
 "Delete directories with everything in them" = "Mappen met alles erin verwijderen"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Wissen"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Bestanden versleutelen"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~gramma"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~V~oor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~P~assphrase"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~S~leutels van ontvangers"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "W~a~chtzin"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~B~evestigen"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "O~n~tvangers"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "S~l~eutels..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "AS~C~II-armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Originelen ~w~issen"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "De versleutelde bestanden als tekst schrijven (gpg noemt ze .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Elk bestand verwijderen zodra zijn versleutelde kopie is geschreven"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Bevestigen"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "NL"
 "Keep root open ~w~hile idle" = "Root open ~h~ouden"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuten (0: elke keer)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge-identiteitsbestanden"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~roceslijst leest elke"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "NL"
 "~V~erify" = "~V~erifiëren"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "De bestanden die een controlelijst noemt opnieuw hashen en controleren"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Versl~e~uteling"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~V~ersleutelen..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "De gemarkeerde bestanden versleutelen met gpg of age, elk naast zichzelf"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~O~ntsleutelen"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "De gemarkeerde gpg- of age-bestanden ontsleutelen, elk naast zichzelf"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Tekst ~c~onverteren..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "NL"
 "Not a regular file" = "Geen gewoon bestand"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "vergrendeld door een ander programma"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "geen age-identiteitsbestand: stel er een in bij Opties > Instellingen > Hulpmiddelen"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} is niet geïnstalleerd"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "NL"
 "File > Checksums > Calculate (not DN's)" = "Bestand > Controlesommen > Berekenen (niet van DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Bestand > Codering > Tekst converteren (niet van DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Bestand > Versleuteling (niet van DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneel > Mappen vergelijken > Synchroniseren (niet van DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "NL"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} van {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Sleutels"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Noem minstens één ontvanger."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Typ een wachtzin."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "De wachtzinnen komen niet overeen."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} is niet geïnstalleerd"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg heeft geen sleutel om voor te versleutelen."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} is niet geïnstalleerd: installeer het pakket {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Map {name}\nis niet leeg.\nWilt u haar verwijderen?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "NL"
 "Cannot print {name}: {reason}" = "Kan {name} niet afdrukken: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Controlesommen berekenen"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Versleutelen"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Ontsleutelen"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Converteren"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "NL"
 "{n} file already so" = ["{n} bestand was al zo", "{n} bestanden waren al zo"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Tekst converteren"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "verkeerde wachtzin"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "er is geen geheime sleutel voor"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} coderen"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "NL"
 "{n} checksum file could not be written:" = ["{n} controlebestand kon niet worden geschreven:", "{n} controlebestanden konden niet worden geschreven:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Controlesommen verifiëren"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Als root versleutelen?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} bestand kon niet worden versleuteld:", "{n} bestanden konden niet worden versleuteld:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Als root ontsleutelen?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "De wachtzin is onjuist. Typ hem opnieuw:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} bestand heeft een wachtzin nodig:", "{n} bestanden hebben een wachtzin nodig:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} bestand kon niet worden ontsleuteld:", "{n} bestanden konden niet worden ontsleuteld:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} splitsen"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "De controlebestanden als root schrijven?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Wachtzin"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "de codering kan een teken op {place} niet schrijven"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} samenvoegen"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Er is geen versleuteld bestand gemarkeerd of onder de cursor"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n} bestand naar de prullenbak verplaatsen?", "{n} bestanden naar de prullenbak verplaatsen?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "NL"
 "Neither GIO nor KIO is installed" = "GIO noch KIO is geïnstalleerd"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Geen grafisch bureaublad om het op te openen"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "gpg noch age is geïnstalleerd"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Dit station kan geen links bevatten"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "NL"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Waarmee een bestand dat geen UTF-8 is wordt gelezen: utf-8 laat het met rust, of een codetabel"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Een geconverteerd bestand behoudt zijn wijzigingstijd"
-# navigator/settings.py
-"The program Encrypt runs" = "Het programma dat Versleutelen draait"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Versleutelen voor een wachtzin, of voor sleutels van ontvangers"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Versleutelde bestanden zijn ASCII-tekst (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Versleutelen verwijdert elk bestand zodra zijn versleutelde kopie is geschreven"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "De laatste ontvangers: gpg-sleutel-ID's, of age-sleutels of bestanden ervan, door spaties gescheiden"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age-identiteitsbestanden die Ontsleutelen probeert, door spaties gescheiden; leeg: $XDG_CONFIG_HOME/age/keys.txt als het er is"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Welke bestanden en mappen (eindigend op /) worden vergeleken; - ervoor laat er een weg"
 # navigator/settings.py

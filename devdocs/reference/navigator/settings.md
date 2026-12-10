@@ -2382,76 +2382,6 @@ fallback: str = Setting('utf-8', choices=('utf-8', *_LEGACY_ENCODINGS), doc='Wha
 keep_times: bool = Setting(False, doc='A converted file keeps its modification time')
 ```
 
-### `EncryptionData`
-
-```python
-class EncryptionData(Section)
-```
-
-File > Encoding > Encryption's last choices, and the age identities Decrypt uses.
-Not DN's: a departure, asked for -- DOS Navigator encrypted nothing.  A
-passphrase is never kept here.
-
-#### `EncryptionData.name`
-
-```python
-name = 'encryption'
-```
-
-#### `EncryptionData.title`
-
-```python
-title = "File > Encryption (not DN's)"
-```
-
-#### `EncryptionData.TOOLS`
-
-```python
-TOOLS: ClassVar[tuple[str, ...]] = ('gpg', 'age')
-```
-
-#### `EncryptionData.METHODS`
-
-```python
-METHODS: ClassVar[tuple[str, ...]] = ('passphrase', 'recipients')
-```
-
-#### `EncryptionData.tool`
-
-```python
-tool: str = Setting('gpg', choices=TOOLS, doc='The program Encrypt runs')
-```
-
-#### `EncryptionData.method`
-
-```python
-method: str = Setting('passphrase', choices=METHODS, doc="Encrypt to a passphrase, or to re...
-```
-
-#### `EncryptionData.armor`
-
-```python
-armor: bool = Setting(False, doc='Encrypted files are ASCII text (gpg: .asc)')
-```
-
-#### `EncryptionData.delete_originals`
-
-```python
-delete_originals: bool = Setting(False, doc='Encrypt removes each file once its encrypted copy is writ...
-```
-
-#### `EncryptionData.recipients`
-
-```python
-recipients: str = Setting('', doc='The last recipients: gpg key IDs, or age keys or files of th...
-```
-
-#### `EncryptionData.age_identities`
-
-```python
-age_identities: str = Setting('', doc='age identity files Decrypt tries, by spaces; empty: $XDG_CON...
-```
-
 ### `SynchronizeData`
 
 ```python
@@ -2813,12 +2743,6 @@ checksum: ChecksumData
 
 ```python
 text_conversion: TextConversionData
-```
-
-#### `Settings.encryption`
-
-```python
-encryption: EncryptionData
 ```
 
 #### `Settings.synchronize`

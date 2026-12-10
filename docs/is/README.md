@@ -34,7 +34,7 @@ Skrár og möppur:
 - [Spjöld](panels.md): að fara um, sýnir, röðun, merking, upplýsingaspjaldið, dálkar, sían, leit að skrám og
   tvítökum, listaskrár
 - [Skráaaðgerðir](file-operations.md): afrita og færa, endurnefna, eyða, afturkalla, eigindi, tenglar, skipta og
-  sameina, UU, tékksummur, dulkóðun, umbreyting texta, opnun með öðru forriti, prentun
+  sameina, UU, tékksummur, umbreyting texta, opnun með öðru forriti, prentun
 - [Safnskrár](archives.md): sniðin, opnun, prófun, gerð safnskrár og úrpökkun úr henni
 - [Samanburður](compare.md): möppur, glugginn Synchronize, tvær skrár
 - [Möpputré](trees.md): tréð við hlið spjalds, að skipta um möppu, trjágluggi

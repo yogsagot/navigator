@@ -237,7 +237,6 @@ v `highlight.ini` ([Zvýrazňování syntaxe](editor.md#zvýraznění-syntaxe)).
 
 ![Dialogové okno Nastavení na stránce Nástroje: soubory identit age a jak často načítají seznam procesů, služby a monitor systému](shots/settings-tools.svg)
 
-- *Soubory identit age*: soubory klíčů, kterými `age` dešifruje.
 - *Procesy: načítat každých*, *Služby: načítat každých*, *Monitor systému: každých*: jak často se tato okna
   obnovují.
 - *Správce služeb*: se kterým správcem služeb komunikuje okno Služby.

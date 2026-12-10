@@ -34,7 +34,7 @@ Arquivos e diretórios:
 - [Painéis](panels.md): como se mover, modos de exibição, ordenação, marcação, o painel de informações, colunas, o
   filtro, localizar arquivos e duplicados, arquivos de lista
 - [Operações com arquivos](file-operations.md): copiar e mover, renomear, excluir, desfazer, atributos, links,
-  dividir e juntar, UU, somas de verificação, criptografia, conversão de texto, abrir com outro aplicativo, imprimir
+  dividir e juntar, UU, somas de verificação, conversão de texto, abrir com outro aplicativo, imprimir
 - [Arquivos compactados](archives.md): os formatos, abrir, testar, criar um arquivo compactado e extrair de um
 - [Comparação](compare.md): diretórios, a janela Sincronizar, dois arquivos
 - [Árvores de diretórios](trees.md): a árvore ao lado de um painel, mudar de diretório, a janela da árvore

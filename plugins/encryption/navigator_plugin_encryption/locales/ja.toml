@@ -1,0 +1,102 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "ファイルの暗号化"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "プログラム(~O~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "暗号化の方式(~T~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "パスフレーズ(~P~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "受信者の鍵(~R~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "パスフレーズ(~S~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "確認(~C~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "受信者(~I~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "鍵(~Y~)..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII 形式(~A~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "元のファイルを削除(~D~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "暗号化したファイルをテキストで書き出す (gpg は .asc と名付ける)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "暗号化したコピーを書き終えたら各ファイルを削除する"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "age の ID ファイル(~A~)"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "ファイルマネージャーが開いていません"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "gpg も age もインストールされていません"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "マークされたファイルがなく、カーソルもファイル上にありません"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "暗号化されたファイルがタグ付けされておらず、カーソル位置にもありません"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "暗号化(~Y~)"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "暗号化(~E~)..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "タグ付けしたファイルを gpg か age で暗号化し、それぞれの隣に書き出す"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "復号(~D~)"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "タグ付けした gpg/age ファイルを復号し、それぞれの隣に書き出す"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age の ID ファイルがありません: オプション > 設定 > 暗号化 で指定してください"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} がインストールされていません"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "キー"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "受信者を少なくとも 1 人指定してください。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "パスフレーズを入力してください。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "パスフレーズが一致しません。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} がインストールされていません"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg に暗号化できる鍵がありません。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} がインストールされていません: {package} パッケージをインストールしてください"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "暗号化中"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "復号中"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "パスフレーズが違います"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "秘密鍵がありません"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "root として暗号化しますか?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} 個のファイルを暗号化できませんでした:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "root として復号しますか?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "パスフレーズが違います。もう一度入力してください:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} 個のファイルにパスフレーズが必要です:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} 個のファイルを復号できませんでした:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "削除"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "パスフレーズ"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "暗号化"

@@ -779,36 +779,6 @@ flag = "SE"
 "Delete directories with everything in them" = "Ta bort kataloger med allt i dem"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Radera"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Kryptera filer"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~gram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Kryptera ~t~ill"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~L~ösenfras"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~M~ottagarnas nycklar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Lösen~f~ras"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~B~ekräfta"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Mottag~a~re"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "N~y~cklar..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "A~S~CII-armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Ta bo~r~t original"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Skriv de krypterade filerna som text (gpg kallar dem .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Ta bort varje fil när dess krypterade kopia är skriven"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Bekräfta"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "SE"
 "Keep root open ~w~hile idle" = "Håll root ~ö~ppet"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuter (0: varje gång)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge-identitetsfiler"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~rocesslistan läser var"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "SE"
 "~V~erify" = "~V~erifiera"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Hasha om filerna en kontrollsummelista nämner och kontrollera dem"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Kr~y~ptering"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~K~ryptera..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Kryptera de markerade filerna med gpg eller age, var och en bredvid sig själv"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~ekryptera"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Dekryptera de markerade gpg- eller age-filerna, var och en bredvid sig själv"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Konvertera ~t~ext..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "SE"
 "Not a regular file" = "Inte en vanlig fil"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "låst av ett annat program"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "ingen age-identitetsfil: ställ in en i Alternativ > Inställningar > Verktyg"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} är inte installerat"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "SE"
 "File > Checksums > Calculate (not DN's)" = "Fil > Kontrollsummor > Beräkna (inte DN:s)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fil > Kodning > Konvertera text (inte DN:s)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fil > Kryptering (inte DN:s)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Jämför kataloger > Synkronisera (inte DN:s)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "SE"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} av {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Nycklar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Ange minst en mottagare."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Skriv en lösenfras."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Lösenfraserna stämmer inte överens."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} är inte installerat"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg har ingen nyckel att kryptera till."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} är inte installerat: installera paketet {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Katalogen {name}\när inte tom.\nVill du ta bort den?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "SE"
 "Cannot print {name}: {reason}" = "Kan inte skriva ut {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Beräknar kontrollsummor"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Krypterar"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Dekrypterar"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Konverterar"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "SE"
 "{n} file already so" = ["{n} fil redan så", "{n} filer redan så"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Konvertera text"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "fel lösenfras"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "ingen hemlig nyckel för den"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Kodar {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "SE"
 "{n} checksum file could not be written:" = ["{n} kontrollsummefil kunde inte skrivas:", "{n} kontrollsummefiler kunde inte skrivas:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Verifierar kontrollsummor"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Kryptera dem som root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} fil kunde inte krypteras:", "{n} filer kunde inte krypteras:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Dekryptera dem som root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Lösenfrasen är fel. Skriv den igen:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fil behöver en lösenfras:", "{n} filer behöver en lösenfras:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} fil kunde inte dekrypteras:", "{n} filer kunde inte dekrypteras:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Delar {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Skriva deras kontrollsummefiler som root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Lösenfras"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodningen kan inte skriva ett tecken på {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Sammanfogar {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Ingen krypterad fil är markerad eller vid markören"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Flytta {n} fil till papperskorgen?", "Flytta {n} filer till papperskorgen?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "SE"
 "Neither GIO nor KIO is installed" = "Varken GIO eller KIO är installerat"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Inget grafiskt skrivbord att öppna den på"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Varken gpg eller age är installerat"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Den här enheten kan inte rymma länkar"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "SE"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Vad en fil som inte är UTF-8 läses som: utf-8 lämnar den ifred, eller en teckentabell"
 # navigator/settings.py
 "A converted file keeps its modification time" = "En konverterad fil behåller sin ändringstid"
-# navigator/settings.py
-"The program Encrypt runs" = "Programmet Kryptera kör"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Kryptera till en lösenfras, eller till mottagarnas nycklar"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Krypterade filer är ASCII-text (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Kryptera tar bort varje fil när dess krypterade kopia är skriven"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "De senaste mottagarna: gpg-nyckel-ID:n, eller age-nycklar eller filer med dem, åtskilda med blanksteg"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age-identitetsfiler Dekryptera provar, åtskilda med blanksteg; tomt: $XDG_CONFIG_HOME/age/keys.txt om den finns"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Vilka filer och kataloger (som slutar på /) som jämförs; - före ett utesluter det"
 # navigator/settings.py

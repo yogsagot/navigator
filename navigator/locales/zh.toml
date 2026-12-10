@@ -779,36 +779,6 @@ flag = "CN"
 "Delete directories with everything in them" = "删除目录及其中的所有内容"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "删除"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "加密文件"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "程序(~O~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "加密方式(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "密码短语(~P~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "收件人密钥(~R~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "密码短语(~S~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "确认(~C~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "收件人(~I~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "密钥(~Y~)..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "ASCII 格式(~A~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "删除原文件(~D~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "将加密文件写为文本 (gpg 命名为 .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "加密副本写完后删除每个原文件"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "确认"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "CN"
 "Keep root open ~w~hile idle" = "闲置时保持 root(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "分钟(0：每次)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "age 身份文件(~A~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "进程列表读取间隔(~P~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "CN"
 "~V~erify" = "验证(~V~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "重新计算校验和列表中文件的哈希并核对"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "加密(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "加密(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "用 gpg 或 age 加密标记的文件,各自写在原文件旁"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "解密(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "解密标记的 gpg 或 age 文件,各自写在原文件旁"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "转换文本(~T~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "CN"
 "Not a regular file" = "不是普通文件"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "已被另一个程序锁定"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "没有 age 身份文件: 请在 选项 > 设置 > 工具 中设置"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "未安装 {name}"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "CN"
 "File > Checksums > Calculate (not DN's)" = "文件 > 校验和 > 计算（非 DN 原有）"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "文件 > 编码与加密 > 转换文本（DN 没有）"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "文件 > 加密 (非 DN 原有)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "面板 > 比较目录 > 同步（非 DN 原有）"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "CN"
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "按键"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "请至少指定一个收件人。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "请输入密码短语。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "密码短语不一致。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} 未安装"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg 没有可用于加密的密钥。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} 未安装: 请安装 {package} 软件包"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "目录 {name}\n不为空。\n是否删除？"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "CN"
 "Cannot print {name}: {reason}" = "无法打印 {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "正在计算校验和"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "正在加密"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "正在解密"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "正在转换"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "CN"
 "{n} file already so" = ["{n} 个文件已符合要求"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "转换文本"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "密码短语错误"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "没有对应的私钥"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "正在编码 {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "CN"
 "{n} checksum file could not be written:" = ["有 {n} 个校验和文件无法写入:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "正在验证校验和"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "以 root 身份加密它们吗?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} 个文件无法加密:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "以 root 身份解密它们吗?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "密码短语错误。请重新输入:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} 个文件需要密码短语:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} 个文件无法解密:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "正在分割 {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "以 root 身份写入它们的校验和文件吗?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "密码短语"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "该编码无法写入位于 {place} 的字符"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "正在合并 {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "没有标记加密文件,光标处也没有"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["确定将 {n} 个文件移到回收站吗？"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "CN"
 "Neither GIO nor KIO is installed" = "GIO 和 KIO 均未安装"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "没有可用于打开它的图形桌面"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "gpg 和 age 均未安装"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "此驱动器不支持链接"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "CN"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "非 UTF-8 文件按什么读取：utf-8 保留不动，或指定代码页"
 # navigator/settings.py
 "A converted file keeps its modification time" = "转换后的文件保留其修改时间"
-# navigator/settings.py
-"The program Encrypt runs" = "“加密”运行的程序"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "用密码短语或收件人密钥加密"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "加密文件为 ASCII 文本 (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "“加密”在写完加密副本后删除每个文件"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "上次的收件人: gpg 密钥 ID,或 age 密钥及其文件,以空格分隔"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "“解密”尝试的 age 身份文件,以空格分隔;为空时使用 $XDG_CONFIG_HOME/age/keys.txt (若存在)"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "比较哪些文件和目录（以 / 结尾）；前加 - 表示排除"
 # navigator/settings.py

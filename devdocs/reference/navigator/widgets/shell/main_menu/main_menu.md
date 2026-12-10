@@ -77,7 +77,6 @@ Markup: [`main_menu.nml`](https://github.com/yogsagot/navigator/blob/master/navi
 - `file_restore_trash`: `MenuItem` -- Not DN's: the freedesktop Trash (RestoreTrash's docstring), beside what puts files there. Shown only while the active panel is the Trash's own listing (`Manager.shows_trash`) -- a viewer or an editor in front has no such panel.
 - `file_encoding`: `SubMenu` -- DN's UU entries with the checksums and encryption that came later, nested so File fits an 80x25 screen -- a departure.
 - `file_checksums`: `SubMenu` -- Not DN's: a departure, asked for -- coreutils' `*sum` lists of the tagged files, made and checked (CalculateChecksums' docstring).
-- `file_encryption`: `SubMenu` -- Not DN's: a departure, asked for -- gpg or age over the tagged files, each written beside itself (EncryptFiles' docstring).
 - `disk`: `SubMenu`
 - `utilities`: `SubMenu`
 - `utilities_link`: `SubMenu` -- DN's modem group, less what a cable and a modem were for: the *Manual dial*. The link is to a server now, and the *Terminal* a shell there (*Remote shell*, `cmTerminal`). Named for its protocol, where DN's said *Navigator Link*: what is on the wire is never in doubt. Each link opens its protocol's connection manager (`LinkManagerDialog`), the kept connections listed beside the lines -- a departure, asked for. Grouped in two submenus, one entry a protocol (asked for: no box first asking which), and a shell's place chosen in its manager, never taken from the panel.

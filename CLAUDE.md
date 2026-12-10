@@ -62,8 +62,6 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - A language server (`pylsp`, `clangd`, `rust-analyzer`...), when installed and named in `lsp.ini`, is what the
   editor's Editor > Options > *Language server* talks to over stdio (`navigator/lib/editor/lsp/`, off by default;
   `navigator-editor`, *Language servers*)
-- GnuPG's `gpg` and `age` (with `age-plugin-batchpass` when there) are File > Encoding > Encryption's programs
-  (`navigator/lib/file_ops/encrypt.py`); a missing one is greyed with the package to install (`navigator-file-ops`)
 - Four optional extras, each greyed out with what to install when missing: `navigator-fm[sftp]` (paramiko),
   `navigator-fm[smb]` (smbprotocol) -- both need the compiled `cryptography` -- `navigator-fm[keyring]` (*Save in
   keyring*) and `navigator-fm[images]` (Pillow, compiled: F3 and Ctrl+Q show pictures on a kitty or sixel terminal;
@@ -90,7 +88,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   2026-12-10, its link manager the generic one read through a `sessions.LinkForm`), `containers` (Docker and
   Podman containers and Android devices over adb as `docker://`/`podman://`/`adb://`, each with a live link manager
   and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`), `dirsizes` (Disk > Directory
-  sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place),
+  sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place), `encryption` (File >
+  Encoding > Encryption over gpg/age; Navigator's own until 2026-12-10, through the Manager's public operation
+  helpers -- `run_in_box`, `ask_over_targets`, `writes_allowed`, `again_as_root`, `untag_done`, `say_errors`...),
   `mail` (`.eml`/`.mbox` as archives), `snapshots` (previous versions from snapper/Timeshift/ZFS/NetApp),
   `vcs` (hg/svn/jj status letters), `packages` (owning package column, `pkg://` drive),
   `pdftools` (merge, split, extract, rotate, encrypt PDFs), `music` (song tag columns, rename by and edit tags;

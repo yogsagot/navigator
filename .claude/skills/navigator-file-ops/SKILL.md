@@ -416,15 +416,21 @@ alone and why, failures). The encodings are the editor's (`navigator/lib/editor/
   pass `Manager._convert_as_root` asks `ask_as_root` once for all of them and runs `convert(..., as_root=True)` over
   those, every step through `ROOT_DRIVE`, releasing after. Declined or with no way to root they become failures.
 
-## Encryption (File > Encoding > Encryption)
+## Encryption (File > Encoding > Encryption) -- the `encryption` plugin
 
-`navigator/lib/file_ops/encrypt.py`, **a departure, asked for** -- DN encrypted nothing, so `EncryptFiles` and
-`DecryptFiles` are named for what they do and are keyless, like Checksums, whose shape it copies: `EncryptDialog`,
-`[encryption]` (`EncryptionData`: tool, method, armor, delete_originals, recipients, age_identities -- never a
-passphrase), `ChecksumProgress` through `Manager._run_checksums`, errors through `_say_checksum_errors(errors, heading)`.
+**The `encryption` plugin since 2026-12-10** (`plugins/encryption`; `encrypt.py`, `encrypt_dialog/`, the two
+commands moved there with their names; its *Encryption* submenu added after *Checksums* in `file_encoding`, which
+plugins add to directly). **A departure, asked for** -- DN encrypted nothing, so `EncryptFiles` and `DecryptFiles`
+are named for what they do and are keyless, like Checksums, whose shape it copies: `EncryptDialog`,
+`[plugin_encryption]` (`EncryptionData`: tool, method, armor, delete_originals, recipients, age_identities -- never a
+passphrase; Navigator's `[encryption]` before, not carried over), its own Options > Settings > *Encryption* page for
+the identities (the Tools page had it). `operations.py` runs them through **the Manager's public operation helpers**
+(made public for it): `run_in_box` (`ChecksumProgress`), `ask_over_targets`, `writes_allowed` (`file.write` veto),
+`again_as_root`, `say_refused`, `untag_done`, `reload_landing`, `say_errors(errors, heading)`, `keep_section`.
+What follows describes the plugin's modules.
 - **Programs**: `gpg` and `age`, looked up with `shutil.which` at the call (`program`, `available`). A missing one is
   a greyed radio item with *install the gnupg/age package* in its tooltip; neither greys both commands
-  (`Manager.refusal`). Decrypt is also refused when the selection holds no directory and no `.gpg`/`.pgp`/`.asc`/`.age`.
+  (the plugin's `refusal`). Decrypt is also refused when the selection holds no directory and no `.gpg`/`.pgp`/`.asc`/`.age`.
 - **Names**: `name.gpg`, `name.asc` (gpg, armored), `name.age` (armored too); back to `name`, or `name.out` for a file
   with no such ending. A tagged directory is walked by `checksum.walk`; Encrypt skips files already encrypted.
   Decrypt confirms each file by its first bytes (`sniff`: age's magic or armor, PGP armor, an OpenPGP packet tag
@@ -435,7 +441,7 @@ passphrase), `ChecksumProgress` through `Manager._run_checksums`, errors through
   the child's **process group** (each child leads a session: a helper holding the pipes would otherwise block) and
   unlinks the target. `_each` calls each target drive's `finish()` once, at the end (an archive is rewritten once).
 - **The cursor**: `_each` adds each target written in full to `EncryptJob.written`, over every batch of the run (the
-  *As root* one and the passphrase retries too), and `Manager._reload_landing` puts a panel showing the first on it,
+  *As root* one and the passphrase retries too), and `Manager.reload_landing` puts a panel showing the first on it,
   as F5's on what it made.
 - **A passphrase never goes in argv or the environment**, and no child can reach Navigator's terminal (each is
   started in a new session). gpg: `--batch --no-tty --pinentry-mode loopback --passphrase-fd N` (a pipe in

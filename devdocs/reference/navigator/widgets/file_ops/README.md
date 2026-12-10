@@ -35,7 +35,6 @@ or through its own directory:
 - [`count_progress`](count_progress/README.md) -- The box Alt+G shows while it counts directories.
 - [`delete_dialog`](delete_dialog/README.md) -- F8 and Del: whether to delete the selected files, and how deep.
 - [`delete_progress`](delete_progress/README.md) -- The box a delete shows while it runs: DOS Navigator's `TWhileView`.
-- [`encrypt_dialog`](encrypt_dialog/README.md) -- File > Encoding > Encryption > Encrypt: which program, to what, and how.
 - [`erase_query`](erase_query/README.md) -- What a delete asks on the way: a non-empty directory, a read-only file.
 - [`exists_query`](exists_query/README.md) -- Yes, No, All or Cancel for a file that is there already.
 - [`extract_dialog`](extract_dialog/README.md) -- File > Archive > Extract to, Shift+F2: where an archive's files go, and how.

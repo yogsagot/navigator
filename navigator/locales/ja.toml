@@ -779,36 +779,6 @@ flag = "JP"
 "Delete directories with everything in them" = "ディレクトリを中身ごと削除します"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "削除"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "ファイルの暗号化"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "プログラム(~O~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "暗号化の方式(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "パスフレーズ(~P~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "受信者の鍵(~R~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "パスフレーズ(~S~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "確認(~C~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "受信者(~I~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "鍵(~Y~)..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "ASCII 形式(~A~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "元のファイルを削除(~D~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "暗号化したファイルをテキストで書き出す (gpg は .asc と名付ける)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "暗号化したコピーを書き終えたら各ファイルを削除する"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "確認"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "JP"
 "Keep root open ~w~hile idle" = "待機中も root 保持(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "分 (0: 毎回)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "age の ID ファイル(~A~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "プロセス一覧の読み込み間隔(~P~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "JP"
 "~V~erify" = "検証(~V~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "チェックサム一覧にあるファイルを再びハッシュして照合します"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "暗号化(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "暗号化(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "タグ付けしたファイルを gpg か age で暗号化し、それぞれの隣に書き出す"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "復号(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "タグ付けした gpg/age ファイルを復号し、それぞれの隣に書き出す"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "テキストの変換(~T~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "JP"
 "Not a regular file" = "通常のファイルではありません"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "別のプログラムがロックしています"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age の ID ファイルがありません: オプション > 設定 > ツール で指定してください"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} がインストールされていません"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "JP"
 "File > Checksums > Calculate (not DN's)" = "ファイル > チェックサム > 計算 (DN にはない機能)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "ファイル > エンコード > テキストの変換 (DN にはない)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "ファイル > 暗号化 (DN にはない)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "パネル > ディレクトリ比較 > 同期 (DN にはない機能)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "JP"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} / {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "キー"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "受信者を少なくとも 1 人指定してください。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "パスフレーズを入力してください。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "パスフレーズが一致しません。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} がインストールされていません"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg に暗号化できる鍵がありません。"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} がインストールされていません: {package} パッケージをインストールしてください"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "ディレクトリ {name}\nは空ではありません。\n削除しますか?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "JP"
 "Cannot print {name}: {reason}" = "{name} を印刷できません: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "チェックサムを計算中"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "暗号化中"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "復号中"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "変換中"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "JP"
 "{n} file already so" = ["{n} 個のファイルは変換済みでした"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "テキストの変換"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "パスフレーズが違います"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "秘密鍵がありません"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} をエンコード中"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "JP"
 "{n} checksum file could not be written:" = ["{n} 個のチェックサムファイルを書き込めませんでした:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "チェックサムを検証中"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "root として暗号化しますか?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} 個のファイルを暗号化できませんでした:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "root として復号しますか?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "パスフレーズが違います。もう一度入力してください:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} 個のファイルにパスフレーズが必要です:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} 個のファイルを復号できませんでした:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} を分割中"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "チェックサムファイルを root として書き込みますか?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "パスフレーズ"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "{place} の文字はこのエンコーディングでは書けません"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} を結合中"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "暗号化されたファイルがタグ付けされておらず、カーソル位置にもありません"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n} 個のファイルをごみ箱へ移動してよろしいですか?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "JP"
 "Neither GIO nor KIO is installed" = "GIO も KIO もインストールされていません"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "開くためのグラフィカルデスクトップがありません"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "gpg も age もインストールされていません"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "このドライブにはリンクを作成できません"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "JP"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "UTF-8 でないファイルの読み方: utf-8 はそのまま、またはコードページ"
 # navigator/settings.py
 "A converted file keeps its modification time" = "変換したファイルの更新時刻を保持する"
-# navigator/settings.py
-"The program Encrypt runs" = "「暗号化」が実行するプログラム"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "パスフレーズか受信者の鍵で暗号化する"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "暗号化したファイルを ASCII テキストにする (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "「暗号化」は暗号化したコピーを書き終えたら各ファイルを削除する"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "最後に使った受信者: gpg の鍵 ID、または age の鍵かその鍵のファイル (空白区切り)"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "「復号」が試す age の ID ファイル (空白区切り)。空なら $XDG_CONFIG_HOME/age/keys.txt があればそれ"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "比較するファイルとディレクトリ (末尾が /)。先頭の - で除外"
 # navigator/settings.py

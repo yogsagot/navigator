@@ -4,9 +4,8 @@
 
 Source: [`navigator/widgets/setup/tools_page/tools_page.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/tools_page/tools_page.py), [`tools_page.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/tools_page/tools_page.nml)
 
-What OK means in *Tools*: `[encryption] age_identities`, and the
-Process list's, Services' and the System monitor's settings -- four
-sections, answered by name.
+What OK means in *Tools*: the Process list's, Services' and the System
+monitor's settings -- three sections, answered by name.
 
 ## Classes
 
@@ -16,9 +15,8 @@ sections, answered by name.
 class ToolsPage(SettingsPage)
 ```
 
-Encryption's identities and Utilities' windows' intervals.  The
-intervals say what they edit (`key:`); the identities and the service
-manager are read here.
+Utilities' windows' intervals.  The intervals say what they edit
+(`key:`); the service manager is read here.
 
 Markup: [`tools_page.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/tools_page/tools_page.nml)
 
@@ -44,7 +42,6 @@ The caption on its tab, which *Settings* gives it.
 
 **Children with an id** (attributes of the instance):
 
-- `age_identities`: `Field` -- `[encryption] age_identities`: what Decrypt tries, by spaces.
 - `processes_refresh`: `MaskedField`
 - `processes_unit`: `StaticText`
 - `services_manager`: `ChoiceField`

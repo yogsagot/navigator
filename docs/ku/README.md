@@ -33,7 +33,7 @@ Pel û peldank:
 - [Panel](panels.md): geryan, dîtin, rêzkirin, nîşankirin, panela agahiyê, stûn, parzûn, lêgerîna pelan û duberan,
   pelên lîsteyê
 - [Karên pelan](file-operations.md): kopîkirin û barkirin, guhertina nav, jêbirin, betalkirin, taybetî, girêdan,
-  dabeşkirin û hevgirtin, UU, kontrolkom, şîfrekirin, guhertina nivîsê, vekirin bi sepaneke din, çapkirin
+  dabeşkirin û hevgirtin, UU, kontrolkom, guhertina nivîsê, vekirin bi sepaneke din, çapkirin
 - [Arşîv](archives.md): format, vekirin, ceribandin, çêkirina arşîvekê û derxistina ji yekê
 - [Berhevkirin](compare.md): peldank, paceya hevdemkirinê, du pel
 - [Darên peldankan](trees.md): dara li kêleka panelekê, guhertina peldankê, paceya darê

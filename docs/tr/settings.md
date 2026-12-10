@@ -242,7 +242,6 @@ renkleri alacağı `highlight.ini` dosyasında ayarlanır ([Sözdizimi vurgulama
 
 ![Ayarlar kutusu Araçlar sayfasında: age'in kimlik dosyaları ve süreç listesinin, hizmetlerin ve sistem monitörünün ne sıklıkla okuduğu](shots/settings-tools.svg)
 
-- *Age kimlik dosyaları*: `age` programının şifre çözmek için kullandığı anahtar dosyaları.
 - *Süreç listesi okuma: her*, *Hizmetler okuma: her*, *Sistem monitörü okuma: her*: bu pencerelerin ne sıklıkla
   yenileneceği.
 - *Hizmet yöneticisi*: Hizmetler penceresinin hangi hizmet yöneticisiyle konuştuğu.

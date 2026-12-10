@@ -1,0 +1,102 @@
+[meta]
+name = "ქართული"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "ფაილების დაშიფვრა"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~პ~როგრამა"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~ვ~ისთვის"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "პაროლის ~ფ~რაზა"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~მ~იმღებთა გასაღებები"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "პარ~ო~ლის ფრაზა"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~დ~ადასტურება"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "მ~ი~მღებები"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "~ს~ია..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII ჯავშანი"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "ორიგინალების ~წ~აშლა"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "დაშიფრული ფაილების ტექსტად ჩაწერა (gpg მათ .asc-ს არქმევს)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "თითოეული ფაილის წაშლა, როცა დაშიფრული ასლი ჩაიწერება"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge იდენტობის ფაილები"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "ფაილების მენეჯერი ღია არ არის"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "არც gpg და არც age არ არის დაყენებული"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "ფაილები მონიშნული არ არის და კურსორი არცერთზე არ არის"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "დაშიფრული ფაილი არც მონიშნულია და არც კურსორთანაა"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~დ~აშიფვრა"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~დ~აშიფვრა..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "მონიშნული ფაილების დაშიფვრა gpg-ით ან age-ით, თითოეული თავის გვერდით"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~გ~აშიფვრა"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "მონიშნული gpg ან age ფაილების გაშიფვრა, თითოეული თავის გვერდით"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age იდენტობის ფაილი არ არის: მიუთითეთ ოფციები > პარამეტრები > დაშიფვრაში"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} არ არის დაყენებული"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "გასაღებები"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "მიუთითეთ ერთი მიმღები მაინც."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "აკრიფეთ პაროლის ფრაზა."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "პაროლის ფრაზები არ ემთხვევა."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} არ არის დაყენებული"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg-ს დასაშიფრი გასაღები არ აქვს."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} არ არის დაყენებული: დააყენეთ პაკეტი {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "დაშიფვრა"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "გაშიფვრა"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "არასწორი პაროლის ფრაზა"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "მისთვის საიდუმლო გასაღები არ არის"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "დავშიფრო ისინი root-ად?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} ფაილის დაშიფვრა ვერ მოხერხდა:", "{n} ფაილის დაშიფვრა ვერ მოხერხდა:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "გავშიფრო ისინი root-ად?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "პაროლის ფრაზა არასწორია. აკრიფეთ ხელახლა:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} ფაილს პაროლის ფრაზა სჭირდება:", "{n} ფაილს პაროლის ფრაზა სჭირდება:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} ფაილის გაშიფვრა ვერ მოხერხდა:", "{n} ფაილის გაშიფვრა ვერ მოხერხდა:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "წაშლა"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "პაროლის ფრაზა"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "დაშიფვრა"

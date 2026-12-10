@@ -20,9 +20,9 @@ from navml.component import Component as _Component
 from navigator.widgets.manager.commands import AdvancedFilter, AlternateEdit, AlternateView, ArcTest, ArchiveFiles    # manager.nml:1
 from navigator.widgets.manager.commands import CalculateChecksums, Calculator, ChangeAttributes, ChangeDirectory    # manager.nml:2
 from navigator.widgets.manager.commands import ChangeDrive, ChangeInactive, ChangeLeft, ChangeRight, ClearClipboard    # manager.nml:3
-from navigator.widgets.manager.commands import CompareDir, ConvertText, Copy, CountLength, CutToClipboard, DecryptFiles    # manager.nml:4
+from navigator.widgets.manager.commands import CompareDir, ConvertText, Copy, CountLength, CutToClipboard    # manager.nml:4
 from navigator.widgets.manager.commands import Delete, DeleteSingle, DiffFiles, DirBranch, DirHistory, DiskInfo, Edit    # manager.nml:5
-from navigator.widgets.manager.commands import EditLinkTarget, EditNamed, EncryptFiles, EnterWithoutArchive    # manager.nml:6
+from navigator.widgets.manager.commands import EditLinkTarget, EditNamed, EnterWithoutArchive    # manager.nml:6
 from navigator.widgets.manager.commands import EqualizePanels, ExtractArchive, ExtractTo, FastRename, FindDuplicates    # manager.nml:7
 from navigator.widgets.manager.commands import FindFile, GoInto, GoRoot, GoToFile, GoToTreeDirectory, HideInactive    # manager.nml:8
 from navigator.widgets.manager.commands import HideRight, InvertSelection, JumpToDirectory, LinkAbsolute, LinkRelative    # manager.nml:9
@@ -157,17 +157,17 @@ class Manager(Window, _Component):
     }
 
     #: Ids, annotated so the hand-written half completes them.
-    panels: HorizontalLayout    # manager.nml:270
-    left: Panel    # manager.nml:278
-    right: Panel    # manager.nml:282
-    tree: DirectoryTree    # manager.nml:291
-    info: InfoPanel    # manager.nml:299
-    miller: MillerView    # manager.nml:304
-    panel_menu: SubMenu    # manager.nml:321
-    panel_display: SubMenu    # manager.nml:344
-    panel_remember: SubMenu    # manager.nml:352
-    panel_select: SubMenu    # manager.nml:364
-    panel_other: SubMenu    # manager.nml:375
+    panels: HorizontalLayout    # manager.nml:268
+    left: Panel    # manager.nml:276
+    right: Panel    # manager.nml:280
+    tree: DirectoryTree    # manager.nml:289
+    info: InfoPanel    # manager.nml:297
+    miller: MillerView    # manager.nml:302
+    panel_menu: SubMenu    # manager.nml:319
+    panel_display: SubMenu    # manager.nml:342
+    panel_remember: SubMenu    # manager.nml:350
+    panel_select: SubMenu    # manager.nml:362
+    panel_other: SubMenu    # manager.nml:373
 
     #: The commands this component handles itself.
     async def on_toggle_miller(self, event: _Any) -> bool:    # manager.nml:146
@@ -210,402 +210,392 @@ class Manager(Window, _Component):
         self.spawn(self.verify_checksums(self.active_panel))
         return True
 
-    async def on_encrypt_files(self, event: _Any) -> bool:    # manager.nml:154
-        """``EncryptFiles``."""
-        self.spawn(self.encrypt_files(self.active_panel))
-        return True
-
-    async def on_decrypt_files(self, event: _Any) -> bool:    # manager.nml:155
-        """``DecryptFiles``."""
-        self.spawn(self.decrypt_files(self.active_panel))
-        return True
-
-    async def on_convert_text(self, event: _Any) -> bool:    # manager.nml:156
+    async def on_convert_text(self, event: _Any) -> bool:    # manager.nml:154
         """``ConvertText``."""
         self.spawn(self.convert_text(self.active_panel))
         return True
 
-    async def on_extract_to(self, event: _Any) -> bool:    # manager.nml:157
+    async def on_extract_to(self, event: _Any) -> bool:    # manager.nml:155
         """``ExtractTo``."""
         self.spawn(self.extract_files(self.active_panel))
         return True
 
-    async def on_arc_test(self, event: _Any) -> bool:    # manager.nml:158
+    async def on_arc_test(self, event: _Any) -> bool:    # manager.nml:156
         """``ArcTest``."""
         self.spawn(self.test_archive(self.active_panel))
         return True
 
-    async def on_go_into(self, event: _Any) -> bool:    # manager.nml:159
+    async def on_go_into(self, event: _Any) -> bool:    # manager.nml:157
         """``GoInto``."""
         self.active_panel.go_into()
         return True
 
-    async def on_open_archive(self, event: _Any) -> bool:    # manager.nml:160
+    async def on_open_archive(self, event: _Any) -> bool:    # manager.nml:158
         """``OpenArchive``."""
         self.active_panel.open_as_archive()
         return True
 
-    async def on_unmount_image(self, event: _Any) -> bool:    # manager.nml:161
+    async def on_unmount_image(self, event: _Any) -> bool:    # manager.nml:159
         """``UnmountImage``."""
         self.spawn(self.unmount_image(self.active_panel))
         return True
 
-    async def on_archive_files(self, event: _Any) -> bool:    # manager.nml:167
+    async def on_archive_files(self, event: _Any) -> bool:    # manager.nml:165
         """Shift+F1, File > Archive > *Create archive...*: ``cmPanelArcFiles``, DN's *Archive files* box (``ArchiveDialog``) naming the new archive and how it is packed, then a copy into it -- which makes it and packs it (``filecopy._open_target_archive``).  DN's caption was *Copy to archive*: renamed, a departure asked for, since it makes one."""
         self.spawn(self.archive_files(self.active_panel))
         return True
 
-    async def on_go_to_file(self, event: _Any) -> bool:    # manager.nml:169
+    async def on_go_to_file(self, event: _Any) -> bool:    # manager.nml:167
         """The right-click menu's *Go to file*: Enter in a *Find:* listing."""
         self.active_panel.go_to_entry()
         return True
 
-    async def on_read_file_list(self, event: _Any) -> bool:    # manager.nml:170
+    async def on_read_file_list(self, event: _Any) -> bool:    # manager.nml:168
         """``ReadFileList``."""
         self.spawn(self.read_file_list(self.active_panel))
         return True
 
-    async def on_panelize(self, event: _Any) -> bool:    # manager.nml:171
+    async def on_panelize(self, event: _Any) -> bool:    # manager.nml:169
         """``Panelize``."""
         self.spawn(self.panelize(self.active_panel))
         return True
 
-    async def on_find_file(self, event: _Any) -> bool:    # manager.nml:172
+    async def on_find_file(self, event: _Any) -> bool:    # manager.nml:170
         """``FindFile``."""
         self.spawn(self.find_file(self.active_panel))
         return True
 
-    async def on_replace_in_files(self, event: _Any) -> bool:    # manager.nml:173
+    async def on_replace_in_files(self, event: _Any) -> bool:    # manager.nml:171
         """``ReplaceInFiles``."""
         self.spawn(self.replace_in_files(self.active_panel))
         return True
 
-    async def on_dir_history(self, event: _Any) -> bool:    # manager.nml:174
+    async def on_dir_history(self, event: _Any) -> bool:    # manager.nml:172
         """``DirHistory``."""
         self.spawn(self.dir_history(self.active_panel))
         return True
 
-    async def on_store_quick_dir(self, event: _Any) -> bool:    # manager.nml:175
+    async def on_store_quick_dir(self, event: _Any) -> bool:    # manager.nml:173
         """``StoreQuickDir``."""
         self.spawn(self.store_quick_dir(self.active_panel, event.slot))
         return True
 
-    async def on_list_of_dirs(self, event: _Any) -> bool:    # manager.nml:177
+    async def on_list_of_dirs(self, event: _Any) -> bool:    # manager.nml:175
         """Alt+Shift+0: ``DoQuickChange``'s list, which is the bookmarks box."""
         self.spawn(self.choose_bookmark(self.active_panel))
         return True
 
-    async def on_advanced_filter(self, event: _Any) -> bool:    # manager.nml:178
+    async def on_advanced_filter(self, event: _Any) -> bool:    # manager.nml:176
         """``AdvancedFilter``."""
         self.spawn(self.advanced_filter(self.active_panel))
         return True
 
-    async def on_setup_columns(self, event: _Any) -> bool:    # manager.nml:179
+    async def on_setup_columns(self, event: _Any) -> bool:    # manager.nml:177
         """``SetupColumns``."""
         self.spawn(self.setup_columns(self.active_panel))
         return True
 
-    async def on_dir_branch(self, event: _Any) -> bool:    # manager.nml:180
+    async def on_dir_branch(self, event: _Any) -> bool:    # manager.nml:178
         """``DirBranch``."""
         self.spawn(self.directory_branch(self.active_panel))
         return True
 
-    async def on_find_duplicates(self, event: _Any) -> bool:    # manager.nml:181
+    async def on_find_duplicates(self, event: _Any) -> bool:    # manager.nml:179
         """``FindDuplicates``."""
         self.spawn(self.find_duplicates(self.active_panel))
         return True
 
-    async def on_fast_rename(self, event: _Any) -> bool:    # manager.nml:182
+    async def on_fast_rename(self, event: _Any) -> bool:    # manager.nml:180
         """``FastRename``."""
         self.spawn(self.fast_rename(self.active_panel))
         return True
 
-    async def on_quick_rename(self, event: _Any) -> bool:    # manager.nml:183
+    async def on_quick_rename(self, event: _Any) -> bool:    # manager.nml:181
         """``QuickRename``."""
         self.spawn(self.quick_rename(self.active_panel))
         return True
 
-    async def on_multi_rename(self, event: _Any) -> bool:    # manager.nml:184
+    async def on_multi_rename(self, event: _Any) -> bool:    # manager.nml:182
         """``MultiRename``."""
         self.spawn(self.multi_rename(self.active_panel))
         return True
 
-    async def on_undo(self, event: _Any) -> bool:    # manager.nml:185
+    async def on_undo(self, event: _Any) -> bool:    # manager.nml:183
         """``Undo``."""
         self.spawn(self.undo(self.active_panel))
         return True
 
-    async def on_restore_trash(self, event: _Any) -> bool:    # manager.nml:186
+    async def on_restore_trash(self, event: _Any) -> bool:    # manager.nml:184
         """``RestoreTrash``."""
         self.spawn(self.restore_trash(self.active_panel))
         return True
 
-    async def on_make_list(self, event: _Any) -> bool:    # manager.nml:187
+    async def on_make_list(self, event: _Any) -> bool:    # manager.nml:185
         """``MakeList``."""
         self.spawn(self.make_list(self.active_panel))
         return True
 
-    async def on_remember_directory(self, event: _Any) -> bool:    # manager.nml:188
+    async def on_remember_directory(self, event: _Any) -> bool:    # manager.nml:186
         """``RememberDirectory``."""
         self.spawn(self.remember_directory(self.active_panel))
         return True
 
-    async def on_remembered_directories(self, event: _Any) -> bool:    # manager.nml:189
+    async def on_remembered_directories(self, event: _Any) -> bool:    # manager.nml:187
         """``RememberedDirectories``."""
         self.spawn(self.remembered_directories(self.active_panel))
         return True
 
-    async def on_panel_setup(self, event: _Any) -> bool:    # manager.nml:190
+    async def on_panel_setup(self, event: _Any) -> bool:    # manager.nml:188
         """``PanelSetup``."""
         self.spawn(self.panel_setup(self.active_panel))
         return True
 
-    async def on_compare_dir(self, event: _Any) -> bool:    # manager.nml:191
+    async def on_compare_dir(self, event: _Any) -> bool:    # manager.nml:189
         """``CompareDir``."""
         self.spawn(self.compare_directories())
         return True
 
-    async def on_diff_files(self, event: _Any) -> bool:    # manager.nml:192
+    async def on_diff_files(self, event: _Any) -> bool:    # manager.nml:190
         """``DiffFiles``."""
         self.spawn(self.diff_files())
         return True
 
-    async def on_equalize_panels(self, event: _Any) -> bool:    # manager.nml:193
+    async def on_equalize_panels(self, event: _Any) -> bool:    # manager.nml:191
         """``EqualizePanels``."""
         self.equalize_panels()
         return True
 
-    async def on_swap_panels(self, event: _Any) -> bool:    # manager.nml:194
+    async def on_swap_panels(self, event: _Any) -> bool:    # manager.nml:192
         """``SwapPanels``."""
         self.swap_panels()
         return True
 
-    async def on_hide_inactive(self, event: _Any) -> bool:    # manager.nml:195
+    async def on_hide_inactive(self, event: _Any) -> bool:    # manager.nml:193
         """``HideInactive``."""
         self.toggle_inactive_side()
         return True
 
-    async def on_go_to_tree_directory(self, event: _Any) -> bool:    # manager.nml:196
+    async def on_go_to_tree_directory(self, event: _Any) -> bool:    # manager.nml:194
         """``GoToTreeDirectory``."""
         await self.tree.choose()
         return True
 
-    async def on_change_left(self, event: _Any) -> bool:    # manager.nml:197
+    async def on_change_left(self, event: _Any) -> bool:    # manager.nml:195
         """``ChangeLeft``."""
         self.spawn(self._change_side('left', event.focus))
         return True
 
-    async def on_change_right(self, event: _Any) -> bool:    # manager.nml:198
+    async def on_change_right(self, event: _Any) -> bool:    # manager.nml:196
         """``ChangeRight``."""
         self.spawn(self._change_side('right', event.focus))
         return True
 
-    async def on_change_drive(self, event: _Any) -> bool:    # manager.nml:199
+    async def on_change_drive(self, event: _Any) -> bool:    # manager.nml:197
         """``ChangeDrive``."""
         self.spawn(self.choose_bookmark(self.active_panel))
         return True
 
-    async def on_scroll_names(self, event: _Any) -> bool:    # manager.nml:200
+    async def on_scroll_names(self, event: _Any) -> bool:    # manager.nml:198
         """``ScrollNames``."""
         self.active_panel.scroll_names(event.step)
         return True
 
-    async def on_select_similar(self, event: _Any) -> bool:    # manager.nml:201
+    async def on_select_similar(self, event: _Any) -> bool:    # manager.nml:199
         """``SelectSimilar``."""
         self.active_panel.select_similar(event.by, invert=event.invert)
         return True
 
-    async def on_unselect_similar(self, event: _Any) -> bool:    # manager.nml:202
+    async def on_unselect_similar(self, event: _Any) -> bool:    # manager.nml:200
         """``UnselectSimilar``."""
         self.active_panel.select_similar(event.by, select=False, invert=event.invert)
         return True
 
-    async def on_go_root(self, event: _Any) -> bool:    # manager.nml:203
+    async def on_go_root(self, event: _Any) -> bool:    # manager.nml:201
         """``GoRoot``."""
         self.active_panel.go_root()
         return True
 
-    async def on_toggle_mark(self, event: _Any) -> bool:    # manager.nml:205
+    async def on_toggle_mark(self, event: _Any) -> bool:    # manager.nml:203
         """Insert: tag the active panel's entry and step down."""
         self.active_panel.toggle_mark()
         return True
 
-    async def on_invert_selection(self, event: _Any) -> bool:    # manager.nml:206
+    async def on_invert_selection(self, event: _Any) -> bool:    # manager.nml:204
         """``InvertSelection``."""
         self.active_panel.invert_marks(directories=event.directories)
         return True
 
-    async def on_select_all(self, event: _Any) -> bool:    # manager.nml:207
+    async def on_select_all(self, event: _Any) -> bool:    # manager.nml:205
         """``SelectAll``."""
         self.active_panel.select_all()
         return True
 
-    async def on_unselect_group(self, event: _Any) -> bool:    # manager.nml:208
+    async def on_unselect_group(self, event: _Any) -> bool:    # manager.nml:206
         """``UnselectGroup``."""
         self.spawn(self.select_group(select=False, invert=event.invert))
         return True
 
-    async def on_toggle_show_mode(self, event: _Any) -> bool:    # manager.nml:210
+    async def on_toggle_show_mode(self, event: _Any) -> bool:    # manager.nml:208
         """Ctrl+Y: the active panel's next show mode -- simple, detailed, list."""
         self.active_panel.cycle_view_mode()
         return True
 
-    async def on_sort_by(self, event: _Any) -> bool:    # manager.nml:212
+    async def on_sort_by(self, event: _Any) -> bool:    # manager.nml:210
         """Alt+B: the active panel's order, chosen from a box (``CM_SortBy``)."""
         self.spawn(self.choose_sort(self.active_panel))
         return True
 
-    async def on_toggle_hidden(self, event: _Any) -> bool:    # manager.nml:214
+    async def on_toggle_hidden(self, event: _Any) -> bool:    # manager.nml:212
         """Ctrl+H: the active panel's dot-files, hidden or shown."""
         self.active_panel.toggle_hidden()
         return True
 
-    async def on_toggle_info_lines(self, event: _Any) -> bool:    # manager.nml:216
+    async def on_toggle_info_lines(self, event: _Any) -> bool:    # manager.nml:214
         """Alt+I: the active panel's footer, hidden or shown."""
         self.active_panel.toggle_info()
         return True
 
-    async def on_quick_search(self, event: _Any) -> bool:    # manager.nml:218
+    async def on_quick_search(self, event: _Any) -> bool:    # manager.nml:216
         """Ctrl+S: the active panel starts its quick search."""
         self.active_panel.start_quick_search()
         return True
 
-    async def on_toggle_tree(self, event: _Any) -> bool:    # manager.nml:219
+    async def on_toggle_tree(self, event: _Any) -> bool:    # manager.nml:217
         """``ToggleTree``."""
         self.toggle_tree()
         return True
 
-    async def on_quick_view(self, event: _Any) -> bool:    # manager.nml:220
+    async def on_quick_view(self, event: _Any) -> bool:    # manager.nml:218
         """``QuickView``."""
         self.toggle_quick_view()
         return True
 
-    async def on_disk_info(self, event: _Any) -> bool:    # manager.nml:222
+    async def on_disk_info(self, event: _Any) -> bool:    # manager.nml:220
         """Ctrl+L: ``cmDiskInfo``, ``SwitchView(dtInfo)``."""
         self.switch_view(self.info)
         return True
 
-    async def on_print_file(self, event: _Any) -> bool:    # manager.nml:224
+    async def on_print_file(self, event: _Any) -> bool:    # manager.nml:222
         """Ctrl+F9: ``cmPrintFile``, DN's ``CM_Print`` -> ``PrintFiles`` (``GAUGES.PAS``)."""
         self.spawn(self.print_files())
         return True
 
-    async def on_copy(self, event: _Any) -> bool:    # manager.nml:226
+    async def on_copy(self, event: _Any) -> bool:    # manager.nml:224
         """F5: ``cmCopyFiles``."""
         self.spawn(self.tree_copy(move=False) if self.tree.focused else self.copy_files(move=False))
         return True
 
-    async def on_rename_move(self, event: _Any) -> bool:    # manager.nml:228
+    async def on_rename_move(self, event: _Any) -> bool:    # manager.nml:226
         """F6: ``cmMoveFiles``, the same dialog with *Remove source* ticked."""
         self.spawn(self.tree_copy(move=True) if self.tree.focused else self.copy_files(move=True))
         return True
 
-    async def on_put_in_clipboard(self, event: _Any) -> bool:    # manager.nml:230
+    async def on_put_in_clipboard(self, event: _Any) -> bool:    # manager.nml:228
         """Ctrl+C, Ctrl+Ins: DN's ``_CtrlIns``, and the entries kept to copy."""
         self.clip_files(move=False)
         return True
 
-    async def on_cut_to_clipboard(self, event: _Any) -> bool:    # manager.nml:232
+    async def on_cut_to_clipboard(self, event: _Any) -> bool:    # manager.nml:230
         """Ctrl+X, Ctrl+Del: the same, kept to move."""
         self.clip_files(move=True)
         return True
 
-    async def on_paste_from_clipboard(self, event: _Any) -> bool:    # manager.nml:234
+    async def on_paste_from_clipboard(self, event: _Any) -> bool:    # manager.nml:232
         """Ctrl+V, Shift+Ins: what was clipped, into the active panel's directory."""
         self.spawn(self.paste_files())
         return True
 
-    async def on_clear_clipboard(self, event: _Any) -> bool:    # manager.nml:235
+    async def on_clear_clipboard(self, event: _Any) -> bool:    # manager.nml:233
         """``ClearClipboard``."""
         CLIP.clear()
         return True
 
-    async def on_delete(self, event: _Any) -> bool:    # manager.nml:237
+    async def on_delete(self, event: _Any) -> bool:    # manager.nml:235
         """F8 and Del: ``cmPanelErase`` -- in the Ctrl+T tree, ``EraseDir``."""
         self.spawn(self.tree_erase() if self.tree.focused else self.delete_files(single=False))
         return True
 
-    async def on_delete_single(self, event: _Any) -> bool:    # manager.nml:239
+    async def on_delete_single(self, event: _Any) -> bool:    # manager.nml:237
         """Shift+F8 and Shift+Del: ``cmSingleDel``, the cursor's entry whatever is tagged."""
         self.spawn(self.delete_files(single=True))
         return True
 
-    async def on_make_link(self, event: _Any) -> bool:    # manager.nml:241
+    async def on_make_link(self, event: _Any) -> bool:    # manager.nml:239
         """Shift+F5: a link -- symbolic or hard -- to each selected entry."""
         self.spawn(self.make_links())
         return True
 
-    async def on_edit_link_target(self, event: _Any) -> bool:    # manager.nml:242
+    async def on_edit_link_target(self, event: _Any) -> bool:    # manager.nml:240
         """``EditLinkTarget``."""
         self.spawn(self.edit_link_targets())
         return True
 
-    async def on_link_relative(self, event: _Any) -> bool:    # manager.nml:243
+    async def on_link_relative(self, event: _Any) -> bool:    # manager.nml:241
         """``LinkRelative``."""
         self.spawn(self.switch_links(relative=True))
         return True
 
-    async def on_link_absolute(self, event: _Any) -> bool:    # manager.nml:244
+    async def on_link_absolute(self, event: _Any) -> bool:    # manager.nml:242
         """``LinkAbsolute``."""
         self.spawn(self.switch_links(relative=False))
         return True
 
-    async def on_select_broken_links(self, event: _Any) -> bool:    # manager.nml:245
+    async def on_select_broken_links(self, event: _Any) -> bool:    # manager.nml:243
         """``SelectBrokenLinks``."""
         self.select_broken_links(self.active_panel)
         return True
 
-    async def on_select_bad_names(self, event: _Any) -> bool:    # manager.nml:246
+    async def on_select_bad_names(self, event: _Any) -> bool:    # manager.nml:244
         """``SelectBadNames``."""
         self.select_bad_names(self.active_panel)
         return True
 
-    async def on_show_hard_links(self, event: _Any) -> bool:    # manager.nml:247
+    async def on_show_hard_links(self, event: _Any) -> bool:    # manager.nml:245
         """``ShowHardLinks``."""
         self.spawn(self.show_hard_links(self.active_panel))
         return True
 
-    async def on_change_attributes(self, event: _Any) -> bool:    # manager.nml:249
+    async def on_change_attributes(self, event: _Any) -> bool:    # manager.nml:247
         """Alt+E: ``cmSetFAttr``, the File Attributes dialog over the selection."""
         self.spawn(self.change_attributes())
         return True
 
-    async def on_view(self, event: _Any) -> bool:    # manager.nml:255
+    async def on_view(self, event: _Any) -> bool:    # manager.nml:253
         """F3: ``cmFileView``, the selected file in a viewer window.  Or, with *Internal viewer* off in System Setup, what ``viewers.ini`` says for it, else ``$PAGER`` on the console (:meth:`view_file`); and in hex from the start with the viewer's *Hex mode* on."""
         self.spawn(self.view_file(True))
         return True
 
-    async def on_alternate_view(self, event: _Any) -> bool:    # manager.nml:257
+    async def on_alternate_view(self, event: _Any) -> bool:    # manager.nml:255
         """Alt+F3, File > Alternate view: ``cmIntFileView``, F3 the other way round."""
         self.spawn(self.view_file(False))
         return True
 
-    async def on_view_as_text(self, event: _Any) -> bool:    # manager.nml:258
+    async def on_view_as_text(self, event: _Any) -> bool:    # manager.nml:256
         """``ViewAsText``."""
         self.spawn(self.view('text'))
         return True
 
-    async def on_view_as_hex(self, event: _Any) -> bool:    # manager.nml:259
+    async def on_view_as_hex(self, event: _Any) -> bool:    # manager.nml:257
         """``ViewAsHex``."""
         self.spawn(self.view('hex'))
         return True
 
-    async def on_view_as_data_base(self, event: _Any) -> bool:    # manager.nml:260
+    async def on_view_as_data_base(self, event: _Any) -> bool:    # manager.nml:258
         """``ViewAsDataBase``."""
         self.spawn(self.view('database'))
         return True
 
-    async def on_view_as_spreadsheet(self, event: _Any) -> bool:    # manager.nml:261
+    async def on_view_as_spreadsheet(self, event: _Any) -> bool:    # manager.nml:259
         """``ViewAsSpreadsheet``."""
         self.spawn(self.view('sheet'))
         return True
 
-    async def on_alternate_edit(self, event: _Any) -> bool:    # manager.nml:265
+    async def on_alternate_edit(self, event: _Any) -> bool:    # manager.nml:263
         """Alt+F4, File > Alternate edit: ``cmIntFileEdit``, F4 the other way round -- with *Internal editor* on and nothing in ``editors.ini``, a console editor in a window (:meth:`console_editor`)."""
         self.spawn(self.edit_file(False))
         return True
 
-    async def on_edit_named(self, event: _Any) -> bool:    # manager.nml:267
+    async def on_edit_named(self, event: _Any) -> bool:    # manager.nml:265
         """Shift+F4: ``cmXEditFile``, a file named in a dialog, new or not."""
         self.spawn(self.edit_named())
         return True
@@ -618,385 +608,385 @@ class Manager(Window, _Component):
     # so its override wins over the stub without either half naming
     # the other.
 
-    async def on_left_dropped(self, event: _Event) -> bool:    # manager.nml:278
+    async def on_left_dropped(self, event: _Event) -> bool:    # manager.nml:276
         """``left`` raised an event whose handler is ``on_dropped``."""
         return False
 
-    async def on_left_execute_file(self, event: _Event) -> bool:    # manager.nml:278
+    async def on_left_execute_file(self, event: _Event) -> bool:    # manager.nml:276
         """``left`` raised an event whose handler is ``on_execute_file``."""
         return False
 
-    async def on_left_open_file(self, event: _Event) -> bool:    # manager.nml:278
+    async def on_left_open_file(self, event: _Event) -> bool:    # manager.nml:276
         """``left`` raised an event whose handler is ``on_open_file``."""
         return False
 
-    async def on_right_dropped(self, event: _Event) -> bool:    # manager.nml:282
+    async def on_right_dropped(self, event: _Event) -> bool:    # manager.nml:280
         """``right`` raised an event whose handler is ``on_dropped``."""
         return False
 
-    async def on_right_execute_file(self, event: _Event) -> bool:    # manager.nml:282
+    async def on_right_execute_file(self, event: _Event) -> bool:    # manager.nml:280
         """``right`` raised an event whose handler is ``on_execute_file``."""
         return False
 
-    async def on_right_open_file(self, event: _Event) -> bool:    # manager.nml:282
+    async def on_right_open_file(self, event: _Event) -> bool:    # manager.nml:280
         """``right`` raised an event whose handler is ``on_open_file``."""
         return False
 
-    async def on_tree_chosen(self, event: _Event) -> bool:    # manager.nml:291
+    async def on_tree_chosen(self, event: _Event) -> bool:    # manager.nml:289
         """``tree`` raised an event whose handler is ``on_chosen``."""
         return False
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
-        self.panels = HorizontalLayout(parent=self)    # manager.nml:269
-        self.left = Panel(parent=self.panels)    # manager.nml:277
-        self.right = Panel(parent=self.panels)    # manager.nml:281
-        self.tree = DirectoryTree(parent=self.panels)    # manager.nml:290
-        self.info = InfoPanel(parent=self.panels)    # manager.nml:298
-        self.miller = MillerView(parent=self.panels)    # manager.nml:303
-        self.panel_menu = SubMenu(parent=self)    # manager.nml:320
-        _w1 = MenuItem(parent=self.panel_menu)    # manager.nml:323
-        _w2 = MenuItem(parent=self.panel_menu)    # manager.nml:325
-        _w3 = MenuItem(parent=self.panel_menu)    # manager.nml:328
-        _w4 = MenuItem(parent=self.panel_menu)    # manager.nml:330
-        _w5 = MenuItem(parent=self.panel_menu)    # manager.nml:332
-        _w6 = MenuItem(parent=self.panel_menu)    # manager.nml:334
-        _w7 = MenuItem(parent=self.panel_menu)    # manager.nml:337
-        _w8 = MenuLine(parent=self.panel_menu)    # manager.nml:339
-        _w9 = MenuItem(parent=self.panel_menu)    # manager.nml:340
-        _w10 = MenuItem(parent=self.panel_menu)    # manager.nml:341
-        _w11 = MenuItem(parent=self.panel_menu)    # manager.nml:342
-        self.panel_display = SubMenu(parent=self.panel_menu)    # manager.nml:343
-        _w12 = MenuItem(parent=self.panel_display)    # manager.nml:346
-        _w13 = MenuItem(parent=self.panel_display)    # manager.nml:347
-        _w14 = MenuItem(parent=self.panel_display)    # manager.nml:348
-        self.panel_remember = SubMenu(parent=self.panel_display)    # manager.nml:351
-        _w15 = MenuItem(parent=self.panel_remember)    # manager.nml:354
-        _w16 = MenuItem(parent=self.panel_remember)    # manager.nml:356
-        _w17 = MenuLine(parent=self.panel_display)    # manager.nml:358
-        _w18 = MenuItem(parent=self.panel_display)    # manager.nml:361
-        _w19 = MenuItem(parent=self.panel_display)    # manager.nml:362
-        self.panel_select = SubMenu(parent=self.panel_menu)    # manager.nml:363
-        _w20 = MenuItem(parent=self.panel_select)    # manager.nml:366
-        _w21 = MenuItem(parent=self.panel_select)    # manager.nml:367
-        _w22 = MenuItem(parent=self.panel_select)    # manager.nml:368
-        _w23 = MenuItem(parent=self.panel_select)    # manager.nml:369
-        _w24 = MenuLine(parent=self.panel_select)    # manager.nml:371
-        _w25 = MenuItem(parent=self.panel_select)    # manager.nml:372
-        self.panel_other = SubMenu(parent=self.panel_menu)    # manager.nml:374
-        _w26 = MenuItem(parent=self.panel_other)    # manager.nml:377
-        _w27 = MenuItem(parent=self.panel_other)    # manager.nml:378
-        _w28 = MenuItem(parent=self.panel_other)    # manager.nml:380
-        _w29 = MenuLine(parent=self.panel_other)    # manager.nml:382
-        _w30 = MenuItem(parent=self.panel_other)    # manager.nml:383
-        _w31 = MenuItem(parent=self.panel_other)    # manager.nml:389
-        _w32 = MenuLine(parent=self.panel_menu)    # manager.nml:391
-        _w33 = MenuItem(parent=self.panel_menu)    # manager.nml:392
-        _w34 = MenuItem(parent=self.panel_menu)    # manager.nml:394
-        _w35 = MenuItem(parent=self.panel_menu)    # manager.nml:397
-        _w36 = MenuItem(parent=self.panel_menu)    # manager.nml:399
-        _w37 = MenuItem(parent=self.panel_menu)    # manager.nml:400
-        _w38 = MenuItem(parent=self.panel_menu)    # manager.nml:401
-        _w39 = MenuItem(parent=self.panel_menu)    # manager.nml:403
+        self.panels = HorizontalLayout(parent=self)    # manager.nml:267
+        self.left = Panel(parent=self.panels)    # manager.nml:275
+        self.right = Panel(parent=self.panels)    # manager.nml:279
+        self.tree = DirectoryTree(parent=self.panels)    # manager.nml:288
+        self.info = InfoPanel(parent=self.panels)    # manager.nml:296
+        self.miller = MillerView(parent=self.panels)    # manager.nml:301
+        self.panel_menu = SubMenu(parent=self)    # manager.nml:318
+        _w1 = MenuItem(parent=self.panel_menu)    # manager.nml:321
+        _w2 = MenuItem(parent=self.panel_menu)    # manager.nml:323
+        _w3 = MenuItem(parent=self.panel_menu)    # manager.nml:326
+        _w4 = MenuItem(parent=self.panel_menu)    # manager.nml:328
+        _w5 = MenuItem(parent=self.panel_menu)    # manager.nml:330
+        _w6 = MenuItem(parent=self.panel_menu)    # manager.nml:332
+        _w7 = MenuItem(parent=self.panel_menu)    # manager.nml:335
+        _w8 = MenuLine(parent=self.panel_menu)    # manager.nml:337
+        _w9 = MenuItem(parent=self.panel_menu)    # manager.nml:338
+        _w10 = MenuItem(parent=self.panel_menu)    # manager.nml:339
+        _w11 = MenuItem(parent=self.panel_menu)    # manager.nml:340
+        self.panel_display = SubMenu(parent=self.panel_menu)    # manager.nml:341
+        _w12 = MenuItem(parent=self.panel_display)    # manager.nml:344
+        _w13 = MenuItem(parent=self.panel_display)    # manager.nml:345
+        _w14 = MenuItem(parent=self.panel_display)    # manager.nml:346
+        self.panel_remember = SubMenu(parent=self.panel_display)    # manager.nml:349
+        _w15 = MenuItem(parent=self.panel_remember)    # manager.nml:352
+        _w16 = MenuItem(parent=self.panel_remember)    # manager.nml:354
+        _w17 = MenuLine(parent=self.panel_display)    # manager.nml:356
+        _w18 = MenuItem(parent=self.panel_display)    # manager.nml:359
+        _w19 = MenuItem(parent=self.panel_display)    # manager.nml:360
+        self.panel_select = SubMenu(parent=self.panel_menu)    # manager.nml:361
+        _w20 = MenuItem(parent=self.panel_select)    # manager.nml:364
+        _w21 = MenuItem(parent=self.panel_select)    # manager.nml:365
+        _w22 = MenuItem(parent=self.panel_select)    # manager.nml:366
+        _w23 = MenuItem(parent=self.panel_select)    # manager.nml:367
+        _w24 = MenuLine(parent=self.panel_select)    # manager.nml:369
+        _w25 = MenuItem(parent=self.panel_select)    # manager.nml:370
+        self.panel_other = SubMenu(parent=self.panel_menu)    # manager.nml:372
+        _w26 = MenuItem(parent=self.panel_other)    # manager.nml:375
+        _w27 = MenuItem(parent=self.panel_other)    # manager.nml:376
+        _w28 = MenuItem(parent=self.panel_other)    # manager.nml:378
+        _w29 = MenuLine(parent=self.panel_other)    # manager.nml:380
+        _w30 = MenuItem(parent=self.panel_other)    # manager.nml:381
+        _w31 = MenuItem(parent=self.panel_other)    # manager.nml:387
+        _w32 = MenuLine(parent=self.panel_menu)    # manager.nml:389
+        _w33 = MenuItem(parent=self.panel_menu)    # manager.nml:390
+        _w34 = MenuItem(parent=self.panel_menu)    # manager.nml:392
+        _w35 = MenuItem(parent=self.panel_menu)    # manager.nml:395
+        _w36 = MenuItem(parent=self.panel_menu)    # manager.nml:397
+        _w37 = MenuItem(parent=self.panel_menu)    # manager.nml:398
+        _w38 = MenuItem(parent=self.panel_menu)    # manager.nml:399
+        _w39 = MenuItem(parent=self.panel_menu)    # manager.nml:401
 
         self.help_topic = 'panels.md'    # manager.nml:52
         self.zoomed = True    # manager.nml:53
         self.min_width = 24    # manager.nml:54
         self.min_height = 5    # manager.nml:55
 
-        self.panels.x = 0    # manager.nml:272
-        self.panels.width = _bind(lambda _o: max(0, _o.parent.width))    # manager.nml:273
-        self.panels.y = 0    # manager.nml:274
-        self.panels.height = _bind(lambda _o: max(0, _o.parent.height))    # manager.nml:275
+        self.panels.x = 0    # manager.nml:270
+        self.panels.width = _bind(lambda _o: max(0, _o.parent.width))    # manager.nml:271
+        self.panels.y = 0    # manager.nml:272
+        self.panels.height = _bind(lambda _o: max(0, _o.parent.height))    # manager.nml:273
 
-        self.left.title_margin = 5    # manager.nml:279
-        self.left.on_dropped = self.on_left_dropped    # manager.nml:278
-        self.left.on_execute_file = self.on_left_execute_file    # manager.nml:278
-        self.left.on_open_file = self.on_left_open_file    # manager.nml:278
+        self.left.title_margin = 5    # manager.nml:277
+        self.left.on_dropped = self.on_left_dropped    # manager.nml:276
+        self.left.on_execute_file = self.on_left_execute_file    # manager.nml:276
+        self.left.on_open_file = self.on_left_open_file    # manager.nml:276
 
-        self.right.title_margin = 5    # manager.nml:283
-        self.right.on_dropped = self.on_right_dropped    # manager.nml:282
-        self.right.on_execute_file = self.on_right_execute_file    # manager.nml:282
-        self.right.on_open_file = self.on_right_open_file    # manager.nml:282
+        self.right.title_margin = 5    # manager.nml:281
+        self.right.on_dropped = self.on_right_dropped    # manager.nml:280
+        self.right.on_execute_file = self.on_right_execute_file    # manager.nml:280
+        self.right.on_open_file = self.on_right_open_file    # manager.nml:280
 
-        self.tree.type_to_search = False    # manager.nml:292
-        self.tree.on_chosen = self.on_tree_chosen    # manager.nml:291
+        self.tree.type_to_search = False    # manager.nml:290
+        self.tree.on_chosen = self.on_tree_chosen    # manager.nml:289
 
-        self.panel_menu.text = _bind(lambda _o: _tr('~P~anel'), yielding=True)    # manager.nml:320
-        self.panel_menu.after = 'Utilities'    # manager.nml:320
-        self.panel_menu.tooltip = _bind(    # manager.nml:322
+        self.panel_menu.text = _bind(lambda _o: _tr('~P~anel'), yielding=True)    # manager.nml:318
+        self.panel_menu.after = 'Utilities'    # manager.nml:318
+        self.panel_menu.tooltip = _bind(    # manager.nml:320
             lambda _o: _tr('List files, compare, sort, filter, select and change directory'),
             yielding=True,
         )
 
-        _w1.text = _bind(lambda _o: _tr('~M~ake list file...'), yielding=True)    # manager.nml:323
-        _w1.command = MakeList    # manager.nml:323
-        _w1.key = 'Alt-L'    # manager.nml:323
-        _w1.tooltip = _bind(    # manager.nml:324
+        _w1.text = _bind(lambda _o: _tr('~M~ake list file...'), yielding=True)    # manager.nml:321
+        _w1.command = MakeList    # manager.nml:321
+        _w1.key = 'Alt-L'    # manager.nml:321
+        _w1.tooltip = _bind(    # manager.nml:322
             lambda _o: _tr("Write the tagged files' names to a list file"),
             yielding=True,
         )
 
-        _w2.text = _bind(lambda _o: _tr('Read file ~l~ist'), yielding=True)    # manager.nml:325
-        _w2.command = ReadFileList    # manager.nml:325
-        _w2.key = 'Alt-V'    # manager.nml:325
-        _w2.tooltip = _bind(    # manager.nml:326
+        _w2.text = _bind(lambda _o: _tr('Read file ~l~ist'), yielding=True)    # manager.nml:323
+        _w2.command = ReadFileList    # manager.nml:323
+        _w2.key = 'Alt-V'    # manager.nml:323
+        _w2.tooltip = _bind(    # manager.nml:324
             lambda _o: _tr('Show the files a list file names as a listing'),
             yielding=True,
         )
 
-        _w3.text = _bind(    # manager.nml:328
+        _w3.text = _bind(    # manager.nml:326
             lambda _o: _tr('Paneli~z~e command...'),
             yielding=True,
         )
-        _w3.command = Panelize    # manager.nml:328
-        _w3.key = 'Alt-Y'    # manager.nml:328
-        _w3.tooltip = _bind(    # manager.nml:329
+        _w3.command = Panelize    # manager.nml:326
+        _w3.key = 'Alt-Y'    # manager.nml:326
+        _w3.tooltip = _bind(    # manager.nml:327
             lambda _o: _tr('Run a command and list the files it prints in the panel'),
             yielding=True,
         )
 
-        _w4.text = _bind(    # manager.nml:330
+        _w4.text = _bind(    # manager.nml:328
             lambda _o: _tr('~C~ompare directories'),
             yielding=True,
         )
-        _w4.command = CompareDir    # manager.nml:330
-        _w4.tooltip = _bind(    # manager.nml:331
+        _w4.command = CompareDir    # manager.nml:328
+        _w4.tooltip = _bind(    # manager.nml:329
             lambda _o: _tr('Tag what each panel has that the other lacks or has older'),
             yielding=True,
         )
 
-        _w5.text = _bind(    # manager.nml:332
+        _w5.text = _bind(    # manager.nml:330
             lambda _o: _tr('Count directory len~g~th'),
             yielding=True,
         )
-        _w5.command = CountLength    # manager.nml:332
-        _w5.key = 'Alt-G'    # manager.nml:332
-        _w5.tooltip = _bind(    # manager.nml:333
+        _w5.command = CountLength    # manager.nml:330
+        _w5.key = 'Alt-G'    # manager.nml:330
+        _w5.tooltip = _bind(    # manager.nml:331
             lambda _o: _tr('Add up the bytes under the selected directories'),
             yielding=True,
         )
 
-        _w6.text = _bind(lambda _o: _tr('Directory Branc~h~'), yielding=True)    # manager.nml:334
-        _w6.command = DirBranch    # manager.nml:334
-        _w6.tooltip = _bind(    # manager.nml:335
+        _w6.text = _bind(lambda _o: _tr('Directory Branc~h~'), yielding=True)    # manager.nml:332
+        _w6.command = DirBranch    # manager.nml:332
+        _w6.tooltip = _bind(    # manager.nml:333
             lambda _o: _tr('Every file below this directory in one listing'),
             yielding=True,
         )
 
-        _w7.text = _bind(lambda _o: _tr('Find duplicates...'), yielding=True)    # manager.nml:337
-        _w7.command = FindDuplicates    # manager.nml:337
-        _w7.tooltip = _bind(    # manager.nml:338
+        _w7.text = _bind(lambda _o: _tr('Find duplicates...'), yielding=True)    # manager.nml:335
+        _w7.command = FindDuplicates    # manager.nml:335
+        _w7.tooltip = _bind(    # manager.nml:336
             lambda _o: _tr('List the files below this directory whose contents are the same'),
             yielding=True,
         )
 
-        _w9.text = _bind(lambda _o: _tr('Setup c~o~lumns'), yielding=True)    # manager.nml:340
-        _w9.command = SetupColumns    # manager.nml:340
-        _w9.key = 'Alt-K'    # manager.nml:340
+        _w9.text = _bind(lambda _o: _tr('Setup c~o~lumns'), yielding=True)    # manager.nml:338
+        _w9.command = SetupColumns    # manager.nml:338
+        _w9.key = 'Alt-K'    # manager.nml:338
 
-        _w10.text = _bind(lambda _o: _tr('~S~etup Panel'), yielding=True)    # manager.nml:341
-        _w10.command = PanelSetup    # manager.nml:341
-        _w10.key = 'Alt-S'    # manager.nml:341
+        _w10.text = _bind(lambda _o: _tr('~S~etup Panel'), yielding=True)    # manager.nml:339
+        _w10.command = PanelSetup    # manager.nml:339
+        _w10.key = 'Alt-S'    # manager.nml:339
 
-        _w11.text = _bind(lambda _o: _tr('Sort ~b~y...'), yielding=True)    # manager.nml:342
-        _w11.command = SortBy    # manager.nml:342
-        _w11.key = 'Alt-B'    # manager.nml:342
+        _w11.text = _bind(lambda _o: _tr('Sort ~b~y...'), yielding=True)    # manager.nml:340
+        _w11.command = SortBy    # manager.nml:340
+        _w11.key = 'Alt-B'    # manager.nml:340
 
-        self.panel_display.text = _bind(    # manager.nml:343
+        self.panel_display.text = _bind(    # manager.nml:341
             lambda _o: _tr('D~i~splay'),
             yielding=True,
         )
-        self.panel_display.tooltip = _bind(    # manager.nml:345
+        self.panel_display.tooltip = _bind(    # manager.nml:343
             lambda _o: _tr('View mode, hidden files, the footer, directory settings and the divider'),
             yielding=True,
         )
 
-        _w12.text = _bind(lambda _o: _tr('Vie~w~ mode'), yielding=True)    # manager.nml:346
-        _w12.command = ToggleShowMode    # manager.nml:346
-        _w12.key = 'Ctrl-Y'    # manager.nml:346
+        _w12.text = _bind(lambda _o: _tr('Vie~w~ mode'), yielding=True)    # manager.nml:344
+        _w12.command = ToggleShowMode    # manager.nml:344
+        _w12.key = 'Ctrl-Y'    # manager.nml:344
 
-        _w13.text = _bind(    # manager.nml:347
+        _w13.text = _bind(    # manager.nml:345
             lambda _o: _tr('Show/hide h~i~dden files'),
             yielding=True,
         )
-        _w13.command = ToggleHidden    # manager.nml:347
-        _w13.key = 'Ctrl-H'    # manager.nml:347
+        _w13.command = ToggleHidden    # manager.nml:345
+        _w13.key = 'Ctrl-H'    # manager.nml:345
 
-        _w14.text = _bind(lambda _o: _tr('Show/hide ~f~ooter'), yielding=True)    # manager.nml:348
-        _w14.command = ToggleInfoLines    # manager.nml:348
-        _w14.key = 'Alt-I'    # manager.nml:348
+        _w14.text = _bind(lambda _o: _tr('Show/hide ~f~ooter'), yielding=True)    # manager.nml:346
+        _w14.command = ToggleInfoLines    # manager.nml:346
+        _w14.key = 'Alt-I'    # manager.nml:346
 
-        self.panel_remember.text = _bind(    # manager.nml:351
+        self.panel_remember.text = _bind(    # manager.nml:349
             lambda _o: _tr('Director~y~ settings'),
             yielding=True,
         )
-        self.panel_remember.tooltip = _bind(    # manager.nml:353
+        self.panel_remember.tooltip = _bind(    # manager.nml:351
             lambda _o: _tr('Remember the sort order, view and file mask for a directory, and the list of those remembered'),
             yielding=True,
         )
 
-        _w15.text = _bind(    # manager.nml:354
+        _w15.text = _bind(    # manager.nml:352
             lambda _o: _tr('Remember ~f~or this directory'),
             yielding=True,
         )
-        _w15.command = RememberDirectory    # manager.nml:354
-        _w15.tooltip = _bind(    # manager.nml:355
+        _w15.command = RememberDirectory    # manager.nml:352
+        _w15.tooltip = _bind(    # manager.nml:353
             lambda _o: _tr('Keep the sort order, view, columns and file mask shown for this directory'),
             yielding=True,
         )
 
-        _w16.text = _bind(    # manager.nml:356
+        _w16.text = _bind(    # manager.nml:354
             lambda _o: _tr('Remembered director~y~ list...'),
             yielding=True,
         )
-        _w16.command = RememberedDirectories    # manager.nml:356
-        _w16.tooltip = _bind(    # manager.nml:357
+        _w16.command = RememberedDirectories    # manager.nml:354
+        _w16.tooltip = _bind(    # manager.nml:355
             lambda _o: _tr('The directories with settings of their own: go to one, or forget it'),
             yielding=True,
         )
 
-        _w18.text = _bind(lambda _o: _tr('Move divider left'), yielding=True)    # manager.nml:361
-        _w18.command = MoveSeparator(step=-1)    # manager.nml:361
-        _w18.key = 'Alt-Left'    # manager.nml:361
+        _w18.text = _bind(lambda _o: _tr('Move divider left'), yielding=True)    # manager.nml:359
+        _w18.command = MoveSeparator(step=-1)    # manager.nml:359
+        _w18.key = 'Alt-Left'    # manager.nml:359
 
-        _w19.text = _bind(lambda _o: _tr('Move divider right'), yielding=True)    # manager.nml:362
-        _w19.command = MoveSeparator(step=1)    # manager.nml:362
-        _w19.key = 'Alt-Right'    # manager.nml:362
+        _w19.text = _bind(lambda _o: _tr('Move divider right'), yielding=True)    # manager.nml:360
+        _w19.command = MoveSeparator(step=1)    # manager.nml:360
+        _w19.key = 'Alt-Right'    # manager.nml:360
 
-        self.panel_select.text = _bind(    # manager.nml:363
+        self.panel_select.text = _bind(    # manager.nml:361
             lambda _o: _tr('Selectio~n~'),
             yielding=True,
         )
-        self.panel_select.tooltip = _bind(    # manager.nml:365
+        self.panel_select.tooltip = _bind(    # manager.nml:363
             lambda _o: _tr('Select or unselect files by a mask, or filter them'),
             yielding=True,
         )
 
-        _w20.text = _bind(lambda _o: _tr('Select grou~p~...'), yielding=True)    # manager.nml:366
-        _w20.command = SelectGroup    # manager.nml:366
-        _w20.key = 'Gray "+"'    # manager.nml:366
+        _w20.text = _bind(lambda _o: _tr('Select grou~p~...'), yielding=True)    # manager.nml:364
+        _w20.command = SelectGroup    # manager.nml:364
+        _w20.key = 'Gray "+"'    # manager.nml:364
 
-        _w21.text = _bind(lambda _o: _tr('~U~nselect group...'), yielding=True)    # manager.nml:367
-        _w21.command = UnselectGroup    # manager.nml:367
-        _w21.key = 'Gray "-"'    # manager.nml:367
+        _w21.text = _bind(lambda _o: _tr('~U~nselect group...'), yielding=True)    # manager.nml:365
+        _w21.command = UnselectGroup    # manager.nml:365
+        _w21.key = 'Gray "-"'    # manager.nml:365
 
-        _w22.text = _bind(lambda _o: _tr('In~v~ert selection'), yielding=True)    # manager.nml:368
-        _w22.command = InvertSelection    # manager.nml:368
-        _w22.key = 'Gray "*"'    # manager.nml:368
+        _w22.text = _bind(lambda _o: _tr('In~v~ert selection'), yielding=True)    # manager.nml:366
+        _w22.command = InvertSelection    # manager.nml:366
+        _w22.key = 'Gray "*"'    # manager.nml:366
 
-        _w23.text = _bind(lambda _o: _tr('Select all files'), yielding=True)    # manager.nml:369
-        _w23.command = SelectAll    # manager.nml:369
-        _w23.key = 'Ctrl-A'    # manager.nml:369
-        _w23.tooltip = _bind(    # manager.nml:370
+        _w23.text = _bind(lambda _o: _tr('Select all files'), yielding=True)    # manager.nml:367
+        _w23.command = SelectAll    # manager.nml:367
+        _w23.key = 'Ctrl-A'    # manager.nml:367
+        _w23.tooltip = _bind(    # manager.nml:368
             lambda _o: _tr('Select every file and directory in this panel'),
             yielding=True,
         )
 
-        _w25.text = _bind(lambda _o: _tr('Advanced filter...'), yielding=True)    # manager.nml:372
-        _w25.command = AdvancedFilter    # manager.nml:372
-        _w25.key = 'Alt-Del'    # manager.nml:372
-        _w25.tooltip = _bind(    # manager.nml:373
+        _w25.text = _bind(lambda _o: _tr('Advanced filter...'), yielding=True)    # manager.nml:370
+        _w25.command = AdvancedFilter    # manager.nml:370
+        _w25.key = 'Alt-Del'    # manager.nml:370
+        _w25.tooltip = _bind(    # manager.nml:371
             lambda _o: _tr('Show or hide files by extension'),
             yielding=True,
         )
 
-        self.panel_other.text = _bind(    # manager.nml:374
+        self.panel_other.text = _bind(    # manager.nml:372
             lambda _o: _tr('Other ~p~anel'),
             yielding=True,
         )
-        self.panel_other.tooltip = _bind(    # manager.nml:376
+        self.panel_other.tooltip = _bind(    # manager.nml:374
             lambda _o: _tr('Put a tree, information or a preview in the other panel'),
             yielding=True,
         )
 
-        _w26.text = _bind(lambda _o: _tr('Director~y~ tree'), yielding=True)    # manager.nml:377
-        _w26.command = ToggleTree    # manager.nml:377
-        _w26.key = 'Ctrl-T'    # manager.nml:377
+        _w26.text = _bind(lambda _o: _tr('Director~y~ tree'), yielding=True)    # manager.nml:375
+        _w26.command = ToggleTree    # manager.nml:375
+        _w26.key = 'Ctrl-T'    # manager.nml:375
 
-        _w27.text = _bind(lambda _o: _tr('I~n~fo'), yielding=True)    # manager.nml:378
-        _w27.command = DiskInfo    # manager.nml:378
-        _w27.key = 'Ctrl-L'    # manager.nml:378
-        _w27.tooltip = _bind(    # manager.nml:379
+        _w27.text = _bind(lambda _o: _tr('I~n~fo'), yielding=True)    # manager.nml:376
+        _w27.command = DiskInfo    # manager.nml:376
+        _w27.key = 'Ctrl-L'    # manager.nml:376
+        _w27.tooltip = _bind(    # manager.nml:377
             lambda _o: _tr('Disk and directory information in the other panel'),
             yielding=True,
         )
 
-        _w28.text = _bind(lambda _o: _tr('Quic~k~ view'), yielding=True)    # manager.nml:380
-        _w28.command = QuickView    # manager.nml:380
-        _w28.key = 'Ctrl-Q'    # manager.nml:380
-        _w28.tooltip = _bind(    # manager.nml:381
+        _w28.text = _bind(lambda _o: _tr('Quic~k~ view'), yielding=True)    # manager.nml:378
+        _w28.command = QuickView    # manager.nml:378
+        _w28.key = 'Ctrl-Q'    # manager.nml:378
+        _w28.tooltip = _bind(    # manager.nml:379
             lambda _o: _tr('Preview the file at the cursor in the other panel'),
             yielding=True,
         )
 
-        _w30.text = _bind(    # manager.nml:383
+        _w30.text = _bind(    # manager.nml:381
             lambda _o: _tr('S~a~me directory in other panel'),
             yielding=True,
         )
-        _w30.command = EqualizePanels    # manager.nml:383
-        _w30.key = 'Alt-='    # manager.nml:383
-        _w30.tooltip = _bind(    # manager.nml:384
+        _w30.command = EqualizePanels    # manager.nml:381
+        _w30.key = 'Alt-='    # manager.nml:381
+        _w30.tooltip = _bind(    # manager.nml:382
             lambda _o: _tr('Send the other panel to this directory'),
             yielding=True,
         )
 
-        _w31.text = _bind(lambda _o: _tr('Show in other panel'), yielding=True)    # manager.nml:389
-        _w31.command = ChangeInactive    # manager.nml:389
-        _w31.key = 'Shift-Enter'    # manager.nml:389
-        _w31.tooltip = _bind(    # manager.nml:390
+        _w31.text = _bind(lambda _o: _tr('Show in other panel'), yielding=True)    # manager.nml:387
+        _w31.command = ChangeInactive    # manager.nml:387
+        _w31.key = 'Shift-Enter'    # manager.nml:387
+        _w31.tooltip = _bind(    # manager.nml:388
             lambda _o: _tr('Show the found file in the other panel'),
             yielding=True,
         )
 
-        _w33.text = _bind(lambda _o: _tr('Change ~d~rive'), yielding=True)    # manager.nml:392
-        _w33.command = ChangeDrive    # manager.nml:392
-        _w33.key = 'Alt-C'    # manager.nml:392
-        _w33.tooltip = _bind(    # manager.nml:393
+        _w33.text = _bind(lambda _o: _tr('Change ~d~rive'), yielding=True)    # manager.nml:390
+        _w33.command = ChangeDrive    # manager.nml:390
+        _w33.key = 'Alt-C'    # manager.nml:390
+        _w33.tooltip = _bind(    # manager.nml:391
             lambda _o: _tr('Send this panel to a bookmarked directory'),
             yielding=True,
         )
 
-        _w34.text = _bind(lambda _o: _tr('Change direc~t~ory'), yielding=True)    # manager.nml:394
-        _w34.command = ChangeDirectory    # manager.nml:394
-        _w34.key = 'Alt-T'    # manager.nml:394
-        _w34.tooltip = _bind(    # manager.nml:395
+        _w34.text = _bind(lambda _o: _tr('Change direc~t~ory'), yielding=True)    # manager.nml:392
+        _w34.command = ChangeDirectory    # manager.nml:392
+        _w34.key = 'Alt-T'    # manager.nml:392
+        _w34.tooltip = _bind(    # manager.nml:393
             lambda _o: _tr('Choose a directory from a tree'),
             yielding=True,
         )
 
-        _w35.text = _bind(    # manager.nml:397
+        _w35.text = _bind(    # manager.nml:395
             lambda _o: _tr('~J~ump to directory...'),
             yielding=True,
         )
-        _w35.command = JumpToDirectory    # manager.nml:397
-        _w35.key = 'Alt-J'    # manager.nml:397
-        _w35.tooltip = _bind(    # manager.nml:398
+        _w35.command = JumpToDirectory    # manager.nml:395
+        _w35.key = 'Alt-J'    # manager.nml:395
+        _w35.tooltip = _bind(    # manager.nml:396
             lambda _o: _tr("zoxide's directories and the panels' history, searched by fzf"),
             yielding=True,
         )
 
-        _w36.text = _bind(lambda _o: _tr('Quick s~e~arch'), yielding=True)    # manager.nml:399
-        _w36.command = QuickSearch    # manager.nml:399
-        _w36.key = 'Ctrl-S'    # manager.nml:399
+        _w36.text = _bind(lambda _o: _tr('Quick s~e~arch'), yielding=True)    # manager.nml:397
+        _w36.command = QuickSearch    # manager.nml:397
+        _w36.key = 'Ctrl-S'    # manager.nml:397
 
-        _w37.text = _bind(lambda _o: _tr('~R~e-read'), yielding=True)    # manager.nml:400
-        _w37.command = Rescan    # manager.nml:400
-        _w37.key = 'Alt-R'    # manager.nml:400
+        _w37.text = _bind(lambda _o: _tr('~R~e-read'), yielding=True)    # manager.nml:398
+        _w37.command = Rescan    # manager.nml:398
+        _w37.key = 'Alt-R'    # manager.nml:398
 
-        _w38.text = _bind(lambda _o: _tr('~Q~uick dirs...'), yielding=True)    # manager.nml:401
-        _w38.command = ListOfDirs    # manager.nml:401
-        _w38.key = 'Alt-Shift-0'    # manager.nml:401
-        _w38.tooltip = _bind(    # manager.nml:402
+        _w38.text = _bind(lambda _o: _tr('~Q~uick dirs...'), yielding=True)    # manager.nml:399
+        _w38.command = ListOfDirs    # manager.nml:399
+        _w38.key = 'Alt-Shift-0'    # manager.nml:399
+        _w38.tooltip = _bind(    # manager.nml:400
             lambda _o: _tr('The bookmarks, for this panel'),
             yielding=True,
         )
 
-        _w39.text = _bind(    # manager.nml:403
+        _w39.text = _bind(    # manager.nml:401
             lambda _o: _tr('History of directories...'),
             yielding=True,
         )
-        _w39.command = DirHistory    # manager.nml:403
-        _w39.key = 'Alt-BkSp'    # manager.nml:403
+        _w39.command = DirHistory    # manager.nml:401
+        _w39.key = 'Alt-BkSp'    # manager.nml:401
 
         self._navml_built(__class__)

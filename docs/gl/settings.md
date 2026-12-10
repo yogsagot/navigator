@@ -241,7 +241,6 @@ establécense en `highlight.ini` ([Realce da sintaxe](editor.md#realce-de-sintax
 
 ![A caixa Configuración na súa páxina Ferramentas: os ficheiros de identidade de age, e cada canto len a lista de procesos, os servizos e o monitor do sistema](shots/settings-tools.svg)
 
-- *Ficheiros de identidade de age*: os ficheiros de claves con que descifra `age`.
 - *A lista de procesos le cada*, *Servizos le cada*, *O monitor do sistema le cada*: cada canto se actualizan esas
   xanelas.
 - *Xestor de servizos*: con que xestor de servizos fala a xanela Servizos.

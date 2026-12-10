@@ -248,7 +248,6 @@ file sa viewer at editor ay itinatakda sa `highlight.ini` ([Syntax highlighting]
 
 ![Ang Settings box sa pahina nitong Mga tool: ang mga identity file ng age, at kung gaano kadalas bumabasa ang process list, mga service at system monitor](shots/settings-tools.svg)
 
-- *Mga identity file ng age*: ang mga key file na ginagamit ng `age` sa pag-decrypt.
 - *Process list bawat*, *Mga service bawat*, *System monitor bawat*: gaano kadalas nagre-refresh ang mga window na
   iyon.
 - *Service manager*: aling service manager ang kinakausap ng Services window.

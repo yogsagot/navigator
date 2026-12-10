@@ -253,7 +253,6 @@ et dans l'éditeur se règlent dans `highlight.ini` ([Coloration syntaxique](edi
 
 ![La boîte Réglages sur sa page Outils : les fichiers d'identité de age, et la fréquence de lecture de la liste des processus, des services et du moniteur système](shots/settings-tools.svg)
 
-- *Fichiers d'identité age* : les fichiers de clés avec lesquels `age` déchiffre.
 - *Processus : lire toutes les*, *Services : lire toutes les*, *Moniteur : lire toutes les* : à quelle fréquence
   ces fenêtres se rafraîchissent.
 - *Gestionnaire de services* : avec quel gestionnaire de services dialogue la fenêtre Services.

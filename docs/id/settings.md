@@ -246,7 +246,6 @@ diatur dalam `highlight.ini` ([Penyorotan sintaksis](editor.md#penyorotan-sintak
 
 ![Kotak Pengaturan pada halaman Alat: berkas identitas age, dan seberapa sering daftar proses, layanan dan pemantau sistem membaca](shots/settings-tools.svg)
 
-- *Berkas identitas age*: berkas kunci yang dipakai `age` untuk mendekripsi.
 - *Daftar proses dibaca tiap*, *Layanan dibaca tiap*, *Pemantau sistem dibaca tiap*: seberapa sering
   jendela-jendela itu diperbarui.
 - *Pengelola layanan*: pengelola layanan mana yang diajak bicara oleh jendela Layanan.

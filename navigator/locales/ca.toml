@@ -779,36 +779,6 @@ flag = "AD"
 "Delete directories with everything in them" = "Suprimeix els directoris amb tot el que contenen"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Esborra"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Xifra fitxers"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~grama"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Xifra ~p~er a"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~F~rase de pas"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Claus dels ~d~estinataris"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Fra~s~e de pas"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~C~onfirma"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Dest~i~nataris"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "C~l~aus..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "Cuirassa ~A~SCII"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "S~u~primeix els originals"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Escriu els fitxers xifrats com a text (gpg els anomena .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Treu cada fitxer un cop escrita la seva còpia xifrada"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Confirmació"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "AD"
 "Keep root open ~w~hile idle" = "Ma~n~tén root obert"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuts (0: cada cop)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Fitxers d'identitat d'~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Llista de ~p~rocessos cada"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "AD"
 "~V~erify" = "~V~erifica"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Torna a calcular el hash dels fitxers d'una llista i comprova'ls"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~X~ifratge"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~X~ifra..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Xifra els fitxers marcats amb gpg o age, cadascun al seu costat"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~esxifra"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Desxifra els fitxers gpg o age marcats, cadascun al seu costat"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Converteix el ~t~ext..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "AD"
 "Not a regular file" = "No és un fitxer normal"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "blocat per un altre programa"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "no hi ha cap fitxer d'identitat age: indiqueu-ne un a Opcions > Configuració > Eines"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} no està instal·lat"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "AD"
 "File > Checksums > Calculate (not DN's)" = "Fitxer > Sumes de verificació > Calcula (no és del DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fitxer > Codificació > Converteix el text (no és del DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fitxer > Xifratge (no és del DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Plafó > Compara directoris > Sincronitza (no és del DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "AD"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} de {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Claus"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Indiqueu almenys un destinatari."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Escriviu una frase de pas."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Les frases de pas no coincideixen."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} no està instal·lat"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg no té cap clau per xifrar."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} no està instal·lat: instal·leu el paquet {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "El directori {name}\nno és buit.\nEl voleu suprimir?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "AD"
 "Cannot print {name}: {reason}" = "No es pot imprimir {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "S'estan calculant les sumes de verificació"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "S'està xifrant"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "S'està desxifrant"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "S'està convertint"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "AD"
 "{n} file already so" = ["{n} fitxer ja ho era", "{n} fitxers ja ho eren"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Converteix el text"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "frase de pas incorrecta"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "no hi ha cap clau secreta per a això"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "S'està codificant {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "AD"
 "{n} checksum file could not be written:" = ["No s'ha pogut escriure {n} fitxer de verificació:", "No s'han pogut escriure {n} fitxers de verificació:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "S'estan verificant les sumes"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Xifrar-los com a root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["No s'ha pogut xifrar {n} fitxer:", "No s'han pogut xifrar {n} fitxers:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Desxifrar-los com a root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "La frase de pas és incorrecta. Torneu-la a escriure:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fitxer necessita una frase de pas:", "{n} fitxers necessiten una frase de pas:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["No s'ha pogut desxifrar {n} fitxer:", "No s'han pogut desxifrar {n} fitxers:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "S'està dividint {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Escriure els seus fitxers de verificació com a root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Frase de pas"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "la codificació no pot escriure un caràcter a {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "S'està combinant {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "No hi ha cap fitxer xifrat marcat ni al cursor"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Moure {n} fitxer a la Paperera?", "Moure {n} fitxers a la Paperera?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "AD"
 "Neither GIO nor KIO is installed" = "No hi ha instal·lats ni GIO ni KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "No hi ha escriptori gràfic on obrir-lo"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "No hi ha instal·lats ni gpg ni age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Aquesta unitat no admet enllaços"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "AD"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Com es llegeix un fitxer que no és UTF-8: utf-8 el deixa com està, o una pàgina de codis"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Un fitxer convertit conserva la seva hora de modificació"
-# navigator/settings.py
-"The program Encrypt runs" = "El programa que executa Xifra"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Xifra amb una frase de pas, o amb les claus dels destinataris"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Els fitxers xifrats són text ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Xifra treu cada fitxer un cop escrita la seva còpia xifrada"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Els últims destinataris: ID de claus gpg, o claus age o els seus fitxers, separats per espais"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Fitxers d'identitat age que prova Desxifra, separats per espais; buit: $XDG_CONFIG_HOME/age/keys.txt si hi és"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Quins fitxers i directoris (acabats en /) es comparen; - davant d'un l'exclou"
 # navigator/settings.py

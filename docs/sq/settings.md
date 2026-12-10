@@ -239,7 +239,6 @@ në `highlight.ini` ([Theksimi i sintaksës](editor.md#ngjyrosja-e-sintaksës)).
 
 ![Kutia e cilësimeve në faqen Mjetet: skedarët e identitetit të age, dhe sa shpesh lexojnë lista e proceseve, shërbimet dhe monitori i sistemit](shots/settings-tools.svg)
 
-- *Skedarët e identitetit age*: skedarët e çelësave me të cilët `age` dekripton.
 - *Lista e proceseve çdo*, *Shërbimet çdo*, *Monitori i sistemit çdo*: sa shpesh rifreskohen ato dritare.
 - *Menaxheri i shërbimeve*: me cilin menaxher shërbimesh flet dritarja Shërbimet.
 - *Rreshtat e journal në F3*: sa nga ditari i një shërbimi hap `F3`.

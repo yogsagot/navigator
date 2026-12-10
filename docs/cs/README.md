@@ -34,7 +34,7 @@ Soubory a adresáře:
 - [Panely](panels.md): pohyb, zobrazení, řazení, označování, informační panel, sloupce, filtr, hledání souborů a
   duplikátů, soubory se seznamem
 - [Operace se soubory](file-operations.md): kopírování a přesun, přejmenování, mazání, vrácení zpět, atributy,
-  odkazy, rozdělení a spojení, UU, kontrolní součty, šifrování, převod textu, otevření v jiné aplikaci, tisk
+  odkazy, rozdělení a spojení, UU, kontrolní součty, převod textu, otevření v jiné aplikaci, tisk
 - [Archivy](archives.md): formáty, otevírání, testování, vytvoření archivu a rozbalení z něj
 - [Porovnávání](compare.md): adresáře, okno synchronizace, dva soubory
 - [Stromy adresářů](trees.md): strom vedle panelu, změna adresáře, okno stromu

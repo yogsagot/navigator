@@ -34,7 +34,7 @@ Fitxategiak eta karpetak:
 - [Panelak](panels.md): mugitzea, ikuspegiak, ordenatzea, markatzea, informazio-panela, zutabeak, iragazkia,
   fitxategiak eta bikoiztuak bilatzea, zerrenda-fitxategiak
 - [Fitxategi-eragiketak](file-operations.md): kopiatzea eta mugitzea, izena aldatzea, ezabatzea, desegitea,
-  atributuak, estekak, banatzea eta elkartzea, UU, kontrol-batuketak, zifratzea, testua bihurtzea, beste aplikazio
+  atributuak, estekak, banatzea eta elkartzea, UU, kontrol-batuketak, testua bihurtzea, beste aplikazio
   batekin irekitzea, inprimatzea
 - [Artxiboak](archives.md): formatuak, irekitzea, probatzea, artxibo bat sortzea eta bertatik erauztea
 - [Alderatzea](compare.md): karpetak, Sinkronizatu leihoa, bi fitxategi

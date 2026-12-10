@@ -1,0 +1,102 @@
+[meta]
+name = "Македонски"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Шифрирај датотеки"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "П~р~ограма"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Шифрирај ~з~а"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~Л~озинска фраза"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Клучеви на ~п~римачите"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Лозинска ~ф~раза"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "П~о~тврди"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Пр~и~мачи"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "~К~лучеви..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII оклоп"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Из~б~риши оригинали"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Запиши ги шифрираните датотеки како текст (gpg ги именува .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Отстрани ја секоја датотека откако ќе се запише нејзината шифрирана копија"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Датотеки со идентитет ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Нема отворен управувач со датотеки"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ниту gpg ниту age не се инсталирани"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Нема означени датотеки, а курсорот не е на ниедна"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Нема означена шифрирана датотека или кај курсорот"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~Ш~ифрирање"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Ш~ифрирај..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Шифрирај ги означените датотеки со gpg или age, секоја до себе"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~Д~ешифрирај"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Дешифрирај ги означените gpg или age датотеки, секоја до себе"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "нема age датотека со идентитет: поставете една во Опции > Поставки > Шифрирање"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} не е инсталиран"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Клучеви"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Наведете барем еден примач."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Напишете лозинска фраза."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Лозинските фрази не се совпаѓаат."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} не е инсталиран"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg нема клуч за шифрирање."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} не е инсталиран: инсталирајте го пакетот {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Се шифрира"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Се дешифрира"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "погрешна лозинска фраза"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "нема таен клуч за неа"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Да се шифрираат како root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} датотека не можеше да се шифрира:", "{n} датотеки не можеа да се шифрираат:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Да се дешифрираат како root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Лозинската фраза е погрешна. Напишете ја повторно:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} датотека бара лозинска фраза:", "{n} датотеки бараат лозинска фраза:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} датотека не можеше да се дешифрира:", "{n} датотеки не можеа да се дешифрираат:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Бришење"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Лозинска фраза"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Шифрирање"

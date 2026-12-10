@@ -779,36 +779,6 @@ flag = "TJ"
 "Delete directories with everything in them" = "Ҷузвдонҳоро бо ҳамаи дохилашон нест кардан"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Нест кардан"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Рамзгузории файлҳо"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~Б~арнома"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~Р~амзгузорӣ бо"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Ибораи ~п~арол"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~К~алидҳои гирандагон"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "~И~бораи парол"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~Т~асдиқ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~Г~ирандагон"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "К~а~лидҳо..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~М~атни ASCII"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Аслҳоро ~н~ест кардан"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Файлҳои рамзшударо ҳамчун матн навиштан (gpg онҳоро .asc меномад)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Пас аз навиштани нусхаи рамзшуда ҳар файлро нест кардан"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Тасдиқ"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "TJ"
 "Keep root open ~w~hile idle" = "Бекорӣ: ~r~oot кушода"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "дақиқа (0: ҳар дафъа)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~Ф~айлҳои шахсияти age"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Рӯйхати ~р~аванд мехонад, ҳар"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "TJ"
 "~V~erify" = "~С~анҷиш"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Ҳеши файлҳоеро, ки рӯйхати ҷамъҳо номбар мекунад, аз нав ҳисоб карда санҷидан"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Р~а~мзгузорӣ"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~Р~амзгузорӣ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Файлҳои қайдшударо бо gpg ё age рамзгузорӣ кардан, ҳар якро дар паҳлӯи худ"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "Рамз~к~ушоӣ"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Файлҳои gpg ё age-и қайдшударо рамзкушоӣ кардан, ҳар якро дар паҳлӯи худ"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Табдили ~м~атн..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "TJ"
 "Not a regular file" = "Файли муқаррарӣ нест"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "аз ҷониби барномаи дигар қулф шудааст"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "файли шахсияти age нест: онро дар Параметрҳо > Танзимот > Абзорҳо гузоред"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} насб нашудааст"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "TJ"
 "File > Checksums > Calculate (not DN's)" = "Файл > Ҷамъҳои назоратӣ > Ҳисоб (на аз DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Файл > Рамзгузорӣ > Табдили матн (на аз DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Файл > Рамзгузорӣ (на аз DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Панел > Муқоисаи ҷузвдонҳо > Ҳамоҳангсозӣ (на аз DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "TJ"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} аз {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Калидҳо"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Ақаллан як гирандаро номбар кунед."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Ибораи паролро нависед."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Ибораҳои парол мувофиқ нестанд."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} насб нашудааст"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg калид барои рамзгузорӣ надорад."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} насб нашудааст: бастаи {package}-ро насб кунед"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Ҷузвдони {name}\nхолӣ нест.\nОнро нест кунед?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "TJ"
 "Cannot print {name}: {reason}" = "{name}-ро чоп кардан мумкин нест: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Ҳисоби ҷамъҳои назоратӣ"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Рамзгузорӣ"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Рамзкушоӣ"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Табдил"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "TJ"
 "{n} file already so" = ["{n} файл аллакай ҳамин тавр", "{n} файл аллакай ҳамин тавр"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Табдили матн"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "ибораи пароли нодуруст"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "барои он калиди махфӣ нест"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Рамзгузории {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "TJ"
 "{n} checksum file could not be written:" = ["{n} файли ҷамъи назоратиро навиштан нашуд:", "{n} файли ҷамъи назоратиро навиштан нашуд:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Санҷиши ҷамъҳои назоратӣ"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Онҳоро ҳамчун root рамзгузорӣ кунед?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} файлро рамзгузорӣ кардан нашуд:", "{n} файлро рамзгузорӣ кардан нашуд:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Онҳоро ҳамчун root рамзкушоӣ кунед?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Ибораи парол нодуруст аст. Боз нависед:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} файл ба ибораи парол ниёз дорад:", "{n} файл ба ибораи парол ниёз дорад:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} файлро рамзкушоӣ кардан нашуд:", "{n} файлро рамзкушоӣ кардан нашуд:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Тақсими {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Файлҳои ҷамъи назоратиашонро ҳамчун root нависед?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Ибораи парол"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "рамзгузорӣ аломатро дар {place} навишта наметавонад"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Якҷоякунии {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Ягон файли рамзшуда қайд нашудааст ё дар курсор нест"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n} файлро ба сабад кӯчонед?", "{n} файлро ба сабад кӯчонед?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "TJ"
 "Neither GIO nor KIO is installed" = "На GIO ва на KIO насб нашудааст"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Мизи кории графикӣ барои кушодани он нест"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "На gpg ва на age насб нашудааст"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Ин диск пайвандҳоро нигоҳ дошта наметавонад"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "TJ"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Файли ғайри UTF-8 ҳамчун чӣ хонда мешавад: utf-8 онро дастнахӯрда мегузорад, ё саҳифаи рамз"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Файли табдилшуда вақти тағйирашро нигоҳ медорад"
-# navigator/settings.py
-"The program Encrypt runs" = "Барномае, ки Рамзгузорӣ иҷро мекунад"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Рамзгузорӣ бо ибораи парол, ё бо калидҳои гирандагон"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Файлҳои рамзшуда матни ASCII мебошанд (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Рамзгузорӣ пас аз навиштани нусхаи рамзшуда ҳар файлро нест мекунад"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Гирандагони охирин: ID-ҳои калиди gpg, ё калидҳои age ё файлҳояшон, бо фосила"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Файлҳои шахсияти age, ки Рамзкушоӣ месанҷад, бо фосила; холӣ: $XDG_CONFIG_HOME/age/keys.txt агар бошад"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Кадом файлҳо ва ҷузвдонҳо (бо / дар охир) муқоиса мешаванд; - пеш аз яке онро хориҷ мекунад"
 # navigator/settings.py

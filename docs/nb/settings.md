@@ -238,7 +238,6 @@ i `highlight.ini` ([Syntaksfarging](editor.md#syntaksfremheving)).
 
 ![Innstillinger-boksen på siden Verktøy: ages identitetsfiler, og hvor ofte prosesslisten, tjenestene og systemmonitoren leser](shots/settings-tools.svg)
 
-- *Age-identitetsfiler*: nøkkelfilene `age` dekrypterer med.
 - *Prosesslisten leser hvert*, *Tjenester leser hvert*, *Systemmonitoren leser hvert*: hvor ofte disse vinduene
   oppdateres.
 - *Tjenestebehandler*: hvilken tjenestebehandler Tjenester-vinduet snakker med.

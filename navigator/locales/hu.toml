@@ -779,36 +779,6 @@ flag = "HU"
 "Delete directories with everything in them" = "Könyvtárak törlése mindenestül"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Törlés"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Fájlok titkosítása"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~P~rogram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~M~ódszer"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~J~elmondat"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~C~ímzettek kulcsai"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Je~l~mondat"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "Mege~r~ősítés"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Cím~z~ettek"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "K~u~lcsok..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Eredetik ~t~örlése"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "A titkosított fájlok írása szövegként (a gpg .asc-nek hívja)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Minden fájl törlése, amint titkosított másolata elkészült"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Megerősítés"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "HU"
 "Keep root open ~w~hile idle" = "Root nyitva marad tét~l~enül"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "perc (0: minden alkalommal)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge azonosítófájlok"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~F~olyamatlista frissítése:"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "HU"
 "~V~erify" = "~E~llenőrzés"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Egy ellenőrzőösszeg-lista fájljainak újraszámítása és ellenőrzése"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~T~itkosítás"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~T~itkosítás..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "A jelölt fájlok titkosítása gpg-vel vagy age-dzsel, mindegyik maga mellé"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~V~isszafejtés"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "A jelölt gpg- vagy age-fájlok visszafejtése, mindegyik maga mellé"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Szöveg ~á~talakítása..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "HU"
 "Not a regular file" = "Nem szabályos fájl"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "egy másik program zárolta"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "nincs age azonosítófájl: állítson be egyet a Beállítások > Beállítások > Eszközök alatt"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "A(z) {name} nincs telepítve"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "HU"
 "File > Checksums > Calculate (not DN's)" = "Fájl > Ellenőrzőösszegek > Számítás (nem a DN-ből)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fájl > Kódolás > Szöveg átalakítása (nem a DN-ből)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fájl > Titkosítás (nem a DN-ből)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Könyvtárak összehasonlítása > Szinkronizálás (nem a DN-ből)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "HU"
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Kulcsok"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Adjon meg legalább egy címzettet."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Írjon be egy jelmondatot."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "A jelmondatok nem egyeznek."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "A(z) {program} nincs telepítve"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "A gpg-nek nincs kulcsa a titkosításhoz."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "A(z) {program} nincs telepítve: telepítse a(z) {package} csomagot"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "A(z) {name} könyvtár\nnem üres.\nTörölni szeretné?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "HU"
 "Cannot print {name}: {reason}" = "A(z) {name} nem nyomtatható: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Ellenőrzőösszegek számítása"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Titkosítás"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Visszafejtés"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Átalakítás"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "HU"
 "{n} file already so" = ["{n} fájl már ilyen", "{n} fájl már ilyen"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Szöveg átalakítása"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "hibás jelmondat"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "nincs hozzá titkos kulcs"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} kódolása"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "HU"
 "{n} checksum file could not be written:" = ["{n} ellenőrzőösszeg-fájl nem írható:", "{n} ellenőrzőösszeg-fájl nem írható:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Ellenőrzőösszegek ellenőrzése"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Rootként titkosítja őket?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} fájl nem titkosítható:", "{n} fájl nem titkosítható:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Rootként fejti vissza őket?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "A jelmondat hibás. Írja be újra:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fájlhoz jelmondat kell:", "{n} fájlhoz jelmondat kell:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} fájl nem fejthető vissza:", "{n} fájl nem fejthető vissza:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} darabolása"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Rootként írja az ellenőrzőösszeg-fájljaikat?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Jelmondat"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "a kódolás nem tud karaktert írni itt: {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} egyesítése"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Nincs titkosított fájl jelölve vagy a kurzornál"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Áthelyez {n} fájlt a kukába?", "Áthelyez {n} fájlt a kukába?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "HU"
 "Neither GIO nor KIO is installed" = "Sem a GIO, sem a KIO nincs telepítve"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Nincs grafikus asztal a megnyitáshoz"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Sem a gpg, sem az age nincs telepítve"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Ez a meghajtó nem tárolhat hivatkozásokat"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "HU"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Hogyan olvasódik egy nem UTF-8 fájl: az utf-8 változatlanul hagyja, vagy egy kódlap"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Egy átalakított fájl megtartja a módosítási idejét"
-# navigator/settings.py
-"The program Encrypt runs" = "A program, amelyet a Titkosítás futtat"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Titkosítás jelmondattal, vagy a címzettek kulcsaival"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "A titkosított fájlok ASCII-szövegek (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "A titkosítás eltávolít minden fájlt, amint titkosított másolata elkészült"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Az utolsó címzettek: gpg-kulcsazonosítók, vagy age-kulcsok vagy azok fájljai, szóközzel elválasztva"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Age azonosítófájlok, amelyeket a Visszafejtés kipróbál, szóközzel elválasztva; üresen: $XDG_CONFIG_HOME/age/keys.txt, ha létezik"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Mely fájlok és könyvtárak (/-re végződők) vetődnek össze; egy - előtte kihagyja"
 # navigator/settings.py

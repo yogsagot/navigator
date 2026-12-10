@@ -235,7 +235,6 @@ nustatoma `highlight.ini` ([Sintaksės paryškinimas](editor.md#sintaksės-pary�
 
 ![Nustatymų langas ties puslapiu Įrankiai: age tapatybės failai ir kaip dažnai skaito procesų sąrašas, paslaugos ir sistemos monitorius](shots/settings-tools.svg)
 
-- *Age tapatybės failai*: raktų failai, kuriais iššifruoja `age`.
 - *Procesų sąrašas skaito kas*, *Paslaugos skaito kas*, *Sistemos monitorius skaito kas*: kaip dažnai šie langai
   atsinaujina.
 - *Paslaugų tvarkytuvė*: su kuria paslaugų tvarkytuve bendrauja langas Paslaugos.

@@ -994,31 +994,6 @@ the cursor -- name, hashed again and checked.
 
 **A departure**, asked for, as [`CalculateChecksums`](#calculatechecksums) is.  Not bound.
 
-### `EncryptFiles`
-
-```python
-class EncryptFiles(Command)
-```
-
-File > Encoding > Encryption > Encrypt: the tagged files -- a tagged directory's to
-the bottom -- encrypted by gpg or age, each beside itself
-([`navigator.lib.file_ops.encrypt`](../../lib/file_ops/encrypt.md)).
-
-**A departure**, asked for: DOS Navigator encrypted nothing, so there is
-no `cm*` to name it after.  Not bound: the key is the user's to give.
-
-### `DecryptFiles`
-
-```python
-class DecryptFiles(Command)
-```
-
-File > Encoding > Encryption > Decrypt: the tagged encrypted files -- or the one at
-the cursor -- decrypted beside themselves, the passphrase asked only when
-one is wanted.
-
-**A departure**, asked for, as [`EncryptFiles`](#encryptfiles) is.  Not bound.
-
 ### `ConvertText`
 
 ```python

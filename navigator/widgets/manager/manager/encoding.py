@@ -1,4 +1,4 @@
-"""File > Encoding: UU encode and decode, split/combine, checksums, encryption, convert text.
+"""File > Encoding: UU encode and decode, split/combine, checksums, convert text.
 
 A mixin of :class:`Manager` (``navkit.widget.Mixin``): methods only; its state,
 keys and ``checks`` are in ``manager.py``.
@@ -30,7 +30,7 @@ else:
 
 
 class Encoding(_Base):
-    """File > Encoding: UU encode and decode, split/combine, checksums, encryption, convert text."""
+    """File > Encoding: UU encode and decode, split/combine, checksums, convert text."""
 
     # -- UU Encode and UU Decode (navigator.lib.file_ops.uucode) ---------------------------------
 
@@ -240,10 +240,10 @@ class Encoding(_Base):
     def _keep_uucode(self, values: dict[str, Any]) -> None:
         """What the dialog was accepted with, kept for the next time and
         saved, as DN set ``ConfigModified`` when it changed."""
-        self._keep_section("uucode", values, self.application)
+        self.keep_section("uucode", values, self.application)
 
     @staticmethod
-    def _keep_section(name: str, values: dict[str, Any], app: Any = None) -> None:
+    def keep_section(name: str, values: dict[str, Any], app: Any = None) -> None:
         """*values* kept in the settings section *name* and saved, when they
         changed it -- a file that cannot be written said once, in a toast
         (``settings.save_or_say``), the values kept for the session."""
@@ -368,7 +368,7 @@ class Encoding(_Base):
                                    hidden=panel.show_hidden).execute(app)
         if answer is None:
             return
-        self._keep_section("split", answer["split"], self.application)
+        self.keep_section("split", answer["split"], self.application)
         split = splitfile.SplitRequest(place, answer["target"], cwd, answer["size"],
                                        checksum=SETTINGS.split.checksum)
         await self._run_uucode(
@@ -404,7 +404,7 @@ class Encoding(_Base):
         answer = await CalculateChecksumsDialog(directory_name=panel.location.name).execute(app)
         if answer is None:
             return
-        self._keep_section("checksum", {"algorithm": answer["algorithm"], "mode": answer["mode"]},
+        self.keep_section("checksum", {"algorithm": answer["algorithm"], "mode": answer["mode"]},
                            self.application)
         algorithm = answer["algorithm"]
         sources = [panel.entry_location(entry) for entry in entries]
@@ -417,7 +417,7 @@ class Encoding(_Base):
                 appending = await self._ask_over_list(target)
                 if appending is None:
                     return
-                if not await self._plugins_write([target], "checksum"):
+                if not await self.writes_allowed([target], "checksum"):
                     return
                 skip = target.normalized()
 
@@ -425,7 +425,7 @@ class Encoding(_Base):
                     files = checksum.walk(sources, job, lambda location: location.normalized() == skip)
                     return checksum.calculate(files, algorithm, job)
 
-                done = await self._run_checksums(calculate, job, title)
+                done = await self.run_in_box(calculate, job, title)
                 if done:
                     lines = checksum.list_text(done, target.parent)
 
@@ -452,23 +452,23 @@ class Encoding(_Base):
                             pass
                     return files, there
 
-                files, there = await self._run_checksums(gather, job, title)
+                files, there = await self.run_in_box(gather, job, title)
                 if there:
                     prompt = tr_n("{n} checksum file already exists.\nOK to overwrite it?",
                                   "{n} checksum files already exist.\nOK to overwrite them?", there)
                     if not await Dialog(title=tr("Warning"), prompt=prompt, buttons="yes-no").execute(app):
                         return
-                if not await self._plugins_write(
+                if not await self.writes_allowed(
                         [location.parent / (location.name + extension) for location, _ in files], "checksum"):
                     return
-                written = await self._run_checksums(lambda: checksum.write_each(files, algorithm, job), job, title)
+                written = await self.run_in_box(lambda: checksum.write_each(files, algorithm, job), job, title)
 
                 async def as_root(refused: list[Any]) -> None:
                     again = [(location, size) for location, size, _ in refused]
-                    written.extend(await self._run_checksums(
+                    written.extend(await self.run_in_box(
                         lambda: checksum.write_each(again, algorithm, job, as_root=True), job, title))
 
-                await self._again_as_root(job, tr("Write their checksum files as root?"), as_root,
+                await self.again_as_root(job, tr("Write their checksum files as root?"), as_root,
                                           errors=job.write_errors)
         except Stopped:
             return
@@ -481,11 +481,11 @@ class Encoding(_Base):
                 first.setdefault(location.parent, location)
             for location in first.values():
                 await self.emit(FileSaved(shown(location), land=True))
-        self._untag_done(panel, entries, sources, job.errors + job.write_errors)
+        self.untag_done(panel, entries, sources, job.errors + job.write_errors)
         if job.errors:
-            await self._say_checksum_errors(job.errors)
+            await self.say_errors(job.errors)
         if job.write_errors:
-            await self._say_checksum_errors(job.write_errors, tr_n(
+            await self.say_errors(job.write_errors, tr_n(
                 "{n} checksum file could not be written:", "{n} checksum files could not be written:",
                 len(job.write_errors)))
 
@@ -512,7 +512,7 @@ class Encoding(_Base):
         lists = [panel.entry_location(entry) for entry in entries]
         job = checksum.ChecksumJob()
         try:
-            result = await self._run_checksums(lambda: checksum.verify(lists, job), job,
+            result = await self.run_in_box(lambda: checksum.verify(lists, job), job,
                                                tr("Verifying checksums"))
         except Stopped:
             return
@@ -522,7 +522,7 @@ class Encoding(_Base):
             each.tag_paths(bad)
         await ChecksumReport(result=result).execute(app)
 
-    async def _run_checksums(self, work: Callable[[], Any], job: Any, title: str) -> Any:
+    async def run_in_box(self, work: Callable[[], Any], job: Any, title: str) -> Any:
         """*work* on a thread, under the checksums box once it takes a while."""
         from navigator.lib.system.progress import SLOW_PROGRESS_DELAY, run_with_progress
         from navigator.widgets.file_ops.checksum_progress import ChecksumProgress
@@ -555,7 +555,7 @@ class Encoding(_Base):
         reply = await query.execute(self.application)
         return None if reply is None else reply is False
 
-    async def _say_checksum_errors(self, errors: list[tuple[str, str]], heading: str | None = None) -> None:
+    async def say_errors(self, errors: list[tuple[str, str]], heading: str | None = None) -> None:
         """What could not be read, the first eight of it, as the archive test
         says its failures; *heading* in place of *N files could not be read:*."""
         from navml.widgets.dialog.control import escape_caption
@@ -568,78 +568,7 @@ class Encoding(_Base):
         prompt = heading + "\n" + "\n".join(lines)
         await Dialog(title=tr("Error"), prompt=prompt, buttons="ok").execute(self.application)
 
-    # -- Encryption (navigator.lib.file_ops.encrypt): not DN's, a departure ------------------------
-
-    async def encrypt_files(self, panel: Panel) -> None:
-        """File > Encoding > Encryption > Encrypt: the tagged files -- or the cursor's --
-        a tagged directory's to the bottom, each encrypted beside itself by gpg
-        or age, streamed through their drives on a thread.
-
-        Targets already there are asked about first, in one question.  *Delete
-        originals* removes each source whose encrypted copy was written in full;
-        Esc in the box stops it, leaving no half-written file.  The entries done
-        are untagged and the panels read again.
-        """
-        from navigator.lib.file_ops import encrypt
-        from navigator.lib.system.job import Stopped
-        from navigator.widgets.file_ops.encrypt_dialog import EncryptDialog
-
-        app = self.application
-        entries = self.selection(panel)
-        if app is None or not entries:
-            return
-        answer = await EncryptDialog().execute(app)
-        if answer is None:
-            return
-        kept = {key: answer[key] for key in ("tool", "method", "armor", "delete_originals")}
-        if answer["method"] == "recipients":
-            kept["recipients"] = " ".join(answer["recipients"])
-        self._keep_section("encryption", kept, self.application)
-        options = encrypt.Options(tool=answer["tool"], method=answer["method"], passphrase=answer["passphrase"],
-                                  recipients=answer["recipients"], armor=answer["armor"])
-        sources = [panel.entry_location(entry) for entry in entries]
-        job = encrypt.EncryptJob()
-        title = tr("Encrypting")
-        try:
-            def gather() -> tuple[list[Any], int]:
-                plans = encrypt.plan_encrypt(sources, options, job)
-                return plans, encrypt.existing_targets(plans)
-
-            plans, there = await self._run_checksums(gather, job, title)
-            if there and not await self._ask_over_targets(there):
-                return
-            if not await self._plugins_write([plan.target for plan in plans], "encrypt"):
-                return
-            done = await self._run_checksums(lambda: encrypt.encrypt(plans, options, job), job, title)
-
-            async def as_root(refused: list[Any]) -> None:
-                # The files the disk refused, encrypted again through the root helper.
-                job.as_root = True
-                again = [job.refused_plans[location] for location, _, _ in refused]
-                done.extend(await self._run_checksums(lambda: encrypt.encrypt(again, options, job), job, title))
-
-            await self._again_as_root(job, tr("Encrypt them as root?"), as_root)
-            if answer["delete_originals"] and done:
-                # An erase like any other: a plugin may refuse it, and is told.
-                asked = await HOOKS.before("file.erase", sources=[plan.source for plan in done], trash=False)
-                if asked.vetoed:
-                    self._refused(asked, tr("Erase"))
-                else:
-                    removed = await self._run_checksums(lambda: encrypt.remove_originals(done, job), job, title)
-                    HOOKS.fire("file.erase", sources=[plan.source for plan in done], trash=False,
-                               done=[plan.source for plan in removed], undo=False)
-        except Stopped:
-            return
-        finally:
-            told_writes(list(job.written), "encrypt")
-            self._reload_landing(job.written[0] if job.written else None)
-        self._untag_done(panel, entries, sources, job.errors)
-        if job.errors:
-            await self._say_checksum_errors(
-                self._encryption_reasons(job.errors),
-                tr_n("{n} file could not be encrypted:", "{n} files could not be encrypted:", len(job.errors)))
-
-    async def _plugins_write(self, targets: list[Location], origin: str) -> bool:
+    async def writes_allowed(self, targets: list[Location], origin: str) -> bool:
         """Whether the plugins let every one of *targets* be written
         (``file.write``, asked of each before any is); a refusal is said, and
         nothing is done.  Whether each is there already is looked up on a
@@ -653,101 +582,12 @@ class Encoding(_Base):
             return False
         return True
 
-    def _reload_landing(self, landed: Location | None) -> None:
+    def reload_landing(self, landed: Location | None) -> None:
         """Every panel read again, one showing *landed*'s directory with its
         cursor on it -- what an operation made, as F5's on its copy."""
         for each in self.all_panels:
             there = landed is not None and each.found is None and Location.of(each.location) == landed.parent
             each.reload(key=landed.name if there else None)
-
-    async def decrypt_files(self, panel: Panel) -> None:
-        """File > Encoding > Encryption > Decrypt: the tagged encrypted files -- or the
-        cursor's, a tagged directory's ``.gpg``/``.asc``/``.age`` files -- each
-        decrypted beside itself, without its ending.
-
-        Each file is tried without a passphrase first (a public-key file's key
-        may be unlocked in gpg's agent already, an age file's identity is a
-        file); those that wanted one are tried again with the one asked then,
-        three times at most.  The encrypted files are kept.
-        """
-        from navigator.lib.file_ops import encrypt
-        from navigator.lib.system.job import Stopped
-        from navigator.widgets.drives.password_dialog import PasswordDialog
-
-        app = self.application
-        entries = self.selection(panel)
-        if app is None or not entries:
-            return
-        identities = SETTINGS.encryption.age_identities.split() or encrypt.default_identities()
-        options = encrypt.Options(identities=identities)
-        sources = [panel.entry_location(entry) for entry in entries]
-        job = encrypt.EncryptJob()
-        title = tr("Decrypting")
-        try:
-            def gather() -> tuple[list[Any], int]:
-                plans = encrypt.plan_decrypt(sources, job)
-                return plans, encrypt.existing_targets(plans)
-
-            plans, there = await self._run_checksums(gather, job, title)
-            if not plans and not job.errors:
-                await Dialog(title=tr("Error"), prompt=tr("No encrypted file is tagged or at the cursor"),
-                             buttons="ok").execute(app)
-                return
-            if there and not await self._ask_over_targets(there):
-                return
-            if not await self._plugins_write([plan.target for plan in plans], "decrypt"):
-                return
-            await self._run_checksums(lambda: encrypt.decrypt(plans, options, job), job, title)
-            pending = list(job.needs_passphrase)
-
-            async def as_root(refused: list[Any]) -> None:
-                # Refused on the disk -- the head unread, or the write -- planned
-                # and decrypted again through the root helper; what then wants a
-                # passphrase joins those that did already.
-                job.as_root = True
-                unread = [location for location, _, _ in refused if job.refused_plans[location] is None]
-                again = [job.refused_plans[location] for location, _, _ in refused
-                         if job.refused_plans[location] is not None]
-                if unread:
-                    again += await self._run_checksums(lambda: encrypt.plan_decrypt(unread, job), job, title)
-                await self._run_checksums(lambda: encrypt.decrypt(again, options, job), job, title)
-                pending.extend(job.needs_passphrase)
-
-            await self._again_as_root(job, tr("Decrypt them as root?"), as_root, keep=True)
-            tries = 0
-            while pending and tries < 3:
-                if tries:
-                    prompt = tr("The passphrase is wrong. Type it again:")
-                else:
-                    prompt = tr_n("{n} file needs a passphrase:", "{n} files need a passphrase:", len(pending))
-                box = PasswordDialog(prompt=prompt, title=tr("Passphrase"))
-                # After construction: the markup's label gives way to an assignment, not to a keyword.
-                box.entry.label_text = tr("~P~assphrase")
-                reply = await box.execute(app)
-                if reply is None:
-                    pending = []
-                    break
-                options.passphrase = reply[0]
-                again = pending
-                await self._run_checksums(lambda: encrypt.decrypt(again, options, job), job, title)
-                pending = job.bad_passphrase
-                tries += 1
-            job.errors.extend((str(plan.source), encrypt.BAD_PASSPHRASE) for plan in pending)
-        except Stopped:
-            return
-        finally:
-            options.passphrase = None
-            if job.as_root:
-                from navigator.lib.system.elevate import ELEVATION
-
-                await asyncio.to_thread(ELEVATION.release)
-            told_writes(list(job.written), "decrypt")
-            self._reload_landing(job.written[0] if job.written else None)
-        self._untag_done(panel, entries, sources, job.errors)
-        if job.errors:
-            await self._say_checksum_errors(
-                self._encryption_reasons(job.errors),
-                tr_n("{n} file could not be decrypted:", "{n} files could not be decrypted:", len(job.errors)))
 
     # -- Convert text (navigator.lib.file_ops.textconv): not DN's, a departure ------------------------
 
@@ -772,7 +612,7 @@ class Encoding(_Base):
         answer = await ConvertTextDialog().execute(app)
         if answer is None:
             return
-        self._keep_section("text_conversion", answer, self.application)
+        self.keep_section("text_conversion", answer, self.application)
         options = textconv.Options(
             encoding="" if answer["encoding"] == "keep" else answer["encoding"],
             ending="" if answer["ending"] == "keep" else answer["ending"],
@@ -781,20 +621,20 @@ class Encoding(_Base):
         job = textconv.TextJob()
         title = tr("Converting")
         try:
-            files = await self._run_checksums(lambda: textconv.plan(sources, job), job, title)
+            files = await self.run_in_box(lambda: textconv.plan(sources, job), job, title)
             # Each is rewritten in place: the plugins asked of every one, before
             # any -- one that turns out to need nothing is asked of too.
-            if not await self._plugins_write([location for location, _ in files], "text conversion"):
+            if not await self.writes_allowed([location for location, _ in files], "text conversion"):
                 return
             job.position = 0
-            await self._run_checksums(lambda: textconv.convert(files, options, job), job, title)
+            await self.run_in_box(lambda: textconv.convert(files, options, job), job, title)
             await self._convert_as_root(job, options, title)
         except Stopped:
             return
         finally:
             told_writes(list(job.converted), "text conversion")
-            self._reload_landing(self._converted_landing(panel, job.converted))
-        self._untag_done(panel, entries, sources, job.errors)
+            self.reload_landing(self._converted_landing(panel, job.converted))
+        self.untag_done(panel, entries, sources, job.errors)
         await self._say_conversion(job)
 
     @staticmethod
@@ -814,18 +654,18 @@ class Encoding(_Base):
 
     async def _convert_as_root(self, job: Any, options: Any, title: str) -> None:
         """The files the disk refused permission, converted again through the
-        root helper once asked (:meth:`_again_as_root`)."""
+        root helper once asked (:meth:`again_as_root`)."""
         from navigator.lib.file_ops import textconv
 
         async def rerun(refused: list[Any]) -> None:
             files = [(location, size) for location, size, _ in refused]
             job.files_done, job.files_total = 0, len(files)
             job.position, job.total = 0, sum(size for _, size in files)
-            await self._run_checksums(lambda: textconv.convert(files, options, job, as_root=True), job, title)
+            await self.run_in_box(lambda: textconv.convert(files, options, job, as_root=True), job, title)
 
-        await self._again_as_root(job, tr("Convert them as root?"), rerun)
+        await self.again_as_root(job, tr("Convert them as root?"), rerun)
 
-    async def _again_as_root(self, job: Any, question: str, rerun: Callable[[list[Any]], Awaitable[Any]],
+    async def again_as_root(self, job: Any, question: str, rerun: Callable[[list[Any]], Awaitable[Any]],
                              *, keep: bool = False, errors: list[Any] | None = None) -> None:
         """A batch's files the disk refused permission (``job.refused``:
         ``(location, size, reason)``), offered *As root* in **one** question
@@ -887,31 +727,19 @@ class Encoding(_Base):
         title = tr("Error") if job.errors else tr("Convert text")
         await Dialog(title=title, prompt="\n".join(lines), buttons="ok").execute(self.application)
 
-    async def _ask_over_targets(self, there: int) -> bool:
+    async def ask_over_targets(self, there: int) -> bool:
         """Whether *there* files already where the results go are written over."""
         prompt = tr_n("{n} file already exists.\nOK to overwrite it?",
                       "{n} files already exist.\nOK to overwrite them?", there)
         return bool(await Dialog(title=tr("Warning"), prompt=prompt, buttons="yes-no").execute(self.application))
 
     @staticmethod
-    def _untag_done(panel: Panel, entries: list[Any], sources: list[Location],
+    def untag_done(panel: Panel, entries: list[Any], sources: list[Location],
                     errors: list[tuple[str, str]]) -> None:
         """The entries untagged whose files -- a directory's every one -- were done."""
         failed = {name for name, _ in errors}
         panel.untag(entry for entry, source in zip(entries, sources)
                     if not any(name == str(source) or name.startswith(f"{source}/") for name in failed))
-
-    @staticmethod
-    def _encryption_reasons(errors: list[tuple[str, str]]) -> list[tuple[str, str]]:
-        """*errors* with the model's own reasons translated."""
-        from navigator.lib.file_ops import encrypt
-
-        reasons = {
-            encrypt.BAD_PASSPHRASE: tr("wrong passphrase"),
-            encrypt.NO_IDENTITY: tr("no age identity file: set one in Options > Settings > Tools"),
-            encrypt.NO_SECRET_KEY: tr("no secret key for it"),
-        }
-        return [(name, reasons.get(reason, reason)) for name, reason in errors]
 
 
 def _there(location: Location) -> bool:

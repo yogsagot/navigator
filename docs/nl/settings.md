@@ -247,7 +247,6 @@ krijgt, wordt ingesteld in `highlight.ini` ([Syntaxmarkering](editor.md#syntaxma
 
 ![Het venster Instellingen op de pagina Hulpmiddelen: de identiteitsbestanden van age, en hoe vaak de proceslijst, services en systeemmonitor lezen](shots/settings-tools.svg)
 
-- *Age-identiteitsbestanden*: de sleutelbestanden waarmee `age` ontsleutelt.
 - *Proceslijst leest elke*, *Services leest elke*, *Systeemmonitor leest elke*: hoe vaak die vensters worden
   vernieuwd.
 - *Servicebeheerder*: met welke servicebeheerder het venster Services praat.

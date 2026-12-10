@@ -33,7 +33,7 @@ Dosyalar ve dizinler:
 - [Paneller](panels.md): dolaşma, görünümler, sıralama, işaretleme, bilgi paneli, sütunlar, filtre, dosya ve
   yineleme bulma, liste dosyaları
 - [Dosya işlemleri](file-operations.md): kopyalama ve taşıma, yeniden adlandırma, silme, geri alma, öznitelikler,
-  bağlantılar, bölme ve birleştirme, UU, sağlama toplamları, şifreleme, metin dönüştürme, başka bir uygulamayla
+  bağlantılar, bölme ve birleştirme, UU, sağlama toplamları, metin dönüştürme, başka bir uygulamayla
   açma, yazdırma
 - [Arşivler](archives.md): biçimler, açma, sınama, arşiv oluşturma ve arşivden çıkarma
 - [Karşılaştırma](compare.md): dizinler, Eşitleme penceresi, iki dosya

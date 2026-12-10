@@ -34,7 +34,7 @@ Fájlok és könyvtárak:
 - [Panelek](panels.md): mozgás, nézetek, rendezés, jelölés, az információs panel, oszlopok, a szűrő, fájlok és
   ismétlődések keresése, listafájlok
 - [Fájlműveletek](file-operations.md): másolás és áthelyezés, átnevezés, törlés, visszavonás, attribútumok,
-  hivatkozások, darabolás és egyesítés, UU, ellenőrzőösszegek, titkosítás, szöveg átalakítása, megnyitás más
+  hivatkozások, darabolás és egyesítés, UU, ellenőrzőösszegek, szöveg átalakítása, megnyitás más
   alkalmazással, nyomtatás
 - [Archívumok](archives.md): a formátumok, megnyitás, tesztelés, archívum létrehozása és kibontás belőle
 - [Összehasonlítás](compare.md): könyvtárak, a szinkronizálási ablak, két fájl

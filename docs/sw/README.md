@@ -35,7 +35,7 @@ Faili na folda:
 - [Paneli](panels.md): kuzunguka, miwonekano, kupanga, kuweka alama, paneli ya taarifa, safu wima, kichujio,
   kutafuta faili na nakala, faili za orodha
 - [Operesheni za faili](file-operations.md): kunakili na kuhamisha, kubadilisha jina, kufuta, kutendua, sifa,
-  viungo, kugawanya na kuunganisha, UU, jumla za ukaguzi, usimbaji fiche, kubadilisha maandishi, kufungua
+  viungo, kugawanya na kuunganisha, UU, jumla za ukaguzi, kubadilisha maandishi, kufungua
   kwa programu nyingine, kuchapisha
 - [Majalada](archives.md): miundo, kufungua, kujaribu, kuunda jalada na kutoa kutoka kwenye jalada
 - [Kulinganisha](compare.md): folda, dirisha la Synchronize, faili mbili

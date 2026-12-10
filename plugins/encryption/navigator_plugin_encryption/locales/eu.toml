@@ -1,0 +1,102 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Zifratu fitxategiak"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~P~rograma"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~N~ori zifratu"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "Pa~s~aesaldia"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~H~artzaileen gakoak"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Pasaesa~l~dia"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~B~erretsi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "H~a~rtzaileak"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Ga~k~oak..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "AS~C~II armadura"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Ezabatu ~j~atorrizkoak"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Idatzi fitxategi zifratuak testu gisa (gpg-k .asc deitzen die)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Kendu fitxategi bakoitza bere kopia zifratua idatzi ondoren"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge nortasun-fitxategiak"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Ez dago fitxategi-kudeatzailerik irekita"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ez gpg ez age ez daude instalatuta"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Ez dago fitxategirik markatuta, eta kurtsorea ez dago batean ere"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Ez dago fitxategi zifraturik markatuta edo kurtsorean"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~Z~ifratzea"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Z~ifratu..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Zifratu markatutako fitxategiak gpg edo age bidez, bakoitza bere ondoan"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~eszifratu"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Deszifratu markatutako gpg edo age fitxategiak, bakoitza bere ondoan"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "ez dago age nortasun-fitxategirik: ezarri bat Aukerak > Ezarpenak > Zifratzea atalean"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} ez dago instalatuta"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Gakoak"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Izendatu hartzaile bat gutxienez."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Idatzi pasaesaldi bat."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Pasaesaldiak ez datoz bat."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} ez dago instalatuta"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg-k ez du zifratzeko gakorik."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} ez dago instalatuta: instalatu {package} paketea"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Zifratzen"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Deszifratzen"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "pasaesaldi okerra"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "ez dago gako sekreturik horretarako"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Root gisa zifratu?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["Ezin izan da fitxategi {n} zifratu:", "Ezin izan dira {n} fitxategi zifratu:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Root gisa deszifratu?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Pasaesaldia okerra da. Idatzi berriro:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["Fitxategi {n}(e)k pasaesaldi bat behar du:", "{n} fitxategik pasaesaldi bat behar dute:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["Ezin izan da fitxategi {n} deszifratu:", "Ezin izan dira {n} fitxategi deszifratu:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Ezabatzea"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Pasaesaldia"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Zifratzea"

@@ -1,0 +1,102 @@
+[meta]
+name = "नेपाली"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "फाइल इन्क्रिप्ट"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "प्रोग्राम(~O~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "यसमा इन्क्रिप्ट(~T~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "पासफ्रेज(~P~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "प्राप्तकर्ताका कुञ्जी(~R~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "पासफ्रेज(~S~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "पुष्टि(~C~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "प्राप्तकर्ताहरू(~I~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "कुञ्जी(~Y~)..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII आर्मर(~A~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "मूल मेटाउनुहोस्(~D~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "इन्क्रिप्ट गरिएका फाइल पाठको रूपमा लेख्नुहोस् (gpg ले .asc नाम दिन्छ)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "इन्क्रिप्ट प्रतिलिपि लेखिएपछि हरेक फाइल हटाउनुहोस्"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Age पहिचान फाइल(~A~)"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "कुनै फाइल व्यवस्थापक खुला छैन"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "न gpg स्थापना छ न age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "कुनै फाइल चिन्हित छैन, र कर्सर कुनैमा छैन"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "कुनै इन्क्रिप्टेड फाइल चिन्हित वा कर्सरमा छैन"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "इन्क्रिप्सन(~Y~)"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "इन्क्रिप्ट(~E~)..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "चिन्हित फाइल gpg वा age ले इन्क्रिप्ट, हरेक आफ्नै छेउमा"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "डिक्रिप्ट(~D~)"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "चिन्हित gpg वा age फाइल डिक्रिप्ट, हरेक आफ्नै छेउमा"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age पहिचान फाइल छैन: विकल्प > सेटिङ > इन्क्रिप्सनमा सेट गर्नुहोस्"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} स्थापना गरिएको छैन"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "कुञ्जीहरू"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "कम्तीमा एक प्राप्तकर्ता दिनुहोस्।"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "पासफ्रेज टाइप गर्नुहोस्।"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "पासफ्रेजहरू मिलेनन्।"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} स्थापना गरिएको छैन"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg सँग इन्क्रिप्ट गर्ने कुञ्जी छैन।"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} स्थापना गरिएको छैन: {package} प्याकेज स्थापना गर्नुहोस्"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "इन्क्रिप्ट हुँदैछ"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "डिक्रिप्ट हुँदैछ"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "गलत पासफ्रेज"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "यसको गोप्य कुञ्जी छैन"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "यिनलाई root को रूपमा इन्क्रिप्ट गर्ने?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} फाइल इन्क्रिप्ट गर्न सकिएन:", "{n} फाइल इन्क्रिप्ट गर्न सकिएनन्:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "यिनलाई root को रूपमा डिक्रिप्ट गर्ने?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "पासफ्रेज गलत छ। फेरि टाइप गर्नुहोस्:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} फाइललाई पासफ्रेज चाहिन्छ:", "{n} फाइललाई पासफ्रेज चाहिन्छ:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} फाइल डिक्रिप्ट गर्न सकिएन:", "{n} फाइल डिक्रिप्ट गर्न सकिएनन्:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "मेटाइ"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "पासफ्रेज"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "इन्क्रिप्सन"

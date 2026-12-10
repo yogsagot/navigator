@@ -198,7 +198,6 @@ Aquests grups pinten els noms als plafons; quins colors rep el text dins d'un fi
 
 ![El quadre de configuració en la pàgina Eines: els fitxers d'identitat d'age, i cada quant llegeixen la llista de processos, els serveis i el monitor del sistema](shots/settings-tools.svg)
 
-- *Fitxers d'identitat d'age*: els fitxers de claus amb què desxifra `age`.
 - *Llista de processos cada*, *Serveis llegeix cada*, *Monitor sistema cada*: cada quant s'actualitzen aquestes finestres.
 - *Gestor de serveis*: amb quin gestor de serveis parla la finestra Serveis.
 - *Línies del journal a F3*: quant del registre d'un servei obre `F3`.

@@ -234,7 +234,6 @@ failis `highlight.ini` ([Süntaksi esiletõst](editor.md#süntaksi-esiletõst)).
 
 ![Seadete aken lehel Tööriistad: age'i identiteedifailid ning kui tihti protsesside loend, teenused ja süsteemimonitor loevad](shots/settings-tools.svg)
 
-- *Age identiteedifailid*: võtmefailid, millega `age` dekrüpteerib.
 - *Protsesside loend loeb iga*, *Teenused loevad iga*, *Süsteemimonitor loeb iga*: kui tihti need aknad värskenduvad.
 - *Teenuste haldur*: millise teenuste haldjaga teenuste aken räägib.
 - *Žurnaali read, mida F3 näitab*: kui palju teenuse logi `F3` avamisel näitab.

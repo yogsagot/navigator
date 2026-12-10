@@ -98,7 +98,7 @@ class Opening(_Base):
         # A plugin's say: it may refuse (the request says what would change).
         asked = await HOOKS.before("file.attributes", sources=list(request.sources), request=request)
         if asked.vetoed:
-            self._refused(asked, title)
+            self.say_refused(asked, title)
             return []
         job = fileattr.AttrJob()
         work = asyncio.ensure_future(asyncio.to_thread(fileattr.run, request, job))

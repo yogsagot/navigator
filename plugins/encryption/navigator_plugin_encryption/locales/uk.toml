@@ -1,0 +1,102 @@
+[meta]
+name = "Українська"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Шифрування файлів"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~П~рограма"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~Ш~ифрувати для"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "П~а~роль"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~К~лючі одержувачів"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "~Ф~раза-пароль"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "Повто~р~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "О~д~ержувачі"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Кл~ю~чі..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~Т~екст ASCII"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "~В~идалити оригінали"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Записувати зашифровані файли як текст (gpg називає їх .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Видаляти кожен файл, щойно записано його зашифровану копію"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Файли ~к~лючів age"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Файловий менеджер не відкрито"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Не встановлено ні gpg, ні age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Немає позначених файлів, і курсор не на файлі"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Не позначено жодного зашифрованого файлу, і курсор не на ньому"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~Ш~ифрування"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~З~ашифрувати..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Зашифрувати позначені файли за допомогою gpg чи age, кожен поруч із собою"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~Р~озшифрувати"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Розшифрувати позначені файли gpg чи age, кожен поруч із собою"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "немає файлу ключів age: укажіть його в Налаштування > Налаштування > Шифрування"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} не встановлено"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Ключі"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Укажіть хоча б одного одержувача."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Введіть пароль."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Паролі не збігаються."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} не встановлено"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "У gpg немає ключа для шифрування."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} не встановлено: установіть пакет {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Шифрування"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Розшифрування"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "неправильний пароль"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "немає секретного ключа для нього"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Зашифрувати їх від імені root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["Не вдалося зашифрувати {n} файл:", "Не вдалося зашифрувати {n} файли:", "Не вдалося зашифрувати {n} файлів:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Розшифрувати їх від імені root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Пароль неправильний. Введіть його знову:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} файлу потрібен пароль:", "{n} файлам потрібен пароль:", "{n} файлам потрібен пароль:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["Не вдалося розшифрувати {n} файл:", "Не вдалося розшифрувати {n} файли:", "Не вдалося розшифрувати {n} файлів:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Видалення"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Пароль"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Шифрування"

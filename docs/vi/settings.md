@@ -236,7 +236,6 @@ Các nhóm này tô màu tên trong các bảng; còn màu của văn bản bên
 
 ![Hộp thoại Cài đặt ở trang Công cụ: các tệp định danh của age, và tần suất đọc của danh sách tiến trình, dịch vụ và giám sát hệ thống](shots/settings-tools.svg)
 
-- *Tệp định danh age*: các tệp khóa mà `age` dùng để giải mã.
 - *Đọc tiến trình mỗi*, *Dịch vụ đọc mỗi*, *Giám sát hệ thống đọc mỗi*: tần suất các cửa sổ đó làm mới.
 - *Trình quản lý dịch vụ*: trình quản lý dịch vụ mà cửa sổ Dịch vụ làm việc cùng.
 - *Dòng nhật ký F3 hiện*: lượng nhật ký của một dịch vụ mà `F3` mở ra lúc đầu.

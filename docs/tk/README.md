@@ -33,7 +33,7 @@ Faýllar we bukjalar:
 - [Panelller](panels.md): aýlanyp ýörmek, görnüşler, tertiplemek, bellemek, maglumat paneli, sütünler, süzgüç,
   faýllary we gaýtalananlary gözlemek, sanaw faýllary
 - [Faýl amallary](file-operations.md): göçürmek we süýşürmek, adyny üýtgetmek, pozmak, yzyna almak, atributlar,
-  baglanyşyklar, bölmek we birleşdirmek, UU, barlag jemleri, şifrlemek, teksti öwürmek, başga programma bilen
+  baglanyşyklar, bölmek we birleşdirmek, UU, barlag jemleri, teksti öwürmek, başga programma bilen
   açmak, çap etmek
 - [Arhiwler](archives.md): formatlar, açmak, barlamak, arhiw döretmek we ondan çykarmak
 - [Deňeşdirmek](compare.md): bukjalar, Synchronize penjiresi, iki faýl

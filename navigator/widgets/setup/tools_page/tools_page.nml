@@ -4,11 +4,10 @@ from navml.widgets.dialog.masked_field import MaskedField
 from navml.widgets.dialog.static_text import StaticText
 from navigator.widgets.setup.settings_page import SettingsPage
 
-#: Options > Settings > *Tools*: Encryption's age identity files, and how
-#: often the Process list, Services and the System monitor read again.  Not
-#: DN's -- each is a departure's setting (``[encryption]``, ``[processes]``,
-#: ``[services]``, ``[monitor]``), given a page so that none is the ini
-#: file's alone.  A window open reads its new interval at its next tick.
+#: Options > Settings > *Tools*: how often the Process list, Services and
+#: the System monitor read again.  Not DN's -- each is a departure's setting
+#: (``[processes]``, ``[services]``, ``[monitor]``), given a page so that none
+#: is the ini file's alone (Encryption's identity files are its plugin's page now).  A window open reads its new interval at its next tick.
 ToolsPage(SettingsPage):
     class help_topic: "settings.md#tools"
     class section_name: ""
@@ -16,22 +15,11 @@ ToolsPage(SettingsPage):
     #: The caption on its tab, which *Settings* gives it.
     property title: ""
 
-    #: ``[encryption] age_identities``: what Decrypt tries, by spaces.
-    Field:
-        id: age_identities
-        y: 1
-        anchors:
-            left: 2
-            right: 2
-        label_text: "~A~ge identity files"
-        label_width: 30
-        history_id: "age_identities"
-
     MaskedField:
         id: processes_refresh
         key: "processes.refresh"
         x: 2
-        y: 3
+        y: 1
         width: 34
         label_text: "~P~rocess list reads every"
         label_width: 30
@@ -40,7 +28,7 @@ ToolsPage(SettingsPage):
 
     StaticText:
         id: processes_unit
-        y: 3
+        y: 1
         anchors:
             left: 37
             right: 2
@@ -48,7 +36,7 @@ ToolsPage(SettingsPage):
 
     ChoiceField:
         id: services_manager
-        y: 5
+        y: 3
         anchors:
             left: 2
             right: 2
@@ -59,7 +47,7 @@ ToolsPage(SettingsPage):
         id: services_refresh
         key: "services.refresh"
         x: 2
-        y: 6
+        y: 4
         width: 34
         label_text: "S~e~rvices read every"
         label_width: 30
@@ -68,7 +56,7 @@ ToolsPage(SettingsPage):
 
     StaticText:
         id: services_unit
-        y: 6
+        y: 4
         anchors:
             left: 37
             right: 2
@@ -78,7 +66,7 @@ ToolsPage(SettingsPage):
         id: journal_lines
         key: "services.journal_lines"
         x: 2
-        y: 7
+        y: 5
         width: 36
         label_text: "~J~ournal lines F3 shows first"
         label_width: 30
@@ -89,7 +77,7 @@ ToolsPage(SettingsPage):
         id: monitor_refresh
         key: "monitor.refresh"
         x: 2
-        y: 9
+        y: 7
         width: 34
         label_text: "S~y~stem monitor reads every"
         label_width: 30
@@ -98,7 +86,7 @@ ToolsPage(SettingsPage):
 
     StaticText:
         id: monitor_unit
-        y: 9
+        y: 7
         anchors:
             left: 37
             right: 2

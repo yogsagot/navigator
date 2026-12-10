@@ -34,7 +34,7 @@ Pliki i katalogi:
 - [Panele](panels.md): poruszanie się, widoki, sortowanie, zaznaczanie, panel informacyjny, kolumny, filtr,
   wyszukiwanie plików i duplikatów, pliki list
 - [Operacje na plikach](file-operations.md): kopiowanie i przenoszenie, zmiana nazwy, usuwanie, cofanie,
-  atrybuty, dowiązania, dzielenie i łączenie, UU, sumy kontrolne, szyfrowanie, konwersja tekstu, otwieranie
+  atrybuty, dowiązania, dzielenie i łączenie, UU, sumy kontrolne, konwersja tekstu, otwieranie
   w innej aplikacji, drukowanie
 - [Archiwa](archives.md): formaty, otwieranie, testowanie, tworzenie archiwum i wypakowywanie z niego
 - [Porównywanie](compare.md): katalogi, okno synchronizacji, dwa pliki

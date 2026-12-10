@@ -780,36 +780,6 @@ direction = "rtl"
 "Delete directories with everything in them" = "מחק תיקיות עם כל מה שבתוכן"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "מחיקה"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "הצפנת קבצים"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~ת~וכנה"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "הצפן ~ב~אמצעות"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~ס~יסמה"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~מ~פתחות נמענים"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "ס~י~סמה"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~ו~ידוא"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "~נ~מענים"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "מ~פ~תחות..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~ט~קסט ASCII"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "מ~ח~ק מקוריים"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "כתוב את הקבצים המוצפנים כטקסט (gpg קורא להם .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "מחק כל קובץ לאחר שהעותק המוצפן שלו נכתב"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "אישור"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1984,8 +1954,6 @@ direction = "rtl"
 "Keep root open ~w~hile idle" = "השאר root פתוח ב~ז~מן סרק"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "דקות (0: בכל פעם)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "קובצי ~ז~הות של age"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "רשימת ~ת~הליכים נקראת כל"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2404,16 +2372,6 @@ direction = "rtl"
 "~V~erify" = "~א~מת"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "חשב שוב את הגיבוב של הקבצים שברשימת סכומי ביקורת ובדוק אותם"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~כ~לי הצפנה"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~ה~צפן..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "הצפן את הקבצים המסומנים עם gpg או age, כל אחד לצדו"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~פ~ענח"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "פענח את קובצי gpg או age המסומנים, כל אחד לצדו"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "~ה~מר טקסט..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3184,8 +3142,6 @@ direction = "rtl"
 "Not a regular file" = "זה אינו קובץ רגיל"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "נעול על ידי תוכנה אחרת"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "אין קובץ זהות של age: הגדירו אחד באפשרויות > הגדרות > כלים"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} אינו מותקן"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3744,8 +3700,6 @@ direction = "rtl"
 "File > Checksums > Calculate (not DN's)" = "קובץ > סיכומי ביקורת > חישוב (לא מ-DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "קובץ > קידוד > המרת טקסט (לא של DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "קובץ > הצפנה (לא של DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "לוח > השוואת תיקיות > סנכרון (לא מ-DN)"
 # navigator/settings.py:1216
@@ -4524,18 +4478,6 @@ direction = "rtl"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} מתוך {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "מקשים"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "ציין לפחות נמען אחד."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "הקלד סיסמה."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "הסיסמאות אינן תואמות."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} אינו מותקן"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "ל-gpg אין מפתח להצפנה."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} אינו מותקן: התקן את החבילה {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "התיקייה {name}\nאינה ריקה.\nהאם למחוק אותה?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4788,10 +4730,6 @@ direction = "rtl"
 "Cannot print {name}: {reason}" = "לא ניתן להדפיס את {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "מחשב סיכומי ביקורת"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "מצפין"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "מפענח"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "ממיר"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4804,10 +4742,6 @@ direction = "rtl"
 "{n} file already so" = ["קובץ אחד כבר כזה", "שני קבצים כבר כאלה", "{n} קבצים כבר כאלה"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "המרת טקסט"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "סיסמה שגויה"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "אין לו מפתח סודי"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "מקודד את {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4834,30 +4768,14 @@ direction = "rtl"
 "{n} checksum file could not be written:" = ["לא ניתן היה לכתוב קובץ סכום בדיקה אחד:", "לא ניתן היה לכתוב שני קובצי סכומי בדיקה:", "לא ניתן היה לכתוב {n} קובצי סכומי בדיקה:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "מאמת סיכומי ביקורת"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "להצפין אותם כ־root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["לא ניתן היה להצפין קובץ אחד:", "לא ניתן היה להצפין שני קבצים:", "לא ניתן היה להצפין {n} קבצים:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "לפענח אותם כ־root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "הסיסמה שגויה. הקלד אותה שוב:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["קובץ אחד דורש סיסמה:", "שני קבצים דורשים סיסמה:", "{n} קבצים דורשים סיסמה:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["לא ניתן היה לפענח קובץ אחד:", "לא ניתן היה לפענח שני קבצים:", "לא ניתן היה לפענח {n} קבצים:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "מפצל את {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "לכתוב את קובצי סכומי הבדיקה שלהם כ־root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "סיסמה"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "הקידוד אינו יכול לכתוב תו במקום {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "מאחד את {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "לא סומן קובץ מוצפן, וגם הסמן אינו על קובץ כזה"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["להעביר קובץ אחד לאשפה?", "להעביר שני קבצים לאשפה?", "להעביר {n} קבצים לאשפה?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4996,8 +4914,6 @@ direction = "rtl"
 "Neither GIO nor KIO is installed" = "לא GIO ולא KIO מותקנים"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "אין שולחן עבודה גרפי לפתוח בו"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "לא gpg ולא age מותקנים"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "כונן זה אינו יכול להכיל קישורים"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6926,18 +6842,6 @@ direction = "rtl"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "כיצד נקרא קובץ שאינו UTF-8: ‏utf-8 משאיר אותו, או דף קוד"
 # navigator/settings.py
 "A converted file keeps its modification time" = "קובץ שהומר שומר את זמן השינוי שלו"
-# navigator/settings.py
-"The program Encrypt runs" = "התוכנה שהצפן מריץ"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "הצפן בסיסמה או במפתחות נמענים"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "הקבצים המוצפנים הם טקסט ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "הצפן מוחק כל קובץ לאחר שהעותק המוצפן שלו נכתב"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "הנמענים האחרונים: מזהי מפתחות gpg, או מפתחות age או קבצים שלהם, מופרדים ברווחים"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "קובצי זהות age שפענח מנסה, מופרדים ברווחים; ריק: $XDG_CONFIG_HOME/age/keys.txt אם הוא קיים"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "אילו קבצים ותיקיות (עם / בסוף) מושווים; - לפני תבנית מוציא אותה"
 # navigator/settings.py

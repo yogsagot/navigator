@@ -235,7 +235,6 @@ Itys grupys kruosoj nūsaukumus panelī; kuras kruosys dabuj teksts faila vydā 
 
 ![Īstatejumu lūgs Reiku lopā: age identitatis faili i cik bīži procesu saroksts, servisi i sistemys monitors lasa](shots/settings-tools.svg)
 
-- *Age identitatis faili*: atslāgu faili, ar kurim `age` atšifrej.
 - *Procesu saroksts lasa ik*, *Servisi lasa ik*, *Sistemys monitors lasa ik*: cik bīži itī lūgi atjaunuojās.
 - *Servisu puorvaldnīks*: ar kuru servisu puorvaldnīku sazinuojās lūgs Servisi.
 - *Žurnala rindys, kurys F3 ruoda*: cik daudz nu servisa žurnala `F3` ruoda sākumā.

@@ -242,7 +242,6 @@ määritetään tiedostossa `highlight.ini` ([Syntaksinkorostus](editor.md#synta
 
 ![Asetukset-ikkuna Työkalut-sivullaan: age-identiteettitiedostot sekä kuinka usein prosessiluettelo, palvelut ja järjestelmänvalvonta lukevat](shots/settings-tools.svg)
 
-- *Age-identiteettitiedostot*: avaintiedostot, joilla `age` purkaa salauksen.
 - *Prosessiluettelo lukee joka*, *Palvelut lukevat joka*, *Järj.valvonta lukee joka*: kuinka usein nämä ikkunat
   päivittyvät.
 - *Palveluiden hallinta*: minkä palveluhallinnan kanssa Palvelut-ikkuna keskustelee.

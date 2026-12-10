@@ -191,7 +191,7 @@ class ChecksumJob(Job):
         #: written (*Each file its own list*) -- said under a heading of its own.
         self.write_errors: list[tuple[str, str]] = []
         #: Checksum files the disk refused permission, ``(file, size, reason)``,
-        #: offered *As root* once after the batch (``Manager._again_as_root``).
+        #: offered *As root* once after the batch (``Manager.again_as_root``).
         self.refused: list[tuple[Location, int, str]] = []
 
 

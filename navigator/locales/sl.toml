@@ -779,36 +779,6 @@ flag = "SI"
 "Delete directories with everything in them" = "Izbriši mape z vsem v njih"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Brisanje"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Šifriraj datoteke"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~gram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Šifriraj ~z~a"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Ges~l~o"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~K~ljuči prejemnikov"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Ge~s~lo"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~P~otrdi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "P~r~ejemniki"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Klju~č~i..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Izbriši ~i~zvirnike"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Zapiši šifrirane datoteke kot besedilo (gpg jih imenuje .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Izbriši vsako datoteko, ko je zapisana njena šifrirana kopija"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Potrditev"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "SI"
 "Keep root open ~w~hile idle" = "Drži root ~o~dprt"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minutah (0: vsakič)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Datoteke identitete ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Seznam ~p~rocesov bere vsakih"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "SI"
 "~V~erify" = "~P~reveri"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Znova izračunaj zgoščene vrednosti datotek s seznama in jih preveri"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Ši~f~riranje"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "Š~i~friraj..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Šifriraj označene datoteke z gpg ali age, vsako poleg sebe"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~ešifriraj"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Dešifriraj označene datoteke gpg ali age, vsako poleg sebe"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Pretvori ~b~esedilo..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "SI"
 "Not a regular file" = "Ni navadna datoteka"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "zaklenil drug program"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "ni datoteke identitete age: nastavite jo v Možnosti > Nastavitve > Orodja"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ni nameščen"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "SI"
 "File > Checksums > Calculate (not DN's)" = "Datoteka > Kontrolne vsote > Izračunaj (ni iz DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Datoteka > Kodiranje > Pretvori besedilo (ni iz DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Datoteka > Šifriranje (ni iz DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Plošča > Primerjaj mape > Uskladi (ni iz DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "SI"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} od {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Ključi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Navedite vsaj enega prejemnika."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Vtipkajte geslo."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Gesli se ne ujemata."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} ni nameščen"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg nima ključa za šifriranje."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} ni nameščen: namestite paket {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Mapa {name}\nni prazna.\nJo želite izbrisati?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "SI"
 "Cannot print {name}: {reason}" = "Ni mogoče natisniti {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Računanje kontrolnih vsot"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Šifriranje"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Dešifriranje"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Pretvarjanje"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "SI"
 "{n} file already so" = ["{n} datoteka je že taka", "{n} datoteki sta že taki", "{n} datoteke so že take", "{n} datotek je že takih"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Pretvori besedilo"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "napačno geslo"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "zanjo ni skrivnega ključa"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Kodiranje {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "SI"
 "{n} checksum file could not be written:" = ["{n} datoteke kontrolnih vsot ni bilo mogoče zapisati:", "{n} datotek kontrolnih vsot ni bilo mogoče zapisati:", "{n} datotek kontrolnih vsot ni bilo mogoče zapisati:", "{n} datotek kontrolnih vsot ni bilo mogoče zapisati:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Preverjanje kontrolnih vsot"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Jih šifrirati kot root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} datoteke ni bilo mogoče šifrirati:", "{n} datotek ni bilo mogoče šifrirati:", "{n} datotek ni bilo mogoče šifrirati:", "{n} datotek ni bilo mogoče šifrirati:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Jih dešifrirati kot root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Geslo je napačno. Vtipkajte ga znova:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} datoteka potrebuje geslo:", "{n} datoteki potrebujeta geslo:", "{n} datoteke potrebujejo geslo:", "{n} datotek potrebuje geslo:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} datoteke ni bilo mogoče dešifrirati:", "{n} datotek ni bilo mogoče dešifrirati:", "{n} datotek ni bilo mogoče dešifrirati:", "{n} datotek ni bilo mogoče dešifrirati:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Razdeljevanje {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Zapisati njihove datoteke kontrolnih vsot kot root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Geslo"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodiranje ne more zapisati znaka na {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Združevanje {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Nobena šifrirana datoteka ni označena ali pod kazalko"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Premakniti {n} datoteko v koš?", "Premakniti {n} datoteki v koš?", "Premakniti {n} datoteke v koš?", "Premakniti {n} datotek v koš?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "SI"
 "Neither GIO nor KIO is installed" = "Ni nameščen niti GIO niti KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ni grafičnega namizja za odpiranje"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Ni nameščen niti gpg niti age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Ta pogon ne more vsebovati povezav"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "SI"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Kako se bere datoteka, ki ni UTF-8: utf-8 jo pusti, ali kodna stran"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Pretvorjena datoteka obdrži čas spremembe"
-# navigator/settings.py
-"The program Encrypt runs" = "Program, ki ga Šifriraj zažene"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Šifriraj za geslo, ali za ključe prejemnikov"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Šifrirane datoteke so besedilo ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Šifriranje izbriše vsako datoteko, ko je zapisana njena šifrirana kopija"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Zadnji prejemniki: ID-ji ključev gpg, ali ključi age ali datoteke z njimi, ločeni s presledki"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Datoteke identitete age, ki jih Dešifriraj poskusi, ločene s presledki; prazno: $XDG_CONFIG_HOME/age/keys.txt, če obstaja"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Katere datoteke in mape (ki se končajo z /) se primerjajo; - pred eno jo izpusti"
 # navigator/settings.py

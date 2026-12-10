@@ -779,36 +779,6 @@ flag = "AZ"
 "Delete directories with everything in them" = "Qovluqları içindəkilərlə birlikdə sil"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Sil"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Faylları şifrələ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~P~roqram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~K~imə şifrələ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Parol ~i~fadəsi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~A~lıcıların açarları"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Paro~l~ ifadəsi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~T~əsdiqlə"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Alı~c~ılar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Aça~r~lar..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "ASCII ~z~ireh"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Ori~j~inalları sil"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Şifrələnmiş faylları mətn kimi yaz (gpg onlara .asc adı verir)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Şifrələnmiş nüsxəsi yazılandan sonra hər faylı sil"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Təsdiq"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "AZ"
 "Keep root open ~w~hile idle" = "Boşda root-u açı~q~ saxla"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "dəqiqə (0: hər dəfə)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge identifikasiya faylları"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~roses siyahısı oxuyur hər"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "AZ"
 "~V~erify" = "~Y~oxla"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Yoxlama cəmi siyahısındakı faylları yenidən heşlə və yoxla"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Şi~f~rələmə"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "Şi~f~rələ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "İşarələnmiş faylları gpg və ya age ilə şifrələ, hər biri öz yanında"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~eşifrə et"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "İşarələnmiş gpg və ya age fayllarını deşifrə et, hər biri öz yanında"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "~M~ətni çevir..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "AZ"
 "Not a regular file" = "Adi fayl deyil"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "başqa proqram tərəfindən kilidlənib"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age identifikasiya faylı yoxdur: onu Seçimlər > Parametrlər > Alətlər-də təyin edin"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} quraşdırılmayıb"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "AZ"
 "File > Checksums > Calculate (not DN's)" = "Fayl > Yoxlama cəmləri > Hesabla (DN-də yoxdur)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fayl > Kodlaşdırma > Mətni çevir (DN-də yoxdur)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fayl > Şifrələmə (DN-də yoxdur)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Qovluqları müqayisə et > Sinxronlaşdır (DN-də yoxdur)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "AZ"
 "{done:,} of {total:,} ({percent}%)" = "{total:,}-dan {done:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Açarlar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Ən azı bir alıcı göstərin."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Parol ifadəsini yazın."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Parol ifadələri uyğun gəlmir."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} quraşdırılmayıb"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg-də şifrələmək üçün açar yoxdur."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} quraşdırılmayıb: {package} paketini quraşdırın"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "{name} qovluğu\nboş deyil.\nOnu silmək istəyirsiniz?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "AZ"
 "Cannot print {name}: {reason}" = "{name} çap edilə bilmir: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Yoxlama cəmləri hesablanır"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Şifrələnir"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Deşifrə edilir"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Çevrilir"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "AZ"
 "{n} file already so" = ["{n} fayl onsuz da belədir", "{n} fayl onsuz da belədir"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Mətni çevir"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "yanlış parol ifadəsi"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "onun üçün gizli açar yoxdur"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} kodlanır"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "AZ"
 "{n} checksum file could not be written:" = ["{n} yoxlama cəmi faylı yazıla bilmədi:", "{n} yoxlama cəmi faylı yazıla bilmədi:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Yoxlama cəmləri yoxlanılır"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Onlar root kimi şifrələnsin?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} fayl şifrələnə bilmədi:", "{n} fayl şifrələnə bilmədi:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Onlar root kimi deşifrə edilsin?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Parol ifadəsi yanlışdır. Yenidən yazın:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fayla parol ifadəsi lazımdır:", "{n} fayla parol ifadəsi lazımdır:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} fayl deşifrə edilə bilmədi:", "{n} fayl deşifrə edilə bilmədi:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} bölünür"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Onların yoxlama cəmi faylları root kimi yazılsın?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Parol ifadəsi"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodlaşdırma {place} yerindəki simvolu yaza bilmir"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} birləşdirilir"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Heç bir şifrələnmiş fayl işarələnməyib və ya kursorda deyil"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["{n} fayl Zibil qutusuna köçürülsün?", "{n} fayl Zibil qutusuna köçürülsün?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "AZ"
 "Neither GIO nor KIO is installed" = "Nə GIO, nə də KIO quraşdırılıb"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Açmaq üçün qrafik masaüstü yoxdur"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Nə gpg, nə də age quraşdırılıb"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Bu disk linkləri saxlaya bilmir"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "AZ"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "UTF-8 olmayan faylın necə oxunduğu: utf-8 ona toxunmur, və ya kod səhifəsi"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Çevrilmiş fayl dəyişmə vaxtını saxlayır"
-# navigator/settings.py
-"The program Encrypt runs" = "Şifrələmənin işlətdiyi proqram"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Parol ifadəsi ilə və ya alıcıların açarları ilə şifrələ"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Şifrələnmiş fayllar ASCII mətndir (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Şifrələnmiş nüsxəsi yazılanda şifrələmə hər faylı silir"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Son alıcılar: gpg açar ID-ləri və ya age açarları və ya onların faylları, boşluqla"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Deşifrənin sınadığı age identifikasiya faylları, boşluqla; boş: varsa $XDG_CONFIG_HOME/age/keys.txt"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Hansı fayl və qovluqlar (/ ilə bitən) müqayisə edilir; öndəki - onu çıxarır"
 # navigator/settings.py

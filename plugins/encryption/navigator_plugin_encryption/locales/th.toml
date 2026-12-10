@@ -1,0 +1,102 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "เข้ารหัสไฟล์"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "โปรแกรม(~O~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "GnuPG (gpg)(~G~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "เข้ารหัสสำหรับ(~T~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "วลีรหัสผ่าน(~P~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "คีย์ของผู้รับ(~R~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "วลีรหัสผ่าน(~S~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "ยืนยัน(~C~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "ผู้รับ(~I~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "คีย์(~Y~)..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII armor(~A~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "ลบต้นฉบับ(~D~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "เขียนไฟล์ที่เข้ารหัสเป็นข้อความ (gpg ตั้งชื่อเป็น .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "ลบแต่ละไฟล์เมื่อเขียนสำเนาที่เข้ารหัสแล้ว"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "ไฟล์ข้อมูลประจำตัว age(~A~)"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "ไม่มีตัวจัดการไฟล์ที่เปิดอยู่"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "ไม่ได้ติดตั้งทั้ง gpg และ age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "ไม่มีไฟล์ที่ติดป้าย และเคอร์เซอร์ไม่ได้อยู่บนไฟล์"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "ไม่มีไฟล์ที่เข้ารหัสที่ติดป้ายหรืออยู่ที่เคอร์เซอร์"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "การเข้ารหัสลับ(~Y~)"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "เข้ารหัสลับ(~E~)..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "เข้ารหัสลับไฟล์ที่ติดป้ายด้วย gpg หรือ age แต่ละไฟล์ไว้ข้างตัวเอง"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "ถอดรหัสลับ(~D~)"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "ถอดรหัสลับไฟล์ gpg หรือ age ที่ติดป้าย แต่ละไฟล์ไว้ข้างตัวเอง"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "ไม่มีไฟล์ข้อมูลประจำตัว age: ตั้งใน ตัวเลือก > การตั้งค่า > การเข้ารหัสลับ"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "ไม่ได้ติดตั้ง {name}"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "คีย์"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "ระบุผู้รับอย่างน้อยหนึ่งคน"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "พิมพ์วลีรหัสผ่าน"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "วลีรหัสผ่านไม่ตรงกัน"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "ไม่ได้ติดตั้ง {program}"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg ไม่มีคีย์ให้เข้ารหัส"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "ไม่ได้ติดตั้ง {program}: ติดตั้งแพ็กเกจ {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "กำลังเข้ารหัส"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "กำลังถอดรหัส"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "วลีรหัสผ่านผิด"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "ไม่มีคีย์ลับสำหรับไฟล์นี้"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "เข้ารหัสในฐานะ root หรือไม่"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["เข้ารหัส {n} ไฟล์ไม่ได้:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "ถอดรหัสในฐานะ root หรือไม่"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "วลีรหัสผ่านผิด พิมพ์อีกครั้ง:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} ไฟล์ต้องใช้วลีรหัสผ่าน:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["ถอดรหัส {n} ไฟล์ไม่ได้:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "ลบ"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "วลีรหัสผ่าน"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "การเข้ารหัสลับ"

@@ -101,7 +101,7 @@ class Renaming(_Base):
             # is held to the same rule below as the user's.
             asked = await HOOKS.before("file.rename", pairs=[(here, old, new)])
             if asked.vetoed:
-                self._refused(asked, tr("Rename"))
+                self.say_refused(asked, tr("Rename"))
                 return
             if not asked["pairs"]:
                 return
@@ -247,7 +247,7 @@ class Renaming(_Base):
         pairs = [(row.item.place, row.item.name, row.new) for row in rows]
         asked = await HOOKS.before("file.rename", pairs=pairs)
         if asked.vetoed:
-            self._refused(asked, tr("Rename"))
+            self.say_refused(asked, tr("Rename"))
             return
         pairs = list(asked["pairs"])
         if not pairs:

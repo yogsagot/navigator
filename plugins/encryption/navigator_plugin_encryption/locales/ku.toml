@@ -1,0 +1,102 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Pelan şîfre bike"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~B~ername"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~Ş~îfre bike bi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~R~ista şîfreyê"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~K~ilîtên wergiran"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "R~i~sta şîfreyê"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~P~iştrast bike"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "~W~ergir"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Ki~l~ît..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "Nivîsa ~A~SCII"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Eslan ~j~ê bibe"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Pelên şîfrekirî wekî nivîs binivîse (gpg wan .asc bi nav dike)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Piştî nivîsandina kopiya şîfrekirî her pelî jê bibe"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Pelên nasnameyê yên ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Tu rêveberê pelan vekirî nîne"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ne gpg û ne jî age sazkirî ye"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Tu pel nehatine nîşankirin, û nîşanker li ser tu pelî nîne"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Tu pelê şîfrekirî nehatiye nîşankirin an li cem nîşankerê nîne"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~Ş~îfrekirin"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Ş~îfre bike..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Pelên nîşankirî bi gpg an age şîfre bike, her yek li kêleka xwe"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "Şîfreyê ~v~eke"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Pelên gpg an age yên nîşankirî veke, her yek li kêleka xwe"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "pelê nasnameyê yê age tune: wî di Vebijark > Mîheng > Şîfrekirin de saz bike"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} ne sazkirî ye"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Kilît"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Herî kêm wergirekî bi nav bike."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Ristekê şîfreyê binivîse."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Ristên şîfreyê li hev nayên."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} ne sazkirî ye"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg kilîteke ji bo şîfrekirinê tune."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} ne sazkirî ye: pakêta {package} saz bike"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Şîfrekirin"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Vekirina şîfreyê"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "rista şîfreyê çewt e"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "kilîta wê ya veşartî tune"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Wan wek root şîfre bike?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} pel nehat şîfrekirin:", "{n} pel nehatin şîfrekirin:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Şîfreya wan wek root veke?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Rista şîfreyê çewt e. Dîsa binivîse:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} pel rista şîfreyê dixwaze:", "{n} pel rista şîfreyê dixwazin:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["Şîfreya {n} pelî venebû:", "Şîfreya {n} pelan venebû:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Jêbirin"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Rista şîfreyê"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Şîfrekirin"

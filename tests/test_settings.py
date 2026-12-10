@@ -1225,8 +1225,8 @@ def test_a_setting_kept_from_a_window_that_cannot_be_saved_is_said_once(tmp_path
     def keep(a):
         before = settings_module.SETTINGS.checksum.mode
         other = "single" if before != "single" else "each"
-        Manager._keep_section("checksum", {"mode": other}, a)
-        Manager._keep_section("checksum", {"mode": before}, a)  # again: still one toast
+        Manager.keep_section("checksum", {"mode": other}, a)
+        Manager.keep_section("checksum", {"mode": before}, a)  # again: still one toast
         seen["kept"] = settings_module.SETTINGS.checksum.mode == before
 
     run_app(app, [keep, Until(lambda a: toasts(a), timeout=5), lambda a: seen.update(toasts=toasts(a))])
@@ -1277,19 +1277,17 @@ def test_viewer_types_sets_the_render_switches_and_masks_and_leaves_the_rest_of_
     assert "markdown_masks = *.mdx;*.md" in config_path().read_text(encoding="utf-8")
 
 
-def test_tools_sets_encryption_and_the_utilities_windows(tmp_path, quiet_console):
+def test_tools_sets_the_utilities_windows(tmp_path, quiet_console):
     app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
 
     def change(a):
         page = a.modal.tools
-        page.age_identities.value = "~/k.txt  ~/other.txt"
         page.processes_refresh.value = "05"
         page.services_manager.value = "OpenRC"
         page.journal_lines.value = "0500"
         page.monitor_refresh.value = "03"
 
     run_app(app, [_settings("tools"), lambda a: None, change, KeyEvent("enter"), lambda a: None])
-    assert SETTINGS.encryption.age_identities == "~/k.txt ~/other.txt"
     assert SETTINGS.processes.refresh == 5 and SETTINGS.monitor.refresh == 3
     assert (SETTINGS.services.manager, SETTINGS.services.journal_lines) == ("openrc", 500)
     text = config_path().read_text(encoding="utf-8")
@@ -1305,7 +1303,7 @@ def test_the_new_pages_controls_all_say_what_they_set(tmp_path, quiet_console):
         assert getattr(viewer, name).tooltips[0] and getattr(viewer, f"{name}_masks").tooltip
     assert viewer.database_masks.tooltip
     tools = ToolsPage()
-    for control in (tools.age_identities.entry, tools.processes_refresh, tools.services_manager,
+    for control in (tools.processes_refresh, tools.services_manager,
                     tools.services_refresh, tools.journal_lines, tools.monitor_refresh):
         assert control.tooltip
 

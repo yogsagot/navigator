@@ -59,7 +59,7 @@ def keep_sync_options(options: dirsync.SyncOptions, app: Any = None) -> None:
     from navigator.widgets.manager.manager.manager import Manager
 
     times = next(name for name, seconds in dirsync.TOLERANCES.items() if seconds == options.tolerance)
-    Manager._keep_section("synchronize", {"mask": options.mask, "times": times,
+    Manager.keep_section("synchronize", {"mask": options.mask, "times": times,
                                           "hour_shift": options.hour_shift, "asymmetric": options.asymmetric},
                            app)
 

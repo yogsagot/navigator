@@ -244,7 +244,6 @@ szöveg milyen színeket kap, azt a `highlight.ini` határozza meg ([Szintaxiski
 
 ![A Beállítások párbeszédablak az Eszközök lapon: az age azonosítófájljai, valamint hogy a folyamatlista, a szolgáltatások és a rendszerfigyelő milyen gyakran olvas](shots/settings-tools.svg)
 
-- *Age azonosítófájlok*: azok a kulcsfájlok, amelyekkel az `age` visszafejt.
 - *Folyamatlista frissítése*, *Szolgáltatások frissítése*, *Rendszerfigyelő frissítése*: milyen gyakran
   frissülnek ezek az ablakok.
 - *Szolgáltatáskezelő*: melyik szolgáltatáskezelővel kommunikál a Szolgáltatások ablak.

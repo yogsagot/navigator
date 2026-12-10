@@ -28,7 +28,7 @@ Todas as ordes están nos menús, coa súa tecla ao carón. `Alt+Shift+P` atopa 
 Ficheiros e directorios:
 
 - [Paneis](panels.md): moverse, vistas, ordenación, marcar, o panel de información, columnas, o filtro, buscar ficheiros e duplicados, ficheiros de lista
-- [Operacións con ficheiros](file-operations.md): copiar e mover, renomear, borrar, desfacer, atributos, ligazóns, dividir e combinar, UU, sumas de comprobación, cifrado, converter texto, abrir con outra aplicación, imprimir
+- [Operacións con ficheiros](file-operations.md): copiar e mover, renomear, borrar, desfacer, atributos, ligazóns, dividir e combinar, UU, sumas de comprobación, converter texto, abrir con outra aplicación, imprimir
 - [Arquivos](archives.md): os formatos, abrir, probar, crear un arquivo e extraer dun
 - [Comparar](compare.md): directorios, a xanela Sincronizar, dous ficheiros
 - [Árbores de directorios](trees.md): a árbore ao carón dun panel, cambiar de directorio, a xanela da árbore

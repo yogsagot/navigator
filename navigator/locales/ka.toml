@@ -779,36 +779,6 @@ flag = "GE"
 "Delete directories with everything in them" = "საქაღალდეების წაშლა მთელი შიგთავსით"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "წაშლა"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "ფაილების დაშიფვრა"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~პ~როგრამა"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~ვ~ისთვის"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "პაროლის ~ფ~რაზა"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~მ~იმღებთა გასაღებები"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "პარ~ო~ლის ფრაზა"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~დ~ადასტურება"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "მ~ი~მღებები"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "~ს~ია..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII ჯავშანი"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "ორიგინალების ~წ~აშლა"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "დაშიფრული ფაილების ტექსტად ჩაწერა (gpg მათ .asc-ს არქმევს)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "თითოეული ფაილის წაშლა, როცა დაშიფრული ასლი ჩაიწერება"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "დადასტურება"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "GE"
 "Keep root open ~w~hile idle" = "~R~oot ღია უქმად"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "წუთი (0: ყოველ ჯერზე)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge იდენტობის ფაილები"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~პ~როცესები ყოველ"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "GE"
 "~V~erify" = "შ~ე~მოწმება"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "ჯამების სიის ფაილების ხელახლა ჰეშირება და შემოწმება"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~დ~აშიფვრა"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~დ~აშიფვრა..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "მონიშნული ფაილების დაშიფვრა gpg-ით ან age-ით, თითოეული თავის გვერდით"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~გ~აშიფვრა"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "მონიშნული gpg ან age ფაილების გაშიფვრა, თითოეული თავის გვერდით"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "ტექსტის ~გ~არდაქმნა..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "GE"
 "Not a regular file" = "ჩვეულებრივი ფაილი არ არის"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "სხვა პროგრამას აქვს ჩაკეტილი"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age იდენტობის ფაილი არ არის: მიუთითეთ ოფციები > პარამეტრები > ხელსაწყოებში"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} არ არის დაყენებული"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "GE"
 "File > Checksums > Calculate (not DN's)" = "ფაილი > საკონტროლო ჯამები > გამოთვლა (DN-ში არ იყო)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "ფაილი > კოდირება > ტექსტის გარდაქმნა (DN-ში არ იყო)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "ფაილი > დაშიფვრა (DN-ში არ იყო)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "პანელი > საქაღალდეების შედარება > სინქრონიზაცია (DN-ში არ იყო)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "GE"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} {total:,}-დან ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "გასაღებები"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "მიუთითეთ ერთი მიმღები მაინც."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "აკრიფეთ პაროლის ფრაზა."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "პაროლის ფრაზები არ ემთხვევა."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} არ არის დაყენებული"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg-ს დასაშიფრი გასაღები არ აქვს."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} არ არის დაყენებული: დააყენეთ პაკეტი {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "საქაღალდე {name}\nცარიელი არ არის.\nგსურთ წაშლა?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "GE"
 "Cannot print {name}: {reason}" = "{name}-ის დაბეჭდვა შეუძლებელია: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "საკონტროლო ჯამების გამოთვლა"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "დაშიფვრა"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "გაშიფვრა"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "გარდაქმნა"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "GE"
 "{n} file already so" = ["{n} ფაილი უკვე ასეა", "{n} ფაილი უკვე ასეა"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "ტექსტის გარდაქმნა"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "არასწორი პაროლის ფრაზა"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "მისთვის საიდუმლო გასაღები არ არის"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name}-ის კოდირება"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "GE"
 "{n} checksum file could not be written:" = ["{n} საკონტროლო ჯამის ფაილის ჩაწერა ვერ მოხერხდა:", "{n} საკონტროლო ჯამის ფაილის ჩაწერა ვერ მოხერხდა:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "საკონტროლო ჯამების შემოწმება"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "დავშიფრო ისინი root-ად?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} ფაილის დაშიფვრა ვერ მოხერხდა:", "{n} ფაილის დაშიფვრა ვერ მოხერხდა:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "გავშიფრო ისინი root-ად?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "პაროლის ფრაზა არასწორია. აკრიფეთ ხელახლა:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} ფაილს პაროლის ფრაზა სჭირდება:", "{n} ფაილს პაროლის ფრაზა სჭირდება:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} ფაილის გაშიფვრა ვერ მოხერხდა:", "{n} ფაილის გაშიფვრა ვერ მოხერხდა:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name}-ის დაყოფა"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "ჩავწერო მათი საკონტროლო ჯამის ფაილები root-ად?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "პაროლის ფრაზა"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "კოდირება ვერ წერს სიმბოლოს {place}-ზე"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name}-ის გაერთიანება"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "დაშიფრული ფაილი არც მონიშნულია და არც კურსორთანაა"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["გადავიტანო {n} ფაილი სანაგვეში?", "გადავიტანო {n} ფაილი სანაგვეში?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "GE"
 "Neither GIO nor KIO is installed" = "არც GIO და არც KIO არ არის დაყენებული"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "გასახსნელად გრაფიკული მაგიდა არ არის"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "არც gpg და არც age არ არის დაყენებული"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "ეს დისკი ბმულებს ვერ ინახავს"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "GE"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "როგორ იკითხება არა-UTF-8 ფაილი: utf-8 ხელს არ ახლებს, ან კოდური გვერდი"
 # navigator/settings.py
 "A converted file keeps its modification time" = "გარდაქმნილი ფაილი შეცვლის დროს ინარჩუნებს"
-# navigator/settings.py
-"The program Encrypt runs" = "პროგრამა, რომელსაც დაშიფვრა უშვებს"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "დაშიფვრა პაროლის ფრაზით, ან მიმღებთა გასაღებებით"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "დაშიფრული ფაილები ASCII ტექსტია (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "დაშიფვრა თითოეულ ფაილს შლის, როცა დაშიფრული ასლი ჩაიწერება"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "ბოლო მიმღებები: gpg გასაღების ID-ები, ან age გასაღებები ან მათი ფაილები, ჰარით"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age იდენტობის ფაილები, რომლებსაც გაშიფვრა ცდის, ჰარით; ცარიელი: $XDG_CONFIG_HOME/age/keys.txt თუ არსებობს"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "რომელი ფაილები და საქაღალდეები (/-ით დამთავრებული) შედარდება; წინ - გამორიცხავს"
 # navigator/settings.py

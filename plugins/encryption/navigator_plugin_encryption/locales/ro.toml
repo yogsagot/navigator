@@ -1,0 +1,102 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Criptare fișiere"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Criptare ~p~entru"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "Paro~l~ă"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~C~hei ale destinatarilor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Pa~r~olă"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "Co~n~firmare"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Destin~a~tari"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "C~h~ei..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "A~S~CII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Ș~t~ergere originale"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Scrierea fișierelor criptate ca text (gpg le numește .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Ștergerea fiecărui fișier odată ce copia lui criptată e scrisă"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Fișiere de identitate ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Niciun manager de fișiere nu e deschis"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Nici gpg, nici age nu este instalat"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Niciun fișier nu e marcat, iar cursorul nu e pe niciunul"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Niciun fișier criptat nu e marcat sau la cursor"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "C~r~iptare"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~C~riptare..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Criptarea fișierelor marcate cu gpg sau age, fiecare lângă sine"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ecriptare"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Decriptarea fișierelor gpg sau age marcate, fiecare lângă sine"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "niciun fișier de identitate age: setați unul în Opțiuni > Setări > Criptare"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} nu este instalat"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Chei"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Numiți cel puțin un destinatar."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Tastați o frază de acces."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Frazele de acces nu se potrivesc."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} nu este instalat"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg nu are nicio cheie pentru criptare."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} nu este instalat: instalați pachetul {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Criptare"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Decriptare"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "frază de acces greșită"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "nicio cheie secretă pentru el"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Le criptați ca root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} fișier nu a putut fi criptat:", "{n} fișiere nu au putut fi criptate:", "{n} de fișiere nu au putut fi criptate:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Le decriptați ca root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Fraza de acces e greșită. Tastați-o din nou:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} fișier are nevoie de o frază de acces:", "{n} fișiere au nevoie de o frază de acces:", "{n} de fișiere au nevoie de o frază de acces:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} fișier nu a putut fi decriptat:", "{n} fișiere nu au putut fi decriptate:", "{n} de fișiere nu au putut fi decriptate:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Ștergere"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Frază de acces"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Criptare"

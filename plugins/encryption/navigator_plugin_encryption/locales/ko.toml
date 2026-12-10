@@ -1,0 +1,102 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "파일 암호화"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "프로그램(~O~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "암호화 방식(~T~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "암호문(~P~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "받는 사람 키(~R~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "암호문(~S~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "확인(~C~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "받는 사람(~I~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "키(~Y~)..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII 형식(~A~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "원본 삭제(~D~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "암호화한 파일을 텍스트로 씁니다 (gpg는 .asc로 이름 붙임)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "암호화한 사본을 쓴 뒤 각 원본을 삭제합니다"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "age 신원 파일(~A~)"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "열린 파일 관리자가 없습니다"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "gpg도 age도 설치되어 있지 않습니다"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "표시한 파일이 없고 커서도 파일 위에 없습니다"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "표시했거나 커서에 있는 암호화 파일이 없습니다"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "암호화(~Y~)"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "암호화(~E~)..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "표시한 파일을 gpg나 age로 각각 옆에 암호화합니다"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "복호화(~D~)"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "표시한 gpg나 age 파일을 각각 옆에 복호화합니다"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "age 신원 파일 없음: 옵션 > 설정 > 암호화에서 지정하십시오"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name}이(가) 설치되어 있지 않습니다"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "키"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "받는 사람을 하나 이상 지정하십시오."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "암호문을 입력하십시오."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "암호문이 일치하지 않습니다."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program}이(가) 설치되어 있지 않습니다"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg에 암호화할 키가 없습니다."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program}이(가) 설치되어 있지 않습니다: {package} 패키지를 설치하십시오"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "암호화 중"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "복호화 중"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "암호문이 틀림"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "그에 맞는 비밀 키 없음"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "root로 암호화하시겠습니까?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["파일 {n}개를 암호화할 수 없습니다:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "root로 복호화하시겠습니까?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "암호문이 틀렸습니다. 다시 입력:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["파일 {n}개에 암호문이 필요합니다:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["파일 {n}개를 복호화할 수 없습니다:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "삭제"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "암호문"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "암호화"

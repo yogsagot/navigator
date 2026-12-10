@@ -198,7 +198,6 @@ Talde hauek panelen izenak koloreztatzen dituzte; ikustailean eta editorean fitx
 
 ![Ezarpenak koadroa Tresnak orrian: age-ren nortasun-fitxategiak, eta prozesu-zerrendak, zerbitzuek eta sistema-monitoreak zenbatero irakurtzen duten](shots/settings-tools.svg)
 
-- *Age nortasun-fitxategiak*: `age`-k deszifratzeko erabiltzen dituen gako-fitxategiak.
 - *Prozesu-zerrenda irakurri*, *Zerbitzuak irakurri*, *Sistema-monitorea irakurri*: leiho horiek zenbatero freskatzen diren.
 - *Zerbitzu-kudeatzailea*: Zerbitzuak leihoak zein zerbitzu-kudeatzailerekin hitz egiten duen.
 - *Egunkari-lerroak F3-n*: `F3`-k zerbitzu baten erregistroaren zenbat lerrorekin irekitzen den hasieran.

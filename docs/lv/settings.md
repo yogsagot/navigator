@@ -235,7 +235,6 @@ atzīmēta *Failu izcelšana*. Pašas krāsas ir tēmas krāsas, ko maina *Iesta
 
 ![Logs Uzstādījumi lapā Rīki: age identitātes faili un tas, cik bieži lasa procesu saraksts, servisi un sistēmas monitors](shots/settings-tools.svg)
 
-- *Age identitātes faili*: atslēgu faili, ar kuriem `age` atšifrē.
 - *Procesu saraksts lasa ik*, *Servisi lasa ik*, *Sistēmas monitors lasa ik*: cik bieži šie logi atsvaidzinās.
 - *Servisu pārvaldnieks*: ar kuru servisu pārvaldnieku runā logs Servisi.
 - *Žurnāla rindas, ko F3 rāda*: cik daudz no servisa žurnāla `F3` atver.

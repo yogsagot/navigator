@@ -4,7 +4,7 @@
 
 Source: [`navigator/widgets/manager/manager/encoding.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/manager/encoding.py)
 
-File > Encoding: UU encode and decode, split/combine, checksums, encryption, convert text.
+File > Encoding: UU encode and decode, split/combine, checksums, convert text.
 
 A mixin of [`Manager`](manager.md#manager) (`navkit.widget.Mixin`): methods only; its state,
 keys and `checks` are in `manager.py`.
@@ -17,7 +17,7 @@ keys and `checks` are in `manager.py`.
 class Encoding(_Base)
 ```
 
-File > Encoding: UU encode and decode, split/combine, checksums, encryption, convert text.
+File > Encoding: UU encode and decode, split/combine, checksums, convert text.
 
 #### `Encoding.uu_encode()`
 
@@ -74,11 +74,11 @@ def _keep_uucode(values: dict[str, Any]) -> None
 What the dialog was accepted with, kept for the next time and
 saved, as DN set `ConfigModified` when it changed.
 
-#### `Encoding._keep_section()`
+#### `Encoding.keep_section()`
 
 ```python
 @staticmethod
-def _keep_section(name: str, values: dict[str, Any], app: Any=None) -> None
+def keep_section(name: str, values: dict[str, Any], app: Any=None) -> None
 ```
 
 *values* kept in the settings section *name* and saved, when they
@@ -145,10 +145,10 @@ cursor's, told by their digests' length.  The lists are untagged, the
 files that did not match tagged wherever a panel lists them, and the
 counts and those files shown (`ChecksumReport`).
 
-#### `Encoding._run_checksums()`
+#### `Encoding.run_in_box()`
 
 ```python
-async def _run_checksums(work: Callable[[], Any], job: Any, title: str) -> Any
+async def run_in_box(work: Callable[[], Any], job: Any, title: str) -> Any
 ```
 
 *work* on a thread, under the checksums box once it takes a while.
@@ -162,34 +162,19 @@ async def _ask_over_list(target: Location) -> bool | None
 Whether a list file is appended to: False for a new one or *Yes*,
 True for *Append*, None for Cancel -- Alt+L's question.
 
-#### `Encoding._say_checksum_errors()`
+#### `Encoding.say_errors()`
 
 ```python
-async def _say_checksum_errors(errors: list[tuple[str, str]], heading: str | None=None) -> None
+async def say_errors(errors: list[tuple[str, str]], heading: str | None=None) -> None
 ```
 
 What could not be read, the first eight of it, as the archive test
 says its failures; *heading* in place of *N files could not be read:*.
 
-#### `Encoding.encrypt_files()`
+#### `Encoding.writes_allowed()`
 
 ```python
-async def encrypt_files(panel: Panel) -> None
-```
-
-File > Encoding > Encryption > Encrypt: the tagged files -- or the cursor's --
-a tagged directory's to the bottom, each encrypted beside itself by gpg
-or age, streamed through their drives on a thread.
-
-Targets already there are asked about first, in one question.  *Delete
-originals* removes each source whose encrypted copy was written in full;
-Esc in the box stops it, leaving no half-written file.  The entries done
-are untagged and the panels read again.
-
-#### `Encoding._plugins_write()`
-
-```python
-async def _plugins_write(targets: list[Location], origin: str) -> bool
+async def writes_allowed(targets: list[Location], origin: str) -> bool
 ```
 
 Whether the plugins let every one of *targets* be written
@@ -197,29 +182,14 @@ Whether the plugins let every one of *targets* be written
 nothing is done.  Whether each is there already is looked up on a
 thread, and only when a plugin listens.
 
-#### `Encoding._reload_landing()`
+#### `Encoding.reload_landing()`
 
 ```python
-def _reload_landing(landed: Location | None) -> None
+def reload_landing(landed: Location | None) -> None
 ```
 
 Every panel read again, one showing *landed*'s directory with its
 cursor on it -- what an operation made, as F5's on its copy.
-
-#### `Encoding.decrypt_files()`
-
-```python
-async def decrypt_files(panel: Panel) -> None
-```
-
-File > Encoding > Encryption > Decrypt: the tagged encrypted files -- or the
-cursor's, a tagged directory's `.gpg`/`.asc`/`.age` files -- each
-decrypted beside itself, without its ending.
-
-Each file is tried without a passphrase first (a public-key file's key
-may be unlocked in gpg's agent already, an age file's identity is a
-file); those that wanted one are tried again with the one asked then,
-three times at most.  The encrypted files are kept.
 
 #### `Encoding.convert_text()`
 
@@ -254,12 +224,12 @@ async def _convert_as_root(job: Any, options: Any, title: str) -> None
 ```
 
 The files the disk refused permission, converted again through the
-root helper once asked ([`_again_as_root()`](#encoding_again_as_root)).
+root helper once asked ([`again_as_root()`](#encodingagain_as_root)).
 
-#### `Encoding._again_as_root()`
+#### `Encoding.again_as_root()`
 
 ```python
-async def _again_as_root(job: Any, question: str, rerun: Callable[[list[Any]], Awaitable[Any]], *, keep: bool=False, errors: list[Any] | None=None) -> None
+async def again_as_root(job: Any, question: str, rerun: Callable[[list[Any]], Awaitable[Any]], *, keep: bool=False, errors: list[Any] | None=None) -> None
 ```
 
 A batch's files the disk refused permission (`job.refused`:
@@ -280,31 +250,22 @@ async def _say_conversion(job: Any) -> None
 
 How the conversion went, in one box.
 
-#### `Encoding._ask_over_targets()`
+#### `Encoding.ask_over_targets()`
 
 ```python
-async def _ask_over_targets(there: int) -> bool
+async def ask_over_targets(there: int) -> bool
 ```
 
 Whether *there* files already where the results go are written over.
 
-#### `Encoding._untag_done()`
+#### `Encoding.untag_done()`
 
 ```python
 @staticmethod
-def _untag_done(panel: Panel, entries: list[Any], sources: list[Location], errors: list[tuple[str, str]]) -> None
+def untag_done(panel: Panel, entries: list[Any], sources: list[Location], errors: list[tuple[str, str]]) -> None
 ```
 
 The entries untagged whose files -- a directory's every one -- were done.
-
-#### `Encoding._encryption_reasons()`
-
-```python
-@staticmethod
-def _encryption_reasons(errors: list[tuple[str, str]]) -> list[tuple[str, str]]
-```
-
-*errors* with the model's own reasons translated.
 
 ## Functions
 

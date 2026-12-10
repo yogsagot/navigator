@@ -33,7 +33,7 @@ Tệp và thư mục:
 - [Bảng](panels.md): di chuyển, các kiểu xem, sắp xếp, đánh dấu, bảng thông tin, các cột, bộ lọc, tìm tệp và tệp
   trùng, tệp danh sách
 - [Thao tác với tệp](file-operations.md): sao chép và di chuyển, đổi tên, xóa, hoàn tác, thuộc tính, liên kết,
-  tách và ghép, UU, tổng kiểm tra, mã hóa, chuyển đổi văn bản, mở bằng ứng dụng khác, in
+  tách và ghép, UU, tổng kiểm tra, chuyển đổi văn bản, mở bằng ứng dụng khác, in
 - [Tệp nén](archives.md): các định dạng, mở, kiểm tra, tạo tệp nén và giải nén từ tệp nén
 - [So sánh](compare.md): thư mục, cửa sổ Đồng bộ, hai tệp
 - [Cây thư mục](trees.md): cây bên cạnh một bảng, đổi thư mục, cửa sổ cây

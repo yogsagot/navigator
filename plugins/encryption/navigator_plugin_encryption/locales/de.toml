@@ -1,0 +1,102 @@
+[meta]
+name = "Deutsch"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Dateien verschlüsseln"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gramm"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Verschl. ~f~ür"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~P~assphrase"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~S~chlüssel der Empfänger"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Pass~w~ort"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~B~estätigen"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Empf~ä~nger"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Sch~l~üssel"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII-A~r~mor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Originale lös~c~hen"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Verschlüsselte Dateien als Text schreiben (gpg nennt sie .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Jede Datei entfernen, sobald ihre verschlüsselte Kopie geschrieben ist"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~a~ge-Identitätsdateien"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Kein Dateimanager ist offen"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Weder gpg noch age ist installiert"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Keine Dateien markiert, und der Cursor steht auf keiner"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Keine verschlüsselte Datei markiert oder am Cursor"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~V~erschlüsselung"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~V~erschlüsseln..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Die markierten Dateien mit gpg oder age verschlüsseln, jede neben sich"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~E~ntschlüsseln"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Die markierten gpg- oder age-Dateien entschlüsseln, jede neben sich"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "keine age-Identitätsdatei: legen Sie eine fest unter Optionen > Einstellungen > Verschlüsselung"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} ist nicht installiert"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Schlüssel"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Nennen Sie mindestens einen Empfänger."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Geben Sie eine Passphrase ein."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Die Passphrasen stimmen nicht überein."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} ist nicht installiert"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg hat keinen Schlüssel zum Verschlüsseln."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} ist nicht installiert: installieren Sie das Paket {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Verschlüsseln"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Entschlüsseln"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "falsche Passphrase"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "kein geheimer Schlüssel dafür"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Als root verschlüsseln?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} Datei konnte nicht verschlüsselt werden:", "{n} Dateien konnten nicht verschlüsselt werden:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Als root entschlüsseln?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Die Passphrase ist falsch. Erneut eingeben:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} Datei braucht eine Passphrase:", "{n} Dateien brauchen eine Passphrase:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} Datei konnte nicht entschlüsselt werden:", "{n} Dateien konnten nicht entschlüsselt werden:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Löschen"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Passphrase"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Verschlüsselung"

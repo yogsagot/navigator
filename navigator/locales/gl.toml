@@ -779,36 +779,6 @@ flag = "ES"
 "Delete directories with everything in them" = "Eliminar os directorios con todo o que conteñen"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Borrar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Cifrar ficheiros"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~grama"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Cifrar ~p~ara"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~F~rase de paso"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Claves dos ~d~estinatarios"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Fra~s~e de paso"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~C~onfirmar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Dest~i~natarios"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "C~l~aves..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "Armadura ~A~SCII"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Eli~m~inar orixinais"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Escribir os ficheiros cifrados como texto (gpg chámaos .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Retirar cada ficheiro unha vez escrita a súa copia cifrada"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Confirmar"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "ES"
 "Keep root open ~w~hile idle" = "Man~t~er root aberto"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minutos (0: cada vez)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Ficheiros de identidade de ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "A lista de ~p~rocesos le cada"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "ES"
 "~V~erify" = "~V~erificar"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Calcular de novo o hash dos ficheiros dunha lista e comprobalos"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Cifr~a~do"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~C~ifrar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Cifrar os ficheiros marcados con gpg ou age, cada un ao seu carón"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~escifrar"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Descifrar os ficheiros gpg ou age marcados, cada un ao seu carón"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Converter ~t~exto..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "ES"
 "Not a regular file" = "Non é un ficheiro normal"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "bloqueado por outro programa"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "sen ficheiro de identidade age: indique un en Opcións > Configuración > Ferramentas"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} non está instalado"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "ES"
 "File > Checksums > Calculate (not DN's)" = "Ficheiro > Sumas de verificación > Calcular (non está no DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Ficheiro > Codificación > Converter texto (non está no DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Ficheiro > Cifrado (non está no DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Comparar directorios > Sincronizar (non está no DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "ES"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} de {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Claves"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Indique polo menos un destinatario."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Escriba unha frase de paso."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "As frases de paso non coinciden."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} non está instalado"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg non ten ningunha clave para cifrar."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} non está instalado: instale o paquete {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "O directorio {name}\nnon está baleiro.\nQuere eliminalo?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "ES"
 "Cannot print {name}: {reason}" = "Non se pode imprimir {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Calculando sumas de verificación"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Cifrando"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Descifrando"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Convertendo"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "ES"
 "{n} file already so" = ["{n} ficheiro xa o estaba", "{n} ficheiros xa o estaban"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Converter texto"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "frase de paso incorrecta"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "non hai clave secreta para el"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Codificando {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "ES"
 "{n} checksum file could not be written:" = ["Non se puido escribir {n} ficheiro de verificación:", "Non se puideron escribir {n} ficheiros de verificación:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Verificando sumas"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Cifralos como root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["Non se puido cifrar {n} ficheiro:", "Non se puideron cifrar {n} ficheiros:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Descifralos como root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "A frase de paso é incorrecta. Escríbaa de novo:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} ficheiro precisa unha frase de paso:", "{n} ficheiros precisan unha frase de paso:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["Non se puido descifrar {n} ficheiro:", "Non se puideron descifrar {n} ficheiros:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Dividindo {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Escribir os seus ficheiros de verificación como root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Frase de paso"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "a codificación non pode escribir un carácter en {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Combinando {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Non hai ningún ficheiro cifrado marcado nin no cursor"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Mover {n} ficheiro á Papeleira?", "Mover {n} ficheiros á Papeleira?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "ES"
 "Neither GIO nor KIO is installed" = "Non están instalados nin GIO nin KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Non hai escritorio gráfico onde abrilo"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Non están instalados nin gpg nin age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Esta unidade non admite ligazóns"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "ES"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Como se le un ficheiro que non é UTF-8: utf-8 déixao como está, ou unha páxina de códigos"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Un ficheiro convertido conserva a súa hora de modificación"
-# navigator/settings.py
-"The program Encrypt runs" = "O programa que executa Cifrar"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Cifrar cunha frase de paso, ou coas claves dos destinatarios"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Os ficheiros cifrados son texto ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Cifrar retira cada ficheiro unha vez escrita a súa copia cifrada"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Os últimos destinatarios: ID de claves gpg, ou claves age ou os seus ficheiros, separados por espazos"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Ficheiros de identidade age que proba Descifrar, separados por espazos; baleiro: $XDG_CONFIG_HOME/age/keys.txt se existe"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Que ficheiros e directorios (rematados en /) se comparan; - diante dun exclúeo"
 # navigator/settings.py

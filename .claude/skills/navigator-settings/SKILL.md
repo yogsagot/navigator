@@ -169,8 +169,8 @@ note:
   **Every setting has a control** (no section is the ini file's alone): *Interface* also answers `[appearance]
   dim_modal` (*Dim behind dialogs*, applied at once in `Shell.settings`, a flag still winning for its session);
   *Viewer types* (`viewer_types_page`, `("viewer",)`, merged with *Editor/Viewer*'s half) the seven `render_*`
-  switches and their masks and `database_masks`; *Tools* (`tools_page`, four sections by name) `[encryption]
-  age_identities`, `[processes] refresh`, `[services] manager/refresh/journal_lines` and `[monitor] refresh` (an open
+  switches and their masks and `database_masks`; *Tools* (`tools_page`, three sections by name; the age identities are the
+  encryption plugin's own page since 2026-12-10) `[processes] refresh`, `[services] manager/refresh/journal_lines` and `[monitor] refresh` (an open
   window's next tick reads a new interval; a new manager applies at Services' next open). A setting added without
   a control says why in its section's docstring. A tab's title is short: the left-hand column is as wide as the
   longest, and the buttons' centring under the pages was shifted by a 17-letter one.

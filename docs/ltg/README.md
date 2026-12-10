@@ -28,7 +28,7 @@ Kotra komanda ir izvieļnēs ar sovu tausteni pasaļ. `Alt+Shift+P` atrūn koman
 Faili i direktorejis:
 
 - [Paneli](panels.md): pārvītuošonuos, skoti, kuortuošona, atzeimuošona, informacejis paneļs, kolonys, filtrs, failu i dublikatu meklēšona, saroksta faili
-- [Failu operaceji](file-operations.md): kopiešona i puorvītuošona, puorsaukšona, dzēšona, atsaukšona, atributi, saitis, dalēšona i salīkšona, UU, kontrolsummys, šifrēšona, teksta puorveidošona, attaiseišona ar cytu programu, drukuošona
+- [Failu operaceji](file-operations.md): kopiešona i puorvītuošona, puorsaukšona, dzēšona, atsaukšona, atributi, saitis, dalēšona i salīkšona, UU, kontrolsummys, teksta puorveidošona, attaiseišona ar cytu programu, drukuošona
 - [Arhivi](archives.md): formati, attaiseišona, puorbaude, arhiva izveidošona i izvilkšona nu tuo
 - [Saleidzynuošona](compare.md): direktorejis, Sinhronizacejis lūgs, divi faili
 - [Direktoreju kūki](trees.md): kūks pi paneļa, direktorejis maiņa, kūka lūgs

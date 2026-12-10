@@ -37,26 +37,23 @@ Markup: [`manager.nml`](https://github.com/yogsagot/navigator/blob/master/naviga
 | [`_staged()`](encoding.md#encoding_staged) | [`Encoding`](encoding.md#encoding) | UU on another drive -- or into one: *place* fetched, *work* run on the copy with a staging directory for what it makes; when it answers `(result, directory)` the staged files go up into that directory on its drive, *ask(existing, job)* asked first of those there already (`usefile.put_files`). |
 | [`_uu_other()`](encoding.md#encoding_uu_other) | [`Encoding`](encoding.md#encoding) | `cmPushFirstName`: the other panel's directory, while it shows. |
 | [`_keep_uucode()`](encoding.md#encoding_keep_uucode) | [`Encoding`](encoding.md#encoding) | What the dialog was accepted with, kept for the next time and saved, as DN set `ConfigModified` when it changed. |
-| [`_keep_section()`](encoding.md#encoding_keep_section) | [`Encoding`](encoding.md#encoding) | *values* kept in the settings section *name* and saved, when they changed it -- a file that cannot be written said once, in a toast (`settings.save_or_say`), the values kept for the session. |
+| [`keep_section()`](encoding.md#encodingkeep_section) | [`Encoding`](encoding.md#encoding) | *values* kept in the settings section *name* and saved, when they changed it -- a file that cannot be written said once, in a toast (`settings.save_or_say`), the values kept for the session. |
 | [`_run_uucode()`](encoding.md#encoding_run_uucode) | [`Encoding`](encoding.md#encoding) | *work_on(job)* on a thread under a box saying *notice*, its questions answered, its failure said, and the panels read again. |
 | [`split_combine()`](encoding.md#encodingsplit_combine) | [`Encoding`](encoding.md#encoding) | File > Split/combine: `LongCopy` -- the file at the cursor split into parts of the size asked, or, when it is a part or the set's `.crc` (DN's `Tuda`), the set combined; on a thread either way. |
 | [`calculate_checksums()`](encoding.md#encodingcalculate_checksums) | [`Encoding`](encoding.md#encoding) | File > Encoding > Checksums > Calculate: the tagged files' -- or the cursor's -- digests, a tagged directory's files to the bottom, written as `sha256sum` writes them: in one list, its names from the list's directory, or in `name.<ext>` beside each file. |
 | [`verify_checksums()`](encoding.md#encodingverify_checksums) | [`Encoding`](encoding.md#encoding) | File > Encoding > Checksums > Verify: every file the tagged lists name hashed again and checked, on a thread through its drive. |
-| [`_run_checksums()`](encoding.md#encoding_run_checksums) | [`Encoding`](encoding.md#encoding) | *work* on a thread, under the checksums box once it takes a while. |
+| [`run_in_box()`](encoding.md#encodingrun_in_box) | [`Encoding`](encoding.md#encoding) | *work* on a thread, under the checksums box once it takes a while. |
 | [`_ask_over_list()`](encoding.md#encoding_ask_over_list) | [`Encoding`](encoding.md#encoding) | Whether a list file is appended to: False for a new one or *Yes*, True for *Append*, None for Cancel -- Alt+L's question. |
-| [`_say_checksum_errors()`](encoding.md#encoding_say_checksum_errors) | [`Encoding`](encoding.md#encoding) | What could not be read, the first eight of it, as the archive test says its failures; *heading* in place of *N files could not be read:*. |
-| [`encrypt_files()`](encoding.md#encodingencrypt_files) | [`Encoding`](encoding.md#encoding) | File > Encoding > Encryption > Encrypt: the tagged files -- or the cursor's -- a tagged directory's to the bottom, each encrypted beside itself by gpg or age, streamed through their drives on a thread. |
-| [`_plugins_write()`](encoding.md#encoding_plugins_write) | [`Encoding`](encoding.md#encoding) | Whether the plugins let every one of *targets* be written (`file.write`, asked of each before any is); a refusal is said, and nothing is done. |
-| [`_reload_landing()`](encoding.md#encoding_reload_landing) | [`Encoding`](encoding.md#encoding) | Every panel read again, one showing *landed*'s directory with its cursor on it -- what an operation made, as F5's on its copy. |
-| [`decrypt_files()`](encoding.md#encodingdecrypt_files) | [`Encoding`](encoding.md#encoding) | File > Encoding > Encryption > Decrypt: the tagged encrypted files -- or the cursor's, a tagged directory's `.gpg`/`.asc`/`.age` files -- each decrypted beside itself, without its ending. |
+| [`say_errors()`](encoding.md#encodingsay_errors) | [`Encoding`](encoding.md#encoding) | What could not be read, the first eight of it, as the archive test says its failures; *heading* in place of *N files could not be read:*. |
+| [`writes_allowed()`](encoding.md#encodingwrites_allowed) | [`Encoding`](encoding.md#encoding) | Whether the plugins let every one of *targets* be written (`file.write`, asked of each before any is); a refusal is said, and nothing is done. |
+| [`reload_landing()`](encoding.md#encodingreload_landing) | [`Encoding`](encoding.md#encoding) | Every panel read again, one showing *landed*'s directory with its cursor on it -- what an operation made, as F5's on its copy. |
 | [`convert_text()`](encoding.md#encodingconvert_text) | [`Encoding`](encoding.md#encoding) | File > Encoding > Convert text: the tagged files -- or the cursor's -- a tagged directory's to the bottom, each rewritten in place in the encoding and with the line endings the box asks for, on a thread. |
 | [`_converted_landing()`](encoding.md#encoding_converted_landing) | [`Encoding`](encoding.md#encoding) | Where the cursor goes after Convert text, which makes nothing new: on its own file if that was converted, else on the first converted in *panel*'s directory, else the first of all -- Alt+A's rule. |
-| [`_convert_as_root()`](encoding.md#encoding_convert_as_root) | [`Encoding`](encoding.md#encoding) | The files the disk refused permission, converted again through the root helper once asked ([`_again_as_root()`](encoding.md#encoding_again_as_root)). |
-| [`_again_as_root()`](encoding.md#encoding_again_as_root) | [`Encoding`](encoding.md#encoding) | A batch's files the disk refused permission (`job.refused`: `(location, size, reason)`), offered *As root* in **one** question -- the names, then *question* -- and done again by *rerun(refused)* through the root helper, which is let go of after. |
+| [`_convert_as_root()`](encoding.md#encoding_convert_as_root) | [`Encoding`](encoding.md#encoding) | The files the disk refused permission, converted again through the root helper once asked ([`again_as_root()`](encoding.md#encodingagain_as_root)). |
+| [`again_as_root()`](encoding.md#encodingagain_as_root) | [`Encoding`](encoding.md#encoding) | A batch's files the disk refused permission (`job.refused`: `(location, size, reason)`), offered *As root* in **one** question -- the names, then *question* -- and done again by *rerun(refused)* through the root helper, which is let go of after. |
 | [`_say_conversion()`](encoding.md#encoding_say_conversion) | [`Encoding`](encoding.md#encoding) | How the conversion went, in one box. |
-| [`_ask_over_targets()`](encoding.md#encoding_ask_over_targets) | [`Encoding`](encoding.md#encoding) | Whether *there* files already where the results go are written over. |
-| [`_untag_done()`](encoding.md#encoding_untag_done) | [`Encoding`](encoding.md#encoding) | The entries untagged whose files -- a directory's every one -- were done. |
-| [`_encryption_reasons()`](encoding.md#encoding_encryption_reasons) | [`Encoding`](encoding.md#encoding) | *errors* with the model's own reasons translated. |
+| [`ask_over_targets()`](encoding.md#encodingask_over_targets) | [`Encoding`](encoding.md#encoding) | Whether *there* files already where the results go are written over. |
+| [`untag_done()`](encoding.md#encodinguntag_done) | [`Encoding`](encoding.md#encoding) | The entries untagged whose files -- a directory's every one -- were done. |
 | [`on_mount_image()`](archives.md#archiveson_mount_image) | [`Archives`](archives.md#archives) | Disk > *Mount image*: Enter's mounting (`enter_image`), asked for by name -- the image at the cursor, whatever *ENTER mounts disc images* says. |
 | [`unmount_image()`](archives.md#archivesunmount_image) | [`Archives`](archives.md#archives) | The disk image *panel* is in -- or at its cursor -- unmounted and detached ([`navigator.widgets.drives.disk_image.unmount_image()`](../../drives/disk_image.md#unmount_image)). |
 | [`on_extract_archive()`](archives.md#archiveson_extract_archive) | [`Archives`](archives.md#archives) | Shift+F2: the archives at the cursor or tagged extracted -- or, in an archive, what is tagged there (*Extract to...*), so the one key extracts wherever the panel is. |
@@ -143,7 +140,7 @@ Markup: [`manager.nml`](https://github.com/yogsagot/navigator/blob/master/naviga
 | [`_drop_menu()`](copying.md#copying_drop_menu) | [`Copying`](copying.md#copying) | Copy, move or link what was dropped, as chosen from a menu at the drop. |
 | [`copy_entries()`](copying.md#copyingcopy_entries) | [`Copying`](copying.md#copying) | *entries* of *panel* copied (or moved) to *target*: the Copy dialog first when *ask*, else at once in the dialog's session mode and options; then *panel* and *others* look again. |
 | [`_run_copy()`](copying.md#copying_run_copy) | [`Copying`](copying.md#copying) | *request* run on a thread under the copy's box and questions; then what went is untagged in *panel*, and it and *others* look again. |
-| [`_refused()`](copying.md#copying_refused) | [`Copying`](copying.md#copying) | What a plugin's refusal (`call`, a vetoed `before`) says, in a toast under *title*: the plugin's own words, or its name when it gave none -- a refusal is never silent. |
+| [`say_refused()`](copying.md#copyingsay_refused) | [`Copying`](copying.md#copying) | What a plugin's refusal (`call`, a vetoed `before`) says, in a toast under *title*: the plugin's own words, or its name when it gave none -- a refusal is never silent. |
 | [`_watch_copy()`](copying.md#copying_watch_copy) | [`Copying`](copying.md#copying) | The copy's progress box, *Stop*, and the worker's questions, until *work* ends. |
 | [`watch_job()`](copying.md#copyingwatch_job) | [`Copying`](copying.md#copying) | A worker's box and questions until *work* ends, as Navigator's own operations have them -- for a plugin's: *make_box* put up once the work takes a while, *refresh* copying *job*'s fields into it each tick, closing it asking *abort* (*Abort operation?*) before the job stops. |
 | [`_watch_job()`](copying.md#copying_watch_job) | [`Copying`](copying.md#copying) | A worker's progress box, its one button, and its questions, until *work* ends. |
@@ -240,7 +237,7 @@ The panels' frames are this window's frame.
 #### `Manager.keyless_commands`
 
 ```python
-keyless_commands = (CompareDir, DiffFiles, SplitCombine, CalculateChecksums, VerifyChecksums, En...
+keyless_commands = (CompareDir, DiffFiles, SplitCombine, CalculateChecksums, VerifyChecksums, Co...
 ```
 
 Handled here and bound to no key, but listed in Key bindings so one can
@@ -458,8 +455,6 @@ Whether the last [`_may_as_root()`](opening.md#opening_may_as_root) put the ques
 | `SplitCombine` | `root.spawn(root.split_combine(root.active_panel))` |
 | `CalculateChecksums` | `root.spawn(root.calculate_checksums(root.active_panel))` |
 | `VerifyChecksums` | `root.spawn(root.verify_checksums(root.active_panel))` |
-| `EncryptFiles` | `root.spawn(root.encrypt_files(root.active_panel))` |
-| `DecryptFiles` | `root.spawn(root.decrypt_files(root.active_panel))` |
 | `ConvertText` | `root.spawn(root.convert_text(root.active_panel))` |
 | `ExtractTo` | `root.spawn(root.extract_files(root.active_panel))` |
 | `ArcTest` | `root.spawn(root.test_archive(root.active_panel))` |

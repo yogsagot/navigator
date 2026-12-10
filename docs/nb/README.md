@@ -34,7 +34,7 @@ Filer og mapper:
 - [Paneler](panels.md): å bevege seg, visninger, sortering, merking, informasjonspanelet, kolonner, filteret, søk
   etter filer og duplikater, listefiler
 - [Filoperasjoner](file-operations.md): kopiering og flytting, nytt navn, sletting, angre, attributter, lenker,
-  deling og sammenslåing, UU, sjekksummer, kryptering, konvertering av tekst, åpning med et annet program, utskrift
+  deling og sammenslåing, UU, sjekksummer, konvertering av tekst, åpning med et annet program, utskrift
 - [Arkiver](archives.md): formatene, åpning, testing, å lage et arkiv og å pakke ut fra et
 - [Sammenligning](compare.md): mapper, vinduet Synkroniser, to filer
 - [Mappetrær](trees.md): treet ved siden av et panel, bytte mappe, tre-vinduet

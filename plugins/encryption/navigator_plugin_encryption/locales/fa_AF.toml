@@ -1,0 +1,102 @@
+[meta]
+name = "دری"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "رمزنگاری فایل‌ها"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~ب~رنامه"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~ر~مزنگاری برای"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~ع~بارت رمز"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~ک~لید گیرندگان"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "عب~ا~رت رمز"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~ت~أیید"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "~گ~یرندگان"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "ک~ل~یدها..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "زره ~A~SCII"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "~ح~ذف اصل‌ها"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "فایل‌های رمزشده به‌صورت متن نوشته شود (gpg آنها را .asc می‌نامد)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "حذف هر فایل پس از نوشته شدن کپی رمزشده‌اش"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "فایل‌های هویت ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "هیچ مدیر فایلی باز نیست"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "نه gpg و نه age نصب است"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "هیچ فایلی نشانه نخورده و مکان‌نما روی هیچ‌کدام نیست"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "هیچ فایل رمزشده‌ای نشانه نخورده یا زیر مکان‌نما نیست"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "رم~ز~نگاری"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~ر~مزنگاری..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "رمزنگاری فایل‌های نشانه‌دار با gpg یا age، هر کدام کنار خودش"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "ر~م~زگشایی"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "رمزگشایی فایل‌های gpg یا age نشانه‌دار، هر کدام کنار خودش"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "فایل هویت age نیست: یکی را در گزینه‌ها > تنظیمات > رمزنگاری تنظیم کنید"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} نصب نیست"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "کلیدها"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "دست‌کم یک گیرنده نام ببرید."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "یک عبارت رمز تایپ کنید."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "عبارت‌های رمز یکسان نیستند."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} نصب نیست"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg کلیدی برای رمزنگاری ندارد."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} نصب نیست: بسته {package} را نصب کنید"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "رمزنگاری"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "رمزگشایی"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "عبارت رمز نادرست"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "کلید خصوصی برای آن نیست"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "به‌عنوان root رمزنگاری شوند؟"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} فایل رمزنگاری نشد:", "{n} فایل رمزنگاری نشد:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "به‌عنوان root رمزگشایی شوند؟"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "عبارت رمز نادرست است. دوباره تایپ کنید:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} فایل به عبارت رمز نیاز دارد:", "{n} فایل به عبارت رمز نیاز دارد:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} فایل رمزگشایی نشد:", "{n} فایل رمزگشایی نشد:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "پاک کردن"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "عبارت رمز"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "رمزنگاری"

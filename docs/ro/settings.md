@@ -246,7 +246,6 @@ Aceste grupuri colorează numele din panouri; ce culori primește textul din int
 
 ![Caseta Setări la pagina Unelte: fișierele de identitate age și cât de des citesc lista de procese, serviciile și monitorul de sistem](shots/settings-tools.svg)
 
-- *Fișiere de identitate age*: fișierele de chei cu care decriptează `age`.
 - *Lista de procese citește la*, *Serviciile citesc la*, *Monitorul de sistem citește la*: cât de des se
   reîmprospătează aceste ferestre.
 - *Manager de servicii*: cu ce manager de servicii comunică fereastra Servicii.

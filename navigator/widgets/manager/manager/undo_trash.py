@@ -293,7 +293,7 @@ class UndoTrash(_Base):
         asked = await HOOKS.before("file.move", panel=panel, target="", pairs=_restore_pairs(chosen),
                                    sources=[item.path for item in chosen])
         if asked.vetoed:
-            self._refused(asked, tr("Restore"))
+            self.say_refused(asked, tr("Restore"))
             return
         job = trash.RestoreJob()
 

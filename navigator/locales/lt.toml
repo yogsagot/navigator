@@ -779,36 +779,6 @@ flag = "LT"
 "Delete directories with everything in them" = "Katalogų šalinimas su viskuo, kas juose"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Šalinti"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Failų šifravimas"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "P~r~ograma"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Šifruoti ~k~am"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~S~laptafrazė"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Ga~v~ėjų raktai"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Sl~a~ptafrazė"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~P~atvirtinimas"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Gavė~j~ai"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Rak~t~ai..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "AS~C~II armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Šalinti ~o~riginalus"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Šifruotų failų rašymas tekstu (gpg vadina juos .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Kiekvieno failo šalinimas, kai jo šifruota kopija įrašyta"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Patvirtinimas"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "LT"
 "Keep root open ~w~hile idle" = "Root atvira ~n~eveikiant"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minučių (0: kiekvieną kartą)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge tapatybės failai"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~rocesų sąrašas skaito kas"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "LT"
 "~V~erify" = "~T~ikrinti"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Kontrolinių sumų sąraše įvardytų failų maišos perskaičiavimas ir tikrinimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Šif~r~avimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "Šif~r~uoti..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Pažymėtų failų šifravimas gpg arba age, kiekvienas šalia savęs"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~I~šifruoti"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Pažymėtų gpg ar age failų iššifravimas, kiekvienas šalia savęs"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Konvertuoti ~t~ekstą..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "LT"
 "Not a regular file" = "Ne įprastas failas"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "užrakintas kitos programos"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "nėra age tapatybės failo: nustatykite jį Parinktys > Nustatymai > Įrankiai"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} neįdiegtas"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "LT"
 "File > Checksums > Calculate (not DN's)" = "Failas > Kontrolinės sumos > Skaičiuoti (ne iš DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Failas > Kodavimas > Konvertuoti tekstą (ne iš DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Failas > Šifravimas (ne iš DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Skydelis > Lyginti katalogus > Sinchronizuoti (ne iš DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "LT"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} iš {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Raktai"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Nurodykite bent vieną gavėją."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Įveskite slaptafrazę."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Slaptafrazės nesutampa."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} neįdiegta"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg neturi rakto šifravimui."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} neįdiegta: įdiekite paketą {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Katalogas {name}\nnetuščias.\nAr norite jį pašalinti?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "LT"
 "Cannot print {name}: {reason}" = "Nepavyksta spausdinti {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kontrolinių sumų skaičiavimas"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Šifravimas"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Iššifravimas"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Konvertavimas"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "LT"
 "{n} file already so" = ["{n} failas jau toks", "{n} failai jau tokie", "{n} failų jau tokie"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Teksto konvertavimas"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "neteisinga slaptafrazė"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "nėra jam slaptojo rakto"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Koduojamas {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "LT"
 "{n} checksum file could not be written:" = ["Nepavyko įrašyti {n} kontrolinių sumų failo:", "Nepavyko įrašyti {n} kontrolinių sumų failų:", "Nepavyko įrašyti {n} kontrolinių sumų failų:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Kontrolinių sumų tikrinimas"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Šifruoti juos kaip root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["Nepavyko užšifruoti {n} failo:", "Nepavyko užšifruoti {n} failų:", "Nepavyko užšifruoti {n} failų:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Iššifruoti juos kaip root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Slaptafrazė neteisinga. Įveskite ją dar kartą:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} failui reikia slaptafrazės:", "{n} failams reikia slaptafrazės:", "{n} failų reikia slaptafrazės:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["Nepavyko iššifruoti {n} failo:", "Nepavyko iššifruoti {n} failų:", "Nepavyko iššifruoti {n} failų:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Skaidomas {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Įrašyti jų kontrolinių sumų failus kaip root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Slaptafrazė"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "koduotė negali įrašyti simbolio vietoje {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Sujungiamas {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Nepažymėtas ar ne po žymekliu joks šifruotas failas"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Perkelti {n} failą į šiukšlinę?", "Perkelti {n} failus į šiukšlinę?", "Perkelti {n} failų į šiukšlinę?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "LT"
 "Neither GIO nor KIO is installed" = "Neįdiegtas nei GIO, nei KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Nėra grafinio darbalaukio atverti"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Neįdiegtas nei gpg, nei age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Šis diskas negali turėti nuorodų"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "LT"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Kaip skaitomas ne UTF-8 failas: utf-8 jį palieka, arba kodų puslapis"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Konvertuotas failas išlaiko keitimo laiką"
-# navigator/settings.py
-"The program Encrypt runs" = "Programa, kurią vykdo Šifruoti"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Šifruoti slaptafraze ar gavėjų raktais"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Šifruoti failai yra ASCII tekstas (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Šifravimas šalina kiekvieną failą, kai įrašyta jo šifruota kopija"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Paskutiniai gavėjai: gpg raktų ID, arba age raktai ar jų failai, atskirti tarpais"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age tapatybės failai, kuriuos bando Iššifruoti, atskirti tarpais; tuščia: $XDG_CONFIG_HOME/age/keys.txt, jei yra"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Kurie failai ir katalogai (baigiantys /) lyginami; - prieš juos praleidžia"
 # navigator/settings.py

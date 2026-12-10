@@ -33,7 +33,7 @@ Datoteke in mape:
 - [Plošči](panels.md): premikanje, pogledi, razvrščanje, označevanje, podatkovna plošča, stolpci, filter,
   iskanje datotek in dvojnikov, datoteke s seznami
 - [Datotečne operacije](file-operations.md): kopiranje in premikanje, preimenovanje, brisanje, razveljavitev,
-  atributi, povezave, razdelitev in združitev, UU, kontrolne vsote, šifriranje, pretvorba besedila, odpiranje z
+  atributi, povezave, razdelitev in združitev, UU, kontrolne vsote, pretvorba besedila, odpiranje z
   drugo aplikacijo, tiskanje
 - [Arhivi](archives.md): oblike, odpiranje, preizkus, ustvarjanje arhiva in razširjanje iz njega
 - [Primerjanje](compare.md): mape, okno Sinhroniziraj, dve datoteki

@@ -245,7 +245,6 @@ imposta in `highlight.ini` ([Evidenziazione della sintassi](editor.md#evidenziaz
 
 ![Il riquadro Impostazioni alla pagina Strumenti: i file di identità di age, e ogni quanto leggono l'elenco dei processi, i servizi e il monitor di sistema](shots/settings-tools.svg)
 
-- *File di identità age*: i file di chiave con cui `age` decifra.
 - *Elenco processi legge ogni*, *Servizi: legge ogni*, *Monitor di sistema legge ogni*: ogni quanto si aggiornano
   quelle finestre.
 - *Gestore servizi*: con quale gestore dei servizi dialoga la finestra Servizi.

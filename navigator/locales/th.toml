@@ -779,36 +779,6 @@ flag = "TH"
 "Delete directories with everything in them" = "ลบไดเรกทอรีพร้อมทุกอย่างข้างใน"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "ลบ"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "เข้ารหัสไฟล์"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "โปรแกรม(~O~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "GnuPG (gpg)(~G~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "เข้ารหัสสำหรับ(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "วลีรหัสผ่าน(~P~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "คีย์ของผู้รับ(~R~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "วลีรหัสผ่าน(~S~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "ยืนยัน(~C~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "ผู้รับ(~I~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "คีย์(~Y~)..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "ASCII armor(~A~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "ลบต้นฉบับ(~D~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "เขียนไฟล์ที่เข้ารหัสเป็นข้อความ (gpg ตั้งชื่อเป็น .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "ลบแต่ละไฟล์เมื่อเขียนสำเนาที่เข้ารหัสแล้ว"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "ยืนยัน"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "TH"
 "Keep root open ~w~hile idle" = "เปิด root ค้างไว้ขณะว่าง(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "นาที (0: ทุกครั้ง)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "ไฟล์ข้อมูลประจำตัว age(~A~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "รายการโปรเซสอ่านทุก(~P~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "TH"
 "~V~erify" = "ตรวจสอบ(~V~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "แฮชไฟล์ที่รายการ checksum ระบุอีกครั้งแล้วตรวจสอบ"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "การเข้ารหัสลับ(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "เข้ารหัสลับ(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "เข้ารหัสลับไฟล์ที่ติดป้ายด้วย gpg หรือ age แต่ละไฟล์ไว้ข้างตัวเอง"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "ถอดรหัสลับ(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "ถอดรหัสลับไฟล์ gpg หรือ age ที่ติดป้าย แต่ละไฟล์ไว้ข้างตัวเอง"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "แปลงข้อความ(~T~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "TH"
 "Not a regular file" = "ไม่ใช่ไฟล์ธรรมดา"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "ถูกล็อกโดยโปรแกรมอื่น"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "ไม่มีไฟล์ข้อมูลประจำตัว age: ตั้งใน ตัวเลือก > การตั้งค่า > เครื่องมือ"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "ไม่ได้ติดตั้ง {name}"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "TH"
 "File > Checksums > Calculate (not DN's)" = "ไฟล์ > Checksum > คำนวณ (ไม่มีใน DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "ไฟล์ > การเข้ารหัส > แปลงข้อความ (ไม่มีใน DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "ไฟล์ > การเข้ารหัสลับ (ไม่มีใน DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "พาเนล > เปรียบเทียบไดเรกทอรี > ซิงค์ (ไม่มีใน DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "TH"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} จาก {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "คีย์"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "ระบุผู้รับอย่างน้อยหนึ่งคน"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "พิมพ์วลีรหัสผ่าน"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "วลีรหัสผ่านไม่ตรงกัน"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "ไม่ได้ติดตั้ง {program}"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg ไม่มีคีย์ให้เข้ารหัส"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "ไม่ได้ติดตั้ง {program}: ติดตั้งแพ็กเกจ {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "ไดเรกทอรี {name}\nไม่ว่าง\nต้องการลบหรือไม่"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "TH"
 "Cannot print {name}: {reason}" = "พิมพ์ {name} ไม่ได้: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "กำลังคำนวณ checksum"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "กำลังเข้ารหัส"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "กำลังถอดรหัส"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "กำลังแปลง"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "TH"
 "{n} file already so" = ["{n} ไฟล์เป็นแบบนั้นอยู่แล้ว"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "แปลงข้อความ"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "วลีรหัสผ่านผิด"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "ไม่มีคีย์ลับสำหรับไฟล์นี้"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "กำลังเข้ารหัส {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "TH"
 "{n} checksum file could not be written:" = ["เขียนไฟล์ checksum {n} ไฟล์ไม่ได้:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "กำลังตรวจสอบ checksum"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "เข้ารหัสในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["เข้ารหัส {n} ไฟล์ไม่ได้:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "ถอดรหัสในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "วลีรหัสผ่านผิด พิมพ์อีกครั้ง:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} ไฟล์ต้องใช้วลีรหัสผ่าน:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["ถอดรหัส {n} ไฟล์ไม่ได้:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "กำลังแยก {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "เขียนไฟล์ checksum ในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "วลีรหัสผ่าน"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "การเข้ารหัสเขียนอักขระที่ {place} ไม่ได้"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "กำลังรวม {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "ไม่มีไฟล์ที่เข้ารหัสที่ติดป้ายหรืออยู่ที่เคอร์เซอร์"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["ย้าย {n} ไฟล์ไปถังขยะหรือไม่"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "TH"
 "Neither GIO nor KIO is installed" = "ไม่ได้ติดตั้งทั้ง GIO และ KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "ไม่มีเดสก์ท็อปกราฟิกที่จะเปิด"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "ไม่ได้ติดตั้งทั้ง gpg และ age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "ไดรฟ์นี้เก็บลิงก์ไม่ได้"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "TH"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "อ่านไฟล์ที่ไม่ใช่ UTF-8 อย่างไร: utf-8 ปล่อยไว้ตามเดิม หรือโค้ดเพจ"
 # navigator/settings.py
 "A converted file keeps its modification time" = "ไฟล์ที่แปลงแล้วคงเวลาแก้ไขไว้"
-# navigator/settings.py
-"The program Encrypt runs" = "โปรแกรมที่การเข้ารหัสลับรัน"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "เข้ารหัสลับด้วยวลีรหัสผ่าน หรือด้วยคีย์ของผู้รับ"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "ไฟล์ที่เข้ารหัสลับเป็นข้อความ ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "การเข้ารหัสลับลบแต่ละไฟล์เมื่อเขียนสำเนาที่เข้ารหัสแล้ว"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "ผู้รับล่าสุด: ID คีย์ gpg หรือคีย์ age หรือไฟล์ของคีย์ คั่นด้วยช่องว่าง"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "ไฟล์ข้อมูลประจำตัว age ที่การถอดรหัสลองใช้ คั่นด้วยช่องว่าง ว่าง: $XDG_CONFIG_HOME/age/keys.txt ถ้ามี"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "ไฟล์และไดเรกทอรีใด (ลงท้ายด้วย /) ที่จะเปรียบเทียบ - ข้างหน้าเพื่อยกเว้น"
 # navigator/settings.py

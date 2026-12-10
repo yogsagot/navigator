@@ -779,36 +779,6 @@ flag = "IS"
 "Delete directories with everything in them" = "Eyða möppum með öllu sem í þeim er"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Eyðing"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Dulkóða skrár"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~F~orrit"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "~D~ulkóða fyrir"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~L~ykilfrasi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "Lyklar ~v~iðtakenda"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "L~y~kilfrasi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~S~taðfesta"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "V~i~ðtakendur"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Ly~k~lar..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII-brynja"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Eyða f~r~umritum"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Skrifa dulkóðuðu skrárnar sem texta (gpg nefnir þær .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Fjarlægja hverja skrá þegar dulkóðað afrit hennar er skrifað"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Staðfesting"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "IS"
 "Keep root open ~w~hile idle" = "Halda root o~p~nu"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "mínútur (0: hvert sinn)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge-auðkennisskrár"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~F~erlalisti les á"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "IS"
 "~V~erify" = "~S~annreyna"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Reikna aftur tætigildi skránna á lista og athuga þær"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~D~ulkóðun"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~D~ulkóða..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Dulkóða merktu skrárnar með gpg eða age, hverja við hlið sér"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~A~fkóða"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Afkóða merktu gpg- eða age-skrárnar, hverja við hlið sér"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Umbreyta ~t~exta..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "IS"
 "Not a regular file" = "Ekki venjuleg skrá"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "læst af öðru forriti"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "engin age-auðkennisskrá: tilgreindu eina í Valkostir > Stillingar > Tól"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} er ekki uppsett"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "IS"
 "File > Checksums > Calculate (not DN's)" = "Skrá > Gátsummur > Reikna (ekki úr DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Skrá > Kóðun > Umbreyta texta (ekki úr DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Skrá > Dulkóðun (ekki úr DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Spjald > Bera saman möppur > Samstilla (ekki úr DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "IS"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} af {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Lyklar"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Nefndu að minnsta kosti einn viðtakanda."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Sláðu inn lykilfrasa."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Lykilfrasarnir passa ekki saman."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} er ekki uppsett"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg hefur engan lykil til að dulkóða fyrir."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} er ekki uppsett: settu upp pakkann {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Mappan {name}\ner ekki tóm.\nViltu eyða henni?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "IS"
 "Cannot print {name}: {reason}" = "Ekki hægt að prenta {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Reiknar gátsummur"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Dulkóðar"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Afkóðar"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Umbreytir"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "IS"
 "{n} file already so" = ["{n} skrá var þegar þannig", "{n} skrár voru þegar þannig"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Umbreyta texta"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "rangur lykilfrasi"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "enginn leynilykill fyrir hana"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Kóðar {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "IS"
 "{n} checksum file could not be written:" = ["Ekki tókst að skrifa {n} gátskrá:", "Ekki tókst að skrifa {n} gátskrár:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Sannreynir gátsummur"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Dulkóða þær sem root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["Ekki tókst að dulkóða {n} skrá:", "Ekki tókst að dulkóða {n} skrár:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Afkóða þær sem root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Lykilfrasinn er rangur. Sláðu hann inn aftur:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} skrá þarf lykilfrasa:", "{n} skrár þurfa lykilfrasa:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["Ekki tókst að afkóða {n} skrá:", "Ekki tókst að afkóða {n} skrár:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Skiptir {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Skrifa gátskrár þeirra sem root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Lykilfrasi"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kóðunin getur ekki skrifað staf í {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Sameinar {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Engin dulkóðuð skrá er merkt eða við bendilinn"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Færa {n} skrá í ruslið?", "Færa {n} skrár í ruslið?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "IS"
 "Neither GIO nor KIO is installed" = "Hvorki GIO né KIO er uppsett"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ekkert myndrænt skjáborð til að opna á"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Hvorki gpg né age er uppsett"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Þetta drif getur ekki geymt tengla"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "IS"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Hvernig skrá sem er ekki UTF-8 er lesin: utf-8 lætur hana vera, eða kóðasíða"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Umbreytt skrá heldur breytingartíma sínum"
-# navigator/settings.py
-"The program Encrypt runs" = "Forritið sem Dulkóða keyrir"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Dulkóða með lykilfrasa, eða með lyklum viðtakenda"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Dulkóðaðar skrár eru ASCII-texti (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Dulkóða fjarlægir hverja skrá þegar dulkóðað afrit hennar er skrifað"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Síðustu viðtakendur: gpg-lyklaauðkenni, eða age-lyklar eða skrár þeirra, aðskilin með bilum"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age-auðkennisskrár sem Afkóða reynir, aðskildar með bilum; tómt: $XDG_CONFIG_HOME/age/keys.txt ef hún er til"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Hvaða skrár og möppur (endandi á /) eru bornar saman; - á undan sleppir"
 # navigator/settings.py

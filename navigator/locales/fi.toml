@@ -779,36 +779,6 @@ flag = "FI"
 "Delete directories with everything in them" = "Poista hakemistot kaikkine sisältöineen"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Poista"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Tiedostojen salaus"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~O~hjelma"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Salaa ~k~enelle"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~S~alalause"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~V~astaanottajien avaimet"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Sa~l~alause"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "Va~h~vista"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "V~a~staanottajat"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Ava~i~met..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "AS~C~II armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "~P~oista alkuperäiset"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Kirjoita salatut tiedostot tekstinä (gpg kutsuu niitä .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Poista jokainen tiedosto, kun sen salattu kopio on kirjoitettu"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Vahvistus"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "FI"
 "Keep root open ~w~hile idle" = "Root auki ~j~outoaikana"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuuttia (0: joka kerta)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "~A~ge-identiteettitiedostot"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "~P~rosessiluettelo lukee joka"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "FI"
 "~V~erify" = "~T~arkista"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Laske tarkistussummaluettelon tiedostojen tiivisteet uudelleen ja tarkista ne"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "~S~alaus"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~S~alaa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Salaa merkityt tiedostot gpg:llä tai age:lla, kukin itsensä viereen"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~P~ura salaus"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Pura merkittyjen gpg- tai age-tiedostojen salaus, kukin itsensä viereen"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "~M~uunna teksti..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "FI"
 "Not a regular file" = "Ei tavallinen tiedosto"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "toisen ohjelman lukitsema"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "ei age-identiteettitiedostoa: aseta se kohdassa Valinnat > Asetukset > Työkalut"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ei ole asennettu"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "FI"
 "File > Checksums > Calculate (not DN's)" = "Tiedosto > Tarkistussummat > Laske (ei DN:stä)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Tiedosto > Koodaus > Muunna teksti (ei DN:stä)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Tiedosto > Salaus (ei DN:stä)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneeli > Vertaa hakemistoja > Synkronoi (ei DN:stä)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "FI"
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Avaimet"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Nimeä vähintään yksi vastaanottaja."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Kirjoita salalause."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Salalauseet eivät täsmää."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} ei ole asennettu"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg:llä ei ole avainta salaukseen."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} ei ole asennettu: asenna paketti {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Hakemisto {name}\nei ole tyhjä.\nHaluatko poistaa sen?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "FI"
 "Cannot print {name}: {reason}" = "Kohdetta {name} ei voi tulostaa: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Lasketaan tarkistussummia"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Salataan"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Puretaan salausta"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Muunnetaan"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "FI"
 "{n} file already so" = ["{n} tiedosto oli jo valmiiksi", "{n} tiedostoa oli jo valmiiksi"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Muunna teksti"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "väärä salalause"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "sille ei ole salaista avainta"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Koodataan: {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "FI"
 "{n} checksum file could not be written:" = ["{n} tarkistussummatiedostoa ei voitu kirjoittaa:", "{n} tarkistussummatiedostoa ei voitu kirjoittaa:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Tarkistetaan tarkistussummia"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Salataanko ne rootina?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} tiedostoa ei voitu salata:", "{n} tiedostoa ei voitu salata:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Puretaanko niiden salaus rootina?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Salalause on väärä. Kirjoita se uudelleen:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} tiedosto tarvitsee salalauseen:", "{n} tiedostoa tarvitsee salalauseen:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} tiedoston salausta ei voitu purkaa:", "{n} tiedoston salausta ei voitu purkaa:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Jaetaan: {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Kirjoitetaanko niiden tarkistussummatiedostot rootina?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Salalause"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "merkistö ei voi kirjoittaa merkkiä kohdassa {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Yhdistetään: {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Yhtään salattua tiedostoa ei ole merkitty tai kohdistimen alla"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Siirretäänkö {n} tiedosto roskakoriin?", "Siirretäänkö {n} tiedostoa roskakoriin?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "FI"
 "Neither GIO nor KIO is installed" = "Kumpaakaan GIO:ta tai KIO:ta ei ole asennettu"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ei graafista työpöytää avaamiseen"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Kumpaakaan gpg:tä tai age:a ei ole asennettu"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Tällä asemalla ei voi olla linkkejä"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "FI"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Miten luetaan tiedosto, joka ei ole UTF-8: utf-8 jättää sen ennalleen, tai koodisivu"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Muunnettu tiedosto säilyttää muutosaikansa"
-# navigator/settings.py
-"The program Encrypt runs" = "Ohjelma, jonka Salaa suorittaa"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Salaa salalauseella tai vastaanottajien avaimilla"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Salatut tiedostot ovat ASCII-tekstiä (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Salaus poistaa jokaisen tiedoston, kun sen salattu kopio on kirjoitettu"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Viimeisimmät vastaanottajat: gpg-avainten tunnukset tai age-avaimet tai niiden tiedostot, välilyönnein erotettuina"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age-identiteettitiedostot, joita Pura salaus kokeilee, välilyönnein erotettuina; tyhjä: $XDG_CONFIG_HOME/age/keys.txt, jos se on olemassa"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Mitkä tiedostot ja hakemistot (päättyvät /) verrataan; - edessä jättää pois"
 # navigator/settings.py

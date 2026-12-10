@@ -235,7 +235,6 @@ bellenýär ([Sintaksisi bölmek](editor.md#sintaksis-bölmegi)).
 
 ![Sazlamalar penjiresi Gurallar sahypasynda: age-iň şahsyýet faýllary we prosesler sanawynyň, hyzmatlaryň we ulgam monitorynyň näçe wagtdan bir okaýandygy](shots/settings-tools.svg)
 
-- *Age şahsyýet faýllary*: `age`-iň şifri açmak üçin ulanýan açar faýllary.
 - *Prosesler sanawy okaýar, her*, *Hyzmatlar okaýar, her*, *Ulgam monitory okaýar, her*: şol penjireleriň näçe
   wagtdan bir täzelenýändigi.
 - *Hyzmat dolandyryjysy*: Hyzmatlar penjiresiniň haýsy hyzmat dolandyryjysy bilen gürleşýändigi.

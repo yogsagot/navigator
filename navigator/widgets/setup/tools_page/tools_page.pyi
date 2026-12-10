@@ -17,7 +17,6 @@ from navigator.settings import SETTINGS, ServicesData
 
 class ToolsPage(SettingsPage, _Component):
     title: str
-    age_identities: Field
     processes_refresh: MaskedField
     processes_unit: StaticText
     services_manager: ChoiceField

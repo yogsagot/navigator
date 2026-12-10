@@ -28,7 +28,7 @@ Nasa mga menu ang bawat utos, kasama ang key nito sa tabi. Hinahanap ng `Alt+Shi
 Mga file at direktoryo:
 
 - [Mga panel](panels.md): paglibot, mga view, pagsusunud-sunod, pagmamarka, ang information panel, mga column, ang filter, paghahanap ng mga file at duplicate, mga list file
-- [Mga operasyon sa file](file-operations.md): pagkopya at paglipat, pagpapalit ng pangalan, pagbura, undo, mga attribute, mga link, paghahati at pagsasama, UU, mga checksum, encryption, pag-convert ng teksto, pagbukas gamit ang ibang application, pag-print
+- [Mga operasyon sa file](file-operations.md): pagkopya at paglipat, pagpapalit ng pangalan, pagbura, undo, mga attribute, mga link, paghahati at pagsasama, UU, mga checksum, pag-convert ng teksto, pagbukas gamit ang ibang application, pag-print
 - [Mga archive](archives.md): ang mga format, pagbubukas, pagsubok, paggawa ng archive at pag-extract mula rito
 - [Paghahambing](compare.md): mga direktoryo, ang window na Synchronize, dalawang file
 - [Mga puno ng direktoryo](trees.md): ang puno sa tabi ng panel, pagpapalit ng direktoryo, ang window ng puno

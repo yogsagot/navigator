@@ -33,7 +33,7 @@ Fayllar və qovluqlar:
 - [Panellər](panels.md): gəzinti, görünüşlər, sıralama, işarələmə, məlumat paneli, sütunlar, filtr, faylların və
   dublikatların axtarışı, siyahı faylları
 - [Fayl əməliyyatları](file-operations.md): köçürmə və daşıma, adın dəyişdirilməsi, silmə, geri alma, atributlar,
-  linklər, bölmə və birləşdirmə, UU, yoxlama cəmləri, şifrələmə, mətnin çevrilməsi, başqa tətbiqlə açma, çap
+  linklər, bölmə və birləşdirmə, UU, yoxlama cəmləri, mətnin çevrilməsi, başqa tətbiqlə açma, çap
 - [Arxivlər](archives.md): formatlar, açma, yoxlama, arxiv yaratmaq və ondan çıxarmaq
 - [Müqayisə](compare.md): qovluqlar, Sinxronlaşdırma pəncərəsi, iki fayl
 - [Qovluq ağacları](trees.md): panelin yanındakı ağac, qovluğun dəyişdirilməsi, ağac pəncərəsi

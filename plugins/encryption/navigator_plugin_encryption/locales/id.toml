@@ -1,0 +1,102 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Enkripsi Berkas"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Enkripsi ~u~ntuk"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~F~rasa sandi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Kunci ~p~enerima"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "F~r~asa sandi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~K~onfirmasi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "Pe~n~erima"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Kun~c~i..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "~H~apus aslinya"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Tulis berkas terenkripsi sebagai teks (gpg menamainya .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Hapus tiap berkas setelah salinan terenkripsinya ditulis"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Berkas identitas ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Tidak ada pengelola berkas terbuka"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Baik gpg maupun age tidak terpasang"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Tidak ada berkas bertanda, dan kursor tidak di atas berkas"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Tidak ada berkas terenkripsi yang ditandai atau di kursor"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Enkr~i~psi"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~E~nkripsi..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Enkripsi berkas bertanda dengan gpg atau age, masing-masing di sampingnya"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ekripsi"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Dekripsi berkas gpg atau age bertanda, masing-masing di sampingnya"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "tidak ada berkas identitas age: atur di Opsi > Pengaturan > Enkripsi"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} tidak terpasang"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Kunci"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Sebutkan setidaknya satu penerima."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Ketik frasa sandi."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Frasa sandi tidak cocok."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} tidak terpasang"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg tidak punya kunci untuk enkripsi."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} tidak terpasang: pasang paket {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Mengenkripsi"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Mendekripsi"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "frasa sandi salah"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "tidak ada kunci rahasia untuknya"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Enkripsi sebagai root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} berkas tidak dapat dienkripsi:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Dekripsi sebagai root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Frasa sandi salah. Ketik lagi:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} berkas memerlukan frasa sandi:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} berkas tidak dapat didekripsi:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Hapus"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Frasa sandi"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Enkripsi"

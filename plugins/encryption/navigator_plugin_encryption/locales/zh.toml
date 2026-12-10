@@ -1,0 +1,102 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "加密文件"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "程序(~O~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "加密方式(~T~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "密码短语(~P~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "收件人密钥(~R~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "密码短语(~S~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "确认(~C~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "收件人(~I~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "密钥(~Y~)..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "ASCII 格式(~A~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "删除原文件(~D~)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "将加密文件写为文本 (gpg 命名为 .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "加密副本写完后删除每个原文件"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "age 身份文件(~A~)"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "没有打开的文件管理器"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "gpg 和 age 均未安装"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "没有已标记的文件，光标也不在文件上"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "没有标记加密文件,光标处也没有"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "加密(~Y~)"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "加密(~E~)..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "用 gpg 或 age 加密标记的文件,各自写在原文件旁"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "解密(~D~)"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "解密标记的 gpg 或 age 文件,各自写在原文件旁"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "没有 age 身份文件: 请在 选项 > 设置 > 加密 中设置"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "未安装 {name}"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "按键"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "请至少指定一个收件人。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "请输入密码短语。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "密码短语不一致。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} 未安装"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg 没有可用于加密的密钥。"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} 未安装: 请安装 {package} 软件包"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "正在加密"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "正在解密"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "密码短语错误"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "没有对应的私钥"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "以 root 身份加密它们吗?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} 个文件无法加密:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "以 root 身份解密它们吗?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "密码短语错误。请重新输入:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} 个文件需要密码短语:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} 个文件无法解密:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "删除"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "密码短语"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "加密"

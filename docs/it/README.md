@@ -35,7 +35,7 @@ File e directory:
 - [Pannelli](panels.md): spostarsi, viste, ordinamento, marcatura, il pannello informazioni, colonne, il filtro,
   trovare file e duplicati, file elenco
 - [Operazioni sui file](file-operations.md): copiare e spostare, rinominare, eliminare, annullare, attributi,
-  collegamenti, dividere e unire, UU, checksum, cifratura, conversione del testo, aprire con un'altra applicazione,
+  collegamenti, dividere e unire, UU, checksum, conversione del testo, aprire con un'altra applicazione,
   stampare
 - [Archivi](archives.md): i formati, aprire, verificare, creare un archivio ed estrarre da esso
 - [Confronto](compare.md): directory, la finestra Sincronizza, due file

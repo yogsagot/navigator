@@ -1,0 +1,102 @@
+[meta]
+name = "Slovenščina"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Šifriraj datoteke"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Pr~o~gram"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "Šifriraj ~z~a"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "Ges~l~o"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~K~ljuči prejemnikov"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Ge~s~lo"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~P~otrdi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "P~r~ejemniki"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Klju~č~i..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Izbriši ~i~zvirnike"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Zapiši šifrirane datoteke kot besedilo (gpg jih imenuje .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Izbriši vsako datoteko, ko je zapisana njena šifrirana kopija"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Datoteke identitete ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Noben upravitelj datotek ni odprt"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ni nameščen niti gpg niti age"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Nobena datoteka ni označena, kazalka pa ni na nobeni"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Nobena šifrirana datoteka ni označena ali pod kazalko"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Ši~f~riranje"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "Š~i~friraj..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Šifriraj označene datoteke z gpg ali age, vsako poleg sebe"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~D~ešifriraj"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Dešifriraj označene datoteke gpg ali age, vsako poleg sebe"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "ni datoteke identitete age: nastavite jo v Možnosti > Nastavitve > Šifriranje"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} ni nameščen"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Ključi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Navedite vsaj enega prejemnika."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Vtipkajte geslo."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Gesli se ne ujemata."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} ni nameščen"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg nima ključa za šifriranje."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} ni nameščen: namestite paket {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Šifriranje"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Dešifriranje"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "napačno geslo"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "zanjo ni skrivnega ključa"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Jih šifrirati kot root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} datoteke ni bilo mogoče šifrirati:", "{n} datotek ni bilo mogoče šifrirati:", "{n} datotek ni bilo mogoče šifrirati:", "{n} datotek ni bilo mogoče šifrirati:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Jih dešifrirati kot root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Geslo je napačno. Vtipkajte ga znova:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} datoteka potrebuje geslo:", "{n} datoteki potrebujeta geslo:", "{n} datoteke potrebujejo geslo:", "{n} datotek potrebuje geslo:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} datoteke ni bilo mogoče dešifrirati:", "{n} datotek ni bilo mogoče dešifrirati:", "{n} datotek ni bilo mogoče dešifrirati:", "{n} datotek ni bilo mogoče dešifrirati:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Brisanje"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Geslo"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Šifriranje"

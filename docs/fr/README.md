@@ -35,7 +35,7 @@ Fichiers et répertoires :
 - [Panneaux](panels.md) : se déplacer, les vues, le tri, le marquage, le panneau d'informations, les colonnes, le
   filtre, la recherche de fichiers et de doublons, les fichiers liste
 - [Opérations sur les fichiers](file-operations.md) : copier et déplacer, renommer, supprimer, annuler, les
-  attributs, les liens, découper et combiner, UU, les sommes de contrôle, le chiffrement, la conversion de texte,
+  attributs, les liens, découper et combiner, UU, les sommes de contrôle, la conversion de texte,
   l'ouverture avec une autre application, l'impression
 - [Archives](archives.md) : les formats, ouvrir, tester, créer une archive et en extraire
 - [Comparer](compare.md) : des répertoires, la fenêtre de synchronisation, deux fichiers

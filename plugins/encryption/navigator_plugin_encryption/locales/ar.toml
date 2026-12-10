@@ -1,0 +1,102 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "تشفير الملفات"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~ب~رنامج"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~ط~ريقة التشفير"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~ع~بارة مرور"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~م~فاتيح المستلمين"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "عبا~ر~ة المرور"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~ت~أكيد"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "المست~ل~مون"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "م~ف~اتيح..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~ن~ص ASCII"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "~ح~ذف الأصول"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "اكتب الملفات المشفرة نصًا (يسميها gpg ‏.asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "احذف كل ملف بعد كتابة نسخته المشفرة"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "ملفات ~ه~وية age"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "لا يوجد مدير ملفات مفتوح"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "لا gpg ولا age مثبت"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "لا ملفات محددة، والمؤشر ليس على ملف"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "لا يوجد ملف مشفر معلّم، ولا عند المؤشر"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "ت~ش~فير"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~ت~شفير..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "شفّر الملفات المعلّمة باستخدام gpg أو age، كلٌّ بجانب نفسه"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~ف~ك التشفير"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "فك تشفير ملفات gpg أو age المعلّمة، كلٌّ بجانب نفسه"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "لا يوجد ملف هوية age: عيّن واحدًا في الخيارات > الإعدادات > تشفير"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} غير مثبت"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "المفاتيح"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "حدّد مستلمًا واحدًا على الأقل."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "اكتب عبارة مرور."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "عبارتا المرور غير متطابقتين."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} غير مثبت"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "ليس لدى gpg مفتاح للتشفير به."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} غير مثبت: ثبّت الحزمة {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "جارٍ التشفير"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "جارٍ فك التشفير"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "عبارة مرور خاطئة"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "لا يوجد مفتاح سري له"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "هل تريد تشفيرها بصلاحيات الجذر؟"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["تعذر تشفير {n} ملف:", "تعذر تشفير ملف واحد:", "تعذر تشفير ملفين:", "تعذر تشفير {n} ملفات:", "تعذر تشفير {n} ملفا:", "تعذر تشفير {n} ملف:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "هل تريد فك تشفيرها بصلاحيات الجذر؟"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "عبارة المرور خاطئة. اكتبها مجددًا:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} ملف يحتاج إلى عبارة مرور:", "ملف واحد يحتاج إلى عبارة مرور:", "ملفان يحتاجان إلى عبارة مرور:", "{n} ملفات تحتاج إلى عبارة مرور:", "{n} ملفا يحتاج إلى عبارة مرور:", "{n} ملف يحتاج إلى عبارة مرور:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["تعذر فك تشفير {n} ملف:", "تعذر فك تشفير ملف واحد:", "تعذر فك تشفير ملفين:", "تعذر فك تشفير {n} ملفات:", "تعذر فك تشفير {n} ملفا:", "تعذر فك تشفير {n} ملف:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "حذف"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "عبارة المرور"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "تشفير"

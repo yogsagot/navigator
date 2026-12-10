@@ -779,36 +779,6 @@ flag = "RS"
 "Delete directories with everything in them" = "Обриши фасцикле са свим у њима"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Брисање"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Шифруј датотеке"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Пр~о~грам"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Шифруј ~з~а"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~Л~озинка"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~К~ључеви прималаца"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Лоз~и~нка"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "~П~отврди"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Прим~а~оци"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Кљу~ч~еви..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "О~б~риши оригинале"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Упиши шифроване датотеке као текст (gpg их назива .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Обриши сваку датотеку кад се упише њена шифрована копија"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Потврда"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "RS"
 "Keep root open ~w~hile idle" = "Држи r~o~ot отворен"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "минута (0: сваки пут)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Датотеке идентитета ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Списак ~п~роцеса чита сваких"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "RS"
 "~V~erify" = "~П~ровери"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Поново израчунај сажетке датотека са списка и провери их"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Ши~ф~ровање"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "Ш~и~фруј..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Шифруј означене датотеке помоћу gpg или age, сваку поред себе"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~Д~ешифруј"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Дешифруј означене gpg или age датотеке, сваку поред себе"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Претвори ~т~екст..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "RS"
 "Not a regular file" = "Није обична датотека"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "закључао други програм"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "нема датотеке идентитета age: подесите је у Опције > Подешавања > Алатке"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} није инсталиран"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "RS"
 "File > Checksums > Calculate (not DN's)" = "Датотека > Контролни збирови > Израчунај (није из DN-а)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Датотека > Кодирање > Претвори текст (није из DN-а)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Датотека > Шифровање (није из DN-а)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Панел > Упореди фасцикле > Усклади (није из DN-а)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "RS"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} од {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Кључеви"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Наведите бар једног примаоца."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Укуцајте лозинку."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Лозинке се не поклапају."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} није инсталиран"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg нема кључ за шифровање."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} није инсталиран: инсталирајте пакет {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Фасцикла {name}\nније празна.\nЖелите ли да је обришете?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "RS"
 "Cannot print {name}: {reason}" = "Не може да се штампа {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Рачунање контролних збирова"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Шифровање"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Дешифровање"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Претварање"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "RS"
 "{n} file already so" = ["{n} датотека је већ таква", "{n} датотеке су већ такве", "{n} датотека је већ такво"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Претвори текст"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "погрешна лозинка"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "нема тајног кључа за њу"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Кодирање {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "RS"
 "{n} checksum file could not be written:" = ["{n} датотека контролних збирова није могла да се упише:", "{n} датотеке контролних збирова нису могле да се упишу:", "{n} датотека контролних збирова није могло да се упише:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Провера контролних збирова"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Шифровати их као root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} датотека није могла да се шифрује:", "{n} датотеке нису могле да се шифрују:", "{n} датотека није могло да се шифрује:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Дешифровати их као root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Лозинка је погрешна. Укуцајте је поново:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} датотека захтева лозинку:", "{n} датотеке захтевају лозинку:", "{n} датотека захтева лозинку:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} датотека није могла да се дешифрује:", "{n} датотеке нису могле да се дешифрују:", "{n} датотека није могло да се дешифрује:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Дељење {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Уписати њихове датотеке контролних збирова као root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Лозинка"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "кодирање не може да упише знак на {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Спајање {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Ниједна шифрована датотека није означена ни под курсором"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Преместити {n} датотеку у смеће?", "Преместити {n} датотеке у смеће?", "Преместити {n} датотека у смеће?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "RS"
 "Neither GIO nor KIO is installed" = "Није инсталиран ни GIO ни KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Нема графичке радне површи за отварање"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Није инсталиран ни gpg ни age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Овај уређај не може да садржи везе"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "RS"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Како се чита датотека која није UTF-8: utf-8 је оставља, или кодна страна"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Претворена датотека задржава време измене"
-# navigator/settings.py
-"The program Encrypt runs" = "Програм који Шифруј покреће"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Шифруј за лозинку, или за кључеве прималаца"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Шифроване датотеке су ASCII текст (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Шифровање брише сваку датотеку кад се упише њена шифрована копија"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Последњи примаоци: ID-ови gpg кључева, или age кључеви или датотеке са њима, одвојени размацима"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "age датотеке идентитета које Дешифруј покушава, одвојене размацима; празно: $XDG_CONFIG_HOME/age/keys.txt ако постоји"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Које датотеке и фасцикле (које завршавају са /) се пореде; - испред једне је изоставља"
 # navigator/settings.py

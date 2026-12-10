@@ -779,36 +779,6 @@ flag = "SK"
 "Delete directories with everything in them" = "Odstrániť adresáre so všetkým obsahom"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Mazanie"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Šifrovať súbory"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "~P~rogram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Š~i~frovať pre"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "~H~eslová fráza"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~K~ľúče príjemcov"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Heslová ~f~ráza"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "Po~t~vrdiť"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Prí~j~emcovia"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "Kľú~č~e..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "~A~SCII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "~O~dstrániť originály"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Zapísať šifrované súbory ako text (gpg ich nazýva .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Odstrániť každý súbor po zapísaní jeho šifrovanej kópie"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Potvrdenie"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "SK"
 "Keep root open ~w~hile idle" = "Držať root ~o~tvorený"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minútach (0: zakaždým)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Súbory identít ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Zoznam ~p~rocesov číta každých"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "SK"
 "~V~erify" = "~O~veriť"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Znova zahašovať súbory zo zoznamu kontrolných súčtov a overiť ich"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "Ši~f~rovanie"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "Š~i~frovať..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Zašifrovať označené súbory cez gpg alebo age, každý vedľa seba"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~ešifrovať"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Dešifrovať označené súbory gpg alebo age, každý vedľa seba"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Previesť ~t~ext..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "SK"
 "Not a regular file" = "Nie je to obyčajný súbor"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "zamknuté iným programom"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "žiadny súbor identity age: nastavte ho v Možnosti > Nastavenia > Nástroje"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} nie je nainštalovaný"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "SK"
 "File > Checksums > Calculate (not DN's)" = "Súbor > Kontrolné súčty > Vypočítať (nie z DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Súbor > Kódovanie > Previesť text (nie z DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Súbor > Šifrovanie (nie z DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Porovnať adresáre > Synchronizovať (nie z DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "SK"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} z {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Kľúče"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Uveďte aspoň jedného príjemcu."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Napíšte heslovú frázu."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Heslové frázy sa nezhodujú."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} nie je nainštalovaný"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg nemá kľúč, pre ktorý by šifroval."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} nie je nainštalovaný: nainštalujte balík {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Adresár {name}\nnie je prázdny.\nChcete ho odstrániť?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "SK"
 "Cannot print {name}: {reason}" = "Nemožno vytlačiť {name}: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Počítanie kontrolných súčtov"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Šifrovanie"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Dešifrovanie"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Prevod"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "SK"
 "{n} file already so" = ["{n} súbor už taký bol", "{n} súbory už také boli", "{n} súborov už také bolo"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Previesť text"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "nesprávna heslová fráza"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "nemá preň tajný kľúč"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Kódovanie {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "SK"
 "{n} checksum file could not be written:" = ["{n} súbor kontrolných súčtov nebolo možné zapísať:", "{n} súbory kontrolných súčtov nebolo možné zapísať:", "{n} súborov kontrolných súčtov nebolo možné zapísať:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Overovanie kontrolných súčtov"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Zašifrovať ich ako root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} súbor nebolo možné zašifrovať:", "{n} súbory nebolo možné zašifrovať:", "{n} súborov nebolo možné zašifrovať:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Dešifrovať ich ako root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Heslová fráza je nesprávna. Napíšte ju znova:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} súbor potrebuje heslovú frázu:", "{n} súbory potrebujú heslovú frázu:", "{n} súborov potrebuje heslovú frázu:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} súbor nebolo možné dešifrovať:", "{n} súbory nebolo možné dešifrovať:", "{n} súborov nebolo možné dešifrovať:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Rozdeľovanie {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Zapísať ich súbory kontrolných súčtov ako root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Heslová fráza"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kódovanie nedokáže zapísať znak na {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Spájanie {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Nie je označený žiadny šifrovaný súbor ani pod kurzorom"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Presunúť {n} súbor do koša?", "Presunúť {n} súbory do koša?", "Presunúť {n} súborov do koša?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "SK"
 "Neither GIO nor KIO is installed" = "Nie je nainštalované GIO ani KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Žiadne grafické prostredie na otvorenie"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Nie je nainštalované gpg ani age"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Táto jednotka nemôže obsahovať odkazy"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "SK"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Ako sa číta súbor, ktorý nie je UTF-8: utf-8 ho nechá tak, alebo kódová stránka"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Prevedený súbor si zachová čas zmeny"
-# navigator/settings.py
-"The program Encrypt runs" = "Program, ktorý Šifrovať spustí"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Šifrovať pre heslovú frázu, alebo pre kľúče príjemcov"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Šifrované súbory sú text ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Šifrovanie odstráni každý súbor, keď je zapísaná jeho šifrovaná kópia"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Poslední príjemcovia: ID kľúčov gpg, alebo kľúče age či súbory s nimi, oddelené medzerami"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Súbory identít age, ktoré Dešifrovať skúša, oddelené medzerami; prázdne: $XDG_CONFIG_HOME/age/keys.txt, ak existuje"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Ktoré súbory a adresáre (končiace na /) sa porovnávajú; - pred vzorom ho vynechá"
 # navigator/settings.py

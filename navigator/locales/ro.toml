@@ -779,36 +779,6 @@ flag = "RO"
 "Delete directories with everything in them" = "Ștergerea directoarelor cu tot ce conțin"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Ștergere"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "Criptare fișiere"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "Pr~o~gram"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "Criptare ~p~entru"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "Paro~l~ă"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "~C~hei ale destinatarilor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "Pa~r~olă"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "Co~n~firmare"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "Destin~a~tari"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "C~h~ei..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "A~S~CII armor"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "Ș~t~ergere originale"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "Scrierea fișierelor criptate ca text (gpg le numește .asc)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "Ștergerea fiecărui fișier odată ce copia lui criptată e scrisă"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "Confirmare"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "RO"
 "Keep root open ~w~hile idle" = "Root deschis în ~r~epaus"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minute (0: de fiecare dată)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "Fișiere de identitate ~a~ge"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "Lista de ~p~rocese citește la"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "RO"
 "~V~erify" = "~V~erificare"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "Recalcularea hash-ului fișierelor dintr-o listă de sume de control și verificarea lor"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "C~r~iptare"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "~C~riptare..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "Criptarea fișierelor marcate cu gpg sau age, fiecare lângă sine"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "~D~ecriptare"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "Decriptarea fișierelor gpg sau age marcate, fiecare lângă sine"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "Conversie ~t~ext..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "RO"
 "Not a regular file" = "Nu este un fișier obișnuit"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "blocat de alt program"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "niciun fișier de identitate age: setați unul în Opțiuni > Setări > Unelte"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} nu este instalat"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "RO"
 "File > Checksums > Calculate (not DN's)" = "Fișier > Sume de control > Calculare (nu din DN)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fișier > Codificare > Conversie text (nu din DN)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "Fișier > Criptare (nu din DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panou > Comparare directoare > Sincronizare (nu din DN)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "RO"
 "{done:,} of {total:,} ({percent}%)" = "{done:,} din {total:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Chei"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "Numiți cel puțin un destinatar."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "Tastați o frază de acces."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "Frazele de acces nu se potrivesc."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program} nu este instalat"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg nu are nicio cheie pentru criptare."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program} nu este instalat: instalați pachetul {package}"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "Directorul {name}\nnu este gol.\nDoriți să-l ștergeți?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "RO"
 "Cannot print {name}: {reason}" = "{name} nu poate fi imprimat: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Calculare sume de control"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "Criptare"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "Decriptare"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Conversie"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "RO"
 "{n} file already so" = ["{n} fișier deja așa", "{n} fișiere deja așa", "{n} de fișiere deja așa"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Conversie text"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "frază de acces greșită"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "nicio cheie secretă pentru el"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Codare {name}"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "RO"
 "{n} checksum file could not be written:" = ["{n} fișier de sume de control nu a putut fi scris:", "{n} fișiere de sume de control nu au putut fi scrise:", "{n} de fișiere de sume de control nu au putut fi scrise:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Verificare sume de control"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "Le criptați ca root?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["{n} fișier nu a putut fi criptat:", "{n} fișiere nu au putut fi criptate:", "{n} de fișiere nu au putut fi criptate:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "Le decriptați ca root?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "Fraza de acces e greșită. Tastați-o din nou:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["{n} fișier are nevoie de o frază de acces:", "{n} fișiere au nevoie de o frază de acces:", "{n} de fișiere au nevoie de o frază de acces:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["{n} fișier nu a putut fi decriptat:", "{n} fișiere nu au putut fi decriptate:", "{n} de fișiere nu au putut fi decriptate:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Împărțire {name}"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Scrieți fișierele lor de sume de control ca root?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "Frază de acces"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "codificarea nu poate scrie un caracter la {place}"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Combinare {name}"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "Niciun fișier criptat nu e marcat sau la cursor"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["Mutați {n} fișier la coș?", "Mutați {n} fișiere la coș?", "Mutați {n} de fișiere la coș?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "RO"
 "Neither GIO nor KIO is installed" = "Nici GIO, nici KIO nu este instalat"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Niciun desktop grafic pe care să-l deschidă"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "Nici gpg, nici age nu este instalat"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "Această unitate nu poate conține legături"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "RO"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "Cum se citește un fișier care nu e UTF-8: utf-8 îl lasă în pace, sau o pagină de cod"
 # navigator/settings.py
 "A converted file keeps its modification time" = "Un fișier convertit își păstrează momentul modificării"
-# navigator/settings.py
-"The program Encrypt runs" = "Programul pe care îl rulează Criptare"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "Criptare cu o frază de acces, sau cu cheile destinatarilor"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "Fișierele criptate sunt text ASCII (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "Criptarea elimină fiecare fișier odată ce copia lui criptată e scrisă"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "Ultimii destinatari: ID-uri de chei gpg, sau chei age ori fișiere cu ele, separate prin spații"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "Fișierele de identitate age pe care le încearcă Decriptare, separate prin spații; gol: $XDG_CONFIG_HOME/age/keys.txt dacă există"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "Ce fișiere și directoare (terminate în /) se compară; - în fața unuia îl exclude"
 # navigator/settings.py

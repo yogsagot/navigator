@@ -198,7 +198,6 @@ Ev kom navan di panelan de reng dikin; rengên nivîsa di hundirê pelekî de di
 
 ![Qutiya Mîheng li ser rûpela Amûr: pelên nasnameyê yên age, û her çend caran lîsteya prosesan, xizmet û çavdêriya pergalê dixwînin](shots/settings-tools.svg)
 
-- *Pelên nasnameyê yên age*: pelên kilîtan ku `age` pê vedişifre.
 - *Lîsteya prosesan dixwîne, her*, *Xizmet dixwînin, her*, *Çavdêriya pergalê dixwîne, her*: ew pace her çend caran nû dibin.
 - *Rêveberê xizmetan*: paceya Xizmetan bi kîjan rêveberê xizmetan re diaxive.
 - *Rêzên rojnameyê yên F3*: `F3` çiqas ji rojnameya xizmetekê di destpêkê de vedike.

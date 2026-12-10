@@ -246,7 +246,6 @@ editor são definidas em `highlight.ini` ([Realce de sintaxe](editor.md#realce-d
 
 ![A caixa Configurações na página Ferramentas: os arquivos de identidade do age, e com que frequência a lista de processos, os serviços e o monitor do sistema leem](shots/settings-tools.svg)
 
-- *Arquivos de identidade do age*: os arquivos de chave com que o `age` descriptografa.
 - *Lista de processos lê a cada*, *Serviços leem a cada*, *Monitor do sistema lê a cada*: com que frequência
   essas janelas se atualizam.
 - *Gerenciador de serviços*: com qual gerenciador de serviços a janela Serviços conversa.

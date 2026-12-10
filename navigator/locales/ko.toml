@@ -779,36 +779,6 @@ flag = "KR"
 "Delete directories with everything in them" = "디렉터리를 내용과 함께 삭제합니다"
 # navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "삭제"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
-"Encrypt Files" = "파일 암호화"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:29
-"Pr~o~gram" = "프로그램(~O~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:39
-"ag~e~" = "ag~e~"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
-"Encrypt ~t~o" = "암호화 방식(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
-"~P~assphrase" = "암호문(~P~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
-"~R~ecipients' keys" = "받는 사람 키(~R~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:64
-"Pa~s~sphrase" = "암호문(~S~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:74
-"~C~onfirm" = "확인(~C~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:85
-"Rec~i~pients" = "받는 사람(~I~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:93
-"Ke~y~s..." = "키(~Y~)..."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~A~SCII armor" = "ASCII 형식(~A~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:110
-"~D~elete originals" = "원본 삭제(~D~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Write the encrypted files as text (gpg names them .asc)" = "암호화한 파일을 텍스트로 씁니다 (gpg는 .asc로 이름 붙임)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:111
-"Remove each file once its encrypted copy is written" = "암호화한 사본을 쓴 뒤 각 원본을 삭제합니다"
 # navigator/widgets/file_ops/erase_query/erase_query.nml:16, navigator/widgets/file_ops/exists_query/exists_query.nml:12, navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:17 ...
 "Confirm" = "확인"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:20
@@ -1983,8 +1953,6 @@ flag = "KR"
 "Keep root open ~w~hile idle" = "유휴 중 root 유지(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "분 (0: 매번)"
-# navigator/widgets/setup/tools_page/tools_page.nml:26
-"~A~ge identity files" = "age 신원 파일(~A~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:36
 "~P~rocess list reads every" = "프로세스 목록 읽기 간격(~P~)"
 # navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
@@ -2403,16 +2371,6 @@ flag = "KR"
 "~V~erify" = "검증(~V~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:290
 "Hash the files a checksum list names again and check them" = "체크섬 목록에 있는 파일을 다시 해시해 확인합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:293
-"Encr~y~ption" = "암호화(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:295
-"~E~ncrypt..." = "암호화(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Encrypt the tagged files with gpg or age, each beside itself" = "표시한 파일을 gpg나 age로 각각 옆에 암호화합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:298
-"~D~ecrypt" = "복호화(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:300
-"Decrypt the tagged gpg or age files, each beside itself" = "표시한 gpg나 age 파일을 각각 옆에 복호화합니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:304
 "Convert ~t~ext..." = "텍스트 변환(~T~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:306
@@ -3183,8 +3141,6 @@ flag = "KR"
 "Not a regular file" = "일반 파일이 아닙니다"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "다른 프로그램이 잠갔습니다"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
-"no age identity file: set one in Options > Settings > Tools" = "age 신원 파일 없음: 옵션 > 설정 > 도구에서 지정하십시오"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name}이(가) 설치되어 있지 않습니다"
 # navigator/lib/file_ops/fileattr.py:401
@@ -3743,8 +3699,6 @@ flag = "KR"
 "File > Checksums > Calculate (not DN's)" = "파일 > 체크섬 > 계산 (DN에 없음)"
 # navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "파일 > 인코딩 > 텍스트 변환 (DN에 없음)"
-# navigator/settings.py:1178
-"File > Encryption (not DN's)" = "파일 > 암호화 (DN에 없음)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "패널 > 디렉터리 비교 > 동기화 (DN에 없음)"
 # navigator/settings.py:1216
@@ -4523,18 +4477,6 @@ flag = "KR"
 "{done:,} of {total:,} ({percent}%)" = "{total:,} 중 {done:,} ({percent}%)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "키"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
-"Name at least one recipient." = "받는 사람을 하나 이상 지정하십시오."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:53
-"Type a passphrase." = "암호문을 입력하십시오."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:55
-"The passphrases do not match." = "암호문이 일치하지 않습니다."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:50
-"{program} is not installed" = "{program}이(가) 설치되어 있지 않습니다"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:96
-"gpg has no key to encrypt to." = "gpg에 암호화할 키가 없습니다."
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:35
-"{program} is not installed: install the {package} package" = "{program}이(가) 설치되어 있지 않습니다: {package} 패키지를 설치하십시오"
 # navigator/widgets/file_ops/erase_query/erase_query.py:40
 "Directory {name}\nis not empty.\nDo you wish to delete it?" = "디렉터리 {name}이(가)\n비어 있지 않습니다.\n삭제하시겠습니까?"
 # navigator/widgets/file_ops/erase_query/erase_query.py:36
@@ -4787,10 +4729,6 @@ flag = "KR"
 "Cannot print {name}: {reason}" = "{name}을(를) 인쇄할 수 없습니다: {reason}"
 # navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "체크섬 계산 중"
-# navigator/widgets/manager/manager/encoding.py:602
-"Encrypting" = "암호화 중"
-# navigator/widgets/manager/manager/encoding.py:685
-"Decrypting" = "복호화 중"
 # navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "변환 중"
 # navigator/widgets/manager/manager/encoding.py:892
@@ -4803,10 +4741,6 @@ flag = "KR"
 "{n} file already so" = ["파일 {n}개는 이미 그러함"]
 # navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "텍스트 변환"
-# navigator/widgets/manager/manager/encoding.py:910
-"wrong passphrase" = "암호문이 틀림"
-# navigator/widgets/manager/manager/encoding.py:912
-"no secret key for it" = "그에 맞는 비밀 키 없음"
 # navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} 인코딩 중"
 # navigator/widgets/manager/manager/encoding.py:119
@@ -4833,30 +4767,14 @@ flag = "KR"
 "{n} checksum file could not be written:" = ["체크섬 파일 {n}개를 쓸 수 없습니다:"]
 # navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "체크섬 검증 중"
-# navigator/widgets/manager/manager/encoding.py:621
-"Encrypt them as root?" = "root로 암호화하시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:640
-"{n} file could not be encrypted:" = ["파일 {n}개를 암호화할 수 없습니다:"]
-# navigator/widgets/manager/manager/encoding.py:716
-"Decrypt them as root?" = "root로 복호화하시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:720
-"The passphrase is wrong. Type it again:" = "암호문이 틀렸습니다. 다시 입력:"
-# navigator/widgets/manager/manager/encoding.py:722
-"{n} file needs a passphrase:" = ["파일 {n}개에 암호문이 필요합니다:"]
-# navigator/widgets/manager/manager/encoding.py:750
-"{n} file could not be decrypted:" = ["파일 {n}개를 복호화할 수 없습니다:"]
 # navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} 나누는 중"
 # navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "체크섬 파일을 root로 쓰시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:723
-"Passphrase" = "암호문"
 # navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "인코딩이 {place}의 문자를 쓸 수 없음"
 # navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} 합치는 중"
-# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
-"No encrypted file is tagged or at the cursor" = "표시했거나 커서에 있는 암호화 파일이 없습니다"
 # navigator/widgets/manager/manager/erasing.py:115
 "OK to move {n} file to the Trash?" = ["파일 {n}개를 휴지통으로 옮겨도 됩니까?"]
 # navigator/widgets/manager/manager/erasing.py:117
@@ -4995,8 +4913,6 @@ flag = "KR"
 "Neither GIO nor KIO is installed" = "GIO도 KIO도 설치되어 있지 않습니다"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "열 그래픽 데스크톱이 없습니다"
-# navigator/widgets/manager/manager/manager.py:521
-"Neither gpg nor age is installed" = "gpg도 age도 설치되어 있지 않습니다"
 # navigator/widgets/manager/manager/manager.py:553, navigator/widgets/manager/manager/manager.py:542
 "This drive cannot hold links" = "이 드라이브는 링크를 둘 수 없습니다"
 # navigator/widgets/manager/manager/manager.py:554
@@ -6925,18 +6841,6 @@ flag = "KR"
 "What a file that is not UTF-8 is read as: utf-8 leaves it alone, or a code page" = "UTF-8이 아닌 파일을 읽는 방식: utf-8은 그대로, 또는 코드 페이지"
 # navigator/settings.py
 "A converted file keeps its modification time" = "변환한 파일의 수정 시각 유지"
-# navigator/settings.py
-"The program Encrypt runs" = "암호화가 실행하는 프로그램"
-# navigator/settings.py
-"Encrypt to a passphrase, or to recipients' keys" = "암호문으로, 또는 받는 사람 키로 암호화"
-# navigator/settings.py
-"Encrypted files are ASCII text (gpg: .asc)" = "암호화한 파일은 ASCII 텍스트 (gpg: .asc)"
-# navigator/settings.py
-"Encrypt removes each file once its encrypted copy is written" = "암호화는 암호화한 사본을 쓴 뒤 각 파일을 제거"
-# navigator/settings.py
-"The last recipients: gpg key IDs, or age keys or files of them, by spaces" = "마지막 받는 사람: gpg 키 ID, 또는 age 키나 그 파일, 공백으로 구분"
-# navigator/settings.py
-"age identity files Decrypt tries, by spaces; empty: $XDG_CONFIG_HOME/age/keys.txt if it is there" = "복호화가 시도할 age 신원 파일, 공백으로 구분. 비우면 $XDG_CONFIG_HOME/age/keys.txt가 있으면 그것"
 # navigator/settings.py
 "Which files and directories (ending in /) are compared; - before one leaves it out" = "비교할 파일과 디렉터리 (/로 끝남). 앞에 -는 제외"
 # navigator/settings.py

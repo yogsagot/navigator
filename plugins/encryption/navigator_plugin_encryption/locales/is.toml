@@ -1,0 +1,102 @@
+[meta]
+name = "Íslenska"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Dulkóða skrár"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "~F~orrit"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~D~ulkóða fyrir"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~L~ykilfrasi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "Lyklar ~v~iðtakenda"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "L~y~kilfrasi"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~S~taðfesta"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "V~i~ðtakendur"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Ly~k~lar..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII-brynja"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Eyða f~r~umritum"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Skrifa dulkóðuðu skrárnar sem texta (gpg nefnir þær .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Fjarlægja hverja skrá þegar dulkóðað afrit hennar er skrifað"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "~A~ge-auðkennisskrár"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Enginn skráastjóri opinn"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Hvorki gpg né age er uppsett"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Engar skrár eru merktar og bendillinn er á engri"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Engin dulkóðuð skrá er merkt eða við bendilinn"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "~D~ulkóðun"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~D~ulkóða..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Dulkóða merktu skrárnar með gpg eða age, hverja við hlið sér"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~A~fkóða"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Afkóða merktu gpg- eða age-skrárnar, hverja við hlið sér"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "engin age-auðkennisskrá: tilgreindu eina í Valkostir > Stillingar > Dulkóðun"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "{name} er ekki uppsett"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Lyklar"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Nefndu að minnsta kosti einn viðtakanda."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Sláðu inn lykilfrasa."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Lykilfrasarnir passa ekki saman."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "{program} er ekki uppsett"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "gpg hefur engan lykil til að dulkóða fyrir."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "{program} er ekki uppsett: settu upp pakkann {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Dulkóðar"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Afkóðar"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "rangur lykilfrasi"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "enginn leynilykill fyrir hana"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Dulkóða þær sem root?"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["Ekki tókst að dulkóða {n} skrá:", "Ekki tókst að dulkóða {n} skrár:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Afkóða þær sem root?"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Lykilfrasinn er rangur. Sláðu hann inn aftur:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} skrá þarf lykilfrasa:", "{n} skrár þurfa lykilfrasa:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["Ekki tókst að afkóða {n} skrá:", "Ekki tókst að afkóða {n} skrár:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Eyðing"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Lykilfrasi"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Dulkóðun"

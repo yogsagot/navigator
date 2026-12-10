@@ -1,0 +1,102 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:18
+"Encrypt Files" = "Κρυπτογράφηση αρχείων"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:29
+"Pr~o~gram" = "Π~ρ~όγραμμα"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"~G~nuPG (gpg)" = "~G~nuPG (gpg)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:39
+"ag~e~" = "ag~e~"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:46
+"Encrypt ~t~o" = "~Μ~έθοδος"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56, navigator_plugin_encryption/operations.py:171
+"~P~assphrase" = "~Φ~ράση πρόσβασης"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:56
+"~R~ecipients' keys" = "~Κ~λειδιά παραληπτών"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:64
+"Pa~s~sphrase" = "Φρά~σ~η πρόσβασης"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:74
+"~C~onfirm" = "~Ε~πιβεβαίωση"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:85
+"Rec~i~pients" = "~Π~αραλήπτες"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:93
+"Ke~y~s..." = "Κ~λ~ειδιά..."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~A~SCII armor" = "~A~SCII armor"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:110
+"~D~elete originals" = "Διαγραφή ~α~ρχικών"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Write the encrypted files as text (gpg names them .asc)" = "Εγγραφή των κρυπτογραφημένων αρχείων ως κείμενο (το gpg τα λέει .asc)"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.nml:111
+"Remove each file once its encrypted copy is written" = "Διαγραφή κάθε αρχείου μόλις γραφτεί το κρυπτογραφημένο αντίγραφό του"
+# navigator_plugin_encryption/settings_page/settings_page.nml:22
+"~A~ge identity files" = "Αρχεία ταυτότητας ~a~ge"
+# navigator_plugin_encryption/__init__.py:36
+"No file manager is open" = "Κανένας διαχειριστής αρχείων δεν είναι ανοιχτός"
+# navigator_plugin_encryption/__init__.py:38
+"Neither gpg nor age is installed" = "Ούτε το gpg ούτε το age είναι εγκατεστημένο"
+# navigator_plugin_encryption/__init__.py:41
+"No files are tagged, and the cursor is on none" = "Κανένα αρχείο δεν είναι επισημασμένο, και ο δρομέας δεν είναι σε κάποιο"
+# navigator_plugin_encryption/__init__.py:44, navigator_plugin_encryption/operations.py:139
+"No encrypted file is tagged or at the cursor" = "Κανένα κρυπτογραφημένο αρχείο δεν είναι επισημασμένο ή στον δρομέα"
+# navigator_plugin_encryption/__init__.py:81
+"Encr~y~ption" = "Κ~ρ~υπτογράφηση"
+# navigator_plugin_encryption/__init__.py:84
+"~E~ncrypt..." = "~Κ~ρυπτογράφηση..."
+# navigator_plugin_encryption/__init__.py:84
+"Encrypt the tagged files with gpg or age, each beside itself" = "Κρυπτογράφηση των επισημασμένων αρχείων με gpg ή age, το καθένα δίπλα του"
+# navigator_plugin_encryption/__init__.py:85
+"~D~ecrypt" = "~Α~ποκρυπτογράφηση"
+# navigator_plugin_encryption/__init__.py:85
+"Decrypt the tagged gpg or age files, each beside itself" = "Αποκρυπτογράφηση των επισημασμένων αρχείων gpg ή age, το καθένα δίπλα του"
+# navigator_plugin_encryption/commands.py:17
+"Encrypt" = ""
+# navigator_plugin_encryption/commands.py:28
+"Decrypt" = ""
+# navigator_plugin_encryption/encrypt.py:67, navigator_plugin_encryption/operations.py:31
+"no age identity file: set one in Options > Settings > Encryption" = "κανένα αρχείο ταυτότητας age: ορίστε ένα στο Επιλογές > Ρυθμίσεις > Κρυπτογράφηση"
+# navigator_plugin_encryption/encrypt.py:640, navigator_plugin_encryption/encrypt.py:667
+"{name} is not installed" = "Το {name} δεν είναι εγκατεστημένο"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:103
+"Keys" = "Κλειδιά"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:57
+"Name at least one recipient." = "Ορίστε τουλάχιστον έναν παραλήπτη."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:53
+"Type a passphrase." = "Πληκτρολογήστε μια φράση πρόσβασης."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:55
+"The passphrases do not match." = "Οι φράσεις πρόσβασης δεν ταιριάζουν."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:50
+"{program} is not installed" = "Το {program} δεν είναι εγκατεστημένο"
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:98
+"gpg has no key to encrypt to." = "Το gpg δεν έχει κλειδί για κρυπτογράφηση."
+# navigator_plugin_encryption/encrypt_dialog/encrypt_dialog.py:35
+"{program} is not installed: install the {package} package" = "Το {program} δεν είναι εγκατεστημένο: εγκαταστήστε το πακέτο {package}"
+# navigator_plugin_encryption/operations.py:67
+"Encrypting" = "Κρυπτογράφηση"
+# navigator_plugin_encryption/operations.py:131
+"Decrypting" = "Αποκρυπτογράφηση"
+# navigator_plugin_encryption/operations.py:30
+"wrong passphrase" = "λάθος φράση πρόσβασης"
+# navigator_plugin_encryption/operations.py:32
+"no secret key for it" = "κανένα μυστικό κλειδί γι' αυτό"
+# navigator_plugin_encryption/operations.py:86
+"Encrypt them as root?" = "Κρυπτογράφηση τους ως root;"
+# navigator_plugin_encryption/operations.py:105
+"{n} file could not be encrypted:" = ["{n} αρχείο δεν κρυπτογραφήθηκε:", "{n} αρχεία δεν κρυπτογραφήθηκαν:"]
+# navigator_plugin_encryption/operations.py:162
+"Decrypt them as root?" = "Αποκρυπτογράφηση τους ως root;"
+# navigator_plugin_encryption/operations.py:166
+"The passphrase is wrong. Type it again:" = "Η φράση πρόσβασης είναι λάθος. Πληκτρολογήστε την ξανά:"
+# navigator_plugin_encryption/operations.py:168
+"{n} file needs a passphrase:" = ["{n} αρχείο χρειάζεται φράση πρόσβασης:", "{n} αρχεία χρειάζονται φράση πρόσβασης:"]
+# navigator_plugin_encryption/operations.py:196
+"{n} file could not be decrypted:" = ["{n} αρχείο δεν αποκρυπτογραφήθηκε:", "{n} αρχεία δεν αποκρυπτογραφήθηκαν:"]
+# navigator_plugin_encryption/operations.py:91
+"Erase" = "Διαγραφή"
+# navigator_plugin_encryption/operations.py:169
+"Passphrase" = "Φράση πρόσβασης"
+# navigator_plugin_encryption/settings.py:17
+"Encryption" = "Κρυπτογράφηση"
