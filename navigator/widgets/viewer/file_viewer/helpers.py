@@ -13,7 +13,7 @@ from navkit.bidi import order_cells
 from navml.background import Background
 
 from navigator.lib import highlight
-from navigator.lib.viewer import image, markdown, pdf, registry, rst
+from navigator.lib.viewer import image, markdown, registry
 from navigator.lib.viewer.layout import Layout
 from navigator.lib.viewer import NotYet
 
@@ -48,11 +48,11 @@ REMOTE_LEX_AHEAD = 128 * 1024
 #: How much of the file's start is read for its ``#!`` line.
 HEAD = 256
 
-#: The thread a Markdown, reStructuredText, HTML or PDF file is read and laid out on.
+#: The thread a Markdown or HTML file -- or a plugin's format -- is read and laid out on.
 _RENDERER = Background("nav-view-render", workers=1)
 
 #: How each format a file can be rendered as is laid out.
-RENDERERS = {"markdown": markdown.render, "rst": rst.render, "html": None, "pdf": pdf.render}
+RENDERERS = {"markdown": markdown.render, "html": None}
 
 
 def _renderer(format: str) -> Any:

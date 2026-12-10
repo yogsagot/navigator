@@ -17,11 +17,6 @@ pygments>=2.21
 watchdog>=6
 # F3's Markdown rendering (tests/test_viewer_markdown.py).
 markdown-it-py>=3.0
-# ... and reStructuredText (tests/test_viewer_rst.py).
-docutils>=0.18
-# ... and a PDF's text (tests/test_viewer_pdf.py).  Pure Python; only an
-# AES-encrypted PDF would want `cryptography', and without it shows its source.
-pypdf>=4
 # Right-to-left text (`navkit.bidi`): python-bidi's Unicode Bidi Algorithm puts
 # Hebrew and Arabic in visual order, and arabic-reshaper gives each Arabic
 # letter the form its neighbours call for, since few terminals do either well

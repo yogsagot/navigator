@@ -70,7 +70,7 @@ def viewers_for(name: str) -> list[ViewerKind]:
 @dataclass(frozen=True)
 class MarkupFormat:
     """A format F3's Markup view lays out: files whose name matches *masks*,
-    when none of Navigator's five does, rendered by ``render(data, width, *,
+    when none of Navigator's three does, rendered by ``render(data, width, *,
     codec, unicode)`` -- on a thread, as :func:`navigator.lib.viewer.markdown.render`
     is -- into a ``Layout``.  *label* names it in the mark (``{Org}``) and *short*
     in the Options menu.  *limit* is the largest file it renders, in bytes; 0
@@ -89,7 +89,7 @@ class MarkupFormat:
 MARKUP_FORMATS: dict[str, MarkupFormat] = {}
 
 #: What Navigator's own formats are called, which a plugin's may not be.
-BUILT_IN_FORMATS = ("image", "pdf", "html", "rst", "markdown")
+BUILT_IN_FORMATS = ("image", "html", "markdown")
 
 
 def register_markup_format(name: str, masks: str, render: Callable[..., Any], *, label: str, short: str = "",

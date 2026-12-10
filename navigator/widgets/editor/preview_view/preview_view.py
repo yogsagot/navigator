@@ -40,7 +40,7 @@ SETTLE = 0.15
 #: Navigator's formats a preview renders: text laid out from the text alone.
 #: Not ``pdf`` nor ``image``, which want the file's bytes as written or the
 #: terminal's graphics.  A plugin's (``navigator.lib.viewer.registry``) too.
-FORMATS = ("markdown", "html", "rst")
+FORMATS = ("markdown", "html")
 
 
 def preview_format(path: Any) -> str:

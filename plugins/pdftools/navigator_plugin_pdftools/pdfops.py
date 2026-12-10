@@ -1,4 +1,4 @@
-"""What is done to PDF files, with pypdf (one of Navigator's own
+"""What is done to PDF files, with pypdf (the plugin's dependency; once one of Navigator's own
 dependencies): merge, split, extract and rotate pages, encrypt and decrypt.
 
 Each operation works out every file it will write before it writes any, and

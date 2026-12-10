@@ -1971,12 +1971,8 @@ flag = "AZ"
 "Masks, separated by ;" = "; ilə ayrılmış maskalar"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "~M~arkdown"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "~r~eStructuredText"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "~H~TML"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "~P~DF"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "Şə~k~illər"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3655,8 +3651,6 @@ flag = "AZ"
 "Could not find MEMO file" = "MEMO faylı tapılmadı"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG-dən başqa şəkillər üçün Pillow lazımdır: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "Səhifə {page} / {pages}"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Görünüş -- --theme, --palette, --colors, --glyphs, --marks və --dim-modal bayraqları"
 # navigator/settings.py:323
@@ -4259,14 +4253,10 @@ flag = "AZ"
 "Writing file" = "Fayl yazılır"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Mətn"
 # navigator/widgets/editor/option_items.py:102
@@ -5982,8 +5972,6 @@ flag = "AZ"
 "Not a markup file, or too big to render" = "Markup faylı deyil və ya işləmək üçün çox böyükdür"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Şəkil"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6619,17 +6607,9 @@ flag = "AZ"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "F3-ün Markdown kimi işlədiyi fayllar, ';' ilə ayrılmış maskalar"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 reStructuredText faylını mənbəyi əvəzinə işləyir -- bölmələr, siyahılar, cədvəllər"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "F3-ün reStructuredText kimi işlədiyi fayllar, ';' ilə ayrılmış maskalar"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 HTML faylını mənbəyi əvəzinə mətn brauzeri kimi işləyir -- başlıqlar, siyahılar, cədvəllər"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "F3-ün HTML kimi işlədiyi fayllar, ';' ilə ayrılmış maskalar"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 PDF faylının mətnini mənbəyi əvəzinə səhifə-səhifə göstərir"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "F3-ün PDF kimi işlədiyi fayllar, ';' ilə ayrılmış maskalar"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 və tez baxış şəkli, onu çəkə bilən terminalda, şəkil kimi göstərir"
 # navigator/settings.py

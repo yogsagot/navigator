@@ -47,11 +47,9 @@ WRAP = ("↩", icons.OPTION_WRAP)
 BRACKETS = ("()", icons.OPTION_BRACKETS)
 HIGHLIGHT = ("§", icons.OPTION_HIGHLIGHT)
 HIDDEN = ("¶", icons.OPTION_HIDDEN)
-#: The Markdown mark, ``M↓``, a tag for HTML, ``rST`` and ``PDF``.
+#: The Markdown mark, ``M↓``, and a tag for HTML.
 MARKDOWN = ("M↓", icons.OPTION_MARKDOWN)
 HTML = ("</>", icons.OPTION_HTML)
-RST = ("rST", icons.OPTION_RST)
-PDF = ("PDF", icons.OPTION_PDF)
 IMAGE = ("Img", icons.OPTION_IMAGE)
 #: The editor's split preview: two columns side by side.
 PREVIEW = ("‖", icons.OPTION_PREVIEW)
@@ -123,14 +121,10 @@ def editor_items(editor: Any) -> tuple[OptionItem, ...]:
 def _format_label(viewer: Any) -> str:
     """Markup view's switch, spelled for the format it renders."""
     format = viewer.render_format
-    if format == "pdf":
-        return option_label(tr("PDF"), PDF, viewer.glyphs)
     if format == "image":
         return option_label(tr("Img"), IMAGE, viewer.glyphs)
     if format == "html":
         return option_label(tr("HTML"), HTML, viewer.glyphs)
-    if format == "rst":
-        return option_label(tr("RST"), RST, viewer.glyphs)
     added = registry.MARKUP_FORMATS.get(format)
     if added is not None:
         return option_label(added.short or added.label, MARKDOWN, viewer.glyphs)
@@ -139,7 +133,7 @@ def _format_label(viewer: Any) -> str:
 
 def viewer_items(viewer: Any) -> tuple[OptionItem, ...]:
     """The viewer's: the mode, Wrap, Syntax highlight, Hidden characters, the
-    encoding, the file type and Markup view (``MD``, ``RST`` or ``HTML``)."""
+    encoding, the file type and Markup view (``MD``, ``HTML`` or a plugin format's)."""
     def switch(command: Any, word: Any, spellings: tuple[str, str], tooltip: Any) -> OptionItem:
         return OptionItem(command, lambda: option_label(word(), spellings, viewer.glyphs), tooltip=tooltip)
 

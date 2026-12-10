@@ -210,5 +210,5 @@ def test_a_plugins_markup_format_is_rendered_in_the_preview_and_rst_too(place):
     assert seen["shout"] == "QUIET WORDS"
     from navigator.widgets.editor.preview_view import preview_format
 
-    assert preview_format(place / "notes.rst") == "rst"
+    assert preview_format(place / "notes.html") == "html"
     assert preview_format(place / "notes.txt") == ""

@@ -53,7 +53,7 @@ class MarkupFormat
 ```
 
 A format F3's Markup view lays out: files whose name matches *masks*,
-when none of Navigator's five does, rendered by ``render(data, width, *,
+when none of Navigator's three does, rendered by ``render(data, width, *,
 codec, unicode)`` -- on a thread, as [`navigator.lib.viewer.markdown.render()`](markdown.md#render)
 is -- into a `Layout`.  *label* names it in the mark (`{Org}`) and *short*
 in the Options menu.  *limit* is the largest file it renders, in bytes; 0
@@ -171,7 +171,7 @@ MARKUP_FORMATS: dict[str, MarkupFormat] = {}
 ### `BUILT_IN_FORMATS`
 
 ```python
-BUILT_IN_FORMATS = ('image', 'pdf', 'html', 'rst', 'markdown')
+BUILT_IN_FORMATS = ('image', 'html', 'markdown')
 ```
 
 What Navigator's own formats are called, which a plugin's may not be.

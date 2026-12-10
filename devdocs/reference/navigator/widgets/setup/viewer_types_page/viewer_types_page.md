@@ -15,7 +15,7 @@ masks -- the rest of `[viewer]` is *Editor/Viewer*'s, the two merged.
 class ViewerTypesPage(SettingsPage)
 ```
 
-The seven render switches with their masks, and SQLite's masks: each
+The five render switches with their masks, and SQLite's masks: each
 says what it edits (`key:`); the masks are tidied here.
 
 Markup: [`viewer_types_page.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/viewer_types_page/viewer_types_page.nml)
@@ -46,12 +46,8 @@ The caption on its tab, which *Settings* gives it.
 - `masks_heading`: `StaticText`
 - `markdown`: `CheckBoxes`
 - `markdown_masks`: `InputLine`
-- `rst`: `CheckBoxes`
-- `rst_masks`: `InputLine`
 - `html`: `CheckBoxes`
 - `html_masks`: `InputLine`
-- `pdf`: `CheckBoxes`
-- `pdf_masks`: `InputLine`
 - `images`: `CheckBoxes`
 - `images_masks`: `InputLine`
 - `tables`: `CheckBoxes`
@@ -95,7 +91,7 @@ A `;`-list as typed, blanks around each mask let go; empty is none.
 ### `FORMATS`
 
 ```python
-FORMATS = ('markdown', 'rst', 'html', 'pdf', 'images', 'tables', 'structured')
+FORMATS = ('markdown', 'html', 'images', 'tables', 'structured')
 ```
 
 The formats with a switch, by the name their settings share

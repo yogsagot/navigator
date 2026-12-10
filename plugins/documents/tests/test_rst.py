@@ -4,13 +4,11 @@ from __future__ import annotations
 
 import pytest
 
-from conftest import IDLE, FakeTerminal, Until, run_app
+from conftest import IDLE, STARTED, Until, navigator, run_app, switch
 from navkit.events import KeyEvent
 from navkit.screen import ScreenBuffer
 
-from navigator.__main__ import Navigator
-from navigator.lib.viewer.rst import render
-from navigator.settings import SETTINGS
+from navigator_plugin_documents.formats.rst import render
 
 
 def texts(source: str, width: int = 40, **kwargs) -> list[str]:
@@ -111,12 +109,8 @@ def files(tmp_path, monkeypatch):
     return tmp_path
 
 
-def navigator(path) -> Navigator:
-    return Navigator(path, path, terminal=FakeTerminal(80, 24))
-
-
 def screen(app) -> ScreenBuffer:
-    from conftest import settle
+    from navigator.testing import settle
 
     buffer = ScreenBuffer(80, 24)
     app.shell.layout(80, 24)
@@ -147,22 +141,21 @@ def test_f3_renders_a_rst_file_and_shift_f3_shows_its_source(files):
     app = navigator(files)
     seen = {}
     run_app(app, [
-        KeyEvent("end"), KeyEvent("f3"), IDLE, RENDERED,
+        STARTED, KeyEvent("end"), KeyEvent("f3"), IDLE, RENDERED,
         lambda a: seen.update(rendered=screen(a), format=opened(a).viewer.render_format),
         KeyEvent("f3", shift=True), IDLE,
         lambda a: seen.update(source=screen(a)),
     ])
-    assert seen["format"] == "rst"
+    assert seen["format"] == "plugin_documents_rst"
     assert inside(seen["rendered"], 2) == "Title"
     assert "{reST}" in row_of(seen["rendered"], 21)
     assert inside(seen["source"], 2) == "Title"
     assert inside(seen["source"], 3) == "====="
 
 
-def test_the_rst_setting_off_opens_the_source(files, monkeypatch):
-    monkeypatch.setattr(SETTINGS.viewer, "render_rst", False)
+def test_the_rst_setting_off_opens_the_source(files):
     app = navigator(files)
     seen = []
-    run_app(app, [KeyEvent("end"), KeyEvent("f3"), IDLE,
+    run_app(app, [STARTED, lambda a: switch(a, render_rst=False), KeyEvent("end"), KeyEvent("f3"), IDLE,
                   lambda a: seen.append((opened(a).viewer.rendered, inside(screen(a), 3)))])
     assert seen == [(False, "=====")]

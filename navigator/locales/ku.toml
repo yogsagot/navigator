@@ -1970,12 +1970,8 @@ name = "Kurmancî"
 "Masks, separated by ;" = "Mask, bi ; veqetandî"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "~M~arkdown"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "~r~eStructuredText"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "~H~TML"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "~P~DF"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "~W~êne"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3654,8 +3650,6 @@ name = "Kurmancî"
 "Could not find MEMO file" = "Pelê MEMO nehat dîtin"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "Wêneyên ji bilî PNG Pillow dixwazin: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "Rûpela {page} ji {pages}"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Xuyang -- alayên --theme, --palette, --colors, --glyphs, --marks û --dim-modal"
 # navigator/settings.py:323
@@ -4258,14 +4252,10 @@ name = "Kurmancî"
 "Writing file" = "Pel tê nivîsandin"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "Wên"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Nivîs"
 # navigator/widgets/editor/option_items.py:102
@@ -5981,8 +5971,6 @@ name = "Kurmancî"
 "Not a markup file, or too big to render" = "Ne pelê nîşankirinê ye, an ji bo amadekirinê pir mezin e"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Wêne"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6618,17 +6606,9 @@ name = "Kurmancî"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "Pelên ku F3 wekî Markdown amade dike, mask bi ';' veqetandî"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 pelekî reStructuredText amade dike -- beş, lîste, tablo -- li şûna çavkaniya wê"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "Pelên ku F3 wekî reStructuredText amade dike, mask bi ';' veqetandî"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 pelekî HTML wek gerokeke nivîsê amade dike -- sernav, lîste, tablo -- li şûna çavkaniya wê"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "Pelên ku F3 wekî HTML amade dike, mask bi ';' veqetandî"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 nivîsa pelekî PDF rûpel bi rûpel nîşan dide, li şûna çavkaniya wê"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "Pelên ku F3 wekî PDF amade dike, mask bi ';' veqetandî"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 û dîtina bilez wêneyekê wekî wêne nîşan didin, li ser termînaleke ku dikare xêz bike"
 # navigator/settings.py

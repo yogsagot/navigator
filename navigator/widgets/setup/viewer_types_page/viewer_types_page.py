@@ -10,7 +10,7 @@ from navigator.widgets.setup.settings_page import SettingsPage
 
 #: The formats with a switch, by the name their settings share
 #: (``render_<name>``, ``<name>_masks``) -- the page's rows, top to bottom.
-FORMATS = ("markdown", "rst", "html", "pdf", "images", "tables", "structured")
+FORMATS = ("markdown", "html", "images", "tables", "structured")
 
 #: ``images``' masks are ``image_masks``, ``tables``' ``table_masks``.
 MASKS = {"images": "image_masks", "tables": "table_masks"}
@@ -22,7 +22,7 @@ def masks_of(name: str) -> str:
 
 
 class ViewerTypesPage(SettingsPage):
-    """The seven render switches with their masks, and SQLite's masks: each
+    """The five render switches with their masks, and SQLite's masks: each
     says what it edits (``key:``); the masks are tidied here."""
 
     def accept(self) -> dict[str, Any]:

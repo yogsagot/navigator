@@ -22,3 +22,7 @@ segno>=1.6
 # (the code is not clean under it; see there).  The pip package fetches its
 # Node.js runtime on first use.
 pyright>=1.1.414
+# The documents plugin's reStructuredText and PDF (plugins/documents/tests), the pdftools plugin, and Ctrl+L's
+# PDF details (tests/test_mediainfo.py): Navigator's own dependencies until those formats became a plugin's.
+docutils>=0.18
+pypdf>=4

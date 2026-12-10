@@ -259,7 +259,7 @@ Seconds after the last change before the text is rendered again.
 ### `FORMATS`
 
 ```python
-FORMATS = ('markdown', 'html', 'rst')
+FORMATS = ('markdown', 'html')
 ```
 
 Navigator's formats a preview renders: text laid out from the text alone.

@@ -1,4 +1,4 @@
-"""View > Markup view: Markdown, reST, HTML and PDF rendered, pictures, and showing a search hit
+"""View > Markup view: Markdown and HTML (and plugins' formats) rendered, pictures, and showing a search hit
 in them.
 
 A mixin of :class:`FileViewer` (``navkit.widget.Mixin``): methods only; its state,
@@ -21,7 +21,7 @@ from navkit.screen import Surface
 from navml.background import Outcome
 
 from navigator.settings import SETTINGS
-from navigator.lib.viewer import image, markdown, pdf, registry, rst
+from navigator.lib.viewer import image, markdown, registry
 from navigator.lib.viewer.layout import RENDER_LIMIT
 from navigator.lib.viewer import WHOLE_LINE
 from navigator.widgets.viewer.file_viewer.helpers import _RENDERER, _lay_out, _picture, _when_here
@@ -35,24 +35,23 @@ else:
 
 
 class MarkupView(_Base):
-    """View > Markup view: Markdown, reST, HTML and PDF rendered, pictures, and showing a search hit"""
+    """View > Markup view: Markdown and HTML (and plugins' formats) rendered, pictures, and showing a search hit"""
 
-    # -- Markup view: Markdown, reST, HTML and PDF rendered ---------------------
+    # -- Markup view: Markdown, HTML and plugins' formats rendered -------------
 
     @staticmethod
     def format_by_name(path: Path | str | None) -> str:
-        """The format *path* is rendered in when it opens -- ``pdf``,
-        ``html``, ``rst`` or ``markdown`` -- or "" for none: its name one of
-        ``[viewer]``'s ``pdf_masks``, ``html_masks``, ``rst_masks`` or
-        ``markdown_masks``, that format's switch on."""
+        """The format *path* is rendered in when it opens -- ``image``,
+        ``html`` or ``markdown``, or a plugin's (the documents plugin's
+        reStructuredText and PDF) -- or "" for none: its name one of
+        ``[viewer]``'s ``image_masks``, ``html_masks`` or ``markdown_masks``,
+        that format's switch on, else a plugin format's masks."""
         if path is None:
             return ""
         settings = SETTINGS.viewer
         name = Path(path).name.lower()
         for format, on, masks in (("image", settings.render_images, settings.image_masks),
-                                  ("pdf", settings.render_pdf, settings.pdf_masks),
                                   ("html", settings.render_html, settings.html_masks),
-                                  ("rst", settings.render_rst, settings.rst_masks),
                                   ("markdown", settings.render_markdown, settings.markdown_masks)):
             if on and any(fnmatch.fnmatchcase(name, mask.strip().lower())
                           for mask in masks.split(";") if mask.strip()):
@@ -61,31 +60,26 @@ class MarkupView(_Base):
         return registry.markup_format_for(name) if registry.MARKUP_FORMATS else ""
 
     def format_label(self) -> str:
-        """What the mark calls the format: *Image*, *PDF*, *HTML*, *reST*, *Markdown*."""
+        """What the mark calls the format: *Image*, *HTML*, *Markdown*, or a plugin format's label."""
         format = self.render_format
         if format == "image":
             return tr("Image")
-        if format == "pdf":
-            return tr("PDF")
         if format == "html":
             return tr("HTML")
-        if format == "rst":
-            return tr("reST")
         added = registry.MARKUP_FORMATS.get(format)
         return added.label if added is not None else tr("Markdown")
 
     @property
     def can_render(self) -> bool:
         """Whether this file can be rendered at all: no bigger than
-        ``RENDER_LIMIT`` (a PDF, ``PDF_LIMIT``; a plugin's format, its own
-        ``limit`` when it set one), since it is read and parsed whole.  A picture wants ``IMAGE_LIMIT``, a terminal that draws
+        ``RENDER_LIMIT`` (a plugin's format, its own ``limit`` when it set one), since it is read and parsed whole.  A picture wants ``IMAGE_LIMIT``, a terminal that draws
         pictures, and Pillow unless it is a PNG on kitty."""
         format = self.render_format
         if format == "image":
             return (self.source is not None and self.size <= image.IMAGE_LIMIT
                     and image.can_show(self.source.path.name, self.graphics))
         added = registry.MARKUP_FORMATS.get(format)
-        limit = pdf.PDF_LIMIT if format == "pdf" else (added.limit if added is not None and added.limit else RENDER_LIMIT)
+        limit = added.limit if added is not None and added.limit else RENDER_LIMIT
         return self.source is not None and self.size <= limit
 
     def render_refusal(self) -> str:

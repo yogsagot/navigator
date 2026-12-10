@@ -6,12 +6,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-pdftools"
-version = "0.1.5"
+version = "0.1.6"
 description = "PDF tools for Navigator: merge, split, extract and rotate pages, encrypt and decrypt"
 license = "MIT"
 requires-python = ">=3.12"
-# Never navigator-fm: a plugin runs inside Navigator.  pypdf, one of Navigator's own dependencies, does the work.
-dependencies = []
+# Never navigator-fm: a plugin runs inside Navigator.  pypdf does the work (Navigator's own dependency until
+# 2026-12-10, when F3's PDF reading became the documents plugin's).
+dependencies = ["pypdf>=4"]
 
 [project.urls]
 Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/pdftools"

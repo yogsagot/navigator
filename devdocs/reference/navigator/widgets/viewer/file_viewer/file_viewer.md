@@ -60,9 +60,9 @@ The inside of a viewer window: a file's rows, and the keys that move them.
 | [`cycle_filter()`](moving.md#movingcycle_filter) | [`Moving`](moving.md#moving) | F6: no filter, `{ASCII}`, `{Printable}`. |
 | [`set_encoding()`](moving.md#movingset_encoding) | [`Moving`](moving.md#moving) | Read the file in *codec* from now on: `SetXlatFile`. |
 | [`set_filter()`](moving.md#movingset_filter) | [`Moving`](moving.md#moving) | The filter F6 cycles set to *filter*, an index into `FILTER_TAGS`; `ValueError` on any other. |
-| [`format_by_name()`](markup_view.md#markupviewformat_by_name) | [`MarkupView`](markup_view.md#markupview) | The format *path* is rendered in when it opens -- `pdf`, `html`, `rst` or `markdown` -- or "" for none: its name one of `[viewer]`'s `pdf_masks`, `html_masks`, `rst_masks` or `markdown_masks`, that format's switch on. |
-| [`format_label()`](markup_view.md#markupviewformat_label) | [`MarkupView`](markup_view.md#markupview) | What the mark calls the format: *Image*, *PDF*, *HTML*, *reST*, *Markdown*. |
-| [`can_render`](markup_view.md#markupviewcan_render) | [`MarkupView`](markup_view.md#markupview) | Whether this file can be rendered at all: no bigger than `RENDER_LIMIT` (a PDF, `PDF_LIMIT`; a plugin's format, its own `limit` when it set one), since it is read and parsed whole. |
+| [`format_by_name()`](markup_view.md#markupviewformat_by_name) | [`MarkupView`](markup_view.md#markupview) | The format *path* is rendered in when it opens -- `image`, `html` or `markdown`, or a plugin's (the documents plugin's reStructuredText and PDF) -- or "" for none: its name one of `[viewer]`'s `image_masks`, `html_masks` or `markdown_masks`, that format's switch on, else a plugin format's masks. |
+| [`format_label()`](markup_view.md#markupviewformat_label) | [`MarkupView`](markup_view.md#markupview) | What the mark calls the format: *Image*, *HTML*, *Markdown*, or a plugin format's label. |
+| [`can_render`](markup_view.md#markupviewcan_render) | [`MarkupView`](markup_view.md#markupview) | Whether this file can be rendered at all: no bigger than `RENDER_LIMIT` (a plugin's format, its own `limit` when it set one), since it is read and parsed whole. |
 | [`render_refusal()`](markup_view.md#markupviewrender_refusal) | [`MarkupView`](markup_view.md#markupview) | Why *Markup view* is greyed for this file, or "" when it is not. |
 | [`graphics`](markup_view.md#markupviewgraphics) | [`MarkupView`](markup_view.md#markupview) | How the terminal draws a picture -- `kitty`, `sixel` -- or "". |
 | [`showing_picture`](markup_view.md#markupviewshowing_picture) | [`MarkupView`](markup_view.md#markupview) | Whether the file is painted as a picture: text mode, *Markup view* on for a picture, and the picture in. |
@@ -280,7 +280,7 @@ lexing thread has said: what the option strip shows as the file type.
 rendered: bool = reactive(False)
 ```
 
-View > *Markup view*: a Markdown, reST, HTML or PDF file rendered rather than its
+View > *Markup view*: a Markdown or HTML file -- or a plugin's format -- rendered rather than its
 source, in text mode -- a departure.  Seeded by [`open()`](#filevieweropen) from
 `[viewer]`'s `render_markdown`/`markdown_masks` and
 `render_html`/`html_masks`.

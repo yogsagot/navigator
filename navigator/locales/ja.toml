@@ -1971,12 +1971,8 @@ flag = "JP"
 "Masks, separated by ;" = "マスク (; で区切る)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "Markdown(~M~)"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "reStructuredText(~R~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "HTML(~H~)"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "PDF(~P~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "画像(~I~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3655,8 +3651,6 @@ flag = "JP"
 "Could not find MEMO file" = "MEMO ファイルが見つかりません"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG 以外の画像には Pillow が必要です: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "{page} / {pages} ページ"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "外観 -- --theme、--palette、--colors、--glyphs、--marks、--dim-modal フラグ"
 # navigator/settings.py:323
@@ -4259,14 +4253,10 @@ flag = "JP"
 "Writing file" = "ファイルを書き込み中"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "画像"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "テキスト"
 # navigator/widgets/editor/option_items.py:102
@@ -5982,8 +5972,6 @@ flag = "JP"
 "Not a markup file, or too big to render" = "マークアップファイルでないか、大きすぎて整形できません"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "画像"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6619,17 +6607,9 @@ flag = "JP"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "F3 が Markdown として整形するファイル (';' 区切りのマスク)"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 で reStructuredText ファイルをソースではなく整形表示 (セクション、リスト、表)"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "F3 が reStructuredText として整形するファイル (';' 区切りのマスク)"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 で HTML ファイルをソースではなくテキストブラウザのように整形表示 (見出し、リスト、表)"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "F3 が HTML として整形するファイル (';' 区切りのマスク)"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 で PDF ファイルをソースではなくページごとのテキストで表示"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "F3 が PDF として表示するファイル (';' 区切りのマスク)"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 とクイックビューは、描画できる端末で画像を画像として表示します"
 # navigator/settings.py

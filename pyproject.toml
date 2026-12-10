@@ -61,9 +61,9 @@ classifiers = [
 # that Ctrl+O can show its output -- Pygments the lexers behind the editor's
 # and viewer's syntax highlighting (`navigator.lib.highlight`), where DN had
 # DN.HGL, and watchdog what tells a panel its directory changed
-# (`navigator.lib.system.dirwatch`, *Auto refresh panels*); markdown-it-py and
-# docutils read Markdown and reStructuredText for F3's *Markup view*, pypdf a
-# PDF's text there; python-bidi (held at the last pure-Python release, see
+# (`navigator.lib.system.dirwatch`, *Auto refresh panels*); markdown-it-py
+# reads Markdown for F3's *Markup view* (reStructuredText and PDF are the
+# documents plugin's); python-bidi (held at the last pure-Python release, see
 # requirements.txt) and arabic-reshaper lay out right-to-left text
 # (`navkit.bidi`); PyYAML reads YAML for F3's structured view.  All are pure
 # Python (PyYAML's C speed-up is used when its wheel has it, never needed).  Everything else is stdlib.  Test
@@ -71,7 +71,7 @@ classifiers = [
 # mirrors it.
 dependencies = [
     "pyte>=0.8.2", "pygments>=2.21", "watchdog>=6",
-    "markdown-it-py>=3.0", "docutils>=0.18", "pypdf>=4",
+    "markdown-it-py>=3.0",
     "python-bidi>=0.4.2,<0.5", "arabic-reshaper>=3.0", "PyYAML>=6",
 ]
 
@@ -82,7 +82,7 @@ nml = "navigator.lib.highlight.lexers:NmlLexer"
 nss = "navigator.lib.highlight.lexers:NssLexer"
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "build>=1.0", "paramiko>=3.4", "pyftpdlib>=2.0", "moto[server]>=5", "Pillow>=10", "pyright>=1.1.414"]
+dev = ["pytest>=8.0", "build>=1.0", "paramiko>=3.4", "pyftpdlib>=2.0", "moto[server]>=5", "Pillow>=10", "docutils>=0.18", "pypdf>=4", "pyright>=1.1.414"]
 # Utilities > Navigator Link to SSH servers (`navigator.lib.drives.sftp`).
 # Optional because it is the one dependency with compiled parts (through
 # `cryptography`); without it the Link entries say what to install.

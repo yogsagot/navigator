@@ -109,7 +109,7 @@ class FileViewer(Moving, MarkupView, Lines, KeyHandling, Painting, ContextMenuHo
     #: The name of the lexer colouring the text, "" for none, None until the
     #: lexing thread has said: what the option strip shows as the file type.
     lexer_name: str | None = reactive(None)
-    #: View > *Markup view*: a Markdown, reST, HTML or PDF file rendered rather than its
+    #: View > *Markup view*: a Markdown or HTML file -- or a plugin's format -- rendered rather than its
     #: source, in text mode -- a departure.  Seeded by :meth:`open` from
     #: ``[viewer]``'s ``render_markdown``/``markdown_masks`` and
     #: ``render_html``/``html_masks``.

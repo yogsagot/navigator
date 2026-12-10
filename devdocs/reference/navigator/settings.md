@@ -1066,20 +1066,6 @@ file.  Read by markdown-it-py.
 markdown_masks: str = Setting('*.md;*.markdown', doc="The files F3 renders as Markdown, as masks se...
 ```
 
-#### `ViewerDefaultsData.render_rst`
-
-```python
-render_rst: bool = Setting(True, doc='F3 renders a reStructuredText file -- sections, lists, tab...
-```
-
-The same for reStructuredText, read by docutils.
-
-#### `ViewerDefaultsData.rst_masks`
-
-```python
-rst_masks: str = Setting('*.rst;*.rest', doc="The files F3 renders as reStructuredText, as mas...
-```
-
 #### `ViewerDefaultsData.render_html`
 
 ```python
@@ -1092,20 +1078,6 @@ The same for HTML, read by the standard library's parser.
 
 ```python
 html_masks: str = Setting('*.html;*.htm;*.xhtml', doc="The files F3 renders as HTML, as masks s...
-```
-
-#### `ViewerDefaultsData.render_pdf`
-
-```python
-render_pdf: bool = Setting(True, doc="F3 shows a PDF file's text, page by page, rather than its ...
-```
-
-The same for PDF, its text read by pypdf.
-
-#### `ViewerDefaultsData.pdf_masks`
-
-```python
-pdf_masks: str = Setting('*.pdf', doc="The files F3 renders as PDF, as masks separated by ';'")
 ```
 
 #### `ViewerDefaultsData.render_images`

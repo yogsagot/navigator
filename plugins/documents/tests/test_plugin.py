@@ -49,7 +49,8 @@ def test_it_registers_its_formats_and_f3_opens_a_docx_rendered(tmp_path):
         run_app(app, [Until(lambda a: a.plugins.get("documents").state == "started"), look,
                       KeyEvent("end"), KeyEvent("f3"), IDLE, Until(rendered), read])
     assert seen["formats"] == ["plugin_documents_docx", "plugin_documents_epub", "plugin_documents_fb2",
-                               "plugin_documents_ipynb", "plugin_documents_odf"]
+                               "plugin_documents_ipynb", "plugin_documents_odf", "plugin_documents_pdf",
+                               "plugin_documents_rst"]
     assert seen["docx"] == "plugin_documents_docx" and seen["epub"] == "plugin_documents_epub"
     assert seen["label"] == "Word"
     assert any("Quarterly report" in row for row in seen["rows"])

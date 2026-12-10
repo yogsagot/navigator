@@ -12,7 +12,7 @@ The inside of an F3 viewer window.
 - [`helpers`](helpers.md) -- What the FileViewer's mixins share: module-level helpers of [`navigator.widgets.viewer.file_viewer.file_viewer`](file_viewer.md), which re-exports the public ones.
 - [`key_handling`](key_handling.md) -- The keys, as FVIEWER.PAS's HandleEvent had them in each mode, and editing bytes in hex.
 - [`lines`](lines.md) -- Follow end, and Filter lines: only the lines that match, shown in place of the file.
-- [`markup_view`](markup_view.md) -- View > Markup view: Markdown, reST, HTML and PDF rendered, pictures, and showing a search hit in them.
+- [`markup_view`](markup_view.md) -- View > Markup view: Markdown and HTML (and plugins' formats) rendered, pictures, and showing a search hit in them.
 - [`moving`](moving.md) -- The modes' geometry, and moving through the file: seeking, scrolling, the hex cursor, the mode, wrap, filter and encoding switches.
 - [`painting`](painting.md) -- The mouse and the context menu, syntax highlighting on a thread, and painting the three modes.
 

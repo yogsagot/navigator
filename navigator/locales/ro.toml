@@ -1971,12 +1971,8 @@ flag = "RO"
 "Masks, separated by ;" = "Măști, separate prin ;"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "~M~arkdown"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "~r~eStructuredText"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "~H~TML"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "~P~DF"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "~I~magini"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3655,8 +3651,6 @@ flag = "RO"
 "Could not find MEMO file" = "Fișierul MEMO nu a fost găsit"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "Imaginile care nu sunt PNG au nevoie de Pillow: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "Pagina {page} din {pages}"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Aspect -- opțiunile --theme, --palette, --colors, --glyphs, --marks și --dim-modal"
 # navigator/settings.py:323
@@ -4259,14 +4253,10 @@ flag = "RO"
 "Writing file" = "Scriere fișier"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Text"
 # navigator/widgets/editor/option_items.py:102
@@ -5982,8 +5972,6 @@ flag = "RO"
 "Not a markup file, or too big to render" = "Nu e un fișier markup, sau e prea mare pentru randare"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Imagine"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6619,17 +6607,9 @@ flag = "RO"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "Fișierele pe care F3 le randează ca Markdown, ca măști separate prin ';'"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 randează un fișier reStructuredText -- secțiuni, liste, tabele -- în loc de sursa lui"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "Fișierele pe care F3 le randează ca reStructuredText, ca măști separate prin ';'"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 randează un fișier HTML cum ar face-o un navigator text -- titluri, liste, tabele -- în loc de sursa lui"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "Fișierele pe care F3 le randează ca HTML, ca măști separate prin ';'"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 arată textul unui fișier PDF, pagină cu pagină, în loc de sursa lui"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "Fișierele pe care F3 le randează ca PDF, ca măști separate prin ';'"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 și vizualizarea rapidă arată o imagine ca imagine, pe un terminal care o poate desena"
 # navigator/settings.py

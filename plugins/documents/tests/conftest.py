@@ -14,6 +14,36 @@ PACKAGE = PROJECT / "navigator_plugin_documents"
 sys.path.insert(0, str(PROJECT))
 sys.path.insert(0, str(PROJECT.parent.parent))  # Navigator itself, from a checkout
 
+import pytest  # noqa: E402
+
+from navigator.testing import IDLE, FakeTerminal, Sandbox, Until, plugin_app, run_app, settle  # noqa: E402,F401
+
+#: The first step of a run: the plugin started.
+STARTED = Until(lambda app: app.plugins.get("documents").state == "started")
+
+
+@pytest.fixture(autouse=True)
+def sandbox(tmp_path_factory):
+    """No setting, database or catalogue of the user's: a sandbox beside, never inside, ``tmp_path``."""
+    with Sandbox(tmp_path_factory.mktemp("sandbox")):
+        yield
+
+
+def navigator(where: Path):
+    """Navigator on an 80x24 fake terminal, both panels on *where*, the plugin registered (begin a run with
+    :data:`STARTED`)."""
+    return plugin_app(PACKAGE, directory=where)
+
+
+def switch(app, **values) -> None:
+    """``[plugin_documents]`` set to *values*, and the formats registered again as Options > Settings > Documents'
+    OK does."""
+    from navigator_plugin_documents.settings import settings
+
+    for name, value in values.items():
+        setattr(settings(), name, value)
+    app.plugins.get("documents").instance.switched()
+
 
 def zipped(members: dict[str, str | bytes]) -> bytes:
     """A zip file of *members*."""

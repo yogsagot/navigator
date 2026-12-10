@@ -4,13 +4,11 @@ from __future__ import annotations
 
 import pytest
 
-from conftest import IDLE, FakeTerminal, Until, run_app
+from conftest import IDLE, STARTED, Until, navigator, run_app, switch
 from navkit.events import KeyEvent
 from navkit.screen import ScreenBuffer
 
-from navigator.__main__ import Navigator
-from navigator.lib.viewer.pdf import render
-from navigator.settings import SETTINGS
+from navigator_plugin_documents.formats.pdf import render
 from navigator.widgets.viewer.file_viewer import FileViewer
 
 
@@ -85,10 +83,16 @@ def test_a_file_that_is_not_a_pdf_raises_so_the_source_is_shown():
         render(b"just some text\n", 40)
 
 
-def test_pdf_files_are_rendered_by_their_name(monkeypatch):
-    assert FileViewer.format_by_name("Report.PDF") == "pdf"
-    monkeypatch.setattr(SETTINGS.viewer, "render_pdf", False)
-    assert FileViewer.format_by_name("report.pdf") == ""
+def test_pdf_files_are_rendered_by_their_name(tmp_path):
+    seen = []
+    run_app(navigator(tmp_path), [
+        STARTED, lambda a: seen.append(FileViewer.format_by_name("Report.PDF")),
+        lambda a: switch(a, render_pdf=False), lambda a: seen.append(FileViewer.format_by_name("report.pdf")),
+        lambda a: switch(a, render_pdf=True, pdf_masks="*.pdf;*.ai"),
+        lambda a: seen.append(FileViewer.format_by_name("logo.ai")),
+    ])
+    # Its masks, on while its switch is: Options > Settings > Documents.
+    assert seen == ["plugin_documents_pdf", "", "plugin_documents_pdf"]
 
 
 # -- the window ----------------------------------------------------------------
@@ -103,7 +107,7 @@ def files(tmp_path, monkeypatch):
 
 
 def screen(app) -> ScreenBuffer:
-    from conftest import settle
+    from navigator.testing import settle
 
     buffer = ScreenBuffer(80, 24)
     app.shell.layout(80, 24)
@@ -131,15 +135,15 @@ RENDERED = Until(lambda a: opened(a) is not None and opened(a).viewer.rendering)
 
 
 def test_f3_shows_a_pdf_s_text_and_shift_f3_its_source(files):
-    app = Navigator(files, files, terminal=FakeTerminal(80, 24))
+    app = navigator(files)
     seen = {}
     run_app(app, [
-        KeyEvent("end"), KeyEvent("f3"), IDLE, RENDERED,
+        STARTED, KeyEvent("end"), KeyEvent("f3"), IDLE, RENDERED,
         lambda a: seen.update(rendered=screen(a), format=opened(a).viewer.render_format),
         KeyEvent("f3", shift=True), IDLE,
         lambda a: seen.update(source=screen(a)),
     ])
-    assert seen["format"] == "pdf"
+    assert seen["format"] == "plugin_documents_pdf"
     assert inside(seen["rendered"], 2) == "Page 1 of 2"
     assert "{PDF}" in row_of(seen["rendered"], 21)
     assert inside(seen["source"], 2) == "%PDF-1.4"

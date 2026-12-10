@@ -667,26 +667,12 @@ class ViewerDefaultsData(Section):
     markdown_masks: str = Setting(
         "*.md;*.markdown", doc="The files F3 renders as Markdown, as masks separated by ';'",
     )
-    #: The same for reStructuredText, read by docutils.
-    render_rst: bool = Setting(
-        True, doc="F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source",
-    )
-    rst_masks: str = Setting(
-        "*.rst;*.rest", doc="The files F3 renders as reStructuredText, as masks separated by ';'",
-    )
     #: The same for HTML, read by the standard library's parser.
     render_html: bool = Setting(
         True, doc="F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source",
     )
     html_masks: str = Setting(
         "*.html;*.htm;*.xhtml", doc="The files F3 renders as HTML, as masks separated by ';'",
-    )
-    #: The same for PDF, its text read by pypdf.
-    render_pdf: bool = Setting(
-        True, doc="F3 shows a PDF file's text, page by page, rather than its source",
-    )
-    pdf_masks: str = Setting(
-        "*.pdf", doc="The files F3 renders as PDF, as masks separated by ';'",
     )
     #: The same for a picture, drawn on a terminal that speaks kitty's
     #: graphics protocol or sixel (``navigator.lib.viewer.image``).

@@ -19,12 +19,8 @@ class ViewerTypesPage(SettingsPage, _Component):
     masks_heading: StaticText
     markdown: CheckBoxes
     markdown_masks: InputLine
-    rst: CheckBoxes
-    rst_masks: InputLine
     html: CheckBoxes
     html_masks: InputLine
-    pdf: CheckBoxes
-    pdf_masks: InputLine
     images: CheckBoxes
     images_masks: InputLine
     tables: CheckBoxes

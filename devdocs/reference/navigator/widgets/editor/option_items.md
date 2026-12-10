@@ -63,7 +63,7 @@ def viewer_items(viewer: Any) -> tuple[OptionItem, ...]
 ```
 
 The viewer's: the mode, Wrap, Syntax highlight, Hidden characters, the
-encoding, the file type and Markup view (`MD`, `RST` or `HTML`).
+encoding, the file type and Markup view (`MD`, `HTML` or a plugin format's).
 
 ## Data
 
@@ -130,24 +130,12 @@ HIDDEN = ('¶', icons.OPTION_HIDDEN)
 MARKDOWN = ('M↓', icons.OPTION_MARKDOWN)
 ```
 
-The Markdown mark, `M↓`, a tag for HTML, `rST` and `PDF`.
+The Markdown mark, `M↓`, and a tag for HTML.
 
 ### `HTML`
 
 ```python
 HTML = ('</>', icons.OPTION_HTML)
-```
-
-### `RST`
-
-```python
-RST = ('rST', icons.OPTION_RST)
-```
-
-### `PDF`
-
-```python
-PDF = ('PDF', icons.OPTION_PDF)
 ```
 
 ### `IMAGE`

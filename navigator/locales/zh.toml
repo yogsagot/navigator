@@ -1971,12 +1971,8 @@ flag = "CN"
 "Masks, separated by ;" = "掩码,以 ; 分隔"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "Markdown(~M~)"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "reStructuredText(~R~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "HTML(~H~)"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "PDF(~P~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "图片(~I~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3655,8 +3651,6 @@ flag = "CN"
 "Could not find MEMO file" = "找不到 MEMO 文件"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG 以外的图片需要 Pillow：pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "第 {page} 页，共 {pages} 页"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "外观 -- --theme、--palette、--colors、--glyphs、--marks 和 --dim-modal 参数"
 # navigator/settings.py:323
@@ -4259,14 +4253,10 @@ flag = "CN"
 "Writing file" = "正在写入文件"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "图像"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "文本"
 # navigator/widgets/editor/option_items.py:102
@@ -5982,8 +5972,6 @@ flag = "CN"
 "Not a markup file, or too big to render" = "不是标记文件，或太大无法渲染"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "图像"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6619,17 +6607,9 @@ flag = "CN"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "F3 作为 Markdown 渲染的文件，以 ';' 分隔的掩码表示"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 渲染 reStructuredText 文件（章节、列表、表格），而不显示源码"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "F3 作为 reStructuredText 渲染的文件，以 ';' 分隔的掩码表示"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 像文本浏览器一样渲染 HTML 文件（标题、列表、表格），而不显示源码"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "F3 作为 HTML 渲染的文件，以 ';' 分隔的掩码表示"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 逐页显示 PDF 文件的文本，而不显示源码"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "F3 作为 PDF 渲染的文件，以 ';' 分隔的掩码表示"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 和快速查看在能绘制图片的终端上把图片显示为图片"
 # navigator/settings.py

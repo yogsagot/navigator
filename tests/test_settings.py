@@ -1266,12 +1266,12 @@ def test_viewer_types_sets_the_render_switches_and_masks_and_leaves_the_rest_of_
         page = a.modal.viewer_types
         seen["markdown"] = page.markdown_masks.value
         page.markdown_masks.value = " *.mdx ; *.md "
-        page.pdf.value = 0
+        page.html.value = 0
 
     run_app(app, [_settings("viewer_types"), lambda a: None, change, KeyEvent("enter"), lambda a: None])
     assert seen["markdown"] == "*.md;*.markdown"
     assert SETTINGS.viewer.markdown_masks == "*.mdx;*.md"
-    assert SETTINGS.viewer.render_pdf is False and SETTINGS.viewer.render_markdown is True
+    assert SETTINGS.viewer.render_html is False and SETTINGS.viewer.render_markdown is True
     # *Editor/Viewer*'s half of [viewer] is as it was: the two pages merge.
     assert (SETTINGS.viewer.hex_mode, SETTINGS.viewer.wrap_lines) == (hex_mode, wrap)
     assert "markdown_masks = *.mdx;*.md" in config_path().read_text(encoding="utf-8")
@@ -1299,7 +1299,7 @@ def test_the_new_pages_controls_all_say_what_they_set(tmp_path, quiet_console):
     from navigator.widgets.setup.viewer_types_page import ViewerTypesPage
 
     viewer = ViewerTypesPage()
-    for name in ("markdown", "rst", "html", "pdf", "images", "tables", "structured"):
+    for name in ("markdown", "html", "images", "tables", "structured"):
         assert getattr(viewer, name).tooltips[0] and getattr(viewer, f"{name}_masks").tooltip
     assert viewer.database_masks.tooltip
     tools = ToolsPage()

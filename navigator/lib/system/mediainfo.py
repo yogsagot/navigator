@@ -11,8 +11,9 @@ value)`` on the loop, where :func:`~navkit.i18n.tr` may be read.
 - **Images** are read here, from the head of the file: PNG, GIF, BMP, WebP
   and JPEG dimensions, and a JPEG's EXIF camera and date taken, which
   ``ffprobe`` does not give.  Any other image is ``ffprobe``'s size.
-- **PDFs** are pypdf's: the pages and the document's title, author, subject
-  and producer.
+- **PDFs** are pypdf's, when it is installed (the documents and pdftools
+  plugins bring it): the pages and the document's title, author, subject
+  and producer.  Without it they get nothing more.
 - **Programs** (ELF executables, libraries, objects and core dumps, which
   :func:`navigator.lib.system.programinfo.sniff` recognises) are
   :mod:`~navigator.lib.system.programinfo`'s: the machine, the libraries

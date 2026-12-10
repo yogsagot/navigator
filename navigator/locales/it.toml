@@ -1971,12 +1971,8 @@ flag = "IT"
 "Masks, separated by ;" = "Maschere, separate da ;"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "~M~arkdown"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "~r~eStructuredText"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "~H~TML"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "~P~DF"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "~I~mmagini"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3655,8 +3651,6 @@ flag = "IT"
 "Could not find MEMO file" = "File MEMO non trovato"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "Le immagini diverse da PNG richiedono Pillow: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "Pagina {page} di {pages}"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Aspetto -- le opzioni --theme, --palette, --colors, --glyphs, --marks e --dim-modal"
 # navigator/settings.py:323
@@ -4259,14 +4253,10 @@ flag = "IT"
 "Writing file" = "Scrittura file"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Testo"
 # navigator/widgets/editor/option_items.py:102
@@ -5982,8 +5972,6 @@ flag = "IT"
 "Not a markup file, or too big to render" = "Non è un file di markup, o è troppo grande da rendere"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Immagine"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6619,17 +6607,9 @@ flag = "IT"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "I file che F3 rende come Markdown, come maschere separate da ';'"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 rende un file reStructuredText (sezioni, elenchi, tabelle) invece del sorgente"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "I file che F3 rende come reStructuredText, come maschere separate da ';'"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 rende un file HTML come un browser testuale (titoli, elenchi, tabelle) invece del sorgente"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "I file che F3 rende come HTML, come maschere separate da ';'"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 mostra il testo di un file PDF, pagina per pagina, invece del sorgente"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "I file che F3 rende come PDF, come maschere separate da ';'"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 e la vista rapida mostrano un'immagine come tale, su un terminale che sa disegnarla"
 # navigator/settings.py

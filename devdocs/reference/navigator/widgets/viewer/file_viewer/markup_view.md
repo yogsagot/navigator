@@ -4,7 +4,7 @@
 
 Source: [`navigator/widgets/viewer/file_viewer/markup_view.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/file_viewer/markup_view.py)
 
-View > Markup view: Markdown, reST, HTML and PDF rendered, pictures, and showing a search hit
+View > Markup view: Markdown and HTML (and plugins' formats) rendered, pictures, and showing a search hit
 in them.
 
 A mixin of [`FileViewer`](file_viewer.md#fileviewer) (`navkit.widget.Mixin`): methods only; its state,
@@ -18,7 +18,7 @@ keys and the file are in `file_viewer.py`.
 class MarkupView(_Base)
 ```
 
-View > Markup view: Markdown, reST, HTML and PDF rendered, pictures, and showing a search hit
+View > Markup view: Markdown and HTML (and plugins' formats) rendered, pictures, and showing a search hit
 
 #### `MarkupView.format_by_name()`
 
@@ -27,10 +27,11 @@ View > Markup view: Markdown, reST, HTML and PDF rendered, pictures, and showing
 def format_by_name(path: Path | str | None) -> str
 ```
 
-The format *path* is rendered in when it opens -- `pdf`,
-`html`, `rst` or `markdown` -- or "" for none: its name one of
-`[viewer]`'s `pdf_masks`, `html_masks`, `rst_masks` or
-`markdown_masks`, that format's switch on.
+The format *path* is rendered in when it opens -- `image`,
+`html` or `markdown`, or a plugin's (the documents plugin's
+reStructuredText and PDF) -- or "" for none: its name one of
+`[viewer]`'s `image_masks`, `html_masks` or `markdown_masks`,
+that format's switch on, else a plugin format's masks.
 
 #### `MarkupView.format_label()`
 
@@ -38,7 +39,7 @@ The format *path* is rendered in when it opens -- `pdf`,
 def format_label() -> str
 ```
 
-What the mark calls the format: *Image*, *PDF*, *HTML*, *reST*, *Markdown*.
+What the mark calls the format: *Image*, *HTML*, *Markdown*, or a plugin format's label.
 
 #### `MarkupView.can_render`
 
@@ -47,8 +48,7 @@ property can_render: bool
 ```
 
 Whether this file can be rendered at all: no bigger than
-`RENDER_LIMIT` (a PDF, `PDF_LIMIT`; a plugin's format, its own
-`limit` when it set one), since it is read and parsed whole.  A picture wants `IMAGE_LIMIT`, a terminal that draws
+`RENDER_LIMIT` (a plugin's format, its own `limit` when it set one), since it is read and parsed whole.  A picture wants `IMAGE_LIMIT`, a terminal that draws
 pictures, and Pillow unless it is a PNG on kitty.
 
 #### `MarkupView.render_refusal()`

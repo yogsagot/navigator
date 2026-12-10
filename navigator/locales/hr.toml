@@ -1971,12 +1971,8 @@ flag = "HR"
 "Masks, separated by ;" = "Maske, odvojene s ;"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "~M~arkdown"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "~r~eStructuredText"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "~H~TML"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "~P~DF"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "~S~like"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3655,8 +3651,6 @@ flag = "HR"
 "Could not find MEMO file" = "Nije pronađena MEMO datoteka"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "Slike osim PNG trebaju Pillow: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "Stranica {page} od {pages}"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Izgled -- zastavice --theme, --palette, --colors, --glyphs, --marks i --dim-modal"
 # navigator/settings.py:323
@@ -4259,14 +4253,10 @@ flag = "HR"
 "Writing file" = "Zapisivanje datoteke"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "Sl."
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Tekst"
 # navigator/widgets/editor/option_items.py:102
@@ -5982,8 +5972,6 @@ flag = "HR"
 "Not a markup file, or too big to render" = "Nije označna datoteka, ili je prevelika za iscrtavanje"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Slika"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6619,17 +6607,9 @@ flag = "HR"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "Datoteke koje F3 iscrtava kao Markdown, kao maske odvojene s ';'"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 iscrtava reStructuredText datoteku -- odjeljke, popise, tablice -- umjesto izvora"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "Datoteke koje F3 iscrtava kao reStructuredText, kao maske odvojene s ';'"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 iscrtava HTML datoteku kao tekstni preglednik -- naslove, popise, tablice -- umjesto izvora"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "Datoteke koje F3 iscrtava kao HTML, kao maske odvojene s ';'"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 prikazuje tekst PDF datoteke, stranicu po stranicu, umjesto izvora"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "Datoteke koje F3 iscrtava kao PDF, kao maske odvojene s ';'"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 i brzi pregled prikazuju sliku kao sliku, na terminalu koji je može nacrtati"
 # navigator/settings.py

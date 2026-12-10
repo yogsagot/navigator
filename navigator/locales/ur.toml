@@ -1972,12 +1972,8 @@ direction = "rtl"
 "Masks, separated by ;" = "نقاب، ; سے الگ"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:43
 "~M~arkdown" = "~M~arkdown"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:59
-"~r~eStructuredText" = "~r~eStructuredText"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:75
 "~H~TML" = "~H~TML"
-# navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:91
-"~P~DF" = "~P~DF"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:107
 "P~i~ctures" = "~ت~صاویر"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:123
@@ -3656,8 +3652,6 @@ direction = "rtl"
 "Could not find MEMO file" = "MEMO فائل نہیں ملی"
 # navigator/lib/viewer/image.py:52
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG کے علاوہ تصاویر کو Pillow چاہیے: pip install {extra}"
-# navigator/lib/viewer/pdf.py:70
-"Page {page} of {pages}" = "صفحہ {page} از {pages}"
 # navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "شکل -- --theme، --palette، --colors، --glyphs، --marks اور --dim-modal فلیگ"
 # navigator/settings.py:323
@@ -4260,14 +4254,10 @@ direction = "rtl"
 "Writing file" = "فائل لکھی جا رہی ہے"
 # navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
-"PDF" = "PDF"
 # navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
 # navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:133
-"RST" = "RST"
 # navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "متن"
 # navigator/widgets/editor/option_items.py:102
@@ -5983,8 +5973,6 @@ direction = "rtl"
 "Not a markup file, or too big to render" = "مارک اپ فائل نہیں، یا تیار کرنے کو بہت بڑی"
 # navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "تصویر"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"reST" = "reST"
 # navigator/widgets/viewer/file_viewer/markup_view.py:75
 "Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
@@ -6620,17 +6608,9 @@ direction = "rtl"
 # navigator/settings.py
 "The files F3 renders as Markdown, as masks separated by ';'" = "وہ فائلیں جو F3 بطور Markdown دکھائے، ';' سے الگ نقاب"
 # navigator/settings.py
-"F3 renders a reStructuredText file -- sections, lists, tables -- rather than its source" = "F3 reStructuredText فائل تیار شکل میں دکھاتا ہے -- حصے، فہرستیں، جدول -- ماخذ کی بجائے"
-# navigator/settings.py
-"The files F3 renders as reStructuredText, as masks separated by ';'" = "وہ فائلیں جو F3 بطور reStructuredText دکھائے، ';' سے الگ نقاب"
-# navigator/settings.py
 "F3 renders an HTML file as a text browser would -- headings, lists, tables -- rather than its source" = "F3 HTML فائل متنی براؤزر کی طرح دکھاتا ہے -- سرخیاں، فہرستیں، جدول -- ماخذ کی بجائے"
 # navigator/settings.py
 "The files F3 renders as HTML, as masks separated by ';'" = "وہ فائلیں جو F3 بطور HTML دکھائے، ';' سے الگ نقاب"
-# navigator/settings.py
-"F3 shows a PDF file's text, page by page, rather than its source" = "F3 PDF فائل کا متن صفحہ بہ صفحہ دکھاتا ہے، ماخذ کی بجائے"
-# navigator/settings.py
-"The files F3 renders as PDF, as masks separated by ';'" = "وہ فائلیں جو F3 بطور PDF دکھائے، ';' سے الگ نقاب"
 # navigator/settings.py
 "F3 and the quick view show a picture as one, on a terminal that can draw it" = "F3 اور فوری منظر تصویر کو تصویر ہی دکھاتے ہیں، اس ٹرمینل پر جو بنا سکے"
 # navigator/settings.py

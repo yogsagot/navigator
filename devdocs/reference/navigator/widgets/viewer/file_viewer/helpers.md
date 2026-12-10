@@ -160,12 +160,12 @@ How much of the file's start is read for its `#!` line.
 _RENDERER = Background('nav-view-render', workers=1)
 ```
 
-The thread a Markdown, reStructuredText, HTML or PDF file is read and laid out on.
+The thread a Markdown or HTML file -- or a plugin's format -- is read and laid out on.
 
 ### `RENDERERS`
 
 ```python
-RENDERERS = {'markdown': markdown.render, 'rst': rst.render, 'html': None, 'pdf': pdf.ren...
+RENDERERS = {'markdown': markdown.render, 'html': None}
 ```
 
 How each format a file can be rendered as is laid out.

@@ -46,11 +46,11 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 ## Environment and commands
 
 - Python 3.12, virtualenv at `venv/` (not tracked): `source venv/bin/activate`
-- Nine run-time dependencies, all pure Python: `pyte`, the VT emulator behind `navkit/console.py`, which is what
+- Seven run-time dependencies, all pure Python: `pyte`, the VT emulator behind `navkit/console.py`, which is what
   makes Ctrl+O possible at all, `pygments`, the lexers behind syntax highlighting (`navigator/lib/highlight/__init__.py`),
-  `watchdog`, which tells a panel its directory changed on disk (`navigator/lib/system/dirwatch.py`), `markdown-it-py`
-  and `docutils`, which read Markdown and reStructuredText for F3's View > *Markup view* (HTML is the stdlib's
-  `html.parser`), `pypdf`, which reads a PDF's text for the same view, and `python-bidi` (held
+  `watchdog`, which tells a panel its directory changed on disk (`navigator/lib/system/dirwatch.py`), `markdown-it-py`,
+  which reads Markdown for F3's View > *Markup view* (HTML is the stdlib's `html.parser`; reStructuredText and PDF
+  are the `documents` plugin's, with docutils and pypdf, since 2026-12-10), and `python-bidi` (held
   below 0.5, the last pure-Python release) with `arabic-reshaper`, which lay out Hebrew and Arabic (`navkit/bidi.py`), and
   `PyYAML`, which reads YAML for F3's structured view (`navigator/lib/viewer/structured.py`) —
   install them with `./venv/bin/pip install -r requirements.txt`. Everything else is stdlib. Test tooling lives in `requirements-dev.txt`: `./venv/bin/pip install -r requirements-dev.txt`
@@ -78,7 +78,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `.github/workflows/plugin-index.yml` (`tools/plugin_index/publish-gh-pages.sh`), signed with the release's key
   (`navigator-plugins`)
 - `plugins/*/` are the first-party plugins: `git` (status letters and branch in the panels -- Navigator itself knows no git --, PyCharm's Log, Commit window, Branches) and `documents` (EPUB,
-  DOCX, OpenDocument, FB2, `.ipynb` in F3's Markup view), `binaries` (F3 on ELF/PE/Mach-O: headers, libraries,
+  DOCX, OpenDocument, FB2, `.ipynb`, reStructuredText and PDF in F3's Markup view; docutils, pypdf; rST's and PDF's
+  switches and masks on its Options > Settings > Documents page), `binaries` (F3 on ELF/PE/Mach-O: headers, libraries,
   symbols, strings), `httpindex` (web servers' directory listings as a read-only `http(s)://` drive),
   `backups` (restic and borg repositories as read-only `restic://`/`borg://` drives), `tags`
   (Dolphin's `user.xdg.tags` in the panels: mark, column, order, Tag..., Find by tag), `photos` (EXIF columns,
