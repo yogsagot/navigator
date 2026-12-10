@@ -220,6 +220,18 @@ site: bool = False
 dev: bool = False
 ```
 
+#### `Page.docs`
+
+```python
+docs: Path = DOCS
+```
+
+#### `Page.prefix`
+
+```python
+prefix: str = ''
+```
+
 #### `Page.outdated`
 
 ```python
@@ -327,7 +339,17 @@ def help_pages(language: Language) -> list[Page]
 ```
 
 Every page of Help in *language*: English's tree, a page the
-translation lacks standing in English.
+translation lacks standing in English -- then each of Navigator's own
+plugins' manuals, under its Help prefix (`plugin_ID/README.md`, the topic
+F1 opens it by once the plugin is installed).
+
+### `plugin_docs()`
+
+```python
+def plugin_docs() -> list[tuple[str, Path]]
+```
+
+`(plugin_ID, docs directory)` of every plugin in `plugins/` with an English manual, by id.
 
 ### `dev_out()`
 
@@ -383,6 +405,15 @@ def contents_of(language: Language) -> Contents
 The contents page's last section, read as groups: a paragraph is a
 group's caption, the list after it its pages; a list with no paragraph
 before it holds pages of no group.
+
+### `plugin_contents()`
+
+```python
+def plugin_contents(language: Language) -> list[tuple[str, str]]
+```
+
+Navigator's own plugins' manuals as the contents lists them: each one's title (its
+`README.md`'s heading, in *language* where translated), sorted by it.
 
 ### `order_of()`
 
@@ -575,6 +606,14 @@ HERE = Path(__file__).resolve().parent
 ```python
 DOCS = ROOT / 'docs'
 ```
+
+### `PLUGINS`
+
+```python
+PLUGINS = ROOT / 'plugins'
+```
+
+Navigator's own plugins, each with its manual in `navigator_plugin_ID/docs/CODE/` as Help's pages are.
 
 ### `DEVDOCS`
 

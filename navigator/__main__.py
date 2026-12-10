@@ -984,7 +984,7 @@ def clear_histories() -> None:
     with DATABASE.transaction():
         for model in (HistoryEntry, ViewRecord, EditRecord):
             model.delete_where(pinned=False)
-    HOOKS.fire("history.cleared")
+    HOOKS.fire("history.cleared", lists=["inputs", "viewed", "edited"])
 
 
 def load_plugins(disabled: bool = False, dev_folders: Sequence[Path] = ()) -> Any:
