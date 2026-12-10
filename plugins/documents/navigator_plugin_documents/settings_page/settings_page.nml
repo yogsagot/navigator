@@ -1,0 +1,63 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.input_line import InputLine
+from navml.widgets.dialog.static_text import StaticText
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Documents: ``[plugin_documents]`` -- whether F3
+#: renders reStructuredText and PDF, and the masks each takes.  Laid out as
+#: Navigator's *Viewer file types* page, which had these two rows until the
+#: formats became this plugin's.  A page a plugin adds
+#: (``host.register_settings_page``); each control says what it edits.
+DocumentsSettingsPage(SettingsPage):
+    class help_topic: "plugin_documents/README.md"
+    class section_name: "plugin_documents"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Documents"
+
+    StaticText:
+        id: heading
+        x: 2
+        y: 1
+        width: 25
+        text: "F3 renders"
+
+    StaticText:
+        id: masks_heading
+        y: 1
+        anchors:
+            left: 28
+            right: 2
+        text: "Masks, separated by ;"
+
+    CheckBoxes:
+        id: rst
+        key: "render_rst"
+        x: 2
+        y: 2
+        width: 26
+        height: 1
+        items: ["~r~eStructuredText"]
+
+    InputLine:
+        id: rst_masks
+        key: "rst_masks"
+        x: 28
+        y: 2
+        width: max(1, parent.width - 30)
+
+    CheckBoxes:
+        id: pdf
+        key: "render_pdf"
+        x: 2
+        y: 3
+        width: 26
+        height: 1
+        items: ["~P~DF"]
+
+    InputLine:
+        id: pdf_masks
+        key: "pdf_masks"
+        x: 28
+        y: 3
+        width: max(1, parent.width - 30)

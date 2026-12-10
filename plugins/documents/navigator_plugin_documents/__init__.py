@@ -1,6 +1,6 @@
-"""Documents for Navigator: books, office documents and notebooks read in F3.
+"""Documents for Navigator: books, office documents, notebooks, reStructuredText and PDF read in F3.
 
-A plugin (``plugin.toml``'s entry is :class:`DocumentsPlugin`) that adds five
+A plugin (``plugin.toml``'s entry is :class:`DocumentsPlugin`) that adds seven
 formats to F3's *Markup view* (``host.register_markup_format``), so these
 files open rendered -- headings, lists, tables and links laid out as an HTML
 page is -- and ``View > Markup view`` turns back to their bytes:
@@ -9,9 +9,12 @@ page is -- and ``View > Markup view`` turns back to their bytes:
 * **Word** documents, ``.docx`` (:mod:`.formats.docx`);
 * **OpenDocument** text, spreadsheets and presentations (:mod:`.formats.odf`);
 * **FictionBook** books, ``.fb2`` and ``.fb2.zip`` (:mod:`.formats.fb2`);
-* **Jupyter notebooks**, ``.ipynb`` (:mod:`.formats.ipynb`, laid out as Markdown).
+* **Jupyter notebooks**, ``.ipynb`` (:mod:`.formats.ipynb`, laid out as Markdown);
+* **reStructuredText**, through docutils (:mod:`.formats.rst`), and **PDF**'s text, through pypdf
+  (:mod:`.formats.pdf`) -- Navigator's own until 2026-12-10, each with its switch and masks on Options >
+  Settings > *Documents* (``[plugin_documents]``).
 
-Each format turns the file into HTML (a notebook into Markdown) with the
+The first five turn the file into HTML (a notebook into Markdown) with the
 standard library alone, and Navigator's own renderer lays that out, on the
 viewer's thread.  A file that will not read is shown as a page saying why.
 """
@@ -26,6 +29,7 @@ from navkit.i18n import tr
 
 from navigator.plugin import Plugin
 
+from navigator_plugin_documents.settings import DocumentsData
 from navigator_plugin_documents.zipread import DocumentError
 
 #: The largest file each format opens: a book or document with pictures is
@@ -112,10 +116,61 @@ def labels() -> dict[str, str]:
             "ipynb": tr("Notebook")}
 
 
+def render_rst(data: bytes, width: int, *, codec: str = "utf-8", unicode: bool = True) -> Any:
+    """Markup view's renderer for reStructuredText: docutils' tree laid out (:mod:`.formats.rst`)."""
+    from navigator_plugin_documents.formats import rst
+
+    return rst.render(data, width, codec=codec, unicode=unicode)
+
+
+def render_pdf(data: bytes, width: int, *, codec: str = "utf-8", unicode: bool = True) -> Any:
+    """Markup view's renderer for a PDF: its text, page by page, through pypdf (:mod:`.formats.pdf`)."""
+    from navigator_plugin_documents.formats import pdf
+
+    return pdf.render(data, width, codec=codec, unicode=unicode)
+
+
+#: The two formats with a switch and masks of their own (``[plugin_documents]``), Navigator's until 2026-12-10:
+#: their name, renderer, and the largest file each renders (a PDF's pictures make it big; only its text is read).
+SWITCHED: tuple[tuple[str, Callable[..., Any], int], ...] = (
+    ("rst", render_rst, 0),
+    ("pdf", render_pdf, LIMIT),
+)
+
+
 class DocumentsPlugin(Plugin):
-    """Five formats for F3's Markup view; nothing else to set up."""
+    """Seven formats for F3's Markup view; reStructuredText and PDF switched and masked on Options >
+    Settings > Documents, registered again when that page is saved."""
+
+    sections = (DocumentsData,)
 
     def register(self) -> None:
+        from navigator_plugin_documents.settings_page import DocumentsSettingsPage
+
         names = labels()
         for name, masks, render in FORMATS:
             self.host.register_markup_format(name, masks, render, label=names[name], short=names[name], limit=LIMIT)
+        self.host.register_settings_page("settings", DocumentsSettingsPage, DocumentsData.name)
+        self.switched()
+        self.host.on("settings.saved", self._saved)
+
+    def switched(self) -> None:
+        """reStructuredText and PDF registered as ``[plugin_documents]`` says: each with its masks while
+        its switch is on, taken away while it is off."""
+        from navigator.lib.viewer import registry
+
+        from navigator_plugin_documents.settings import settings
+
+        section = settings()
+        captions = {"rst": (tr("reST"), tr("RST")), "pdf": (tr("PDF"), tr("PDF"))}
+        for name, render, limit in SWITCHED:
+            registry.unregister_markup_format(self.host.own(name))
+            if getattr(section, f"render_{name}"):
+                label, short = captions[name]
+                self.host.register_markup_format(name, getattr(section, f"{name}_masks"), render,
+                                                 label=label, short=short, limit=limit)
+
+    def _saved(self, call: Any) -> None:
+        """``settings.saved``: the switches and masks again, when it was this plugin's section (or the file)."""
+        if call.get("section") in (None, DocumentsData.name):
+            self.switched()
