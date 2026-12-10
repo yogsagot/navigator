@@ -463,16 +463,17 @@ def test_a_listing_offers_go_to_file_and_show_in_other_panel_on_its_menus(place)
             seen[name] = (key_caption(item, a, a.manager.left), a.command_enabled(ChangeInactive, a.manager.left))
         return action
 
+    # A loaded machine (CI's) takes more than Until's two seconds to bring a popup down after its choice.
     run_app(app, [panel_menu("plain"),
                   KeyEvent("f7", alt=True), LISTED, ask("big.bin"), KeyEvent("enter"),
                   Until(finding), LISTED, to(str(place / "b" / "big.bin")), panel_menu("listing"),
-                  lambda a: a.spawn(a.manager.left.emit(ShowContextMenu())), Until(lambda a: popup(a) is not None),
+                  lambda a: a.spawn(a.manager.left.emit(ShowContextMenu())), Until(lambda a: popup(a) is not None, timeout=10),
                   lambda a: seen.update(items=[parse_shortcut(e.text)[0] for e in popup(a).box.entries()
                                                if hasattr(e, "command")][:2]),
-                  KeyEvent("o", "o"), Until(lambda a: popup(a) is None), LISTED,
+                  KeyEvent("o", "o"), Until(lambda a: popup(a) is None, timeout=10), LISTED,
                   lambda a: seen.update(right=a.manager.right.path),
-                  lambda a: a.spawn(a.manager.left.emit(ShowContextMenu())), Until(lambda a: popup(a) is not None),
-                  KeyEvent("f", "f"), Until(lambda a: popup(a) is None), LISTED, LISTED,
+                  lambda a: a.spawn(a.manager.left.emit(ShowContextMenu())), Until(lambda a: popup(a) is not None, timeout=10),
+                  KeyEvent("f", "f"), Until(lambda a: popup(a) is None, timeout=10), LISTED, LISTED,
                   lambda a: seen.update(left=a.manager.left.path, found=a.manager.left.found)])
     assert seen["plain"] == ("Ctrl-Shift-PgDn", False)
     assert seen["listing"] == ("Ctrl-Shift-PgDn", True)
