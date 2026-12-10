@@ -9,7 +9,12 @@ from navigator.commands import Refresh
 
 
 def test_refresh_sends_every_cell_again_where_a_frame_would_send_nothing(tmp_path, monkeypatch):
+    from navigator.settings import SETTINGS
+
     monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
+    # No clock: its colon blinks every half second, a frame of its own whenever the steps below take that long
+    # (a loaded CI runner) -- which the frame count would take for one an unchanged screen wrote.
+    monkeypatch.setattr(SETTINGS.interface, "clock", False)
     app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(80, 24))
     seen = {}
 
