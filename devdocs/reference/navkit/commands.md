@@ -160,25 +160,25 @@ command: type[Command]
 #### `ClassExtension.handler`
 
 ```python
-handler: Callable[[Any, Command], Awaitable[Any]]
+handler: Callable[[Any, Any], Awaitable[Any]]
 ```
 
 #### `ClassExtension.enables`
 
 ```python
-enables: Callable[[Any, Command], bool] | None = None
+enables: Callable[[Any, Any], bool] | None = None
 ```
 
 #### `ClassExtension.refusal`
 
 ```python
-refusal: Callable[[Any, Command], str] | None = None
+refusal: Callable[[Any, Any], str] | None = None
 ```
 
 #### `ClassExtension.checks`
 
 ```python
-checks: Callable[[Any, Command], bool | None] | None = None
+checks: Callable[[Any, Any], bool | None] | None = None
 ```
 
 #### `ClassExtension.owner`
@@ -523,7 +523,7 @@ Every command *owner* extended, taken back; how many.
 ### `extend_class()`
 
 ```python
-def extend_class(cls: type, command: type[Command], handler: Callable[[Any, Command], Awaitable[Any]], *, enables: Callable[[Any, Command], bool] | None=None, refusal: Callable[[Any, Command], str] | None=None, checks: Callable[[Any, Command], bool | None] | None=None, owner: str='') -> ClassExtension
+def extend_class(cls: type, command: type[Command], handler: Callable[[Any, Any], Awaitable[Any]], *, enables: Callable[[Any, Any], bool] | None=None, refusal: Callable[[Any, Any], str] | None=None, checks: Callable[[Any, Any], bool | None] | None=None, owner: str='') -> ClassExtension
 ```
 
 Have every *cls* (subclasses too) run *command* through *handler*.
