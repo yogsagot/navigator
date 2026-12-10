@@ -453,6 +453,143 @@ def remove_extensions(owner: str) -> int:
     return len(mine)
 
 
+# -- commands a class is given from outside ----------------------------------------
+
+
+@dataclass(frozen=True, eq=False)
+class ClassExtension:
+    """A command a widget class runs, given to it from outside -- a plugin's
+    command for every editor.  As :class:`Extension`, but each of the three
+    answers and *handler* are called with ``(widget, command)``: the widget on
+    the way from the focus that runs it, so an answer is about *that* editor,
+    and a menu greys and ticks per window as for a command of the class's own."""
+
+    cls: type
+    command: type[Command]
+    handler: Callable[[Any, Any], Awaitable[Any]]
+    enables: Callable[[Any, Any], bool] | None = None
+    refusal: Callable[[Any, Any], str] | None = None
+    checks: Callable[[Any, Any], bool | None] | None = None
+    owner: str = ""
+
+
+#: The commands given to classes from outside, by (class, command class).
+CLASS_EXTENSIONS: dict[tuple[type, type], ClassExtension] = {}
+
+
+def extend_class(cls: type, command: type[Command], handler: Callable[[Any, Any], Awaitable[Any]], *,
+                 enables: Callable[[Any, Any], bool] | None = None,
+                 refusal: Callable[[Any, Any], str] | None = None,
+                 checks: Callable[[Any, Any], bool | None] | None = None,
+                 owner: str = "") -> ClassExtension:
+    """Have every *cls* (subclasses too) run *command* through *handler*.
+
+    The handler is put on the class under the command's ``on_*`` name, so a
+    key, a menu item and :meth:`~navkit.widget.Widget.emit` find it as they
+    find one the class defines; :func:`target` asks the extension's
+    *enables*/*refusal*/*checks*, not the class's own.  A class that already
+    has a handler of that name -- its own or another extension's -- is
+    refused.  *handler* is ``async def``; it returns whether it handled the
+    command (None counts as yes), and what it raises is reported and counts as
+    handled.  Undone by :func:`unextend_class`.
+    """
+    if not (isinstance(command, type) and issubclass(command, Command)):
+        raise TypeError(f"{command!r} is not a Command class")
+    if not asyncio.iscoroutinefunction(handler):
+        raise TypeError(f"the handler of {command.__name__} must be `async def`; every handler is awaited")
+    name = command.handler
+    if getattr(cls, name, None) is not None:
+        taken = getattr(getattr(cls, name), "__navkit_extension__", None)
+        by = f" by {taken.owner}" if taken is not None and taken.owner else ""
+        raise ValueError(f"{cls.__name__} runs {command.__name__} already{by}")
+    found = ClassExtension(cls, command, handler, enables, refusal, checks, owner)
+
+    async def run(widget: Any, event: Command) -> bool:
+        try:
+            return (await handler(widget, event)) is not False
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"{command.__name__} of {owner or 'unnamed'}")
+            return True
+
+    run.__name__ = name
+    run.__qualname__ = f"{cls.__name__}.{name}"
+    run.__navkit_extension__ = found  # type: ignore[attr-defined]
+    setattr(cls, name, run)
+    CLASS_EXTENSIONS[cls, command] = found
+    return found
+
+
+def unextend_class(cls: type, command: type[Command], owner: str | None = None) -> bool:
+    """*command* no longer run by *cls* from outside (only if *owner* gave
+    it, when given); whether it was."""
+    found = CLASS_EXTENSIONS.get((cls, command))
+    if found is None or (owner is not None and found.owner != owner):
+        return False
+    del CLASS_EXTENSIONS[cls, command]
+    installed = cls.__dict__.get(command.handler)
+    if getattr(installed, "__navkit_extension__", None) is found:
+        delattr(cls, command.handler)
+    return True
+
+
+def remove_class_extensions(owner: str) -> int:
+    """Every command *owner* gave a class, taken back; how many."""
+    mine = [(found.cls, found.command) for found in CLASS_EXTENSIONS.values() if found.owner == owner]
+    for cls, command in mine:
+        unextend_class(cls, command)
+    return len(mine)
+
+
+def class_extension(widget: Any, command: Command) -> ClassExtension | None:
+    """The :class:`ClassExtension` through which *widget* runs *command*, if it
+    runs it that way."""
+    return getattr(getattr(type(widget), command.handler, None), "__navkit_extension__", None)
+
+
+class ClassRunner:
+    """What :func:`target` answers with for a widget running a command through
+    a :class:`ClassExtension`: the extension's answers, asked about the
+    widget.  What they raise is reported and means *no*, as :class:`_Runner`'s."""
+
+    def __init__(self, widget: Any, extension: ClassExtension) -> None:
+        self.widget = widget
+        self.extension = extension
+
+    def _ask(self, function: Callable[..., Any] | None, command: Command, default: Any, failed: Any) -> Any:
+        if function is None:
+            return default
+        try:
+            return function(self.widget, command)
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"{self.extension.command.__name__} of {self.extension.owner or 'unnamed'}")
+            return failed
+
+    def refusal(self, command: Command) -> str:
+        """The extension's reason not to run *command* here, translated; "" when it will."""
+        return str(self._ask(self.extension.refusal, command, "", self.extension.owner or "?") or "")
+
+    def enables(self, command: Command) -> bool:
+        """Whether the widget runs *command* now: no refusal, and *enables* says so."""
+        if self.refusal(command):
+            return False
+        return bool(self._ask(self.extension.enables, command, True, False))
+
+    def checks(self, command: Command) -> bool | None:
+        """Whether *command* is a toggle that is on here, off, or neither (None)."""
+        return self._ask(self.extension.checks, command, None, None)
+
+
+def _asked(candidate: Any, command: Command) -> Any:
+    """Who answers for *candidate* about *command*: it, or the class
+    extension it runs the command through."""
+    extension = class_extension(candidate, command)
+    return candidate if extension is None else ClassRunner(candidate, extension)
+
+
 class _Runner:
     """What :func:`target` answers with for an :class:`Extension`: the same
     three questions a widget answers, and the work.  What the extension's
@@ -508,7 +645,8 @@ def target(app: Application, command: Command, start: Widget | None = None) -> A
     """
     for candidate in chain(app, start):
         if getattr(candidate, command.handler, None) is not None:
-            return candidate if candidate.enables(command) else None
+            asked = _asked(candidate, command)
+            return asked if asked.enables(command) else None
     extension = EXTENSIONS.get(type(command))
     if extension is not None:
         runner = _Runner(app, extension)
@@ -533,6 +671,7 @@ def disabled_reason(
     command = command_of(binding)
     for candidate in chain(app, start):
         if getattr(candidate, command.handler, None) is not None:
+            candidate = _asked(candidate, command)
             if candidate.enables(command):
                 return ""
             refusal = getattr(candidate, "refusal", None)

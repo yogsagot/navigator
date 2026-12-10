@@ -6,9 +6,9 @@ Source: [`navigator/lib/editor/lsp/sync.py`](https://github.com/yogsagot/navigat
 
 One text open on a language server, and what the server says is wrong with it.
 
-A [`TextSync`](#textsync) hangs off the `EditBuffer` (`buffer.language`), so the
-views of one text (Window > *New view*) share it, as they share the undo
-history.  It hears every edit through `buffer.listeners` and
+A [`TextSync`](#textsync) belongs to the text's editor extension (one per
+`EditBuffer`, so the views of one text -- Window > *New view* -- share it, as
+they share the undo history).  It hears every edit through [`TextSync.changed()`](#textsyncchanged) and
 
 - sends the whole text a moment after the last edit ([`CHANGE_DELAY`](#change_delay)),
   the version number being how many edits the text has had;
@@ -144,6 +144,14 @@ def close() -> None
 
 No editor shows the text any more: `didClose`, and the edits no
 longer heard.
+
+#### `TextSync.changed()`
+
+```python
+def changed(change: TextChange) -> None
+```
+
+An edit made to the text (`EditorExtension.changed`).
 
 #### `TextSync.published()`
 

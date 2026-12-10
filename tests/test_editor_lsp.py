@@ -26,6 +26,8 @@ from navigator.lib.editor.lsp.config import ServerSpec
 from navigator.lib.editor.lsp.sync import ERROR, WARNING, Problem, TextSync
 from navigator.settings import SETTINGS
 from navigator.widgets.editor.commands import NextProblem, ShowProblems
+from navigator.widgets.editor.language.extension import switched, sync_of
+from navml.widgets.menu.context_menu.context_menu import _contribute
 
 FAKE = Path(__file__).with_name("lsp_fake_server.py")
 
@@ -144,7 +146,7 @@ def test_problems_arrive_follow_edits_and_a_stale_report_is_dropped(tmp_path, lo
         client = servers.client_for(spec(), tmp_path)
         buffer = EditBuffer(Document.from_bytes("a = 1\nb = XXX\n€😀 TODO\n".encode()))
         sync = TextSync(client, buffer, tmp_path / "m.py", "python")
-        buffer.language = sync
+        buffer.extensions["test"] = sync
         sync.open()
         assert await client.wait_started()
         for _ in range(100):
@@ -239,7 +241,7 @@ def editor(app):
     return app.shell.desktop.active_window.editor
 
 
-REPORTED = Until(lambda app: len(editor(app).problems) == 2, timeout=10.0)
+REPORTED = Until(lambda app: len(editor(app).marks) == 2, timeout=10.0)
 
 
 def test_the_problems_are_underlined_and_alt_down_goes_to_them(place):
@@ -281,7 +283,7 @@ def test_typing_is_sent_and_reported_on(place, log):
 
     run_app(app, [editing(place / "m.py"), IDLE, REPORTED, type_at_start,
                   KeyEvent("X", "X"), KeyEvent("X", "X"), KeyEvent("X", "X"),
-                  Until(lambda a: len(editor(a).problems) == 3, timeout=10.0)])
+                  Until(lambda a: len(editor(a).marks) == 3, timeout=10.0)])
     changes = [m for m in sent(log) if m.get("method") == "textDocument/didChange"]
     assert changes and changes[-1]["params"]["contentChanges"][0]["text"].startswith("XXXok = 1")
 
@@ -307,8 +309,8 @@ def test_without_problems_the_commands_say_why(place):
     app = navigator(place)
     seen = {}
     run_app(app, [editing(place / "clean.py"), IDLE,
-                  Until(lambda a: editor(a).buffer.language is not None
-                        and editor(a).buffer.language.client.state == "ready", timeout=10.0),
+                  Until(lambda a: sync_of(editor(a)) is not None
+                        and sync_of(editor(a)).client.state == "ready", timeout=10.0),
                   lambda a: seen.update(next=editor(a).refusal(NextProblem()),
                                         show=a.command_enabled(ShowProblems(), editor(a)))])
     assert seen["next"]
@@ -334,7 +336,7 @@ def test_switched_off_the_text_is_closed_and_its_problems_go(place, log):
         editor(app).spawn(editor(app).on_switch_language_server(None))
 
     run_app(app, [editing(place / "m.py"), IDLE, REPORTED, off, IDLE,
-                  lambda a: seen.update(problems=editor(a).problems, on=editor(a).language_server)])
+                  lambda a: seen.update(problems=editor(a).marks, on=switched(editor(a)))])
     assert seen == {"problems": (), "on": False}
     assert "textDocument/didClose" in methods(log)
 
@@ -409,12 +411,12 @@ def test_views_share_the_text_on_the_server_and_the_last_to_close_closes_it(plac
     run_app(app, [editing(place / "m.py"), IDLE, REPORTED,
                   lambda a: a.spawn(a.run_command(NewView(), editor(a))),
                   Until(lambda a: len(windows(a)) == 2), IDLE,
-                  lambda a: seen.update(shared=windows(a)[0].editor.buffer.language
-                                        is windows(a)[1].editor.buffer.language),
+                  lambda a: seen.update(shared=sync_of(windows(a)[0].editor)
+                                        is sync_of(windows(a)[1].editor)),
                   close_first, IDLE, type_xxx,
                   KeyEvent("X", "X"), KeyEvent("X", "X"), KeyEvent("X", "X"),
-                  Until(lambda a: len(seen["kept"].problems) == 3, timeout=10.0),
-                  lambda a: seen.update(painted=seen["kept"].problems_seen)])
+                  Until(lambda a: len(seen["kept"].marks) == 3, timeout=10.0),
+                  lambda a: seen.update(painted=seen["kept"].marks_seen)])
     assert seen["shared"]
     assert seen["painted"] > 0
     assert methods(log).count("textDocument/didOpen") == 1
@@ -428,7 +430,7 @@ def test_views_share_the_text_on_the_server_and_the_last_to_close_closes_it(plac
 
 from navigator.lib.editor.lsp import requests  # noqa: E402
 from navigator.widgets.editor.commands import FindReferences, GoBack, GotoDefinition, SymbolInfo  # noqa: E402
-from navigator.widgets.editor.file_editor import symbols  # noqa: E402
+from navigator.widgets.editor.language import symbols  # noqa: E402
 
 
 @pytest.fixture(autouse=True)
@@ -468,8 +470,8 @@ def code(place):
     return place
 
 
-READY = Until(lambda app: editor(app).buffer.language is not None
-              and editor(app).buffer.language.client.state == "ready", timeout=10.0)
+READY = Until(lambda app: sync_of(editor(app)) is not None
+              and sync_of(editor(app)).client.state == "ready", timeout=10.0)
 
 
 def at(line, index):
@@ -539,7 +541,7 @@ def test_symbol_info_shows_what_the_server_says_beside_the_cursor(code):
                   Until(lambda a: a._tooltip is not None, timeout=5.0),
                   lambda a: seen.update(text=str(a._tooltip.text)),
                   KeyEvent("right"),
-                  lambda a: seen.update(after=a._tooltip, hover=editor(a).hover_here())])
+                  lambda a: seen.update(after=a._tooltip, hover=editor(a).beside_here())])
     assert seen["text"] == "helper\n\nThe name *helper*."
     assert seen["after"] is None and seen["hover"] == ""
 
@@ -680,7 +682,7 @@ def test_the_signature_follows_the_typing_from_parameter_to_parameter(code):
     run_app(app, [editing(code / "main.py"), IDLE, READY, at(1, 0), *typed("helper("),
                   showing("helper(~first~"), shown("first"),
                   *typed("1,"), showing("helper(first, ~second~"), shown("second"),
-                  *typed(" 2)"), Until(lambda a: not editor(a)._signature_on, timeout=5.0)])
+                  *typed(" 2)"), Until(lambda a: not symbols.state(editor(a)).signature_on, timeout=5.0)])
     assert seen["first"] == "helper(~first~, second)\nCalls it."
     assert seen["second"] == "helper(first, ~second~)\nCalls it."
 
@@ -848,6 +850,7 @@ def test_the_context_menu_offers_the_language_server_s_commands(code):
     def look(app):
         ed = editor(app)
         menu = ed.context_menu()
+        _contribute(ed, menu)
         server = next(entry for entry in menu.children if getattr(entry, "text", "") == "Language server t~o~ols")
         seen["items"] = [item.text for item in server.children if getattr(item, "command", None) is not None]
         seen["enabled"] = {item.text: app.command_enabled(item.command, ed)

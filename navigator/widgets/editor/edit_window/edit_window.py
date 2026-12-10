@@ -1265,9 +1265,9 @@ class EditWindow(Window):
             window.editor.path = path
             window.editor.lock_file()
             window.title = bind(lambda _o, w=window: w._title(), yielding=True)
-        # The language server knows the text by its name: closed under the
-        # old, opened under the new (perhaps on another server).
-        self.editor.follow_language()
+        # An extension knows the text by its name (a language server's):
+        # dropped under the old, made again under the new.
+        self.editor.follow_extensions()
         if self.parent is not None:
             await self.emit(FileSaved(path))
 

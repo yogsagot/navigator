@@ -9,20 +9,17 @@ The inside of an F4 editor window, its info line, its format markers and its lin
 ## Modules
 
 - [`block`](block.md) -- The block: marking it, its ends, and the ^K block commands -- copy, move, indent, sort, calculate, change case -- and the word's or the line's case.
-- [`completing`](completing.md) -- The language server's completions and signatures (not DN's).
 - [`cursor`](cursor.md) -- The cursor and how it moves: positions, soft wrap's rows of lines, the movement commands.
 - [`drawing`](drawing.md) -- ^Q[ the bracket pair, F4's line drawing, Ctrl+J 0's macros, the ^K1-9/^Q1-9 markers and the block's place kept with the file.
 - [`edits`](edits.md) -- Edits: typing and inserting, new lines, tabs, deleting, undo and redo, and the keys the table cannot name.
+- [`extending`](extending.md) -- What plugins add to the text (not DN's), and the editor's face towards them.
 - [`file_editor`](file_editor.md) -- F4's text: DOS Navigator's `TFileEditor`, editing what `navigator.lib.editor` holds.
 - [`helpers`](helpers.md) -- What the FileEditor's mixins share: module-level helpers of [`navigator.widgets.editor.file_editor.file_editor`](file_editor.md).
-- [`language`](language.md) -- The language server (not DN's): opening the text on it, and going through what it reports.
 - [`line_format`](line_format.md) -- Line endings and encoding (a departure, asked for: `format_menu`).
 - [`mouse`](mouse.md) -- The mouse and the context menu: placing the cursor, marking by dragging, double clicks, the right button.
 - [`painting`](painting.md) -- Painting the text: syntax highlighting on a thread, the info line's indicators, laying out and drawing the rows.
-- [`refactoring`](refactoring.md) -- The language server's edits (not DN's): formatting, renaming, code actions.
 - [`search`](search.md) -- Searching and replacing, and paragraph formatting (^B and Ctrl+J F).
 - [`switches`](switches.md) -- ^K R and ^K W's text, ^Q D and ^Q T, the editor's switches (indent, highlight, wrap, tabs...) and the clipboard.
-- [`symbols`](symbols.md) -- The language server's answers about a name (not DN's): its definition, its uses, what it is.
 
 ## Exports
 

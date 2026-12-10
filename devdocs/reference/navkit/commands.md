@@ -133,6 +133,100 @@ checks: Callable[[Application, Command], bool | None] | None = None
 owner: str = ''
 ```
 
+### `ClassExtension`
+
+```python
+class ClassExtension
+```
+
+A command a widget class runs, given to it from outside -- a plugin's
+command for every editor.  As [`Extension`](#extension), but each of the three
+answers and *handler* are called with `(widget, command)`: the widget on
+the way from the focus that runs it, so an answer is about *that* editor,
+and a menu greys and ticks per window as for a command of the class's own.
+
+#### `ClassExtension.cls`
+
+```python
+cls: type
+```
+
+#### `ClassExtension.command`
+
+```python
+command: type[Command]
+```
+
+#### `ClassExtension.handler`
+
+```python
+handler: Callable[[Any, Command], Awaitable[Any]]
+```
+
+#### `ClassExtension.enables`
+
+```python
+enables: Callable[[Any, Command], bool] | None = None
+```
+
+#### `ClassExtension.refusal`
+
+```python
+refusal: Callable[[Any, Command], str] | None = None
+```
+
+#### `ClassExtension.checks`
+
+```python
+checks: Callable[[Any, Command], bool | None] | None = None
+```
+
+#### `ClassExtension.owner`
+
+```python
+owner: str = ''
+```
+
+### `ClassRunner`
+
+```python
+class ClassRunner
+```
+
+What [`target()`](#target) answers with for a widget running a command through
+a [`ClassExtension`](#classextension): the extension's answers, asked about the
+widget.  What they raise is reported and means *no*, as [`_Runner`](#_runner)'s.
+
+#### `ClassRunner.__init__()`
+
+```python
+def __init__(widget: Any, extension: ClassExtension) -> None
+```
+
+#### `ClassRunner.refusal()`
+
+```python
+def refusal(command: Command) -> str
+```
+
+The extension's reason not to run *command* here, translated; "" when it will.
+
+#### `ClassRunner.enables()`
+
+```python
+def enables(command: Command) -> bool
+```
+
+Whether the widget runs *command* now: no refusal, and *enables* says so.
+
+#### `ClassRunner.checks()`
+
+```python
+def checks(command: Command) -> bool | None
+```
+
+Whether *command* is a toggle that is on here, off, or neither (None).
+
 ### `_Runner`
 
 ```python
@@ -426,6 +520,58 @@ def remove_extensions(owner: str) -> int
 
 Every command *owner* extended, taken back; how many.
 
+### `extend_class()`
+
+```python
+def extend_class(cls: type, command: type[Command], handler: Callable[[Any, Command], Awaitable[Any]], *, enables: Callable[[Any, Command], bool] | None=None, refusal: Callable[[Any, Command], str] | None=None, checks: Callable[[Any, Command], bool | None] | None=None, owner: str='') -> ClassExtension
+```
+
+Have every *cls* (subclasses too) run *command* through *handler*.
+
+The handler is put on the class under the command's `on_*` name, so a
+key, a menu item and [`emit()`](widget.md#widgetemit) find it as they
+find one the class defines; [`target()`](#target) asks the extension's
+*enables*/*refusal*/*checks*, not the class's own.  A class that already
+has a handler of that name -- its own or another extension's -- is
+refused.  *handler* is `async def`; it returns whether it handled the
+command (None counts as yes), and what it raises is reported and counts as
+handled.  Undone by [`unextend_class()`](#unextend_class).
+
+### `unextend_class()`
+
+```python
+def unextend_class(cls: type, command: type[Command], owner: str | None=None) -> bool
+```
+
+*command* no longer run by *cls* from outside (only if *owner* gave
+it, when given); whether it was.
+
+### `remove_class_extensions()`
+
+```python
+def remove_class_extensions(owner: str) -> int
+```
+
+Every command *owner* gave a class, taken back; how many.
+
+### `class_extension()`
+
+```python
+def class_extension(widget: Any, command: Command) -> ClassExtension | None
+```
+
+The [`ClassExtension`](#classextension) through which *widget* runs *command*, if it
+runs it that way.
+
+### `_asked()`
+
+```python
+def _asked(candidate: Any, command: Command) -> Any
+```
+
+Who answers for *candidate* about *command*: it, or the class
+extension it runs the command through.
+
 ### `target()`
 
 ```python
@@ -579,6 +725,14 @@ EXTENSIONS: dict[type, Extension] = {}
 ```
 
 The commands run from outside, by class.
+
+### `CLASS_EXTENSIONS`
+
+```python
+CLASS_EXTENSIONS: dict[tuple[type, type], ClassExtension] = {}
+```
+
+The commands given to classes from outside, by (class, command class).
 
 ### `_KEY_LABELS`
 

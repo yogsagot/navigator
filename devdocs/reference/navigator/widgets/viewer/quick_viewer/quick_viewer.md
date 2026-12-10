@@ -185,7 +185,8 @@ Whether *command* is a toggle that is on (True) or off (False) here,
 or None for a command that toggles nothing.  Asked of the same widget
 [`enables()`](../../../../navkit/widget.md#widgetenables) is -- see [`navkit.commands.checked()`](../../../../navkit/commands.md#checked) -- and a menu
 ticks the entry that is on.  Read it from reactive state, as
-[`enables()`](../../../../navkit/widget.md#widgetenables) is read.
+[`enables()`](../../../../navkit/widget.md#widgetenables) is read.  A command given to the class from outside
+answers with its own ([`navkit.commands.extend_class()`](../../../../navkit/commands.md#extend_class)).
 
 #### `QuickViewer.on_goto_address()`
 

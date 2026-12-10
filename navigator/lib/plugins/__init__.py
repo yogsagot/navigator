@@ -386,6 +386,37 @@ class Host:
         commands.extend(command, handler, enables=enables, refusal=refusal, checks=checks, owner=self.name)
         self.on_close(lambda: commands.unextend(command, self.name))
 
+    def register_widget_command(self, cls: type, command: type, handler: Callable[..., Any], *,
+                                enables: Callable[..., bool] | None = None,
+                                refusal: Callable[..., str] | None = None,
+                                checks: Callable[..., bool | None] | None = None) -> None:
+        """Every *cls* -- a widget class, ``FileEditor`` or ``FileViewer`` mostly
+        -- runs *command* itself, through ``async def handler(widget, command)``:
+        found as the class's own handler would be, from the focus out, so a
+        key, a menu item or the command palette reaches the widget it is about.
+        Greyed out as ``enables(widget, command)`` or a non-empty
+        ``refusal(widget, command)`` (its reason, a tooltip) say, ticked as
+        ``checks(widget, command)`` says.  ``ValueError`` when the class has the
+        command's handler already (``navkit.commands.extend_class``)."""
+        from navkit import commands
+
+        commands.extend_class(cls, command, handler, enables=enables, refusal=refusal, checks=checks,
+                              owner=self.name)
+        self.on_close(lambda: commands.unextend_class(cls, command, self.name))
+
+    def register_editor_extension(self, name: str, cls: type) -> str:
+        """*cls* -- a :class:`navigator.lib.editor.extensions.EditorExtension`
+        subclass -- follows every editor text its ``wants`` says yes to: one
+        instance a text, told of its edits, typing and saves, its marks
+        underlined in the text.  Registered as :meth:`own` of (*name*), which
+        is answered and is the class's ``name``."""
+        from navigator.lib.editor import extensions
+
+        full = self.own(name)
+        extensions.register(full, cls, owner=self.name)
+        self.on_close(lambda: extensions.unregister(full))
+        return full
+
     def register_window_kind(self, name: str, cls: type, save: Callable[[Any], dict[str, Any] | None],
                              make: Callable[[Any, dict[str, Any]], Any]) -> None:
         """Windows of *cls* are kept on the saved desktop and made again with
@@ -644,7 +675,8 @@ class Host:
 
     # -- popups and the Settings dialog (step 5) --------------------------------------------
 
-    def contribute_context_menu(self, host: type, add: Callable[[Any, Any], None]) -> None:
+    def contribute_context_menu(self, host: type, add: Callable[[Any, Any], None], *,
+                                in_place: bool = False) -> None:
         """Every right-click menu of a *host* (a widget class: ``Panel``,
         ``FileEditor``, ``FileViewer``...) gets what ``add(host, menu)`` adds with
         ``menu.add_item(caption, Command, before=/after=)`` -- after the host built
@@ -654,8 +686,15 @@ class Host:
         *menu* is the box's *Plugins* submenu, not the box itself: every plugin's
         items share it, at the end of the host's own, and it is shown only when
         some plugin has an item for what was clicked -- plugins do not litter
-        the menu (``PLUGINS.md``)."""
+        the menu (``PLUGINS.md``).  *in_place*: the box itself, for entries
+        that belong among the host's own (anchored with ``before=``/``after=``
+        on one of them), as a feature moved out of Navigator keeps its place."""
         from navml.widgets.menu.context_menu.context_menu import contribute, withdraw
+
+        if in_place:
+            placed = contribute(host, add, owner=self.name)
+            self.on_close(lambda: withdraw(placed))
+            return
 
         def into_plugins(target: Any, menu: Any) -> None:
             plugins, made = _plugins_submenu(menu, context=True)

@@ -268,6 +268,33 @@ for a menu item, a key or the command palette, greyed out as
 reason, a tooltip) say, and ticked as `checks(app, command)` says.
 A command a widget handles itself is that widget's, not this.
 
+#### `Host.register_widget_command()`
+
+```python
+def register_widget_command(cls: type, command: type, handler: Callable[..., Any], *, enables: Callable[..., bool] | None=None, refusal: Callable[..., str] | None=None, checks: Callable[..., bool | None] | None=None) -> None
+```
+
+Every *cls* -- a widget class, `FileEditor` or `FileViewer` mostly
+-- runs *command* itself, through `async def handler(widget, command)`:
+found as the class's own handler would be, from the focus out, so a
+key, a menu item or the command palette reaches the widget it is about.
+Greyed out as `enables(widget, command)` or a non-empty
+`refusal(widget, command)` (its reason, a tooltip) say, ticked as
+`checks(widget, command)` says.  `ValueError` when the class has the
+command's handler already (`navkit.commands.extend_class`).
+
+#### `Host.register_editor_extension()`
+
+```python
+def register_editor_extension(name: str, cls: type) -> str
+```
+
+*cls* -- a [`navigator.lib.editor.extensions.EditorExtension`](../editor/extensions.md#editorextension)
+subclass -- follows every editor text its `wants` says yes to: one
+instance a text, told of its edits, typing and saves, its marks
+underlined in the text.  Registered as [`own()`](#hostown) of (*name*), which
+is answered and is the class's `name`.
+
 #### `Host.register_window_kind()`
 
 ```python
@@ -503,7 +530,7 @@ own cache, filled on a thread, then [`request_repaint()`](#hostrequest_repaint))
 #### `Host.contribute_context_menu()`
 
 ```python
-def contribute_context_menu(host: type, add: Callable[[Any, Any], None]) -> None
+def contribute_context_menu(host: type, add: Callable[[Any, Any], None], *, in_place: bool=False) -> None
 ```
 
 Every right-click menu of a *host* (a widget class: `Panel`,
@@ -515,7 +542,9 @@ from the host, as the host's own items do.
 *menu* is the box's *Plugins* submenu, not the box itself: every plugin's
 items share it, at the end of the host's own, and it is shown only when
 some plugin has an item for what was clicked -- plugins do not litter
-the menu (`PLUGINS.md`).
+the menu (`PLUGINS.md`).  *in_place*: the box itself, for entries
+that belong among the host's own (anchored with `before=`/`after=`
+on one of them), as a feature moved out of Navigator keeps its place.
 
 #### `Host.register_places()`
 

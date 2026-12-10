@@ -1540,7 +1540,7 @@ class SwitchLanguageServer(Command)
 ```
 
 Editor > Options > *Language server*: this text opened on the server
-`lsp.ini` gives its name, or closed on it (`FileEditor.language_server`).
+`lsp.ini` gives its name, or closed on it (`navigator.widgets.editor.language.extension.switched`).
 
 #### `SwitchLanguageServer.title`
 

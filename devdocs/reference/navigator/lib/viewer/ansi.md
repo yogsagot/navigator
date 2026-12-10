@@ -21,8 +21,10 @@ What a file of the 1990s expects, and a terminal today would not do:
   the viewer was told another encoding.
 * **The width.**  Lines are as wide as the screen the art was drawn on, wrapping
   there with no line end: 80 columns, or what the SAUCE record at the file's end
-  says.  A UTF-8 file wider than 80 (a screenshot of a wider terminal) is as wide
-  as its widest line.
+  says.  A UTF-8 file that only colours its text, never moving the cursor, is as
+  wide as its widest line instead: its lines end where they mean to (Help's
+  screenshots are cropped, narrower or wider than 80), and the columns past
+  them would be painted black.
 * **The end.**  `^Z` ends the text; the SAUCE record and its comments after
   it are not drawn.
 * **The colours.**  The sixteen are the VGA adapter's (`VGA_PALETTE`), not the
@@ -119,3 +121,11 @@ _NAMES = {'black': 0, 'red': 1, 'green': 2, 'brown': 3, 'blue': 4, 'magenta': 5,
 ```
 
 pyte's colour names, as ANSI's index; `bright...` is eight on.
+
+### `_MOVES`
+
+```python
+_MOVES = re.compile('\\x1b\\[[0-9;?]*[ -/]*[@-ln-~]|\\x1b[@-Z\\\\-_]')
+```
+
+An escape that is anything but a colour (`ESC[...m`): a cursor movement, a clear.

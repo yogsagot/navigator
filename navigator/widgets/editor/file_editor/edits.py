@@ -28,7 +28,7 @@ from navigator.widgets.editor.commands import (
     Undo,
     Redo,
 )
-from navigator.lib.editor import columns
+from navigator.lib.editor import columns, extensions
 from navigator.lib.editor.document import BREAK, Pos
 from navigator.lib.editor.search import BREAK_CHARS
 from navigator.settings import SETTINGS
@@ -692,13 +692,14 @@ class Edits(_Base):
     # -- keys the table cannot name ------------------------------------------------
 
     async def on_key(self, event: KeyEvent) -> bool:
-        """A printable key typed at the cursor (:meth:`type_text`), and handed to the language server as a
-        possible trigger; Esc puts away the Find bar while its matches are lit."""
+        """A printable key typed at the cursor (:meth:`type_text`), and told to the text's extensions (a
+        language server's trigger); Esc puts away the Find bar while its matches are lit."""
         if event.is_printable:
             self.type_text(event.char)
-            # A language server's trigger (``.``, ``(``): completion or the
-            # signature, asked on a task (not DN's).
-            self.typed_for_language(event.char or "")
+            # Not DN's: a language server's trigger (``.``, ``(``) asks for
+            # completion or the signature, on a task.
+            if self.buffer.extensions and event.char:
+                extensions.tell(self.buffer, "typed", self, event.char)
             return True
         if event.matches("escape") and self.highlight_query is not None and self.application is not None:
             # Esc puts the Find bar away while its matches are lit, before the

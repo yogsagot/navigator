@@ -27,6 +27,7 @@ terminator, and a byte that is not UTF-8 survives as a lone surrogate
 - [`console_editors`](console_editors.md) -- Alt+F4's console editors: the ones on `PATH`, each run in a window of its own.
 - [`document`](document.md) -- The text an editor holds: lines, and the terminator each one ended with.
 - [`encodings`](encodings.md) -- The encodings a text is read and written in -- **a departure, asked for**.
+- [`extensions`](extensions.md) -- What a plugin adds to the editor's texts: [`EditorExtension`](extensions.md#editorextension).
 - [`linedraw`](linedraw.md) -- Line drawing: DOS Navigator's `DrawLine` (`MICROED.PAS`).
 - [`lock`](lock.md) -- Keeping other programs off a file being edited: `TFileEditor.LockFile`.
 - [`lsp`](lsp/README.md) -- The editor's language servers (the Language Server Protocol): a departure, asked for.

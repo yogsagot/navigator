@@ -284,8 +284,8 @@ class Painting(_Base):
         the cursor's line in *Current line* (a block or match on it in *Current line
         selected*) and its column on every row in *Current column*, laid last."""
         self.revision
-        self.problems_seen
-        problems = self.problems
+        self.marks_seen
+        problems = self.marks
         normal = self.style
         normal_selected = self.part_style("selected")
         surface.fill(0, 0, self.width, self.height, " ", normal)
@@ -360,8 +360,8 @@ class Painting(_Base):
             else:
                 marks = search.line_matches(text, query)
             match_style = self.part_style("match", current_line=current) if marks else None
-            # The language server's problems on this line (not DN's): their
-            # characters underlined in whatever colours they have, so no
+            # The extensions' marks on this line (not DN's; the language
+            # server's problems): their characters underlined in whatever colours they have, so no
             # theme needs a slot; one at the line's end, the cell past it.
             troubles = [problem for problem in problems if problem.start.line <= number <= problem.end.line] \
                 if problems else ()

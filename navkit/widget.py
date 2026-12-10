@@ -1239,7 +1239,14 @@ class Widget:
         overriding this rather than :meth:`enables` cannot grey a command out
         without saying why: a greyed menu item, key bar button or option shows
         the reason as its tooltip (:func:`navkit.commands.disabled_reason`).
+
+        A command given to the class from outside
+        (:func:`navkit.commands.extend_class`) answers with its own refusal
+        here, for an override that ends in ``super().refusal(command)``.
         """
+        extension = commands.class_extension(self, command)
+        if extension is not None:
+            return commands.ClassRunner(self, extension).refusal(command)
         return ""
 
     def takes_raw_keys(self) -> bool:
@@ -1263,8 +1270,12 @@ class Widget:
         or None for a command that toggles nothing.  Asked of the same widget
         :meth:`enables` is -- see :func:`navkit.commands.checked` -- and a menu
         ticks the entry that is on.  Read it from reactive state, as
-        :meth:`enables` is read.
+        :meth:`enables` is read.  A command given to the class from outside
+        answers with its own (:func:`navkit.commands.extend_class`).
         """
+        extension = commands.class_extension(self, command)
+        if extension is not None:
+            return commands.ClassRunner(self, extension).checks(command)
         return None
 
     async def dispatch_mouse(self, event: MouseClickEvent) -> bool:

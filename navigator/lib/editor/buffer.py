@@ -99,10 +99,11 @@ class EditBuffer:
         #: The view whose edit the listeners are hearing now -- set by it just
         #: before it edits, so the others know the edit is not theirs.
         self.editing: Any = None
-        #: The text open on a language server
-        #: (:class:`navigator.lib.editor.lsp.sync.TextSync`), shared by its
-        #: views as the undo history is, or None.
-        self.language: Any = None
+        #: What plugins keep beside this text, by name
+        #: (:class:`navigator.lib.editor.extensions.EditorExtension`), shared by
+        #: its views as the undo history is; each hears every change after the
+        #: listeners do.  The views make and drop them.
+        self.extensions: dict[str, Any] = {}
 
     # -- grouping ----------------------------------------------------------------
 
@@ -143,7 +144,7 @@ class EditBuffer:
             return at
         end = self.document.insert(at, text)
         self._record(Change("insert", at, text))
-        self._tell("insert", at, end)
+        self._tell("insert", at, end, text)
         return end
 
     def delete(self, start: Pos, end: Pos) -> str:
@@ -155,7 +156,7 @@ class EditBuffer:
             start, end = end, start
         text = self.document.delete(start, end)
         self._record(Change("delete", start, text))
-        self._tell("delete", start, end)
+        self._tell("delete", start, end, text)
         return text
 
     def swap(self, after: State, cursor: tuple[int, int]) -> None:
@@ -179,9 +180,13 @@ class EditBuffer:
         kind = "endings" if old.lines == new.lines else "replace"
         self._tell(kind, Pos(0, 0), Pos(0, 0))
 
-    def _tell(self, kind: str, start: Pos, end: Pos) -> None:
+    def _tell(self, kind: str, start: Pos, end: Pos, text: str = "") -> None:
         for listener in self.listeners:
             listener(kind, start, end)
+        if self.extensions:
+            from navigator.lib.editor.extensions import TextChange, tell
+
+            tell(self, "changed", TextChange(kind, start, end, "\n".join(split_text(text)[0]) if text else ""))
 
     def _record(self, change: Change) -> None:
         self.redo_stack.clear()
@@ -212,10 +217,10 @@ class EditBuffer:
             elif change.kind == "insert":
                 end = _end_of(change.at, change.text)
                 document.delete(change.at, end)
-                self._tell("delete", change.at, end)
+                self._tell("delete", change.at, end, change.text)
             else:
                 end = document.insert(change.at, change.text)
-                self._tell("insert", change.at, end)
+                self._tell("insert", change.at, end, change.text)
         self.redo_stack.append(group)
         return group.before
 
@@ -238,11 +243,11 @@ class EditBuffer:
                 at = document.clamp(change.at)
             elif change.kind == "insert":
                 at = document.insert(change.at, change.text)
-                self._tell("insert", change.at, at)
+                self._tell("insert", change.at, at, change.text)
             else:
                 end = _end_of(change.at, change.text)
                 document.delete(change.at, end)
-                self._tell("delete", change.at, end)
+                self._tell("delete", change.at, end, change.text)
                 at = change.at
         self.undo_stack.append(group)
         return at

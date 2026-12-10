@@ -176,6 +176,10 @@ overriding this rather than [`enables()`](../../../../navml/widgets/window/windo
 without saying why: a greyed menu item, key bar button or option shows
 the reason as its tooltip ([`navkit.commands.disabled_reason()`](../../../../navkit/commands.md#disabled_reason)).
 
+A command given to the class from outside
+([`navkit.commands.extend_class()`](../../../../navkit/commands.md#extend_class)) answers with its own refusal
+here, for an override that ends in `super().refusal(command)`.
+
 ## Functions
 
 ### `read_tree()`

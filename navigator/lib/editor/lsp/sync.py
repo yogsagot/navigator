@@ -1,8 +1,8 @@
 """One text open on a language server, and what the server says is wrong with it.
 
-A :class:`TextSync` hangs off the ``EditBuffer`` (``buffer.language``), so the
-views of one text (Window > *New view*) share it, as they share the undo
-history.  It hears every edit through ``buffer.listeners`` and
+A :class:`TextSync` belongs to the text's editor extension (one per
+``EditBuffer``, so the views of one text -- Window > *New view* -- share it, as
+they share the undo history).  It hears every edit through :meth:`TextSync.changed` and
 
 - sends the whole text a moment after the last edit (:data:`CHANGE_DELAY`),
   the version number being how many edits the text has had;
@@ -24,6 +24,7 @@ from navigator.lib.editor.lsp import protocol
 
 if TYPE_CHECKING:
     from navigator.lib.editor.buffer import EditBuffer
+    from navigator.lib.editor.extensions import TextChange
     from navigator.lib.editor.lsp.client import LanguageClient
 
 #: Seconds after the last edit before the text is sent.
@@ -91,7 +92,6 @@ class TextSync:
         self.problems: tuple[Problem, ...] = ()
         self._timer: asyncio.TimerHandle | None = None
         self.closed = False
-        buffer.listeners.append(self._follow)
 
     def _text(self) -> str:
         document = self.buffer.document
@@ -144,16 +144,17 @@ class TextSync:
         if self._timer is not None:
             self._timer.cancel()
             self._timer = None
-        if self._follow in self.buffer.listeners:
-            self.buffer.listeners.remove(self._follow)
         if self.client.documents.get(self.uri) is self:
             del self.client.documents[self.uri]
             self.client.notify("textDocument/didClose", {"textDocument": {"uri": self.uri}})
-        if self.buffer.language is self:
-            self.buffer.language = None
         self._set(())
 
     # -- following the edits -----------------------------------------------------------
+
+    def changed(self, change: TextChange) -> None:
+        """An edit made to the text (``EditorExtension.changed``)."""
+        if not self.closed:
+            self._follow(change.kind, change.start, change.end)
 
     def _follow(self, kind: str, start: Pos, end: Pos) -> None:
         self.version += 1

@@ -1,7 +1,7 @@
 """A project's editor: what Navigator's editor does in a window that keeps its files together.
 
 Editor > Options > *Split preview* kept per tab, and the language server's go-to-definition and rename opening
-the other files in tabs of the same window (``FileEditor._editor_for`` reads the window's ``keeps_files``).  The
+the other files in tabs of the same window (``FileEditor.editor_for`` reads the window's ``keeps_files``).  The
 language server is the fake one Navigator's own tests talk to (``tests/lsp_fake_server.py`` beside its suite).
 """
 
@@ -18,6 +18,7 @@ from navigator.lib.config import associations
 from navigator.lib.editor.document import Pos
 from navigator.lib.editor.lsp import servers
 from navigator.settings import SETTINGS
+from navigator.widgets.editor.language.extension import sync_of
 from navigator_plugin_projects import projects
 
 #: Navigator's own fake language server.
@@ -99,8 +100,8 @@ def code(tmp_path, monkeypatch):
     return tmp_path
 
 
-READY = Until(lambda app: editor(app).buffer.language is not None
-              and editor(app).buffer.language.client.state == "ready", timeout=10.0)
+READY = Until(lambda app: sync_of(editor(app)) is not None
+              and sync_of(editor(app)).client.state == "ready", timeout=10.0)
 
 
 def at(line, index):

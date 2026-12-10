@@ -25,6 +25,7 @@ or through its own directory:
 - [`find_dialog`](find_dialog/README.md) -- F7 and Ctrl+F7: the editor's *Find* and *Replace*.
 - [`format_menu`](format_menu.md) -- The editor's *Line endings* and *Encoding* menus -- **a departure, asked for**.
 - [`goto_line_dialog`](goto_line_dialog/README.md) -- Alt+G: the line to go to.
+- [`language`](language/README.md) -- The editor's language servers (not DN's), built on the editor's extension API.
 - [`loading`](loading.md) -- Reading and writing a file for the editor without stopping the loop.
 - [`margins_dialog`](margins_dialog/README.md) -- *Format Margins*: the editor's left and right margins and paragraph indent.
 - [`option_items`](option_items.md) -- What the editor's and the viewer's option strips show (`navml`'s `OptionStrip`).

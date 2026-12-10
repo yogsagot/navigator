@@ -406,8 +406,8 @@ line.
 async def on_key(event: KeyEvent) -> bool
 ```
 
-A printable key typed at the cursor ([`type_text()`](#editstype_text)), and handed to the language server as a
-possible trigger; Esc puts away the Find bar while its matches are lit.
+A printable key typed at the cursor ([`type_text()`](#editstype_text)), and told to the text's extensions (a
+language server's trigger); Esc puts away the Find bar while its matches are lit.
 
 #### `Edits.on_paste()`
 

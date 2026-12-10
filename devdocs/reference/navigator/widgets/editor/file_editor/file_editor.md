@@ -36,7 +36,7 @@ share in `helpers`.  What stays here is the state, the keys, the file and
 ### `FileEditor`
 
 ```python
-class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Language, Symbols, Completing, Refactoring, ContextMenuHost, Widget)
+class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Extending, ContextMenuHost, Widget)
 ```
 
 The inside of an editor window: a text, its cursor, and the keys that edit it.
@@ -213,7 +213,7 @@ The inside of an editor window: a text, its cursor, and the keys that edit it.
 | [`on_undo()`](edits.md#editson_undo) | [`Edits`](edits.md#edits) | `cmUndo`: the last edit taken back, the cursor where it was made. |
 | [`on_redo()`](edits.md#editson_redo) | [`Edits`](edits.md#edits) | The cursor where the group redone ended, as other editors leave it. |
 | [`on_select_all()`](edits.md#editson_select_all) | [`Edits`](edits.md#edits) | The whole text as the block -- a departure: DN's editor had no *Select all*, and the context menu offers it as every editor's does. |
-| [`on_key()`](edits.md#editson_key) | [`Edits`](edits.md#edits) | A printable key typed at the cursor ([`type_text()`](edits.md#editstype_text)), and handed to the language server as a possible trigger; Esc puts away the Find bar while its matches are lit. |
+| [`on_key()`](edits.md#editson_key) | [`Edits`](edits.md#edits) | A printable key typed at the cursor ([`type_text()`](edits.md#editstype_text)), and told to the text's extensions (a language server's trigger); Esc puts away the Find bar while its matches are lit. |
 | [`on_paste()`](edits.md#editson_paste) | [`Edits`](edits.md#edits) | A bracketed paste inserted at the cursor ([`insert_text()`](edits.md#editsinsert_text)). |
 | [`on_set_line_ending()`](line_format.md#lineformaton_set_line_ending) | [`LineFormat`](line_format.md#lineformat) | Every line's ending made the one asked for, and new lines' too: one undo step, nothing done when the text has it already. |
 | [`on_reopen_with_encoding()`](line_format.md#lineformaton_reopen_with_encoding) | [`LineFormat`](line_format.md#lineformat) | *Reopen with encoding*: [`reopen_with_encoding()`](line_format.md#lineformatreopen_with_encoding) started with *event*'s encoding. |
@@ -274,54 +274,28 @@ The inside of an editor window: a text, its cursor, and the keys that edit it.
 | [`_block_columns()`](painting.md#painting_block_columns) | [`Painting`](painting.md#painting) | The columns line *number* has in the block, end exclusive, or None. |
 | [`_painted_rows()`](painting.md#painting_painted_rows) | [`Painting`](painting.md#painting) | The rows on screen, top first: each `(line, cells, order, shift, base, last)` -- the line's number, the cells shown (`_laid_line`'s row), their painted order or None, how far in the first sits, the line's column the cells start at, and whether the row is the line's last, where what is past its text is painted. |
 | [`render()`](painting.md#paintingrender) | [`Painting`](painting.md#painting) | The text, the block and the match lit -- and, as DN's `Draw` had them, the cursor's line in *Current line* (a block or match on it in *Current line selected*) and its column on every row in *Current column*, laid last. |
-| [`problems`](language.md#languageproblems) | [`Language`](language.md#language) | What the server last reported on this text, in the text's order. |
-| [`problems_on()`](language.md#languageproblems_on) | [`Language`](language.md#language) | The problems that touch line *line*. |
-| [`problem_at()`](language.md#languageproblem_at) | [`Language`](language.md#language) | The most severe problem at index *index* of line *line*, or None. |
-| [`mounted()`](language.md#languagemounted) | [`Language`](language.md#language) | Opens the text on its language server ([`follow_language()`](language.md#languagefollow_language)) once the editor is on the desktop. |
-| [`follow_language()`](language.md#languagefollow_language) | [`Language`](language.md#language) | Open the text on its server, or close it there, as [`language_server`](#fileeditorlanguage_server) and the file's name now say. |
-| [`leave_language()`](language.md#languageleave_language) | [`Language`](language.md#language) | This view leaves its text: the last view to leave it closes it on the server. |
-| [`on_switch_language_server()`](language.md#languageon_switch_language_server) | [`Language`](language.md#language) | *Language server*: switched for this text, in every view of it. |
-| [`_say_problem()`](language.md#language_say_problem) | [`Language`](language.md#language) | The message of the problem gone to, in passing: the text keeps the keyboard. |
-| [`problem_text()`](language.md#languageproblem_text) | [`Language`](language.md#language) | `12:5 message (source)`: a problem as the box and the toast show it. |
-| [`on_next_problem()`](language.md#languageon_next_problem) | [`Language`](language.md#language) | *Next problem*: the cursor to the language server's next problem after it, round to the first. |
-| [`on_previous_problem()`](language.md#languageon_previous_problem) | [`Language`](language.md#language) | *Previous problem*: the cursor to the language server's problem before it, round to the last. |
-| [`on_goto_problem()`](language.md#languageon_goto_problem) | [`Language`](language.md#language) | The cursor to the problem chosen from [`_choose_problem()`](language.md#language_choose_problem)'s box, by *event*'s index. |
-| [`on_show_problems()`](language.md#languageon_show_problems) | [`Language`](language.md#language) | *Show problems*: every problem in a box ([`_choose_problem()`](language.md#language_choose_problem)), when there are any. |
-| [`_choose_problem()`](language.md#language_choose_problem) | [`Language`](language.md#language) | Every problem in a box -- as many as the screen holds, from the cursor's on -- the cursor at the one chosen. |
-| [`tooltip_at()`](language.md#languagetooltip_at) | [`Language`](language.md#language) | At the cursor, the last *Symbol info* asked there; over a problem, what the server said of it. |
-| [`symbol_refusal()`](symbols.md#symbolssymbol_refusal) | [`Symbols`](symbols.md#symbols) | Why one of this mixin's commands cannot run now, "" when it can, or None for any other command. |
-| [`_ask()`](symbols.md#symbols_ask) | [`Symbols`](symbols.md#symbols) | The server's answer about the cursor's place, or None -- said, unless *quiet* (a question typing asked, not the user) -- when there is none. |
-| [`_request()`](symbols.md#symbols_request) | [`Symbols`](symbols.md#symbols) | [`_ask()`](symbols.md#symbols_ask) with *params* of its own: the server's answer, or None. |
-| [`on_goto_definition()`](symbols.md#symbolson_goto_definition) | [`Symbols`](symbols.md#symbols) | *Go to definition*: the cursor to where the language server says the name at it is defined; several places are offered in a box. |
-| [`on_find_references()`](symbols.md#symbolson_find_references) | [`Symbols`](symbols.md#symbols) | *Find references*: every place the language server finds the name at the cursor used, in a box. |
-| [`on_symbol_info()`](symbols.md#symbolson_symbol_info) | [`Symbols`](symbols.md#symbols) | *Symbol info*: what the language server says about the name at the cursor, shown beside it. |
-| [`_show_beside()`](symbols.md#symbols_show_beside) | [`Symbols`](symbols.md#symbols) | *text* beside the cursor as its tooltip, until the next key: what [`tooltip_at()`](language.md#languagetooltip_at) says there while the cursor and the text stay. |
-| [`hover_here()`](symbols.md#symbolshover_here) | [`Symbols`](symbols.md#symbols) | The last *Symbol info*, while the cursor and the text are where it was asked. |
-| [`go_to_location()`](symbols.md#symbolsgo_to_location) | [`Symbols`](symbols.md#symbols) | The cursor to *place*, in whichever editor holds its file -- opened if none does. |
-| [`_land()`](symbols.md#symbols_land) | [`Symbols`](symbols.md#symbols) | The cursor to *pos*, held within the text, with the keyboard. |
-| [`_editor_for()`](symbols.md#symbols_editor_for) | [`Symbols`](symbols.md#symbols) | The editor on *path*: this one, one already open (brought to the front), or one opened now; None when it cannot be. |
-| [`on_go_back()`](symbols.md#symbolson_go_back) | [`Symbols`](symbols.md#symbols) | *Go back*: the cursor back to where the last jump left from (`BACK`), in whichever editor holds that file. |
-| [`_choose_location()`](symbols.md#symbols_choose_location) | [`Symbols`](symbols.md#symbols) | *places* in a box, as many as the screen holds; the one chosen gone to. |
-| [`_line_texts()`](symbols.md#symbols_line_texts) | [`Symbols`](symbols.md#symbols) | Each place's line: from an editor holding its file, else read from disk on a thread. |
-| [`on_goto_location()`](symbols.md#symbolson_goto_location) | [`Symbols`](symbols.md#symbols) | The cursor to the place chosen from the last box of locations, by *event*'s index. |
-| [`_name_start()`](completing.md#completing_name_start) | [`Completing`](completing.md#completing) | Where the name before the cursor starts on its line. |
-| [`typed_for_language()`](completing.md#completingtyped_for_language) | [`Completing`](completing.md#completing) | A character typed: completion or the signature asked for when the server names it as a trigger -- the signature also while it shows. |
-| [`on_complete()`](completing.md#completingon_complete) | [`Completing`](completing.md#completing) | *Complete*: the language server asked what may follow at the cursor, on a task; one choice is taken at once, several are offered in a box. |
-| [`_choose_completion()`](completing.md#completing_choose_completion) | [`Completing`](completing.md#completing) | *choices* in a filterable box under the cursor's name (above it when there is no room below); the one chosen, or None. |
-| [`_accept()`](completing.md#completing_accept) | [`Completing`](completing.md#completing) | *completion* in place of the name before the cursor -- or from where the server said, on this line -- with the edits elsewhere that come with it (an import), as one undo step, the cursor after its text. |
-| [`on_parameter_info()`](completing.md#completingon_parameter_info) | [`Completing`](completing.md#completing) | *Parameter info*: the signature of the call the cursor is in, from the language server, shown beside the cursor with the current parameter highlighted. |
-| [`_place()`](refactoring.md#refactoring_place) | [`Refactoring`](refactoring.md#refactoring) | A protocol `(line, character)` as a place in this text, held within it. |
-| [`placed_edits()`](refactoring.md#refactoringplaced_edits) | [`Refactoring`](refactoring.md#refactoring) | *edits* as places in this text as it stands: `(start, end, text)`. |
-| [`apply_placed()`](refactoring.md#refactoringapply_placed) | [`Refactoring`](refactoring.md#refactoring) | *placed* made, one undo step: from the last back -- two at one place in the order given -- each text's breaks made the file's own. |
-| [`apply_text_edits()`](refactoring.md#refactoringapply_text_edits) | [`Refactoring`](refactoring.md#refactoring) | A `TextEdit[]` made in this text, one undo step. |
-| [`apply_workspace_edit()`](refactoring.md#refactoringapply_workspace_edit) | [`Refactoring`](refactoring.md#refactoring) | A `WorkspaceEdit` made, each file's in its editor; whether anything was. |
-| [`on_format_text()`](refactoring.md#refactoringon_format_text) | [`Refactoring`](refactoring.md#refactoring) | *Format*: the language server's formatting of the block, or of the whole text without one, applied on a task. |
-| [`name_here()`](refactoring.md#refactoringname_here) | [`Refactoring`](refactoring.md#refactoring) | Where the name at the cursor starts and ends on its line. |
-| [`on_rename_symbol()`](refactoring.md#refactoringon_rename_symbol) | [`Refactoring`](refactoring.md#refactoring) | *Rename symbol*: a new name asked for the name at the cursor, and the language server's edits applied in every file they touch. |
-| [`_problems_as_sent()`](refactoring.md#refactoring_problems_as_sent) | [`Refactoring`](refactoring.md#refactoring) | The problems on lines *first* to *last* as the server sent them, their ranges where they are now. |
-| [`on_code_actions()`](refactoring.md#refactoringon_code_actions) | [`Refactoring`](refactoring.md#refactoring) | *Code actions*: what the language server offers for the block or the cursor, in a box, the one chosen run. |
-| [`run_action()`](refactoring.md#refactoringrun_action) | [`Refactoring`](refactoring.md#refactoring) | *action* done: resolved first if it came with neither edit nor command, then its edit made, then its command run on the server. |
-| [`offer_edits()`](refactoring.md#refactoringoffer_edits) | [`Refactoring`](refactoring.md#refactoring) | Let *client*'s `workspace/applyEdit` requests be made by an editor: the one with the keyboard, else this one. |
+| [`mounted()`](extending.md#extendingmounted) | [`Extending`](extending.md#extending) | Gives the text its extensions ([`follow_extensions()`](extending.md#extendingfollow_extensions)) once the editor is on the desktop. |
+| [`follow_extensions()`](extending.md#extendingfollow_extensions) | [`Extending`](extending.md#extending) | Each registered extension made for the text or dropped from it, as its `wants` and the text's name now say. |
+| [`leave_extensions()`](extending.md#extendingleave_extensions) | [`Extending`](extending.md#extending) | This view leaves its text: the last view to leave it drops its extensions. |
+| [`extension()`](extending.md#extendingextension) | [`Extending`](extending.md#extending) | The text's extension registered as *name*, or None. |
+| [`view_state()`](extending.md#extendingview_state) | [`Extending`](extending.md#extending) | What extension *name* keeps for this view (not its text, which the extension itself is for): `make()` the first time it is asked. |
+| [`marks`](extending.md#extendingmarks) | [`Extending`](extending.md#extending) | What the text's extensions say about places in it now, in the text's order. |
+| [`marks_on()`](extending.md#extendingmarks_on) | [`Extending`](extending.md#extending) | The marks that touch line *line*. |
+| [`mark_at()`](extending.md#extendingmark_at) | [`Extending`](extending.md#extending) | The worst mark at index *index* of line *line*, or None. |
+| [`mark_text()`](extending.md#extendingmark_text) | [`Extending`](extending.md#extending) | `12:5 message (source)`: a mark as its tooltip says it. |
+| [`tooltip_at()`](extending.md#extendingtooltip_at) | [`Extending`](extending.md#extending) | At the cursor, the last text [`show_beside()`](extending.md#extendingshow_beside) put there; over a mark, what it says. |
+| [`show_beside()`](extending.md#extendingshow_beside) | [`Extending`](extending.md#extending) | *text* (a string, or `navkit.tooltip.Markup`) beside the cursor as its tooltip, until the cursor moves or the text changes. |
+| [`beside_here()`](extending.md#extendingbeside_here) | [`Extending`](extending.md#extending) | What [`show_beside()`](extending.md#extendingshow_beside) last put beside the cursor, while the cursor and the text are where it was put; else "". |
+| [`say()`](extending.md#extendingsay) | [`Extending`](extending.md#extending) | *text* said in passing (a toast), the text keeping the keyboard. |
+| [`position()`](extending.md#extendingposition) | [`Extending`](extending.md#extending) | Where the cursor is, as a place in the text. |
+| [`column_of()`](extending.md#extendingcolumn_of) | [`Extending`](extending.md#extending) | The screen column *pos* is drawn at on its line. |
+| [`go_to()`](extending.md#extendinggo_to) | [`Extending`](extending.md#extending) | The cursor to *pos*, held within the text -- and the keyboard here, unless *focus* is false. |
+| [`selection()`](extending.md#extendingselection) | [`Extending`](extending.md#extending) | The stream block, start to end, while one is marked and shown; None otherwise (and for a column block). |
+| [`cursor_screen()`](extending.md#extendingcursor_screen) | [`Extending`](extending.md#extending) | The cursor's cell on the screen: where a box beside it goes. |
+| [`replace()`](extending.md#extendingreplace) | [`Extending`](extending.md#extending) | Each `(start, end, text)` in *edits* made -- every place read against the text as it stands now -- as one undo step: from the last back, two at one place in the order given, each text's line breaks made the file's own. |
+| [`editor_for()`](extending.md#extendingeditor_for) | [`Extending`](extending.md#extending) | The editor on *path*: this one, one already open (brought to the front), or one opened now; None when it cannot be -- said. |
+| [`open_editors()`](extending.md#extendingopen_editors) | [`Extending`](extending.md#extending) | This editor and every other on the desktop. |
+| [`bring_forward()`](extending.md#extendingbring_forward) | [`Extending`](extending.md#extending) | This editor's window to the front, and the keyboard here. |
 
 #### `FileEditor.mirrors`
 
@@ -581,24 +555,15 @@ top_row: int = reactive(0)
 
 Soft wrapped, which of line [`top`](#fileeditortop)'s rows is the first on screen.
 
-#### `FileEditor.language_server`
+#### `FileEditor.marks_seen`
 
 ```python
-language_server: bool = reactive(False)
+marks_seen: int = reactive(0)
 ```
 
-*Language server* (not DN's): the text open on the server `lsp.ini`
-names for it ([`navigator.lib.editor.lsp`](../../../lib/editor/lsp/README.md)), its problems
-underlined.  Seeded from `[editor] language_servers`, switched by
-Editor > Options.
-
-#### `FileEditor.problems_seen`
-
-```python
-problems_seen: int = reactive(0)
-```
-
-Bumped each time the server reports on this text: what repaints it.
+Bumped each time an extension of the text (not DN's,
+[`navigator.lib.editor.extensions`](../../../lib/editor/extensions.md)) says what it shows changed --
+its marks, mostly: what repaints the views of the text.
 
 #### `FileEditor.show_hidden`
 
@@ -947,6 +912,10 @@ overriding this rather than [`enables()`](../../../../navkit/widget.md#widgetena
 without saying why: a greyed menu item, key bar button or option shows
 the reason as its tooltip ([`navkit.commands.disabled_reason()`](../../../../navkit/commands.md#disabled_reason)).
 
+A command given to the class from outside
+([`navkit.commands.extend_class()`](../../../../navkit/commands.md#extend_class)) answers with its own refusal
+here, for an override that ends in `super().refusal(command)`.
+
 #### `FileEditor.checks()`
 
 ```python
@@ -1002,8 +971,8 @@ parts = ('current', 'error', 'warning', 'note')
 ```
 
 `current` the cursor's line; `error`, `warning` and `note` the
-language server's mark on a line with a problem (not DN's), in the
-blank before the text.
+worst of the text's marks on a line (not DN's: an extension's -- the
+language server's problems), in the blank before the text.
 
 #### `LineGutter.target`
 

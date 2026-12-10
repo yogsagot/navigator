@@ -144,7 +144,7 @@ from navigator.widgets.editor.commands import (
     WordLeft,
     WordRight,
 )
-from navigator.lib.editor import columns
+from navigator.lib.editor import columns, extensions
 from navigator.lib.editor import encodings
 from navigator.lib.editor.buffer import EditBuffer
 from navigator.lib.editor.document import NEWLINES, Document, Pos, encode_lines
@@ -164,14 +164,11 @@ from navigator.widgets.editor.file_editor.line_format import LineFormat
 from navigator.widgets.editor.file_editor.mouse import Mouse
 from navigator.widgets.editor.file_editor.search import Search
 from navigator.widgets.editor.file_editor.painting import Painting
-from navigator.widgets.editor.file_editor.language import Language
-from navigator.widgets.editor.file_editor.symbols import Symbols
-from navigator.widgets.editor.file_editor.completing import Completing
-from navigator.widgets.editor.file_editor.refactoring import Refactoring
+from navigator.widgets.editor.file_editor.extending import Extending
 
 
-class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Language,
-                 Symbols, Completing, Refactoring, ContextMenuHost, Widget):
+class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Extending,
+                 ContextMenuHost, Widget):
     """The inside of an editor window: a text, its cursor, and the keys that edit it."""
 
     #: Kept left to right on a right-to-left screen (``Widget.mirrors``):
@@ -448,13 +445,10 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
     #: Soft wrapped, which of line :attr:`top`'s rows is the first on screen.
     top_row: int = reactive(0)
 
-    #: *Language server* (not DN's): the text open on the server ``lsp.ini``
-    #: names for it (:mod:`navigator.lib.editor.lsp`), its problems
-    #: underlined.  Seeded from ``[editor] language_servers``, switched by
-    #: Editor > Options.
-    language_server: bool = reactive(False)
-    #: Bumped each time the server reports on this text: what repaints it.
-    problems_seen: int = reactive(0)
+    #: Bumped each time an extension of the text (not DN's,
+    #: :mod:`navigator.lib.editor.extensions`) says what it shows changed --
+    #: its marks, mostly: what repaints the views of the text.
+    marks_seen: int = reactive(0)
 
     #: Spaces, tabs and each line's ending drawn faintly (:data:`HIDDEN_MARKS`):
     #: a departure, DN had no such option.  Seeded from ``[editor] show_hidden``.
@@ -516,15 +510,11 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self.insert_tabs = SETTINGS.editor.insert_tabs
         self.line_numbers = SETTINGS.editor.line_numbers
         self.soft_wrap = SETTINGS.editor.soft_wrap
-        self.language_server = SETTINGS.editor.language_servers
-        #: The buffer and file a server is being looked up for, else None.
-        self._language_wanted: tuple[Any, Path] | None = None
-        #: The last *Symbol info*: the cursor and revision it was asked at, and its text.
-        self._hover: tuple[int, int, int, str] | None = None
-        #: The places the last definition or references box offered, and their encoding.
-        self._offered: tuple[list[Any], str] | None = None
-        #: A signature is showing: each character typed asks for it again.
-        self._signature_on = False
+        #: What :meth:`show_beside` put beside the cursor: the cursor and
+        #: revision it was put at, and its text.
+        self._beside: tuple[int, int, int, Any] | None = None
+        #: What each extension keeps for this view, by its name (:meth:`view_state`).
+        self.extension_state: dict[str, Any] = {}
         #: Each line's rows, by its text, the width and the tab size.
         self._wrap_cache: dict[tuple[str, int, int], list[tuple[int, int]]] = {}
         self.settle_modes()
@@ -629,7 +619,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self.line = self.col = self.top = self.left = 0
         self.revision += 1
         self.lock_file()
-        self.follow_language()
+        self.follow_extensions()
 
     #: ``highlight.ini``'s key for each editor attribute it may set
     #: (:data:`navigator.lib.highlight.EDITOR_KEYS`), the margins aside.
@@ -692,7 +682,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         buffer = getattr(self, "buffer", None)
         if buffer is None:
             return
-        self.leave_language()
+        self.leave_extensions()
         for listener in (self._follow_edit, self._follow_tokens):
             if listener in buffer.listeners:
                 buffer.listeners.remove(listener)
@@ -721,7 +711,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         "path", "tab_size", "margins", "forced_ending", "file_type",
         "overwrite", "vertical_blocks", "autowrap", "justify_on_wrap", "auto_brackets", "optimal_fill",
         "highlight_line", "highlight_column", "syntax_highlight", "auto_indent", "back_indent",
-        "show_hidden", "insert_tabs", "line_numbers", "soft_wrap", "language_server",
+        "show_hidden", "insert_tabs", "line_numbers", "soft_wrap",
     )
 
     def share(self, source: FileEditor) -> None:
@@ -738,7 +728,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         for view in self.buffer.views:
             view.revision += 1
         self.lock_file()
-        self.follow_language()
+        self.follow_extensions()
 
     #: What :meth:`park` keeps of a text besides :data:`VIEW_STATE`: where the
     #: cursor and the view are, the block and the markers.
@@ -776,7 +766,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self.markers = list(state["markers"])
         self._lock = state["lock"]
         self.revision += 1
-        self.follow_language()
+        self.follow_extensions()
 
     def save(self) -> None:
         """Write the text to :attr:`path`, here and now.  Raises ``OSError``.
@@ -791,8 +781,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self.buffer.mark_saved()
         self.revision += 1
         self.lock_file()
-        if self.buffer.language is not None:
-            self.buffer.language.saved()
+        extensions.tell(self.buffer, "saved", self)
 
     def snapshot(self) -> tuple[list[str], list[str], object]:
         """The text as it is now, for a thread to write: lines, endings, and
@@ -822,8 +811,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self.buffer.mark_saved(point)
         for view in self.buffer.views:
             view.revision += 1
-        if self.buffer.language is not None:
-            self.buffer.language.saved()
+        extensions.tell(self.buffer, "saved", self)
 
     @computed
     def modified(self) -> bool:
@@ -909,12 +897,6 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
             return tr("Not with soft wrap")
         if isinstance(command, SwitchSoftWrap) and self.vertical_blocks:
             return tr("Not with column blocks")
-        symbol = self.symbol_refusal(command)
-        if symbol is not None:
-            return symbol
-        if isinstance(command, (NextProblem, PreviousProblem, ShowProblems, GotoProblem)):
-            self.problems_seen
-            return "" if self.problems else tr("The language server has reported no problems")
         if isinstance(command, (LJustify, LRight, LLeft, LCenter)):
             # ``FormatBlock``'s ``VertBlock`` exit, said rather than done silently.
             return tr("Line format works on line blocks") if self.vertical_blocks else ""
@@ -949,8 +931,6 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
             return self.insert_tabs
         if isinstance(command, SwitchLineNumbers):
             return self.line_numbers
-        if isinstance(command, SwitchLanguageServer):
-            return self.language_server
         if isinstance(command, SwitchHiLine):
             return self.highlight_line
         if isinstance(command, SwitchHiColumn):
@@ -1054,8 +1034,8 @@ class LineGutter(Widget):
     """
 
     #: ``current`` the cursor's line; ``error``, ``warning`` and ``note`` the
-    #: language server's mark on a line with a problem (not DN's), in the
-    #: blank before the text.
+    #: worst of the text's marks on a line (not DN's: an extension's -- the
+    #: language server's problems), in the blank before the text.
     parts = ("current", "error", "warning", "note")
 
     #: The editor whose lines are numbered.  Not ``editor``: in the window's
@@ -1071,11 +1051,12 @@ class LineGutter(Widget):
         current = self.part_style("current")
         digits = self.width - 1
         cursor = editor.line
-        editor.problems_seen
+        editor.marks_seen
         worst: dict[int, int] = {}
-        for problem in editor.problems:
-            for line in range(problem.start.line, problem.end.line + 1):
-                worst[line] = min(worst.get(line, problem.severity), problem.severity)
+        for mark in editor.marks:
+            bad = extensions.rank(mark)
+            for line in range(mark.start.line, mark.end.line + 1):
+                worst[line] = min(worst.get(line, bad), bad)
         unicode = self.glyphs >= GLYPHS_UNICODE
         for y, (number, row) in enumerate(editor.visible_rows()[:self.height]):
             if row:
@@ -1084,8 +1065,9 @@ class LineGutter(Widget):
                               current if number == cursor else normal)
             severity = worst.get(number)
             if severity is not None:
-                part = "error" if severity == 1 else "warning" if severity == 2 else "note"
-                mark = ("●" if severity <= 2 else "·") if unicode else ("!" if severity <= 2 else ".")
+                # Ranks of ``extensions.SEVERITIES``: 0 an error, 1 a warning.
+                part = "error" if severity == 0 else "warning" if severity == 1 else "note"
+                mark = ("●" if severity <= 1 else "·") if unicode else ("!" if severity <= 1 else ".")
                 surface.set_cell(digits, y, mark, self.part_style(part))
 
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
@@ -1217,3 +1199,10 @@ class FormatMarks(StaticText):
                     else:
                         await editor.emit(command())
         return True
+
+
+# The language servers (not DN's) are built on the editor's extension API, as
+# a plugin's would be: given to the class once it exists.
+from navigator.widgets.editor.language import install as _install_language  # noqa: E402
+
+_install_language(FileEditor)

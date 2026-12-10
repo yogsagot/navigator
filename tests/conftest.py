@@ -146,8 +146,12 @@ def _plugin_registries():
     from navigator.lib.drives import archive, location, sessions
     from navigator.lib.help import pages
     from navigator.lib.viewer import registry
+    from navigator.lib.editor import extensions
     from navigator.widgets.drives.link_manager import link_manager
     from navigator.widgets.setup import added_pages
+    # Navigator's own editor extensions (the language servers) are given to
+    # the editor when it is first imported: before the registries are taken.
+    import navigator.widgets.editor.file_editor.file_editor  # noqa: F401
 
     held = [
         commands.EXTENSIONS, commands._ADDED, desktop_state.KINDS, scheme.PLUGIN_SHEETS, scheme.SHEET_PROBLEMS,
@@ -156,13 +160,18 @@ def _plugin_registries():
         associations.LAYERS, registry.VIEWERS, registry.MARKUP_FORMATS, panel_extras.COLUMNS,
         panel_extras.DECORATIONS, panel_extras.SORTS, panel_extras.ANNOTATORS, context_menu.CONTRIBUTIONS, bookmarks.PLACE_PROVIDERS, usermenu.LAYERS,
         added_pages.ADDED_PAGES, link_manager.FAMILIES, link_manager.LIVE_PROVIDERS, openers.OPENERS,
+        extensions.EXTENSIONS, extensions.OWNERS,
     ]
+    classes = dict(commands.CLASS_EXTENSIONS)
     # A level deeper where a registry holds containers of its own (``_ADDED``, ``LAYERS``).
     kept = [copy.deepcopy(each) if each is commands._ADDED or each is associations.LAYERS else copy.copy(each)
             for each in held]
     sections, tables = settings.SECTIONS, keybindings.TABLES
     paths = list(sys.path)
     yield
+    # A command given to a class is a method put on it: taken off again.
+    for key in [key for key in commands.CLASS_EXTENSIONS if key not in classes]:
+        commands.unextend_class(*key)
     for each, was in zip(held, kept):
         if isinstance(each, dict):
             each.clear()

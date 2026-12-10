@@ -132,6 +132,18 @@ declare(
     section="the section's name, or None for the whole file",
 )
 declare(
+    "editor.opened",
+    "A text was taken up in the editor on the desktop -- read from a file, or new -- by its first view.",
+    editor="the FileEditor",
+    path="the text's Path, or None for one never saved",
+)
+declare(
+    "editor.closed",
+    "The last view of an editor's text left it: the window closed, or another text taken up in its place.",
+    editor="the FileEditor that left it last",
+    path="the text's Path, or None",
+)
+declare(
     "history.cleared",
     "Options > *Clear histories* emptied Navigator's histories, what is pinned kept: a plugin empties its own "
     "lists of the same kind (the projects plugin's projects opened) the same way.",
