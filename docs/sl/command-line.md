@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` in `RIGHT` sta mapi, na kateri se odpreta plošči. Če je podana ena, se obe plošči odpreta tam; če ni nobene,
 se obe odpreta v trenutni mapi. Vsaka je lahko naslov mesta, ki ni disk, na primer
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ali `trash:///`; glejte
+`sftp://user@host/dir` ali `trash:///`, ali naslov, ki ga doda [vtičnik](plugins.md), na primer `ftp://host/`; glejte
 [Mesta zunaj diska](drives.md).
 
 Možnost, podana v ukazni vrstici, velja samo za to sejo. Prevlada nad [nastavitvami](settings.md) in se vanje

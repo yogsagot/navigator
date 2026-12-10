@@ -53,6 +53,7 @@ Traballar con Navigator:
 - [Configuración](settings.md): cada páxina de Opcións > Configuración
 - [Teclas e cores](customizing.md): atallos de teclado, as cores dun tema
 - [O menú de usuario e as asociacións de ficheiros](user-menu.md)
+- [Complementos](plugins.md): activalos, desactivalos, instalalos e eliminalos, o catálogo, `nav plugin`
 
 Ferramentas:
 

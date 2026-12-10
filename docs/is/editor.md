@@ -171,7 +171,7 @@ kveikt sýnir merki við hlið númersins línuna: villu, viðvörun eða athuga
 |---|---|
 | `Alt+Down` | Fara á næsta vandamál, hringinn á það fyrsta; skilaboð þess birtast í leiðinni |
 | `Alt+Up` | Fara á það sem er á undan |
-| `F12` | Fara þangað sem nafnið við bendilinn er skilgreint og opna skrá þess ef hún er önnur -- í verkefni, í flipa í glugga verkefnisins; nokkrir staðir eru boðnir í glugga |
+| `F12` | Fara þangað sem nafnið við bendilinn er skilgreint og opna skrá þess ef hún er önnur -- í verkefni (viðbótin *projects*), í flipa í glugga verkefnisins; nokkrir staðir eru boðnir í glugga |
 | `Shift+F12` | Hver staður þar sem nafnið við bendilinn er notað, í glugga; veldu einn til að fara á hann |
 | `Ctrl+Alt+Left` | Fara aftur þangað sem síðasta `F12` eða tilvísun var tekin frá; aftur til að fara á það sem er á undan |
 | `Ctrl+Shift+I` | Það sem þjónninn segir um nafnið við bendilinn -- gerð þess, skjölun -- við hliðina á því, þar til næsti lykill er sleginn |

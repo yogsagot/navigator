@@ -620,7 +620,7 @@ def test_f1_in_settings_shows_the_page_in_fronts_help_from_a_control_the_tabs_or
         "settings.md#system", "settings.md#startup", "settings.md#interface", "settings.md#confirmations",
         "settings.md#savers", "settings.md#country", "settings.md#editorviewer", "settings.md#viewer-types",
         "settings.md#file-panels", "settings.md#info-panel", "settings.md#panel-defaults", "settings.md#columns",
-        "settings.md#highlight", "settings.md#communications", "settings.md#tools",
+        "settings.md#highlight", "settings.md#communications",
     ]
     assert seen[len(PAGES):] == ["settings.md#country", "Country"]
 

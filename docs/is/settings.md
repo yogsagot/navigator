@@ -132,8 +132,8 @@ Valkostir skoðarans: *Sextándunarhamur* opnar skrár í sextándakerfi, *Skipt
 
 ![Stillingagluggi á síðunni Gerðir skoðara: hver skráargerð sem F3 sýnir sérstaklega, með reit til að kveikja á henni og skráargrímum hennar](shots/settings-viewer-types.svg)
 
-Hvaða skrár `F3` sýnir sem eitthvað annað en texta þeirra: Markdown, reStructuredText og HTML sem síðu, PDF sem texta
-sinn, myndir sem myndir, CSV og TSV sem töflu, og skipulagðar skrár (JSON, YAML, TOML, XML) sem tré. Hver gerð hefur
+Hvaða skrár `F3` sýnir sem eitthvað annað en texta þeirra: Markdown og HTML sem síðu,
+myndir sem myndir, CSV og TSV sem töflu, og skipulagðar skrár (JSON, YAML, TOML, XML) sem tré. Hver gerð hefur
 reit til að kveikja á henni og línu með [skráargrímum](panels.md#skráamynstur) sem segja á hvaða skrár hún gildir.
 *SQLite-gagnagrunnar* er gríman fyrir skrár sem opna á sem gagnagrunn.
 

@@ -64,6 +64,7 @@ Lucrul cu Navigator:
 - [Setări](settings.md): fiecare pagină din Opțiuni > Setări
 - [Taste și culori](customizing.md): atribuirile de taste, culorile unei teme
 - [Meniul utilizatorului și asocierile de fișiere](user-menu.md)
+- [Pluginuri](plugins.md): activarea, dezactivarea, instalarea și eliminarea lor, catalogul, `nav plugin`
 
 Instrumente:
 

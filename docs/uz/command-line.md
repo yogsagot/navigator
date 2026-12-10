@@ -8,7 +8,8 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` va `RIGHT` — ikkala panel ochiladigan jildlar. Bittasi berilsa, ikkala panel ham shu yerda ochiladi; hech
 biri berilmasa, ikkalasi joriy jildda ochiladi. Ikkalasi ham diskdan boshqa joyning manzili boʻlishi mumkin,
-masalan `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` yoki `trash:///`; qarang:
+masalan `sftp://user@host/dir` yoki `trash:///`, yoki [plagin](plugins.md) qoʻshadigan manzil, masalan `ftp://host/`;
+qarang:
 [Diskdan boshqa joylar](drives.md).
 
 Buyruq satrida berilgan parametr faqat shu seans uchun amal qiladi. U [sozlamalar](settings.md)dan ustun turadi va

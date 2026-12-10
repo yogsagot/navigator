@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` i `RIGHT` su mape na kojima se otvaraju dvije ploče. S jednom se obje ploče otvaraju na njoj; bez ijedne obje
 se otvaraju na trenutačnoj mapi. Svaka može biti adresa mjesta koje nije disk, poput
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ili `trash:///`; vidi
+`sftp://user@host/dir` ili `trash:///`, ili adresa koju dodaje [dodatak](plugins.md), poput `ftp://host/`; vidi
 [Mjesta osim diska](drives.md).
 
 Mogućnost zadana u naredbenom retku vrijedi samo za tu sesiju. Pretpostavlja se [postavkama](settings.md) i nikad

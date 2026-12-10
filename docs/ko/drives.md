@@ -19,8 +19,11 @@ zip이나 tar 파일 같은 압축 파일에서 `Enter`를 누르면 디렉터�
 | *GVfs/KIO 링크* | 데스크톱이 닿을 수 있는 모든 곳(MTP로 연결한 휴대폰, WebDAV 서버 등) |
 
 필요한 프로그램이 설치되어 있지 않으면 항목이 회색으로 나오며, 도구 설명에 그 프로그램의 이름이 나옵니다.
+[플러그인](plugins.md#navigator-자체-플러그인)은 FTP, SMB, Amazon S3, rclone의 리모트, Docker와 Podman 컨테이너, Android 장치 등의 항목을 더
+추가합니다.
 
-디렉터리를 묻는 곳에 `sftp://user@host/dir`나 `smb://host/share` 같은 주소를 입력할 수도 있습니다.
+디렉터리를 묻는 곳에 `sftp://user@host/dir` 같은 주소나, `smb://host/share` 같은
+플러그인의 주소를 입력할 수도 있습니다.
 
 *도구 > 원격 셸*은 서버, 컨테이너, 장치에서 셸을 엽니다. *도구 > 연결 끊기*(`Alt+H`)는 연결을 닫으며, 그 연결을
 보여 주던 패널은 디스크로 돌아갑니다.

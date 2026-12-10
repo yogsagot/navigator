@@ -6,10 +6,10 @@ Der Befehl lautet `nav`:
 nav [LEFT] [RIGHT] [options]
 ```
 
-`LEFT` und `RIGHT` sind die Verzeichnisse, in denen sich die beiden Panels öffnen. Mit einem öffnen sich beide
-Panels dort; ohne öffnen sich beide im aktuellen Verzeichnis. Jedes kann die Adresse eines Ortes außerhalb der
-Festplatte sein, etwa `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` oder
-`trash:///`; siehe [Orte außerhalb der Festplatte](drives.md).
+`LEFT` und `RIGHT` sind die Verzeichnisse, in denen sich die beiden Panels öffnen. Mit einem öffnen sich beide Panels
+dort; ohne öffnen sich beide im aktuellen Verzeichnis. Jedes kann die Adresse eines Ortes außerhalb der Festplatte
+sein, etwa `sftp://user@host/dir` oder `trash:///`, oder eine, die ein [Plugin](plugins.md) hinzufügt, etwa `ftp://host/`; siehe
+[Orte außerhalb der Festplatte](drives.md).
 
 Eine auf der Befehlszeile angegebene Option gilt nur für diese Sitzung. Sie hat Vorrang vor den
 [Einstellungen](settings.md) und wird nie in sie zurückgeschrieben.

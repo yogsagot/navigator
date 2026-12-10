@@ -57,11 +57,12 @@ ett klick på den växlar också.
 
 ![En Markdown-fil visad som en sida: en understruken rubrik, ett stycke, en punktlista och en tabell, och {Markdown} på den nedre ramen](shots/markup-view.svg)
 
-- **Markdown, reStructuredText och HTML** visas som en sida: rubriker, listor, tabeller, citat och kodblock är
+- **Markdown och HTML** visas som en sida: rubriker, listor, tabeller, citat och kodblock är
   uppställda, och stycken flödar till fönstrets bredd. Din terminal kan öppna en länk på sidan.
   En sökning med `F7` söker i själva filens text och visar platsen på sidan.
-- **En PDF** visas som sin text, sida för sida. Bilder i den utelämnas, och `F7` hittar inte texten i en PDF,
-  som är packad inuti filen.
+- Med [tillägget](plugins.md) *documents* visas även **reStructuredText-, EPUB-, Word- och OpenDocument-filer** som en sida, och
+  **en PDF** som sin text, sida för sida: bilder i den utelämnas, och `F7` hittar inte texten i en PDF, som är packad
+  inuti filen.
 - **En bild** ritas som en bild på en terminal som kan rita en, genom kittys grafikprotokoll eller sixel. De
   flesta bildtyper behöver Python-paketet Pillow (`pip install navigator-fm[images]`); utan det ritas bara en PNG
   på kitty. I andra fall visas bildens byte. `--graphics` på
@@ -70,7 +71,7 @@ ett klick på den växlar också.
   [dataträd](#dataträdet).
 - **dBase-, SQLite- och CSV-filer** öppnas som en [tabell](#tabeller) med poster i ett eget fönster.
 
-En fil större än 4 MB, eller en PDF eller en bild större än 64 MB, visas som sin text. Inställningarna
+En fil större än 4 MB, eller en bild större än 64 MB, visas som sin text. Inställningarna
 [Visartyper](settings.md#visartyper) anger vilka slag som visas på särskilt sätt, och med vilka filmasker.
 
 ## Snabbvisning

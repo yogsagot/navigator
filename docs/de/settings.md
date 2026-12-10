@@ -143,10 +143,10 @@ Optionen des Betrachters: *Hex-Modus* öffnet Dateien hexadezimal, *Zeilenumbruc
 
 ![Das Dialogfeld Einstellungen auf seiner Seite Betrachtertypen: jede Dateiart, die F3 besonders darstellt, mit einem Kästchen zum Umschalten und ihren Dateimasken](shots/settings-viewer-types.svg)
 
-Welche Dateien `F3` anders als ihren Text darstellt: Markdown, reStructuredText und HTML als Seite, PDF als seinen
-Text, Bilder als Bilder, CSV und TSV als Tabelle und strukturierte Dateien (JSON, YAML, TOML, XML) als Baum.
-Jede Art hat ein Kästchen zum Einschalten und eine Zeile mit [Dateimasken](panels.md#dateimasken), die angibt, für
-welche Dateien sie gilt. *SQLite-Datenbanken* ist die Maske für Dateien, die als Datenbank geöffnet werden.
+Welche Dateien `F3` anders als ihren Text darstellt: Markdown und HTML als Seite, Bilder als Bilder, CSV und TSV als
+Tabelle und strukturierte Dateien (JSON, YAML, TOML, XML) als Baum. Jede Art hat ein Kästchen zum Einschalten und eine
+Zeile mit [Dateimasken](panels.md#dateimasken), die angibt, für welche Dateien sie gilt. *SQLite-Datenbanken* ist die
+Maske für Dateien, die als Datenbank geöffnet werden.
 
 ## Dateipanels
 

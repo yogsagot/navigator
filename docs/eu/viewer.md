@@ -51,13 +51,13 @@ Fitxategi batzuk beren testua ez den beste zerbait gisa erakusten dira. `Shift+F
 
 ![Markdown fitxategi bat orri gisa erakusten: azpimarratutako izenburu bat, paragrafo bat, buletdun zerrenda bat eta taula bat, eta {Markdown} beheko markoan](shots/markup-view.svg)
 
-- **Markdown, reStructuredText eta HTML** orri gisa erakusten dira: izenburuak, zerrendak, taulak, aipuak eta kode-blokeak antolatuta, eta paragrafoak leihoaren zabalerara doituta. Zure terminalak orriko esteka bat ireki dezake. `F7` teklaz bilatzean fitxategiaren beraren testuan bilatzen da, eta lekua orrian erakusten da.
-- **PDF bat** bere testu gisa erakusten da, orriz orri. Barruko irudiak kanpoan geratzen dira, eta `F7` teklak ez du PDF baten testua aurkitzen, fitxategiaren barruan paketatuta dagoelako.
+- **Markdown eta HTML** orri gisa erakusten dira: izenburuak, zerrendak, taulak, aipuak eta kode-blokeak antolatuta, eta paragrafoak leihoaren zabalerara doituta. Zure terminalak orriko esteka bat ireki dezake. `F7` teklaz bilatzean fitxategiaren beraren testuan bilatzen da, eta lekua orrian erakusten da.
+- *documents* [osagarriarekin](plugins.md), **reStructuredText, EPUB, Word eta OpenDocument fitxategiak** ere orri gisa erakusten dira, eta **PDF bat** bere testu gisa, orriz orri: barruko irudiak kanpoan geratzen dira, eta `F7` teklak ez du PDF baten testua aurkitzen, fitxategiaren barruan paketatuta dagoelako.
 - **Irudi bat** irudi gisa marrazten da, marrazteko gai den terminal batean, kitty-ren protokolo grafikoaren edo sixel-en bidez. Irudi mota gehienek Pillow Python paketea behar dute (`pip install navigator-fm[images]`); hori gabe, kitty-ko PNG bat bakarrik marrazten da. Beste lekuetan irudiaren byteak erakusten dira. [Komando-lerroko](command-line.md#koloreak-eta-karaktereak) `--graphics` aukerak terminalak zer egin dezakeen adierazten du, terminala galdetzeak huts egiten duenean.
 - **JSON, YAML, TOML, XML eta propietate-zerrendak** testu gisa irekitzen dira, eta `Shift+F3` teklak [datu-zuhaitz](#datu-zuhaitza) gisa erakusten ditu.
 - **dBase, SQLite eta CSV fitxategiak** erregistroen [taula](#taulak) gisa irekitzen dira, beren leihoan.
 
-4 MB baino handiagoa den fitxategi bat, edo 64 MB baino handiagoa den PDF edo irudi bat, bere testu gisa erakusten da. [Ikustaile-motak](settings.md#ikustaile-motak) ezarpenek zehazten dute zein motak erakusten diren bereziki, eta zein fitxategi-maskararekin.
+4 MB baino handiagoa den fitxategi bat, edo 64 MB baino handiagoa den irudi bat, bere testu gisa erakusten da. [Ikustaile-motak](settings.md#ikustaile-motak) ezarpenek zehazten dute zein motak erakusten diren bereziki, eta zein fitxategi-maskararekin.
 
 ## Ikuspegi azkarra
 

@@ -174,7 +174,7 @@ Serveri i njeh edhe emrat në tekst: ku është përcaktuar secili, ku përdoret
 |---|---|
 | `Alt+Down` | Shkon te problemi tjetër, rrotull deri te i pari; mesazhi i tij shfaqet gjatë kalimit |
 | `Alt+Up` | Shkon te ai para tij |
-| `F12` | Shkon ku është përcaktuar emri nën kursor, duke hapur skedarin e tij nëse është tjetër -- në një projekt, në një skedë të dritares së projektit; disa vende ofrohen në një kuti |
+| `F12` | Shkon ku është përcaktuar emri nën kursor, duke hapur skedarin e tij nëse është tjetër -- në një projekt (shtojca *projects*), në një skedë të dritares së projektit; disa vende ofrohen në një kuti |
 | `Shift+F12` | Çdo vend ku përdoret emri nën kursor, në një kuti; zgjidhni një për të shkuar aty |
 | `Ctrl+Alt+Left` | Kthehet ku është marrë `F12` ose referenca e fundit; sërish për atë para saj |
 | `Ctrl+Shift+I` | Çfarë thotë serveri për emrin nën kursor -- tipin, dokumentimin -- pranë tij, deri te tasti tjetër |

@@ -65,6 +65,7 @@ Munka a Navigatorral:
 - [Beállítások](settings.md): a Beállítások > Beállítások minden oldala
 - [Billentyűk és színek](customizing.md): billentyűkiosztás, egy téma színei
 - [A felhasználói menü és a fájltársítások](user-menu.md)
+- [Bővítmények](plugins.md): engedélyezésük, tiltásuk, telepítésük és eltávolításuk, a katalógus, `nav plugin`
 
 Eszközök:
 

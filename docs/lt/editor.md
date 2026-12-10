@@ -171,7 +171,7 @@ Serveris žino ir tekste esančius pavadinimus: kur kiekvienas apibrėžtas, kur
 |---|---|
 | `Alt+Down` | Eiti prie kitos problemos, ratu iki pirmos; jos pranešimas parodomas pakeliui |
 | `Alt+Up` | Eiti prie ankstesnės |
-| `F12` | Eiti ten, kur apibrėžtas pavadinimas po žymekliu, atveriant jo failą, jei jis kitas -- projekte, projekto lango kortelėje; kelios vietos siūlomos dialoge |
+| `F12` | Eiti ten, kur apibrėžtas pavadinimas po žymekliu, atveriant jo failą, jei jis kitas -- projekte (papildinys *projects*), projekto lango kortelėje; kelios vietos siūlomos dialoge |
 | `Shift+F12` | Visos vietos, kuriose naudojamas pavadinimas po žymekliu, dialoge; pasirinkite vieną, kad eitumėte prie jos |
 | `Ctrl+Alt+Left` | Grįžti ten, iš kur paimtas paskutinis `F12` ar nuoroda; dar kartą -- į ankstesnę vietą |
 | `Ctrl+Shift+I` | Ką serveris sako apie pavadinimą po žymekliu -- jo tipą, dokumentaciją -- šalia jo iki kito klavišo |

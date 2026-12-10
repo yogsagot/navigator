@@ -57,11 +57,12 @@ tekstą, o spustelėjus ją irgi perjungiama.
 
 ![Markdown failas, parodytas kaip puslapis: pabrauktas antraštė, pastraipa, sąrašas su ženkleliais ir lentelė, o apatiniame rėmelyje {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText ir HTML** rodomi kaip puslapis: antraštės, sąrašai, lentelės, citatos ir kodo
+- **Markdown ir HTML** rodomi kaip puslapis: antraštės, sąrašai, lentelės, citatos ir kodo
   blokai sudėlioti, o pastraipos išlygiuotos pagal lango plotį. Jūsų terminalas gali atverti puslapyje esančią
   nuorodą. Ieškant su `F7` ieškoma paties failo teksto ir vieta rodoma puslapyje.
-- **PDF** rodomas kaip jo tekstas, puslapis po puslapio. Paveikslėlių jame nėra, o `F7` PDF teksto neranda,
-  nes jis supakuotas failo viduje.
+- Su [papildiniu](plugins.md) *documents* kaip puslapis rodomi ir **reStructuredText, EPUB, Word ir OpenDocument failai**, o **PDF**
+  rodomas kaip jo tekstas, puslapis po puslapio: paveikslėliai jame praleidžiami, o `F7` PDF teksto neranda, nes jis
+  supakuotas failo viduje.
 - **Paveikslėlis** piešiamas kaip paveikslėlis terminale, kuris tai moka, per kitty grafikos protokolą arba
   sixel. Daugumai paveikslėlių rūšių reikia Python paketo Pillow (`pip install navigator-fm[images]`);
   be jo piešiamas tik PNG kitty terminale. Kitur rodomi paveikslėlio baitai. `--graphics` [komandų
@@ -70,7 +71,7 @@ tekstą, o spustelėjus ją irgi perjungiama.
   medį](#duomenų-medis).
 - **dBase, SQLite ir CSV failai** atsidaro kaip įrašų [lentelė](#lentelės) atskirame lange.
 
-Failas, didesnis nei 4 MB, o PDF ar paveikslėlis, didesnis nei 64 MB, rodomas kaip tekstas. Nustatymai
+Failas, didesnis nei 4 MB, o paveikslėlis, didesnis nei 64 MB, rodomas kaip tekstas. Nustatymai
 [Peržiūros tipai](settings.md#peržiūros-tipai) nurodo, kurios rūšys rodomos ypatingai ir pagal kokias failų kaukes.
 
 ## Greita peržiūra

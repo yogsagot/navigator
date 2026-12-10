@@ -62,6 +62,7 @@ Delo z Navigatorjem:
 - [Nastavitve](settings.md): vsaka stran Možnosti > Nastavitve
 - [Tipke in barve](customizing.md): bližnjice tipkovnice, barve teme
 - [Uporabniški meni in datotečne povezave](user-menu.md)
+- [Vtičniki](plugins.md): omogočanje, onemogočanje, nameščanje in odstranjevanje, katalog, `nav plugin`
 
 Orodja:
 

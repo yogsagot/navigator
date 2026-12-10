@@ -62,6 +62,7 @@ Arbeta med Navigator:
 - [Inställningar](settings.md): varje sida i Alternativ > Inställningar
 - [Tangenter och färger](customizing.md): tangentbindningar, färgerna i ett tema
 - [Användarmenyn och filassociationer](user-menu.md)
+- [Tillägg](plugins.md): aktivera, inaktivera, installera och ta bort dem, katalogen, `nav plugin`
 
 Verktyg:
 

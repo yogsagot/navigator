@@ -57,11 +57,12 @@ ratllada mentre veieu el text, i un clic a la marca també hi canvia.
 
 ![Un fitxer Markdown mostrat com a pàgina: un encapçalament subratllat, un paràgraf, una llista amb vinyetes i una taula, i {Markdown} a la vora inferior](shots/markup-view.svg)
 
-- **Markdown, reStructuredText i HTML** es mostren com a pàgina: encapçalaments, llistes, taules, cites i blocs de
+- **Markdown i HTML** es mostren com a pàgina: encapçalaments, llistes, taules, cites i blocs de
   codi disposats, i els paràgrafs ajustats a l'amplada de la finestra. El vostre terminal pot obrir un enllaç de la pàgina.
   La cerca amb `F7` cerca al text del propi fitxer i mostra el lloc a la pàgina.
-- **Un PDF** es mostra com el seu text, pàgina per pàgina. Les imatges que conté s'ometen, i `F7` no troba el text
-  d'un PDF, que és empaquetat dins del fitxer.
+- Amb el [connector](plugins.md) *documents*, **els fitxers reStructuredText, EPUB, Word i OpenDocument** també es mostren com
+  a pàgina, i **un PDF** com el seu text, pàgina per pàgina: les imatges que conté s'ometen, i `F7` no troba el
+  text d'un PDF, que és empaquetat dins del fitxer.
 - **Una imatge** es dibuixa com a imatge en un terminal que en sàpiga dibuixar, mitjançant el protocol gràfic de
   kitty o sixel. La majoria de tipus d'imatge necessiten el paquet de Python Pillow (`pip install navigator-fm[images]`);
   sense ell només es dibuixa un PNG a kitty. En els altres casos es mostren els bytes de la imatge. `--graphics` a la
@@ -70,7 +71,7 @@ ratllada mentre veieu el text, i un clic a la marca també hi canvia.
   dades](#larbre-de-dades).
 - **Els fitxers dBase, SQLite i CSV** s'obren com a [taula](#taules) de registres en una finestra pròpia.
 
-Un fitxer de més de 4 MB, o un PDF o una imatge de més de 64 MB, es mostra com a text. Els paràmetres de
+Un fitxer de més de 4 MB, o una imatge de més de 64 MB, es mostra com a text. Els paràmetres de
 [Tipus de visualitzador](settings.md#tipus-de-visualització) diuen quins tipus es mostren de manera especial, i amb quines màscares de fitxer.
 
 ## Vista ràpida

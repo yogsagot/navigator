@@ -19,9 +19,11 @@ des connexions que vous avez établies, pour vous reconnecter ; [Connexions](con
 | *Lien GVfs/KIO* | Tout ce que le bureau peut atteindre, comme un téléphone par MTP ou un serveur WebDAV |
 
 Une entrée est grisée quand le programme dont elle a besoin n'est pas installé ; son infobulle nomme le programme.
+Des [extensions](plugins.md#les-extensions-de-navigator) ajoutent d'autres entrées : FTP, SMB, Amazon S3, les remotes de rclone, les conteneurs Docker et
+Podman, les appareils Android et d'autres encore.
 
-Vous pouvez aussi taper une adresse là où un répertoire est demandé, comme `sftp://user@host/dir` ou
-`smb://host/share`.
+Vous pouvez aussi taper une adresse là où un répertoire est demandé, comme `sftp://user@host/dir`, ou celle d'une
+extension, comme `smb://host/share`.
 
 *Utilitaires > Shell distant* ouvre un shell sur le serveur, dans le conteneur ou sur l'appareil. *Utilitaires >
 Déconnecter*, `Alt+H`, ferme une connexion ; un panneau qui l'affichait revient au disque.

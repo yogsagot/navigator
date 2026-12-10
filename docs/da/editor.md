@@ -170,7 +170,7 @@ Serveren kender også navnene i teksten: hvor hvert er defineret, hvor det bruge
 |---|---|
 | `Alt+Down` | Gå til det næste problem, rundt til det første; dets meddelelse vises i forbifarten |
 | `Alt+Up` | Gå til det forrige |
-| `F12` | Gå til, hvor navnet ved markøren er defineret, og åbn dets fil, hvis det er en anden -- i et projekt, i en fane i projektets vindue; flere steder tilbydes i en boks |
+| `F12` | Gå til, hvor navnet ved markøren er defineret, og åbn dets fil, hvis det er en anden -- i et projekt (udvidelsen *projects*), i en fane i projektets vindue; flere steder tilbydes i en boks |
 | `Shift+F12` | Hvert sted, navnet ved markøren bruges, i en boks; vælg ét for at gå til det |
 | `Ctrl+Alt+Left` | Gå tilbage til, hvor den sidste `F12` eller henvisning blev taget fra; igen for den før |
 | `Ctrl+Shift+I` | Hvad serveren siger om navnet ved markøren -- dets type, dets dokumentation -- ved siden af det, indtil næste tast |

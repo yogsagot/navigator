@@ -106,4 +106,4 @@ Git tiek nolasīts pēc katra saraksta, spraudņa paša pavedienā, tāpēc lēn
 | *Iesūtījumi vienā nolasīšanā* | Cik iesūtījumu nolasa vēsture |
 | *Zīmēt iesūtījumu grafu* | Grafs blakus tematiem |
 | *Atvērt vēsturi ar visiem zariem* | Vēsture sākas ar visu zaru vēsturi, citādi ar pašreizējo zaru |
-| *Git marķējums* | Katra faila burts un zars paneļos ([Statuss paneļos](#statuss-panelos)) |
+| *Git marķējums* | Katra faila burts un zars paneļos ([Statuss paneļos](#statuss-paneļos)) |

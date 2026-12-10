@@ -65,6 +65,7 @@ Navigator bilan ishlash:
 - [Sozlamalar](settings.md): Parametrlar > Sozlamalarning har bir sahifasi
 - [Tugmalar va ranglar](customizing.md): tugma biriktirishlari, mavzu ranglari
 - [Foydalanuvchi menyusi va fayl assotsiatsiyalari](user-menu.md)
+- [Plaginlar](plugins.md): ularni faollash, faolsizlash, oʻrnatish va oʻchirish, katalog, `nav plugin`
 
 Vositalar:
 

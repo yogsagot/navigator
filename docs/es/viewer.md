@@ -57,11 +57,12 @@ mientras ve el texto, y un clic sobre ella también cambia.
 
 ![Un archivo Markdown mostrado como página: un encabezado subrayado, un párrafo, una lista con viñetas y una tabla, y {Markdown} en el marco inferior](shots/markup-view.svg)
 
-- **Markdown, reStructuredText y HTML** se muestran como una página: encabezados, listas, tablas, citas y bloques
+- **Markdown y HTML** se muestran como una página: encabezados, listas, tablas, citas y bloques
   de código maquetados, y los párrafos ajustados al ancho de la ventana. Su terminal puede abrir un enlace de la
   página. La búsqueda con `F7` busca en el texto del propio archivo y muestra el lugar en la página.
-- **Un PDF** se muestra como su texto, página a página. Las imágenes que contiene se omiten, y `F7` no encuentra el
-  texto de un PDF, que va comprimido dentro del archivo.
+- Con el [complemento](plugins.md) *documents*, **los archivos reStructuredText, EPUB, Word y OpenDocument** también se muestran
+  como una página, y **un PDF** como su texto, página a página: las imágenes que contiene se omiten, y `F7` no
+  encuentra el texto de un PDF, que va comprimido dentro del archivo.
 - **Una imagen** se dibuja como imagen en un terminal capaz de hacerlo, mediante el protocolo gráfico de kitty o
   sixel. La mayoría de los tipos de imagen necesitan el paquete de Python Pillow (`pip install navigator-fm[images]`);
   sin él solo se dibuja un PNG en kitty. En los demás casos se muestran los bytes de la imagen. `--graphics` en la
@@ -71,7 +72,7 @@ mientras ve el texto, y un clic sobre ella también cambia.
   de datos](#el-árbol-de-datos).
 - **Los archivos dBase, SQLite y CSV** se abren como una [tabla](#tablas) de registros en una ventana propia.
 
-Un archivo de más de 4 MB, o un PDF o una imagen de más de 64 MB, se muestra como su texto. Los ajustes [Tipos de
+Un archivo de más de 4 MB, o una imagen de más de 64 MB, se muestra como su texto. Los ajustes [Tipos de
 visor](settings.md#tipos-de-visor) indican qué tipos se muestran de forma especial y con qué máscaras de archivo.
 
 ## Vista rápida

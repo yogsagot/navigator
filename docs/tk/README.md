@@ -63,6 +63,7 @@ Navigator bilen işlemek:
 - [Sazlamalar](settings.md): Parametrler > Sazlamalaryň her sahypasy
 - [Düwmeler we reňkler](customizing.md): düwme baglamalary, temanyň reňkleri
 - [Ulanyjy menýusy we faýl baglanyşyklary](user-menu.md)
+- [Plaginler](plugins.md): olary açmak, öçürmek, gurnamak we aýyrmak, katalog, `nav plugin`
 
 Gurallar:
 

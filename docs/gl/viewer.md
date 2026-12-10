@@ -57,11 +57,12 @@ o texto, e un clic nela tamén alterna.
 
 ![Un ficheiro Markdown mostrado como páxina: un título subliñado, un parágrafo, unha lista con viñetas e unha táboa, e {Markdown} no marco inferior](shots/markup-view.svg)
 
-- **Markdown, reStructuredText e HTML** móstranse como unha páxina: títulos, listas, táboas, citas e bloques de
+- **Markdown e HTML** móstranse como unha páxina: títulos, listas, táboas, citas e bloques de
   código dispostos, e os parágrafos axustados ao ancho da xanela. O seu terminal pode abrir unha ligazón da páxina.
   A busca con `F7` busca no texto do propio ficheiro e mostra o lugar na páxina.
-- **Un PDF** móstrase como o seu texto, páxina a páxina. As imaxes que contén omítense, e `F7` non atopa o texto
-  dun PDF, porque vai comprimido dentro do ficheiro.
+- Co [complemento](plugins.md) *documents*, **os ficheiros reStructuredText, EPUB, Word e OpenDocument** tamén se mostran como
+  unha páxina, e **un PDF** como o seu texto, páxina a páxina: as imaxes que contén omítense, e `F7` non atopa o
+  texto dun PDF, porque vai comprimido dentro do ficheiro.
 - **Unha imaxe** debúxase como imaxe nun terminal que sexa quen de facelo, mediante o protocolo gráfico de kitty ou
   sixel. A maioría dos tipos de imaxe precisan o paquete de Python Pillow (`pip install navigator-fm[images]`);
   sen el só se debuxa un PNG en kitty. Noutros casos móstranse os bytes da imaxe. `--graphics` na
@@ -70,7 +71,7 @@ o texto, e un clic nela tamén alterna.
   [árbore de datos](#a-árbore-de-datos).
 - **Os ficheiros dBase, SQLite e CSV** ábrense como [táboa](#táboas) de rexistros nunha xanela propia.
 
-Un ficheiro de máis de 4 MB, ou un PDF ou unha imaxe de máis de 64 MB, móstrase como o seu texto. A configuración
+Un ficheiro de máis de 4 MB, ou unha imaxe de máis de 64 MB, móstrase como o seu texto. A configuración
 de [Tipos de visor](settings.md#tipos-de-visor) di que tipos se mostran de xeito especial e con que máscaras de ficheiro.
 
 ## Vista rápida

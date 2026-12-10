@@ -172,7 +172,7 @@ Serwer zna też nazwy w tekście: gdzie każda jest zdefiniowana, gdzie jest uż
 |---|---|
 | `Alt+Down` | Przechodzi do następnego problemu, po ostatnim znów do pierwszego; jego komunikat pojawia się przy okazji |
 | `Alt+Up` | Przechodzi do poprzedniego |
-| `F12` | Przechodzi tam, gdzie zdefiniowano nazwę pod kursorem, otwierając jej plik, jeśli jest to inny plik -- w projekcie w karcie okna projektu; kilka miejsc jest proponowanych w oknie |
+| `F12` | Przechodzi tam, gdzie zdefiniowano nazwę pod kursorem, otwierając jej plik, jeśli jest to inny plik -- w projekcie (wtyczka *projects*) w karcie okna projektu; kilka miejsc jest proponowanych w oknie |
 | `Shift+F12` | Każde miejsce, w którym używana jest nazwa pod kursorem, w oknie; wybierz jedno, by tam przejść |
 | `Ctrl+Alt+Left` | Wraca tam, skąd wykonano ostatnie `F12` lub przejście do odwołania; ponownie -- do wcześniejszego |
 | `Ctrl+Shift+I` | To, co serwer mówi o nazwie pod kursorem -- jej typ, dokumentację -- obok niej, do następnego klawisza |

@@ -168,7 +168,7 @@ Serveren kjenner også navnene i teksten: hvor hvert er definert, hvor det bruke
 |---|---|
 | `Alt+Down` | Gå til neste problem, rundt til det første; meldingen vises i forbifarten |
 | `Alt+Up` | Gå til det forrige |
-| `F12` | Gå til der navnet ved markøren er definert, og åpne filen hvis den er en annen -- i et prosjekt, i en fane i prosjektets vindu; flere steder tilbys i en boks |
+| `F12` | Gå til der navnet ved markøren er definert, og åpne filen hvis den er en annen -- i et prosjekt (programtillegget *projects*), i en fane i prosjektets vindu; flere steder tilbys i en boks |
 | `Shift+F12` | Hvert sted navnet ved markøren brukes, i en boks; velg ett for å gå dit |
 | `Ctrl+Alt+Left` | Gå tilbake til der siste `F12` eller referanse ble tatt fra; igjen for den før |
 | `Ctrl+Shift+I` | Hva serveren sier om navnet ved markøren -- typen, dokumentasjonen -- ved siden av det, til neste tast |

@@ -19,9 +19,11 @@ har gjort, så att du kan ansluta igen; [Anslutningar](connections.md) beskriver
 | *GVfs/KIO-länk* | Allt som skrivbordet kan nå, till exempel en telefon via MTP eller en WebDAV-server |
 
 En post är nedtonad när programmet den behöver inte är installerat; dess verktygstips anger programmet.
+[Tillägg](plugins.md#navigators-egna-tillägg) lägger till fler poster: FTP, SMB, Amazon S3, rclones fjärrlagringar, Docker- och Podman-containrar,
+Android-enheter och annat.
 
-Du kan också skriva en adress där en katalog efterfrågas, till exempel `sftp://user@host/dir` eller
-`smb://host/share`.
+Du kan också skriva en adress där en katalog efterfrågas, till exempel `sftp://user@host/dir`, eller ett tilläggs,
+till exempel `smb://host/share`.
 
 *Verktyg > Fjärrskal* öppnar ett skal på servern, i containern eller på enheten. *Verktyg > Koppla från*,
 `Alt+H`, stänger en anslutning; en panel som visade den går tillbaka till disken.

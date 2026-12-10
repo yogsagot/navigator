@@ -130,8 +130,8 @@ mogućnosti* je kao u uređivača.
 
 ![Okvir Postavke na stranici Vrste pregleda: svaka vrsta datoteke koju F3 prikazuje posebno, s okvirom za uključivanje i maskama datoteka](shots/settings-viewer-types.svg)
 
-Koje datoteke `F3` prikazuje kao nešto drugo osim njihova teksta: Markdown, reStructuredText i HTML kao stranicu, PDF
-kao njegov tekst, slike kao slike, CSV i TSV kao tablicu, a strukturirane datoteke (JSON, YAML, TOML, XML) kao
+Koje datoteke `F3` prikazuje kao nešto drugo osim njihova teksta: Markdown i HTML kao stranicu,
+slike kao slike, CSV i TSV kao tablicu, a strukturirane datoteke (JSON, YAML, TOML, XML) kao
 stablo. Svaka vrsta ima okvir za uključivanje i redak s [maskama datoteka](panels.md#maske-datoteka) koje kažu na koje se
 datoteke odnosi. *SQLite baze* je maska za datoteke koje se otvaraju kao baza podataka.
 

@@ -62,6 +62,7 @@ Filer og mapper:
 - [Innstillinger](settings.md): hver side i Alternativer > Innstillinger
 - [Taster og farger](customizing.md): tastebindinger, fargene i et tema
 - [Brukermenyen og filtilknytninger](user-menu.md)
+- [Programtillegg](plugins.md): aktivere, deaktivere, installere og fjerne dem, katalogen, `nav plugin`
 
 Verktøy:
 

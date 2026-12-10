@@ -57,11 +57,12 @@ teks, dan satu klik padanya juga bertukar.
 
 ![Fail Markdown dipaparkan sebagai halaman: tajuk bergaris bawah, satu perenggan, senarai berpeluru dan jadual, dengan {Markdown} pada bingkai bawah](shots/markup-view.svg)
 
-- **Markdown, reStructuredText dan HTML** dipaparkan sebagai halaman: tajuk, senarai, jadual, petikan dan blok kod
+- **Markdown dan HTML** dipaparkan sebagai halaman: tajuk, senarai, jadual, petikan dan blok kod
   disusun, dan perenggan dialirkan mengikut lebar tetingkap. Terminal anda mungkin membuka pautan pada halaman itu.
   Mencari dengan `F7` mencari teks fail itu sendiri dan menunjukkan tempatnya pada halaman.
-- **PDF** dipaparkan sebagai teksnya, halaman demi halaman. Gambar di dalamnya ditinggalkan, dan `F7` tidak menemui teks
-  PDF, kerana teks itu dimampatkan di dalam fail.
+- Dengan [pemalam](plugins.md) *documents*, **fail reStructuredText, EPUB, Word dan OpenDocument** turut dipaparkan sebagai
+  halaman, dan **PDF** sebagai teksnya, halaman demi halaman: gambar di dalamnya ditinggalkan, dan `F7` tidak menemui
+  teks PDF, kerana teks itu dimampatkan di dalam fail.
 - **Gambar** dilukis sebagai gambar pada terminal yang mampu melukisnya, melalui protokol grafik kitty atau
   sixel. Kebanyakan jenis gambar memerlukan pakej Python Pillow (`pip install navigator-fm[images]`);
   tanpanya hanya PNG pada kitty dilukis. Di tempat lain bait gambar itu yang dipaparkan. `--graphics` pada
@@ -70,7 +71,7 @@ teks, dan satu klik padanya juga bertukar.
   data](#pepohon-data).
 - **Fail dBase, SQLite dan CSV** terbuka sebagai [jadual](#jadual) rekod dalam tetingkapnya sendiri.
 
-Fail yang lebih besar daripada 4 MB, atau PDF atau gambar yang lebih besar daripada 64 MB, dipaparkan sebagai teksnya. Tetapan
+Fail yang lebih besar daripada 4 MB, atau gambar yang lebih besar daripada 64 MB, dipaparkan sebagai teksnya. Tetapan
 [Jenis pemapar](settings.md#jenis-pemapar) menyatakan jenis mana yang dipaparkan secara khas, dan dengan topeng fail yang mana.
 
 ## Lihat pantas

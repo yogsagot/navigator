@@ -63,6 +63,7 @@ At arbejde med Navigator:
 - [Indstillinger](settings.md): hver side i Valg > Indstillinger
 - [Taster og farver](customizing.md): tastebindinger, et temas farver
 - [Brugermenuen og filtilknytninger](user-menu.md)
+- [Udvidelser](plugins.md): aktivere, deaktivere, installere og fjerne dem, kataloget, `nav plugin`
 
 Værktøjer:
 

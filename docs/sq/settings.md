@@ -136,8 +136,8 @@ Opsionet e shikuesit: *Mënyra hex* i hap skedarët në hex, *Mbështill rreshta
 
 ![Kutia e cilësimeve në faqen Llojet e shikuesit: çdo lloj skedari që F3 e shfaq posaçërisht, me një kuti për ta ndezur dhe maskat e tij të skedarëve](shots/settings-viewer-types.svg)
 
-Cilët skedarë i shfaq `F3` si diçka tjetër përveç tekstit të tyre: Markdown, reStructuredText dhe HTML si faqe, PDF
-si teksti i vet, figurat si figura, CSV dhe TSV si tabelë, dhe skedarët e strukturuar (JSON, YAML, TOML, XML) si
+Cilët skedarë i shfaq `F3` si diçka tjetër përveç tekstit të tyre: Markdown dhe HTML si faqe,
+figurat si figura, CSV dhe TSV si tabelë, dhe skedarët e strukturuar (JSON, YAML, TOML, XML) si
 pemë. Secili ka një kuti për ta ndezur dhe një rresht [maskash skedarësh](panels.md#maskat-e-skedarëve) që thotë mbi cilët
 skedarë zbatohet. *Baza të dhënash SQLite* është maska për skedarët që hapen si bazë të dhënash.
 

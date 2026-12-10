@@ -139,8 +139,8 @@ Opções do visualizador: *Modo hex* abre os arquivos em hexadecimal, *Quebrar l
 
 ![A caixa Configurações na página Tipos de visualização: cada tipo de arquivo que o F3 mostra de forma especial, com uma caixa para ativá-lo e suas máscaras de arquivo](shots/settings-viewer-types.svg)
 
-Quais arquivos o `F3` mostra como algo diferente do seu texto: Markdown, reStructuredText e HTML como uma página,
-PDF como o seu texto, imagens como imagens, CSV e TSV como uma tabela, e arquivos estruturados (JSON, YAML, TOML,
+Quais arquivos o `F3` mostra como algo diferente do seu texto: Markdown e HTML como uma página,
+imagens como imagens, CSV e TSV como uma tabela, e arquivos estruturados (JSON, YAML, TOML,
 XML) como uma árvore. Cada um tem uma caixa para ativá-lo e uma linha de
 [máscaras de arquivo](panels.md#máscaras-de-arquivo) que diz a quais arquivos se aplica. *Bancos SQLite* é a máscara dos
 arquivos a abrir como banco de dados.

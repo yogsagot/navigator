@@ -16,8 +16,11 @@ Paneeli voi näyttää muutakin kuin levysi hakemistot. Missä tahansa se onkin,
 | *GVfs/KIO-yhteys* | Mihin tahansa, mihin työpöytä yltää, kuten puhelimeen MTP:llä tai WebDAV-palvelimeen |
 
 Kohta on harmaana, kun sen tarvitsemaa ohjelmaa ei ole asennettu; sen vihje nimeää ohjelman.
+[Laajennukset](plugins.md#navigatorin-omat-laajennukset) lisäävät muita kohtia: FTP, SMB, Amazon S3, rclonen etäkohteet, Docker- ja Podman-säiliöt,
+Android-laitteet ja muita.
 
-Voit myös kirjoittaa osoitteen, kun hakemistoa kysytään, esimerkiksi `sftp://user@host/dir` tai `smb://host/share`.
+Voit myös kirjoittaa osoitteen, kun hakemistoa kysytään, esimerkiksi `sftp://user@host/dir`, tai laajennuksen
+osoitteen, esimerkiksi `smb://host/share`.
 
 *Työkalut > Etäkomentotulkki* avaa komentotulkin palvelimelle, säiliöön tai laitteeseen. *Työkalut > Katkaise yhteys*, `Alt+H`, sulkee yhteyden; paneeli, joka näytti sitä, palaa levylle.
 

@@ -828,7 +828,7 @@ def park() -> dict[str, Any]
 ```
 
 Stop showing this text without letting it go: a project's tab
-switched away from (`ProjectWindow`, a departure).
+switched away from (the projects plugin's `ProjectWindow`, a departure).
 
 Answers everything [`resume()`](#fileeditorresume) needs to show it again as it was --
 the buffer (so its undo and save point), the view's state and modes,

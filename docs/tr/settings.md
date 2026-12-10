@@ -137,8 +137,8 @@ Görüntüleyici seçenekleri: *Hex kipi* dosyaları onaltılık olarak açar, *
 
 ![Ayarlar kutusu Görüntüleme türleri sayfasında: F3'ün özel olarak gösterdiği her dosya türü, onu açıp kapatan bir kutu ve dosya maskeleriyle](shots/settings-viewer-types.svg)
 
-`F3` tuşunun hangi dosyaları metinlerinden farklı bir şey olarak gösterdiği: Markdown, reStructuredText ve HTML'yi
-bir sayfa olarak, PDF'yi metni olarak, resimleri resim olarak, CSV ve TSV'yi bir tablo olarak ve yapılandırılmış
+`F3` tuşunun hangi dosyaları metinlerinden farklı bir şey olarak gösterdiği: Markdown ve HTML'yi
+bir sayfa olarak, resimleri resim olarak, CSV ve TSV'yi bir tablo olarak ve yapılandırılmış
 dosyaları (JSON, YAML, TOML, XML) bir ağaç olarak. Her birinin onu açan bir kutusu ve hangi dosyalara uygulandığını
 söyleyen bir [dosya maskeleri](panels.md#dosya-maskeleri) satırı vardır. *SQLite veritabanları*, veritabanı olarak
 açılacak dosyaların maskesidir.

@@ -19,8 +19,11 @@ t'u lidhur sërish; [Lidhjet](connections.md) përshkruan kutinë e tij.
 | *Lidhje GVfs/KIO* | Çfarë arrin desktopi, si një telefon nëpërmjet MTP ose një server WebDAV |
 
 Një zë është gri kur programi që i duhet nuk është i instaluar; këshilla e tij emërton programin.
+[Shtojcat](plugins.md#shtojcat-e-vetë-navigator-it) shtojnë zëra të tjerë: FTP, SMB, Amazon S3, depot e largëta të rclone, kontejnerë Docker dhe Podman,
+pajisje Android e të tjera.
 
-Mund të shkruani edhe një adresë kur kërkohet një dosje, si `sftp://user@host/dir` ose `smb://host/share`.
+Mund të shkruani edhe një adresë kur kërkohet një dosje, si `sftp://user@host/dir`, ose atë të një shtojce, si
+`smb://host/share`.
 
 *Mjetet > Guaskë e largët* hap një guaskë në server, në kontejner ose në pajisje. *Mjetet > Shkëputu*, `Alt+H`,
 mbyll një lidhje; një panel që e shfaqte kthehet te disku.

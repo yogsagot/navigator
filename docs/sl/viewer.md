@@ -57,11 +57,12 @@ dokler vidite besedilo, preklopi pa tudi klik nanjo.
 
 ![Datoteka Markdown, prikazana kot stran: podčrtan naslov, odstavek, seznam z oznakami in tabela, na spodnjem okvirju pa {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText in HTML** se prikažejo kot stran: naslovi, seznami, tabele, citati in bloki kode so
+- **Markdown in HTML** se prikažejo kot stran: naslovi, seznami, tabele, citati in bloki kode so
   razporejeni, odstavki pa prelomljeni na širino okna. Terminal lahko odpre povezavo na strani.
   Iskanje s `F7` išče po besedilu same datoteke in pokaže mesto na strani.
-- **PDF** se prikaže kot besedilo, stran za stranjo. Slike v njem so izpuščene, `F7` pa ne najde besedila v PDF,
-  ker je zapakirano v datoteki.
+- Z [vtičnikom](plugins.md) *documents* se kot stran prikažejo tudi **datoteke reStructuredText, EPUB, Word in OpenDocument**,
+  **PDF** pa kot besedilo, stran za stranjo: slike v njem so izpuščene, `F7` pa ne najde besedila v PDF, ker je
+  zapakirano v datoteki.
 - **Slika** se nariše kot slika na terminalu, ki to zmore, prek kittyjevega grafičnega protokola ali sixel.
   Večina vrst slik potrebuje paket Python Pillow (`pip install navigator-fm[images]`); brez njega se nariše
   samo PNG na kittyju. Drugje se prikažejo bajti slike. `--graphics` v [ukazni vrstici](command-line.md#barve-in-znaki)
@@ -70,7 +71,7 @@ dokler vidite besedilo, preklopi pa tudi klik nanjo.
   [drevo podatkov](#drevo-podatkov).
 - **Datoteke dBase, SQLite in CSV** se odprejo kot [tabela](#tabele) zapisov v lastnem oknu.
 
-Datoteka, večja od 4 MB, ali PDF ali slika, večja od 64 MB, se prikaže kot besedilo. Nastavitve
+Datoteka, večja od 4 MB, ali slika, večja od 64 MB, se prikaže kot besedilo. Nastavitve
 [Vrste pregledov](settings.md#vrste-pregledov) določajo, katere vrste se prikažejo posebej in po katerih maskah datotek.
 
 ## Hitri ogled

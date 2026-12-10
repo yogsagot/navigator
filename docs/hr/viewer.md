@@ -57,10 +57,11 @@ tekst, a klik na nju također prebacuje.
 
 ![Markdown datoteka prikazana kao stranica: podcrtani naslov, odlomak, popis s grafičkim oznakama i tablica, te {Markdown} na donjem okviru](shots/markup-view.svg)
 
-- **Markdown, reStructuredText i HTML** prikazuju se kao stranica: naslovi, popisi, tablice, citati i blokovi koda
+- **Markdown i HTML** prikazuju se kao stranica: naslovi, popisi, tablice, citati i blokovi koda
   su raspoređeni, a odlomci prelomljeni prema širini prozora. Vaš terminal može otvoriti vezu na stranici.
   Traženje s `F7` pretražuje tekst same datoteke i pokazuje mjesto na stranici.
-- **PDF** se prikazuje kao tekst, stranicu po stranicu. Slike u njemu izostavljaju se, a `F7` ne pronalazi tekst
+- S [dodatkom](plugins.md) *documents* **datoteke reStructuredText, EPUB, Word i OpenDocument** također se prikazuju kao
+  stranica, a **PDF** kao tekst, stranicu po stranicu: slike u njemu izostavljaju se, a `F7` ne pronalazi tekst
   PDF-a, jer je on spakiran unutar datoteke.
 - **Slika** se crta kao slika na terminalu koji to može, pomoću kittyjeva grafičkog protokola ili sixela. Većini
   vrsta slika potreban je Python paket Pillow (`pip install navigator-fm[images]`); bez njega se crta samo PNG na
@@ -70,7 +71,7 @@ tekst, a klik na nju također prebacuje.
   podataka](#stablo-podataka).
 - **dBase, SQLite i CSV datoteke** otvaraju se kao [tablica](#tablice) zapisa u zasebnom prozoru.
 
-Datoteka veća od 4 MB, ili PDF ili slika veća od 64 MB, prikazuje se kao tekst. Postavke [Vrste
+Datoteka veća od 4 MB, ili slika veća od 64 MB, prikazuje se kao tekst. Postavke [Vrste
 pregleda](settings.md#vrste-pregleda) navode koje se vrste prikazuju posebno i prema kojim maskama datoteka.
 
 ## Brzi pregled

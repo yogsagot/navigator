@@ -174,7 +174,7 @@ De server kent ook de namen in de tekst: waar elke naam is gedefinieerd, waar hi
 |---|---|
 | `Alt+Down` | Naar het volgende probleem gaan, na het laatste weer naar het eerste; de melding ervan verschijnt even |
 | `Alt+Up` | Naar het vorige gaan |
-| `F12` | Naar de plek gaan waar de naam bij de cursor is gedefinieerd, en het bestand openen als het een ander is -- in een project, in een tabblad van het projectvenster; meerdere plekken worden in een venster aangeboden |
+| `F12` | Naar de plek gaan waar de naam bij de cursor is gedefinieerd, en het bestand openen als het een ander is -- in een project (plug-in *projects*), in een tabblad van het projectvenster; meerdere plekken worden in een venster aangeboden |
 | `Shift+F12` | Elke plek waar de naam bij de cursor wordt gebruikt, in een venster; kies er een om erheen te gaan |
 | `Ctrl+Alt+Left` | Teruggaan naar waar de laatste `F12` of verwijzing vandaan kwam; nogmaals voor de vorige |
 | `Ctrl+Shift+I` | Wat de server zegt over de naam bij de cursor -- het type, de documentatie -- ernaast, tot de volgende toets |

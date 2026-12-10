@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` og `RIGHT` er mappene de to panelene åpnes på. Med én av dem åpnes begge panelene der; uten noen åpnes
 begge på gjeldende mappe. Hver av dem kan være en adresse til et annet sted enn disken, for eksempel
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` eller `trash:///`; se
+`sftp://user@host/dir` eller `trash:///`, eller en som et [programtillegg](plugins.md) legger til, som `ftp://host/`; se
 [Andre steder enn disken](drives.md).
 
 Et valg gitt på kommandolinjen gjelder bare for den økten. Det går foran [innstillingene](settings.md) og skrives

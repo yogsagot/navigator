@@ -8,8 +8,8 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` et `RIGHT` sont les répertoires sur lesquels s'ouvrent les deux panneaux. Avec un seul, les deux panneaux s'y
 ouvrent ; sans aucun, les deux s'ouvrent sur le répertoire courant. L'un ou l'autre peut être l'adresse d'un endroit
-autre que le disque, comme `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ou
-`trash:///` ; voir [Endroits autres que le disque](drives.md).
+autre que le disque, comme `sftp://user@host/dir` ou `trash:///`, ou une adresse qu'ajoute une [extension](plugins.md), comme
+`ftp://host/` ; voir [Endroits autres que le disque](drives.md).
 
 Une option donnée sur la ligne de commande ne vaut que pour cette session. Elle l'emporte sur les
 [réglages](settings.md) et n'y est jamais réécrite.

@@ -62,6 +62,7 @@ Treballar amb Navigator:
 - [Configuració](settings.md): cada pàgina d'Opcions > Configuració
 - [Tecles i colors](customizing.md): dreceres de teclat, els colors d'un tema
 - [El menú d'usuari i les associacions de fitxers](user-menu.md)
+- [Connectors](plugins.md): activar-los, desactivar-los, instal·lar-los i suprimir-los, el catàleg, `nav plugin`
 
 Eines:
 

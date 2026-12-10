@@ -21,9 +21,11 @@ di dialogo.
 
 Una voce è in grigio quando il programma di cui ha bisogno non è installato; il suo suggerimento indica il
 programma.
+I [plugin](plugins.md#i-plugin-di-navigator) aggiungono altre voci: FTP, SMB, Amazon S3, i remote di rclone, container Docker e Podman, dispositivi
+Android e altro.
 
-Puoi anche digitare un indirizzo dove viene chiesta una directory, come `sftp://user@host/dir` o
-`smb://host/share`.
+Puoi anche digitare un indirizzo dove viene chiesta una directory, come `sftp://user@host/dir`, o quello di un plugin,
+come `smb://host/share`.
 
 *Utilità > Shell remota* apre una shell sul server, nel container o sul dispositivo. *Utilità > Disconnetti*,
 `Alt+H`, chiude una connessione; un pannello che la stava mostrando torna al disco.

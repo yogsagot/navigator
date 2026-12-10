@@ -139,8 +139,7 @@ pilihan* sama seperti milik editor.
 
 ![Kotak Tetapan pada halaman Jenis pemapar: setiap jenis fail yang dipaparkan secara khas oleh F3, dengan kotak untuk menghidupkannya dan topeng failnya](shots/settings-viewer-types.svg)
 
-Fail yang dipaparkan oleh `F3` sebagai sesuatu selain teksnya: Markdown, reStructuredText dan HTML sebagai
-halaman, PDF sebagai teksnya, gambar sebagai gambar, CSV dan TSV sebagai jadual, dan fail berstruktur (JSON, YAML,
+Fail yang dipaparkan oleh `F3` sebagai sesuatu selain teksnya: Markdown dan HTML sebagai halaman, gambar sebagai gambar, CSV dan TSV sebagai jadual, dan fail berstruktur (JSON, YAML,
 TOML, XML) sebagai pepohon. Setiap satu mempunyai kotak untuk menghidupkannya dan satu baris
 [topeng fail](panels.md#topeng-fail) yang menyatakan fail mana yang terpakai. *Pangkalan data SQLite* ialah topeng
 untuk fail yang dibuka sebagai pangkalan data.

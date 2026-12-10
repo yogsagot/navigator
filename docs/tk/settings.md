@@ -132,8 +132,8 @@ zolagy* bolsa redaktorynky ýalydyr.
 
 ![Sazlamalar penjiresi Görüji görnüşleri sahypasynda: F3-iň aýratyn görkezýän her faýl görnüşi, ony açmak üçin gutu we faýl maskalary](shots/settings-viewer-types.svg)
 
-`F3`-iň haýsy faýllary tekstinden başga görnüşde görkezýändigi: Markdown, reStructuredText we HTML sahypa hökmünde,
-PDF öz teksti hökmünde, suratlar surat hökmünde, CSV we TSV tablisa hökmünde, gurluşly faýllar (JSON, YAML, TOML,
+`F3`-iň haýsy faýllary tekstinden başga görnüşde görkezýändigi: Markdown we HTML sahypa hökmünde,
+suratlar surat hökmünde, CSV we TSV tablisa hökmünde, gurluşly faýllar (JSON, YAML, TOML,
 XML) bolsa agaç hökmünde. Her biriniň açmak üçin gutusy we haýsy faýllara degişlidigini görkezýän [faýl
 maskalarynyň](panels.md#faýl-maskalary) setiri bar. *SQLite bazalary* maglumat bazasy hökmünde açyljak faýllaryň maskasydyr.
 

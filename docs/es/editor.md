@@ -173,7 +173,7 @@ El servidor también conoce los nombres del texto: dónde se define cada uno, d�
 |---|---|
 | `Alt+Down` | Ir al siguiente problema, volviendo al primero al final; su mensaje se muestra de paso |
 | `Alt+Up` | Ir al anterior |
-| `F12` | Ir a donde se define el nombre que está en el cursor, abriendo su archivo si es otro -- en un proyecto, en una pestaña de la ventana del proyecto; si hay varios lugares, se ofrecen en un cuadro |
+| `F12` | Ir a donde se define el nombre que está en el cursor, abriendo su archivo si es otro -- en un proyecto (complemento *projects*), en una pestaña de la ventana del proyecto; si hay varios lugares, se ofrecen en un cuadro |
 | `Shift+F12` | Todos los lugares donde se usa el nombre que está en el cursor, en un cuadro; elija uno para ir a él |
 | `Ctrl+Alt+Left` | Volver a donde se estaba antes del último `F12` o referencia; de nuevo para el anterior |
 | `Ctrl+Shift+I` | Lo que dice el servidor sobre el nombre que está en el cursor -- su tipo, su documentación -- junto a él, hasta la siguiente tecla |

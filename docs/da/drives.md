@@ -19,8 +19,11 @@ forbindelser, du har oprettet, så du kan forbinde igen; [Forbindelser](connecti
 | *GVfs/KIO-link* | Alt, skrivebordet kan nå, fx en telefon over MTP eller en WebDAV-server |
 
 Et punkt er gråt, når det program, det kræver, ikke er installeret; dets værktøjstip nævner programmet.
+[Udvidelser](plugins.md#navigators-egne-udvidelser) tilføjer flere punkter: FTP, SMB, Amazon S3, rclones fjernlagre, Docker- og Podman-containere,
+Android-enheder og andre.
 
-Du kan også skrive en adresse, hvor der bedes om en mappe, fx `sftp://user@host/dir` eller `smb://host/share`.
+Du kan også skrive en adresse, hvor der bedes om en mappe, fx `sftp://user@host/dir`, eller en udvidelses, fx
+`smb://host/share`.
 
 *Værktøjer > Fjernskal* åbner et skal på serveren, i containeren eller på enheden. *Værktøjer > Afbryd forbindelse*,
 `Alt+H`, lukker en forbindelse; et panel, der viste den, går tilbage til disken.

@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` e `RIGHT` son os directorios nos que se abren os dous paneis. Con un só, os dous paneis ábrense nel; sen ningún,
 ambos se abren no directorio actual. Calquera dos dous pode ser o enderezo dun lugar distinto do disco, como
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ou `trash:///`; vexa
+`sftp://user@host/dir` ou `trash:///`, ou un que engade un [complemento](plugins.md), como `ftp://host/`; vexa
 [Lugares distintos do disco](drives.md).
 
 Unha opción dada na liña de ordes vale só para esa sesión. Prevalece sobre a

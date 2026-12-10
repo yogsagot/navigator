@@ -112,7 +112,7 @@ Vebijarkên nîşanderê: *Awayê Hex* pelan bi hex vedike, *Rêzan pêçe* rêz
 
 ![Qutiya Mîheng li ser rûpela Cureyên nîşanderê: her cureyê pelê ku F3 bi taybetî nîşan dide, bi qutiyekê ji bo vekirin-girtinê û maskên wê](shots/settings-viewer-types.svg)
 
-Kîjan pel `F3` wekî tiştekî ji nivîsa xwe cuda nîşan dide: Markdown, reStructuredText û HTML wekî rûpel, PDF wekî nivîsa xwe, wêne wekî wêne, CSV û TSV wekî tablo, û pelên sazkirî (JSON, YAML, TOML, XML) wekî dar. Her yekê qutiyek ji bo vekirinê û rêzeke [maskên pelan](panels.md#maskên-pelan) heye ku dibêje ew li ser kîjan pelan tê sepandin. *Danegehên SQLite* maska pelên ku wekî danegeh bên vekirin e.
+Kîjan pel `F3` wekî tiştekî ji nivîsa xwe cuda nîşan dide: Markdown û HTML wekî rûpel, wêne wekî wêne, CSV û TSV wekî tablo, û pelên sazkirî (JSON, YAML, TOML, XML) wekî dar. Her yekê qutiyek ji bo vekirinê û rêzeke [maskên pelan](panels.md#maskên-pelan) heye ku dibêje ew li ser kîjan pelan tê sepandin. *Danegehên SQLite* maska pelên ku wekî danegeh bên vekirin e.
 
 ## Panelên pelan
 

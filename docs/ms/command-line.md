@@ -7,8 +7,8 @@ nav [LEFT] [RIGHT] [options]
 ```
 
 `LEFT` dan `RIGHT` ialah direktori yang dibuka oleh kedua-dua panel. Dengan satu, kedua-dua panel dibuka di situ; tanpa
-apa-apa, kedua-duanya dibuka pada direktori semasa. Mana-mana satu boleh berupa alamat tempat selain cakera, seperti
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` atau `trash:///`; lihat
+apa-apa, kedua-duanya dibuka pada direktori semasa. Mana-mana satu boleh berupa alamat tempat selain cakera, seperti `sftp://user@host/dir` atau `trash:///`, atau alamat yang ditambah oleh [pemalam](plugins.md), seperti `ftp://host/`;
+lihat
 [Tempat selain cakera](drives.md).
 
 Pilihan yang diberikan pada baris arahan hanya berlaku untuk sesi itu. Ia mengatasi

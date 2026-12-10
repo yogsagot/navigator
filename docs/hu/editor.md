@@ -175,7 +175,7 @@ A kiszolgáló a szövegben szereplő neveket is ismeri: hol van mindegyik defin
 |---|---|
 | `Alt+Down` | Ugrás a következő problémára, a végén körbe az elsőre; az üzenete futólag megjelenik |
 | `Alt+Up` | Ugrás az előzőre |
-| `F12` | Ugrás oda, ahol a kurzor alatti név definiálva van, és ha másik fájlban van, megnyitja -- projektben a projekt ablakának egy lapján; ha több hely van, egy párbeszédablak kínálja fel őket |
+| `F12` | Ugrás oda, ahol a kurzor alatti név definiálva van, és ha másik fájlban van, megnyitja -- projektben (a *projects* bővítménnyel) a projekt ablakának egy lapján; ha több hely van, egy párbeszédablak kínálja fel őket |
 | `Shift+F12` | Minden hely, ahol a kurzor alatti nevet használják, egy párbeszédablakban; az egyiket kiválasztva odaugrik |
 | `Ctrl+Alt+Left` | Vissza oda, ahonnan az utolsó `F12` vagy hivatkozás elvitte; ismét megnyomva az azt megelőzőre |
 | `Ctrl+Shift+I` | Amit a kiszolgáló a kurzor alatti névről mond -- a típusa, a dokumentációja --, mellette, a következő billentyűig |

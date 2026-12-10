@@ -57,10 +57,11 @@ olur, ona klik etmək də keçid edir.
 
 ![Səhifə kimi göstərilən Markdown faylı: altından xətt çəkilmiş başlıq, abzas, nöqtəli siyahı, cədvəl və alt çərçivədə {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText və HTML** səhifə kimi göstərilir: başlıqlar, siyahılar, cədvəllər, sitatlar və kod
+- **Markdown və HTML** səhifə kimi göstərilir: başlıqlar, siyahılar, cədvəllər, sitatlar və kod
   blokları düzülür, abzaslar isə pəncərənin eninə görə bölünür. Terminalınız səhifədəki linki aça bilər.
   `F7` ilə axtarış faylın öz mətnində aparılır və yeri səhifədə göstərir.
-- **PDF** səhifə-səhifə mətni kimi göstərilir. İçindəki şəkillər buraxılır, `F7` isə PDF-in mətnini tapmır, çünki
+- *documents* [plagini](plugins.md) ilə **reStructuredText, EPUB, Word və OpenDocument faylları** da səhifə kimi göstərilir,
+  **PDF** isə səhifə-səhifə mətni kimi: içindəki şəkillər buraxılır, `F7` isə PDF-in mətnini tapmır, çünki
   o, faylın içində sıxılmış şəkildə saxlanılır.
 - **Şəkil** onu çəkə bilən terminalda kitty qrafika protokolu və ya sixel vasitəsilə şəkil kimi çəkilir. Şəkillərin
   əksər növləri Pillow Python paketini tələb edir (`pip install navigator-fm[images]`); o olmadan yalnız kitty-də
@@ -70,7 +71,7 @@ olur, ona klik etmək də keçid edir.
   ağacı](#verilənlər-ağacı) kimi göstərir.
 - **dBase, SQLite və CSV faylları** öz pəncərəsində yazıların [cədvəli](#cədvəllər) kimi açılır.
 
-4 MB-dan böyük fayl, yaxud 64 MB-dan böyük PDF və ya şəkil mətni kimi göstərilir. Hansı növlərin xüsusi göstərildiyini
+4 MB-dan böyük fayl, yaxud 64 MB-dan böyük şəkil mətni kimi göstərilir. Hansı növlərin xüsusi göstərildiyini
 və hansı fayl maskaları ilə olduğunu [Baxış növləri](settings.md#baxış-növləri) parametrləri bildirir.
 
 ## Sürətli baxış

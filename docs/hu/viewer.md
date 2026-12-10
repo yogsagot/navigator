@@ -59,10 +59,11 @@ egy kattintás rá szintén vált.
 
 ![Egy Markdown-fájl oldalként megjelenítve: aláhúzott címsor, egy bekezdés, egy felsorolás és egy táblázat, az alsó kereten a {Markdown} jelzéssel](shots/markup-view.svg)
 
-- **A Markdown, a reStructuredText és a HTML** oldalként jelenik meg: a címsorok, listák, táblázatok, idézetek és
+- **A Markdown és a HTML** oldalként jelenik meg: a címsorok, listák, táblázatok, idézetek és
   kódblokkok elrendezve, a bekezdések az ablak szélességéhez igazítva. A terminál megnyithatja az oldalon lévő
   hivatkozásokat. Az `F7` keresés magának a fájlnak a szövegében keres, és a találat helyét az oldalon mutatja.
-- **A PDF** a szövegeként jelenik meg, oldalanként. A benne lévő képek kimaradnak, és az `F7` nem találja meg a PDF
+- A *documents* [bővítménnyel](plugins.md) **a reStructuredText, EPUB, Word és OpenDocument fájlok** is oldalként jelennek
+  meg, **a PDF** pedig a szövegeként, oldalanként: a benne lévő képek kimaradnak, és az `F7` nem találja meg a PDF
   szövegét, amely tömörítve van a fájlban.
 - **A kép** képként jelenik meg egy olyan terminálon, amely képes megrajzolni, a kitty grafikus protokollján vagy
   sixelen keresztül. A legtöbb képfajtához a Pillow Python-csomag szükséges (`pip install navigator-fm[images]`);
@@ -73,7 +74,7 @@ egy kattintás rá szintén vált.
   mutatja őket.
 - **A dBase-, SQLite- és CSV-fájlok** rekordok [táblázataként](#táblázatok) nyílnak meg, saját ablakban.
 
-A 4 MB-nál nagyobb fájl, illetve a 64 MB-nál nagyobb PDF vagy kép a szövegeként jelenik meg. A
+A 4 MB-nál nagyobb fájl, illetve a 64 MB-nál nagyobb kép a szövegeként jelenik meg. A
 [Megjelenítés típusai](settings.md#megjelenítés-típusai) beállítások határozzák meg, mely fajták jelennek meg különlegesen,
 és mely fájlmaszkok alapján.
 

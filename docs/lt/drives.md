@@ -19,9 +19,11 @@ sąrašą, kad galėtumėte prisijungti vėl; jo dėžę aprašo [Ryšiai](conne
 | *GVfs/KIO ryšys* | Viską, ką pasiekia darbalaukis, pavyzdžiui, telefoną per MTP ar WebDAV serverį |
 
 Punktas rodomas pilkas, kai neįdiegta jam reikalinga programa; jo paaiškinimas nurodo programą.
+[Papildiniai](plugins.md#paties-navigator-papildiniai) prideda daugiau punktų: FTP, SMB, Amazon S3, rclone nuotolines saugyklas, Docker ir Podman konteinerius,
+Android įrenginius ir kitus.
 
-Adresą taip pat galite įvesti ten, kur prašoma katalogo, pavyzdžiui, `sftp://user@host/dir` ar
-`smb://host/share`.
+Adresą taip pat galite įvesti ten, kur prašoma katalogo, pavyzdžiui, `sftp://user@host/dir`, ar papildinio adresą,
+pavyzdžiui, `smb://host/share`.
 
 *Įrankiai > Nuotolinis apvalkalas* atveria apvalkalą serveryje, konteineryje ar įrenginyje. *Įrankiai >
 Atsijungti*, `Alt+H`, užveria ryšį; jį rodęs skydelis grįžta į diską.

@@ -1,6 +1,6 @@
 ---
 name: navigator-monitor
-description: Utilities > System monitor, a departure from DN (DOS had one processor and nothing to measure it by) -- navigator/lib/system/monitor.py (cpu_times and CpuSampler's per-processor busy %, frequencies from cpufreq or cpuinfo, memory with the commit charge as Virtual, sensors from /sys/class/hwmon with the thermal-zone fallback, Snapshot.shape, Monitor, short_size), the meters (CpuMeters with cpu_layout's columns, MemoryMeters, SensorList), MonitorWindow (the natural size, refitting only while the rectangle is its own, the heights the boxes share), and [monitor] refresh. Use when changing the system monitor or reading another figure from /proc or /sys for it.
+description: The processes plugin's Utilities > Plugins > System monitor (plugins/processes; Navigator's own until 2026-12-10), a departure from DN (DOS had one processor and nothing to measure it by) -- the plugin's monitor.py (cpu_times and CpuSampler's per-processor busy %, frequencies from cpufreq or cpuinfo, memory with the commit charge as Virtual, sensors from /sys/class/hwmon with the thermal-zone fallback, Snapshot.shape, Monitor, short_size), the meters (CpuMeters with cpu_layout's columns, MemoryMeters, SensorList), MonitorWindow (the natural size, refitting only while the rectangle is its own, the heights the boxes share), and [monitor] refresh. Use when changing the system monitor or reading another figure from /proc or /sys for it.
 ---
 ## Now the `processes` plugin (2026-12-10)
 

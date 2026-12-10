@@ -64,6 +64,8 @@ from navigator.lib.help.pages import aliases as help_pages_aliases  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
+#: Navigator's own plugins, each with its manual in ``navigator_plugin_ID/docs/CODE/`` as Help's pages are.
+PLUGINS = ROOT / "plugins"
 DEVDOCS = ROOT / "devdocs"
 #: Where the developer documentation is written in the site.
 DEV = PurePosixPath("dev")
@@ -451,6 +453,8 @@ class Page:
     fallback: bool = False  # English text standing in for a missing translation
     site: bool = False  # one of the site's own pages (pages/), not Help's
     dev: bool = False  # the developer documentation (devdocs/), not Help's
+    docs: Path = DOCS  # the directory of languages its pictures are under: docs/, or a plugin's docs/
+    prefix: str = ""  # a plugin's page: its Help prefix (``plugin_ID``), the directory it is written under
     outdated: bool = False  # a translated guide whose English page has changed since
     title: str = ""
     body: str = ""
@@ -476,7 +480,9 @@ def relative(target: PurePosixPath | str, page: PurePosixPath) -> str:
 
 def help_pages(language: Language) -> list[Page]:
     """Every page of Help in *language*: English's tree, a page the
-    translation lacks standing in English."""
+    translation lacks standing in English -- then each of Navigator's own
+    plugins' manuals, under its Help prefix (``plugin_ID/README.md``, the topic
+    F1 opens it by once the plugin is installed)."""
     english = DOCS / "en"
     pages = []
     for source in sorted(english.rglob("*.md")):
@@ -484,7 +490,23 @@ def help_pages(language: Language) -> list[Page]:
         own = DOCS / language.code / name
         pages.append(Page(language, name, own if own.is_file() else source, out_of(language, name),
                           fallback=not own.is_file()))
+    for prefix, docs in plugin_docs():
+        for source in sorted((docs / "en").rglob("*.md")):
+            inner = PurePosixPath(source.relative_to(docs / "en").as_posix())
+            name = PurePosixPath(prefix) / inner
+            own = docs / language.code / inner
+            pages.append(Page(language, name, own if own.is_file() else source, out_of(language, name),
+                              fallback=not own.is_file(), docs=docs, prefix=prefix))
     return pages
+
+
+def plugin_docs() -> list[tuple[str, Path]]:
+    """``(plugin_ID, docs directory)`` of every plugin in ``plugins/`` with an English manual, by id."""
+    found = []
+    for docs in sorted(PLUGINS.glob("*/navigator_plugin_*/docs")):
+        if (docs / "en" / "README.md").is_file():
+            found.append((f"plugin_{docs.parent.name.removeprefix('navigator_plugin_')}", docs))
+    return found
 
 
 def dev_out(name: PurePosixPath) -> PurePosixPath:
@@ -588,7 +610,28 @@ def contents_of(language: Language) -> Contents:
                     groups[-1][1].append(("".join(words), unquote(href)))
                     break
         i += 1
+    plugins = plugin_contents(language)
+    if plugins:
+        # Captioned as the contents page calls its own Plugins page.
+        caption = next((text for _, items in groups for text, href in items if href.partition("#")[0] == "plugins.md"),
+                       "Plugins")
+        groups.append((caption, plugins))
     return Contents(title, groups)
+
+
+def plugin_contents(language: Language) -> list[tuple[str, str]]:
+    """Navigator's own plugins' manuals as the contents lists them: each one's title (its
+    ``README.md``'s heading, in *language* where translated), sorted by it."""
+    items = []
+    for prefix, docs in plugin_docs():
+        source = docs / language.code / "README.md"
+        if not source.is_file():
+            source = docs / "en" / "README.md"
+        tokens = parser().parse(_COMMENT.sub("", source.read_text(encoding="utf-8")))
+        title = next((text_of(tokens[i + 1]) for i, t in enumerate(tokens) if t.type == "heading_open" and t.tag == "h1"),
+                     prefix)
+        items.append((title, f"{prefix}/README.md"))
+    return sorted(items, key=lambda item: item[0].casefold())
 
 
 def order_of(language: Language, pages: list[Page]) -> list[Page]:
@@ -647,7 +690,9 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
         return quote(relative(target, page.out)) + hash_ + anchor
     # a picture or a file: where the page's text came from, English for a fallback
     source = (page.source.parent / path).resolve()
-    target = PurePosixPath(source.relative_to(DOCS).as_posix())
+    target = PurePosixPath(source.relative_to(page.docs).as_posix())
+    if page.prefix:  # a plugin's: beside its pages, under the language's directory
+        target = PurePosixPath(target.parts[0], page.prefix, *target.parts[1:])
     env.assets.add((source, target))
     return quote(relative(target, page.out)) + hash_ + anchor
 

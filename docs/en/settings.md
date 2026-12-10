@@ -134,8 +134,7 @@ editor's.
 
 ![The Settings box on its Viewer types page: each kind of file F3 shows specially, with a box to switch it and its file masks](shots/settings-viewer-types.svg)
 
-Which files `F3` shows as something other than their text: Markdown, reStructuredText and HTML as a page, PDF as
-its text, pictures as pictures, CSV and TSV as a table, and structured files (JSON, YAML, TOML, XML) as a tree.
+Which files `F3` shows as something other than their text: Markdown and HTML as a page, pictures as pictures, CSV and TSV as a table, and structured files (JSON, YAML, TOML, XML) as a tree.
 Each has a box to switch it on and a line of [file masks](panels.md#file-masks) saying which files it applies
 to. *SQLite databases* is the mask for files to open as a database.
 

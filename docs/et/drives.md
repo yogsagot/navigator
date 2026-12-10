@@ -19,9 +19,11 @@ uuesti ühendada; selle kasti kirjeldab [Ühendused](connections.md).
 | *GVfs/KIO-ühendus* | Kõik, mida töölaud ulatab, näiteks telefon MTP kaudu või WebDAV-server |
 
 Kirje on hall, kui selle vajalik programm pole paigaldatud; selle kohtspikker nimetab programmi.
+[Lisamoodulid](plugins.md#navigatori-enda-lisamoodulid) lisavad veel kirjeid: FTP, SMB, Amazon S3, rclone'i kaugkohad, Dockeri ja Podmani konteinerid,
+Android-seadmed ja muud.
 
-Aadressi võib tippida ka sinna, kus küsitakse kataloogi, näiteks `sftp://user@host/dir` või
-`smb://host/share`.
+Aadressi võib tippida ka sinna, kus küsitakse kataloogi, näiteks `sftp://user@host/dir`, või mõne lisamooduli
+aadressi, näiteks `smb://host/share`.
 
 *Tööriistad > Kaugkest* avab shelli serveris, konteineris või seadmes. *Tööriistad > Katkesta ühendus*, `Alt+H`,
 sulgeb ühenduse; paneel, mis seda näitas, läheb tagasi kettale.

@@ -19,9 +19,11 @@ połączeń, aby można było połączyć się ponownie; jej okno opisuje strona
 | *Połączenie GVfs/KIO* | Wszystko, do czego sięga pulpit, na przykład telefon przez MTP lub serwer WebDAV |
 
 Pozycja jest wyszarzona, gdy potrzebny jej program nie jest zainstalowany; jej podpowiedź podaje nazwę programu.
+[Wtyczki](plugins.md#własne-wtyczki-navigatora) dodają kolejne pozycje: FTP, SMB, Amazon S3, zdalne zasoby rclone, kontenery Dockera i Podmana, urządzenia z
+Androidem i inne.
 
-Tam, gdzie wymagany jest katalog, można też wpisać adres, na przykład `sftp://user@host/dir` lub
-`smb://host/share`.
+Tam, gdzie wymagany jest katalog, można też wpisać adres, na przykład `sftp://user@host/dir`, lub adres wtyczki, na
+przykład `smb://host/share`.
 
 *Narzędzia > Zdalna powłoka* otwiera powłokę na serwerze, w kontenerze lub na urządzeniu. *Narzędzia > Rozłącz*,
 `Alt+H`, zamyka połączenie; panel, który je pokazywał, wraca na dysk.

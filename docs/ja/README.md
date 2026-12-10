@@ -58,6 +58,7 @@ Navigator を使う:
 - [設定](settings.md): 設定 > 設定 のすべてのページ
 - [キーと色](customizing.md): キー割り当て、テーマの色
 - [ユーザーメニューとファイルの関連付け](user-menu.md)
+- [プラグイン](plugins.md): 有効化、無効化、導入と削除、目録、`nav plugin`
 
 ツール:
 

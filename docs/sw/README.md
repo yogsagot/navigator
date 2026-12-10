@@ -66,6 +66,7 @@ Kufanya kazi na Navigator:
 - [Mipangilio](settings.md): kila ukurasa wa Chaguo > Mipangilio
 - [Vitufe na rangi](customizing.md): njia za mkato, rangi za mandhari
 - [Menyu ya mtumiaji na uhusiano wa faili](user-menu.md)
+- [Programu-jalizi](plugins.md): kuziwezesha, kuzizima, kuzisakinisha na kuziondoa, katalogi, `nav plugin`
 
 Zana:
 

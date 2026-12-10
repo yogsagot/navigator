@@ -316,6 +316,7 @@ index) sees every change.
 | `dialog.opened` | a dialog built and about to be shown: it may be changed or added to | `dialog`, `app` |
 | `dialog.closed` | a dialog came down | `dialog`, `answer` |
 | `settings.saved` | a section of `navigator.ini` written | `section` |
+| `history.cleared` | *Options > Clear histories* emptied Navigator's histories (pinned entries kept): empty your own lists of the same kind | -- |
 | `drive.connected`, `drive.lost` | a connection opened or ended | `site`; lost: `why` |
 
 The full descriptions are in `navigator/lib/plugins/hooks.py` and `navml/hooks.py`. A name that is not declared there
@@ -366,7 +367,7 @@ class ShowProtected(Command):
 |---|---|
 | `register_section(SectionClass)` | Adds a `navigator.ini` section, readable as `SETTINGS.plugin_<name>`. The class's `name` is `plugin_<name>` or `plugin_<name>_x`. Values already in the file are read as it registers |
 | `register_settings_page(id, make, sections)` | Adds a page after Navigator's in Options > Settings. `make()` returns a `navigator.widgets.setup.settings_page.SettingsPage`, and OK saves its sections |
-| `register_window_kind(name, WindowClass, save(window) -> dict, make(desktop, state) -> Window)` | The window is kept on a saved desktop and made again when the desktop is restored. Only windows that are none of Navigator's own kinds, so a base class cannot take a file manager. Register it in `register` |
+| `register_window_kind(name, WindowClass, save(window) -> dict, make(desktop, state) -> Window)` | The window is kept on a saved desktop and made again when the desktop is restored. Only windows that are none of Navigator's own kinds, so a base class cannot take a file manager -- except that your own subclass of one of Navigator's windows (the projects plugin's `ProjectWindow(EditWindow)`) is yours, not kept as Navigator's. Register it in `register` |
 | `register_stylesheet(name, Path or text)` | Adds a `.nss` sheet, loaded after the theme and under the user's palette. Register it in `register` |
 | `register_help(directory)` | Adds help pages laid out as `docs/` is (`en/intro.md`...), as topic `plugin_<name>/intro.md`. A window names one with `help_topic` |
 | `register_package("package")` | Makes the package's `.nml` components and its translations findable |

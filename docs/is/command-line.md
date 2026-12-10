@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` og `RIGHT` eru möppurnar sem spjöldin tvö opnast á. Með einni opnast bæði spjöldin þar; án þeirra opnast bæði
 á núverandi möppu. Hvort sem er getur verið vistfang á stað annan en diskinn, til dæmis
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` eða `trash:///`; sjá
+`sftp://user@host/dir` eða `trash:///`, eða vistfang sem [viðbót](plugins.md) bætir við, til dæmis `ftp://host/`; sjá
 [Staðir aðrir en diskurinn](drives.md).
 
 Valkostur sem gefinn er á skipanalínunni gildir aðeins fyrir þá lotu. Hann sigrar

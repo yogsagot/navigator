@@ -20,9 +20,11 @@ kapcsolatokról, hogy újra csatlakozhasson; a párbeszédablakát a [Kapcsolato
 | *GVfs/KIO-kapcsolat* | Bármit, amit az asztali környezet elér, például egy telefont MTP-n át vagy egy WebDAV-kiszolgálót |
 
 Egy bejegyzés szürke, ha a szükséges program nincs telepítve; az elemleírása megnevezi a programot.
+A [bővítmények](plugins.md#a-navigator-saját-bővítményei) további bejegyzéseket adnak hozzá: FTP, SMB, Amazon S3, az rclone távoli tárolói, Docker- és
+Podman-konténerek, Android-eszközök és mások.
 
-Címet is begépelhet ott, ahol könyvtárat kér a program, például `sftp://user@host/dir` vagy
-`smb://host/share`.
+Címet is begépelhet ott, ahol könyvtárat kér a program, például `sftp://user@host/dir`, vagy egy bővítményét,
+például `smb://host/share`.
 
 Az *Eszközök > Távoli héj* héjat nyit a kiszolgálón, a konténerben vagy az eszközön. Az *Eszközök > Bontás*
 (`Alt+H`) bezár egy kapcsolatot; az a panel, amely azt mutatta, visszatér a lemezre.

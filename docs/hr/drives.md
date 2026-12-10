@@ -19,8 +19,11 @@ ponovnog spajanja; njezin okvir opisuje [Veze](connections.md).
 | *GVfs/KIO veza* | Sve što radna površina može dosegnuti, na primjer telefon preko MTP-a ili WebDAV poslužitelj |
 
 Stavka je siva kad program koji joj treba nije instaliran; njezin opis navodi taj program.
+[Dodaci](plugins.md#navigatorovi-vlastiti-dodaci) dodaju još stavki: FTP, SMB, Amazon S3, udaljena spremišta rclonea, Docker i Podman spremnike, Android
+uređaje i drugo.
 
-Adresu možete i upisati ondje gdje se traži mapa, na primjer `sftp://user@host/dir` ili `smb://host/share`.
+Adresu možete i upisati ondje gdje se traži mapa, na primjer `sftp://user@host/dir`, ili adresu nekog
+dodatka, poput `smb://host/share`.
 
 *Alati > Udaljena ljuska* otvara ljusku na poslužitelju, u kontejneru ili na uređaju. *Alati > Prekini vezu*,
 `Alt+H`, zatvara vezu; ploča koja ju je prikazivala vraća se na disk.

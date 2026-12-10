@@ -19,9 +19,11 @@ ktoré ste vytvorili, aby sa dalo pripojiť znova; jej okno opisuje časť [Prip
 | *Pripojenie GVfs/KIO* | Čokoľvek, čo dokáže sprístupniť pracovné prostredie, napríklad telefón cez MTP alebo server WebDAV |
 
 Položka je zašednutá, keď program, ktorý potrebuje, nie je nainštalovaný; jeho názov uvádza bublinová nápoveda.
+[Zásuvné moduly](plugins.md#vlastné-zásuvné-moduly-navigatora) pridávajú ďalšie položky: FTP, SMB, Amazon S3, vzdialené úložiská rclone, kontajnery Docker a Podman,
+zariadenia s Androidom a ďalšie.
 
-Adresu môžete napísať aj tam, kde sa žiada adresár, napríklad `sftp://user@host/dir` alebo
-`smb://host/share`.
+Adresu môžete napísať aj tam, kde sa žiada adresár, napríklad `sftp://user@host/dir`, alebo adresu zásuvného modulu,
+napríklad `smb://host/share`.
 
 *Nástroje > Vzdialený shell* otvorí shell na serveri, v kontajneri alebo na zariadení. *Nástroje > Odpojiť*,
 `Alt+H`, pripojenie zatvorí; panel, ktorý ho zobrazoval, sa vráti na disk.

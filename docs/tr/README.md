@@ -63,6 +63,7 @@ Navigator ile çalışma:
 - [Ayarlar](settings.md): Seçenekler > Ayarlar'ın her sayfası
 - [Tuşlar ve renkler](customizing.md): tuş atamaları, bir temanın renkleri
 - [Kullanıcı menüsü ve dosya ilişkilendirmeleri](user-menu.md)
+- [Eklentiler](plugins.md): etkinleştirme, devre dışı bırakma, kurma ve kaldırma, katalog, `nav plugin`
 
 Araçlar:
 

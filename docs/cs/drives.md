@@ -19,8 +19,11 @@ navázali, abyste se mohli připojit znovu; jeho dialogové okno popisuje strán
 | *Spojení GVfs/KIO* | Kamkoli, kam dosáhne pracovní plocha, například k telefonu přes MTP nebo k serveru WebDAV |
 
 Položka je zašedlá, když program, který potřebuje, není nainstalován; její popisek tento program uvádí.
+[Zásuvné moduly](plugins.md#vlastní-zásuvné-moduly-navigatoru) přidávají další položky: FTP, SMB, Amazon S3, vzdálená úložiště rclone, kontejnery Docker a Podman,
+zařízení s Androidem a další.
 
-Adresu můžete také napsat tam, kde se žádá adresář, například `sftp://user@host/dir` nebo `smb://host/share`.
+Adresu můžete také napsat tam, kde se žádá adresář, například `sftp://user@host/dir`, nebo adresu zásuvného modulu,
+například `smb://host/share`.
 
 *Nástroje > Vzdálený shell* otevře shell na serveru, v kontejneru nebo na zařízení. *Nástroje > Odpojit*,
 `Alt+H`, ukončí spojení; panel, který jej zobrazoval, se vrátí na disk.

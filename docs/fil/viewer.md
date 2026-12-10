@@ -57,11 +57,12 @@ habang teksto ang nakikita mo, at ang pag-click dito ay nagpapalit din.
 
 ![Isang Markdown file na ipinapakita bilang pahina: may salungguhit na heading, isang talata, isang listahang may bullet at isang talahanayan, at {Markdown} sa ibabang frame](shots/markup-view.svg)
 
-- **Markdown, reStructuredText at HTML** ay ipinapakita bilang pahina: nakalatag ang mga heading, listahan, talahanayan, sipi at
+- **Markdown at HTML** ay ipinapakita bilang pahina: nakalatag ang mga heading, listahan, talahanayan, sipi at
   code block, at ang mga talata ay inaayos ayon sa lapad ng window. Maaaring magbukas ng link sa pahina ang iyong terminal.
   Ang paghahanap gamit ang `F7` ay naghahanap sa teksto ng mismong file at ipinapakita ang lugar sa pahina.
-- **Ang PDF** ay ipinapakita bilang teksto nito, pahina por pahina. Hindi isinasama ang mga larawan dito, at hindi nahahanap ng `F7` ang
-  teksto ng PDF, dahil nakabalot ito sa loob ng file.
+- Kapag may [plugin](plugins.md) na *documents*, ipinapakita rin bilang pahina ang **mga file na reStructuredText, EPUB, Word at
+  OpenDocument**, at **ang PDF** bilang teksto nito, pahina por pahina: hindi isinasama ang mga larawan dito, at hindi
+  nahahanap ng `F7` ang teksto ng PDF, dahil nakabalot ito sa loob ng file.
 - **Ang larawan** ay iginuguhit bilang larawan sa terminal na kayang gumuhit nito, sa pamamagitan ng graphics protocol ng kitty o
   sixel. Karamihan ng uri ng larawan ay nangangailangan ng Python package na Pillow (`pip install navigator-fm[images]`);
   kung wala ito, PNG lamang sa kitty ang iginuguhit. Sa iba, ipinapakita ang mga byte ng larawan. Ang `--graphics` sa
@@ -70,7 +71,7 @@ habang teksto ang nakikita mo, at ang pag-click dito ay nagpapalit din.
   data](#ang-puno-ng-data).
 - **Ang mga dBase, SQLite at CSV file** ay bumubukas bilang [talahanayan](#mga-talahanayan) ng mga tala sa sarili nilang window.
 
-Ang file na higit sa 4 MB, o ang PDF o larawang higit sa 64 MB, ay ipinapakita bilang teksto nito. Sinasabi ng mga setting na
+Ang file na higit sa 4 MB, o ang larawang higit sa 64 MB, ay ipinapakita bilang teksto nito. Sinasabi ng mga setting na
 [Uri ng viewer](settings.md#uri-ng-viewer) kung aling mga uri ang espesyal na ipinapakita, at sa aling mga file mask.
 
 ## Mabilis na silip

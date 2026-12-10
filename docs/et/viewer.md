@@ -57,11 +57,12 @@ teksti, ja sellele klõpsamine vahetab samuti.
 
 ![Markdowni fail lehena: allajoonitud pealkiri, lõik, täppidega loend ja tabel ning alumisel raamil {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText ja HTML** kuvatakse lehena: pealkirjad, loendid, tabelid, tsitaadid ja koodiplokid
+- **Markdown ja HTML** kuvatakse lehena: pealkirjad, loendid, tabelid, tsitaadid ja koodiplokid
   on paigutatud ning lõigud murtud akna laiusele. Teie terminal võib lehel oleva lingi avada. Otsing `F7`-ga
   otsib faili enda teksti ja näitab kohta lehel.
-- **PDF** kuvatakse tekstina, lehekülgede kaupa. Selles olevad pildid jäetakse välja ja `F7` ei leia PDF-i
-  teksti, sest see on failis pakitud.
+- [Lisamooduliga](plugins.md) *documents* kuvatakse lehena ka **reStructuredTexti-, EPUB-, Wordi- ja OpenDocumenti-failid** ning
+  **PDF** tekstina, lehekülgede kaupa: selles olevad pildid jäetakse välja ja `F7` ei leia PDF-i teksti, sest see on
+  failis pakitud.
 - **Pilt** joonistatakse pildina terminalis, mis seda suudab, kitty graafikaprotokolli või sixeli kaudu. Enamik
   pildiliike vajab Pythoni paketti Pillow (`pip install navigator-fm[images]`); ilma selleta joonistatakse ainult
   PNG kitty'l. Mujal näidatakse pildi baite. `--graphics` [käsureal](command-line.md#värvid-ja-märgid)
@@ -70,7 +71,7 @@ teksti, ja sellele klõpsamine vahetab samuti.
   [andmepuuna](#andmepuu).
 - **dBase'i, SQLite'i ja CSV-failid** avanevad kirjete [tabelina](#tabelid) omaenda aknas.
 
-Üle 4 MB faili või üle 64 MB PDF-i või pilti näidatakse tekstina. Seadete [Vaatetüübid](settings.md#vaatetüübid)
+Üle 4 MB faili või üle 64 MB pilti näidatakse tekstina. Seadete [Vaatetüübid](settings.md#vaatetüübid)
 ütlevad, milliseid liike näidatakse eriliselt ja milliste failimaskide järgi.
 
 ## Kiirvaade

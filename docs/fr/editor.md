@@ -175,7 +175,7 @@ Le serveur connaît aussi les noms du texte : où chacun est défini, où il est
 |---|---|
 | `Alt+Down` | Aller au problème suivant, en revenant au premier après le dernier ; son message s'affiche au passage |
 | `Alt+Up` | Aller au précédent |
-| `F12` | Aller là où le nom sous le curseur est défini, en ouvrant son fichier s'il s'agit d'un autre -- dans un projet, dans un onglet de la fenêtre du projet ; plusieurs emplacements sont proposés dans une boîte |
+| `F12` | Aller là où le nom sous le curseur est défini, en ouvrant son fichier s'il s'agit d'un autre -- dans un projet (extension *projects*), dans un onglet de la fenêtre du projet ; plusieurs emplacements sont proposés dans une boîte |
 | `Shift+F12` | Tous les endroits où le nom sous le curseur est utilisé, dans une boîte ; choisissez-en un pour y aller |
 | `Ctrl+Alt+Left` | Revenir là d'où le dernier `F12` ou la dernière référence a été pris ; encore une fois pour le précédent |
 | `Ctrl+Shift+I` | Ce que le serveur dit du nom sous le curseur -- son type, sa documentation -- à côté de lui, jusqu'à la touche suivante |

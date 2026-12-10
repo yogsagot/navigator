@@ -20,9 +20,11 @@ miunganisho uliyofanya, ili uunganishe tena; [Miunganisho](connections.md) inael
 
 Kipengee huonyeshwa kwa kijivu wakati programu inayohitaji haijasakinishwa; kidokezo chake hutaja programu
 hiyo.
+[Programu-jalizi](plugins.md#programu-jalizi-za-navigator-yenyewe) huongeza vipengee zaidi: FTP, SMB, Amazon S3, rimoti za rclone, kontena za Docker na Podman,
+vifaa vya Android na vingine.
 
-Unaweza pia kuandika anwani mahali ambapo folda inaulizwa, kama `sftp://user@host/dir` au
-`smb://host/share`.
+Unaweza pia kuandika anwani mahali ambapo folda inaulizwa, kama `sftp://user@host/dir`, au ya
+programu-jalizi, kama `smb://host/share`.
 
 *Vifaa > Ganda la mbali* hufungua ganda kwenye seva, ndani ya kontena au kwenye kifaa. *Vifaa >
 Tenganisha*, `Alt+H`, hufunga muunganisho; paneli iliyokuwa ikiuonyesha hurudi kwenye diski.

@@ -16,8 +16,9 @@
 | *GVfs/KIO 链接* | 桌面能访问的任何位置，例如通过 MTP 访问的手机或 WebDAV 服务器 |
 
 所需程序未安装时，菜单项显示为灰色；其工具提示会说明需要哪个程序。
+[插件](plugins.md#navigator-自带的插件)还会添加更多菜单项：FTP、SMB、Amazon S3、rclone 的远程、Docker 和 Podman 容器、Android 设备等。
 
-在要求输入目录的地方，也可以输入地址，例如 `sftp://user@host/dir` 或 `smb://host/share`。
+在要求输入目录的地方，也可以输入地址，例如 `sftp://user@host/dir`，或插件的地址，例如 `smb://host/share`。
 
 *工具 > 远程 Shell* 在服务器、容器或设备上打开一个 shell。*工具 > 断开*（`Alt+H`）关闭一个连接；原先显示该连接的面板会回到磁盘。
 

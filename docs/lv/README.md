@@ -63,6 +63,7 @@ Darbs ar Navigator:
 - [Iestatījumi](settings.md): katra izvēlnes Iestatījumi > Uzstādījumi lappuse
 - [Taustiņi un krāsas](customizing.md): taustiņu piesaistes, tēmas krāsas
 - [Lietotāja izvēlne un failu asociācijas](user-menu.md)
+- [Spraudņi](plugins.md): ieslēgšana, izslēgšana, instalēšana un noņemšana, katalogs, `nav plugin`
 
 Rīki:
 

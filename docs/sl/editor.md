@@ -170,7 +170,7 @@ Strežnik pozna tudi imena v besedilu: kje je vsako definirano, kje se uporablja
 |---|---|
 | `Alt+Down` | Pojdi na naslednjo težavo, v krogu na prvo; njeno sporočilo se prikaže mimogrede |
 | `Alt+Up` | Pojdi na prejšnjo |
-| `F12` | Pojdi na mesto, kjer je definirano ime pod kazalcem; če je v drugi datoteki, jo odpre -- v projektu v zavihku okna projekta; več mest se ponudi v oknu |
+| `F12` | Pojdi na mesto, kjer je definirano ime pod kazalcem; če je v drugi datoteki, jo odpre -- v projektu (vtičnik *projects*) v zavihku okna projekta; več mest se ponudi v oknu |
 | `Shift+F12` | Vsa mesta, kjer se uporablja ime pod kazalcem, v oknu; izberite eno, da greste nanj |
 | `Ctrl+Alt+Left` | Vrni se tja, od koder je bil vzet zadnji `F12` ali sklic; znova za prejšnjega |
 | `Ctrl+Shift+I` | Kaj strežnik pove o imenu pod kazalcem -- njegov tip, dokumentacija -- ob njem, do naslednje tipke |

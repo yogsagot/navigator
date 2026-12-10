@@ -66,6 +66,7 @@ Mit Navigator arbeiten:
 - [Einstellungen](settings.md): jede Seite von Optionen > Einstellungen
 - [Tasten und Farben](customizing.md): Tastenbelegung, die Farben eines Themas
 - [Das Benutzermenü und Dateizuordnungen](user-menu.md)
+- [Plugins](plugins.md): aktivieren, deaktivieren, installieren und entfernen, der Katalog, `nav plugin`
 
 Werkzeuge:
 

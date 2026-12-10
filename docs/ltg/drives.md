@@ -16,8 +16,9 @@ Paneļs var ruodeit vairuok nakai tikai jiusu diska direktorejis. Kur tys nabyut
 | *GVfs/KIO savīnuojums* | Kū dorbavērsma var sasnēgt, piemāram tolruni pa MTP voi WebDAV serveri |
 
 Īroksts ir pelēks, ja programa, kuras tam vajag, nav īinstaleita; jō īrīču padūmus nūsauc programu.
+[Spraudni](plugins.md#navigator-pošys-spraudni) dalik vairuok īrokstu: FTP, SMB, Amazon S3, rclone attuolūs resursus, Docker i Podman konteinerus, Android īreices i cytus.
 
-Var ari ītaipuot adresi tur, kur prosa direktoreju, piemāram `sftp://user@host/dir` voi `smb://host/share`.
+Var ari ītaipuot adresi tur, kur prosa direktoreju, piemāram `sftp://user@host/dir`, voi spraudņa adresi, piemāram `smb://host/share`.
 
 *Reiki > Attuoluo čaula* attaisa čaulu iz servera, konteinerā voi iz īreices. *Reiki > Atvīnuot*, `Alt+H`, aizver savīnuojumu; paneļs, kas jū ruodēja, īt atpakaļ iz disku.
 

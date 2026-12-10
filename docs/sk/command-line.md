@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` a `RIGHT` sú adresáre, na ktorých sa otvoria dva panely. S jedným sa oba panely otvoria tam; bez
 nich sa oba otvoria v aktuálnom adresári. Ktorýkoľvek môže byť adresa miesta inde než na disku, napríklad
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` alebo `trash:///`; pozri
+`sftp://user@host/dir` alebo `trash:///`, prípadne adresa, ktorú pridáva [zásuvný modul](plugins.md), ako `ftp://host/`; pozri
 [Iné miesta než disk](drives.md).
 
 Voľba zadaná na príkazovom riadku platí iba pre danú reláciu. Má prednosť pred

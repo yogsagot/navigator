@@ -57,10 +57,11 @@ chizib tashlanadi, unga bosish ham almashtiradi.
 
 ![Sahifa sifatida koʻrsatilgan Markdown fayli: tagiga chizilgan sarlavha, xatboshi, nuqtali roʻyxat, jadval va pastki ramkada {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText va HTML** sahifa sifatida koʻrsatiladi: sarlavhalar, roʻyxatlar, jadvallar, sitatalar
+- **Markdown va HTML** sahifa sifatida koʻrsatiladi: sarlavhalar, roʻyxatlar, jadvallar, sitatalar
   va kod bloklari joylashtiriladi, xatboshilar oyna kengligiga moslanadi. Terminalingiz sahifadagi havolani ochishi mumkin.
   `F7` bilan qidirish faylning oʻz matnidan qidiradi va oʻrinni sahifada koʻrsatadi.
-- **PDF** sahifa-sahifa matn sifatida koʻrsatiladi. Undagi rasmlar tashlab ketiladi, `F7` esa PDF matnini topa olmaydi,
+- *documents* [plagini](plugins.md) bilan **reStructuredText, EPUB, Word va OpenDocument fayllari** ham sahifa sifatida
+  koʻrsatiladi, **PDF** esa sahifa-sahifa matn sifatida: undagi rasmlar tashlab ketiladi, `F7` esa PDF matnini topa olmaydi,
   chunki u fayl ichida siqilgan.
 - **Rasm** rasm chizishga qodir terminalda rasm sifatida chiziladi, kitty grafika protokoli yoki sixel orqali.
   Rasmlarning koʻpchiligi uchun Pillow Python paketi kerak (`pip install navigator-fm[images]`);
@@ -70,7 +71,7 @@ chizib tashlanadi, unga bosish ham almashtiradi.
   daraxti](#maʼlumotlar-daraxti) sifatida koʻrsatadi.
 - **dBase, SQLite va CSV fayllar** yozuvlar [jadvali](#jadvallar) sifatida alohida oynada ochiladi.
 
-4 MB dan katta fayl, 64 MB dan katta PDF yoki rasm matn sifatida koʻrsatiladi. Qaysi turlar alohida koʻrsatilishini va
+4 MB dan katta fayl, 64 MB dan katta rasm matn sifatida koʻrsatiladi. Qaysi turlar alohida koʻrsatilishini va
 qaysi fayl niqoblari bilan [Koʻruvchi turlari](settings.md#koʻruvchi-turlari) sozlamalari aytadi.
 
 ## Tezkor koʻrish

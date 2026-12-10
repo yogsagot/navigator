@@ -57,11 +57,12 @@ dokud vidíte text, a kliknutí na ni také přepíná.
 
 ![Soubor Markdown zobrazený jako stránka: podtržený nadpis, odstavec, seznam s odrážkami a tabulka, a na spodním rámu {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText a HTML** se zobrazují jako stránka: nadpisy, seznamy, tabulky, citace a bloky kódu
+- **Markdown a HTML** se zobrazují jako stránka: nadpisy, seznamy, tabulky, citace a bloky kódu
   jsou rozvržené a odstavce zalomené na šířku okna. Váš terminál může odkaz na stránce otevřít. Hledání pomocí
   `F7` prohledává text samotného souboru a ukáže místo na stránce.
-- **PDF** se zobrazuje jako svůj text, stránku po stránce. Obrázky v něm jsou vynechány a `F7` nenajde text PDF,
-  který je v souboru zabalený.
+- Se [zásuvným modulem](plugins.md) *documents* se jako stránka zobrazují i **soubory reStructuredText, EPUB, Word a OpenDocument**
+  a **PDF** jako svůj text, stránku po stránce: obrázky v něm jsou vynechány a `F7` nenajde text PDF, který je v
+  souboru zabalený.
 - **Obrázek** se na terminálu, který umí obrázky kreslit, vykreslí jako obrázek, pomocí grafického protokolu
   kitty nebo sixel. Většina druhů obrázků potřebuje balíček Pythonu Pillow (`pip install navigator-fm[images]`);
   bez něj se vykreslí jen PNG na kitty. Jinde se zobrazí bajty obrázku. `--graphics` na
@@ -70,7 +71,7 @@ dokud vidíte text, a kliknutí na ni také přepíná.
   jako [datový strom](#datový-strom).
 - **Soubory dBase, SQLite a CSV** se otevřou jako [tabulka](#tabulky) záznamů ve vlastním okně.
 
-Soubor větší než 4 MB nebo PDF či obrázek větší než 64 MB se zobrazí jako svůj text. Nastavení
+Soubor větší než 4 MB nebo obrázek větší než 64 MB se zobrazí jako svůj text. Nastavení
 [Typy prohlížeče](settings.md#typy-prohlížeče) určuje, které druhy se zobrazují zvláštním způsobem a podle kterých
 masek souborů.
 

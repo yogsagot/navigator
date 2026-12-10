@@ -173,7 +173,7 @@ Palvelin tuntee myös tekstin nimet: missä kukin on määritelty, missä sitä 
 |---|---|
 | `Alt+Down` | Siirtyy seuraavaan ongelmaan, ympäri ensimmäiseen; sen viesti näkyy ohimennen |
 | `Alt+Up` | Siirtyy edelliseen |
-| `F12` | Siirtyy kohtaan, jossa kohdistimen kohdalla oleva nimi on määritelty, ja avaa sen tiedoston, jos se on toinen -- projektissa projektin ikkunan välilehdessä; useammat paikat tarjotaan ikkunassa |
+| `F12` | Siirtyy kohtaan, jossa kohdistimen kohdalla oleva nimi on määritelty, ja avaa sen tiedoston, jos se on toinen -- projektissa (laajennus *projects*) projektin ikkunan välilehdessä; useammat paikat tarjotaan ikkunassa |
 | `Shift+F12` | Jokainen paikka, jossa kohdistimen kohdalla olevaa nimeä käytetään, ikkunassa; valitse yksi siirtyäksesi siihen |
 | `Ctrl+Alt+Left` | Palaa kohtaan, josta viimeisin `F12` tai viittaus tehtiin; uudelleen sitä edelliseen |
 | `Ctrl+Shift+I` | Mitä palvelin sanoo kohdistimen kohdalla olevasta nimestä -- sen tyyppi, sen ohjeet -- sen vieressä seuraavaan näppäimeen asti |

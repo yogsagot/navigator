@@ -57,11 +57,12 @@ meðan textinn er sýndur, og smellur á það skiptir líka.
 
 ![Markdown-skrá sýnd sem síða: fyrirsögn undirstrikuð, málsgrein, listi með punktum og tafla, og {Markdown} á neðri rammanum](shots/markup-view.svg)
 
-- **Markdown, reStructuredText og HTML** eru sýnd sem síða: fyrirsagnir, listar, töflur, tilvitnanir og
+- **Markdown og HTML** eru sýnd sem síða: fyrirsagnir, listar, töflur, tilvitnanir og
   kóðablokkir settar upp og málsgreinar látnar flæða eftir breidd gluggans. Útstöðin þín getur opnað tengil á
   síðunni. Leit með `F7` leitar í texta skrárinnar sjálfrar og sýnir staðinn á síðunni.
-- **PDF** er sýnt sem texti, síða fyrir síðu. Myndir í því eru slepptar og `F7` finnur ekki textann í PDF-skrá,
-  því hann er pakkaður inni í skránni.
+- Með [viðbótinni](plugins.md) *documents* eru **reStructuredText-, EPUB-, Word- og OpenDocument-skrár** líka sýndar sem síða,
+  og **PDF** sem texti, síða fyrir síðu: myndir í því eru slepptar og `F7` finnur ekki textann í PDF-skrá, því
+  hann er pakkaður inni í skránni.
 - **Mynd** er teiknuð sem mynd á útstöð sem getur það, með myndsamskiptareglum kitty eða sixel. Flestar
   gerðir mynda þurfa Python-pakkann Pillow (`pip install navigator-fm[images]`); án hans er aðeins PNG teiknað á
   kitty. Annars staðar eru bæti myndarinnar sýnd. `--graphics` á
@@ -69,7 +70,7 @@ meðan textinn er sýndur, og smellur á það skiptir líka.
 - **JSON, YAML, TOML, XML og property list** opnast sem texti og `Shift+F3` sýnir þau sem [gagnatré](#gagnatréð).
 - **dBase-, SQLite- og CSV-skrár** opnast sem [tafla](#töflur) af færslum í sérstökum glugga.
 
-Skrá sem er stærri en 4 MB, eða PDF-skrá eða mynd sem er stærri en 64 MB, er sýnd sem texti. Stillingarnar
+Skrá sem er stærri en 4 MB, eða mynd sem er stærri en 64 MB, er sýnd sem texti. Stillingarnar
 [Gerðir skoðara](settings.md#gerðir-skoðara) segja hvaða gerðir eru sýndar sérstaklega og eftir hvaða skráargrímum.
 
 ## Flýtiskoðun

@@ -64,6 +64,7 @@ Praca z programem Navigator:
 - [Ustawienia](settings.md): każda strona *Opcje > Ustawienia*
 - [Klawisze i kolory](customizing.md): skróty klawiszowe, kolory motywu
 - [Menu użytkownika i skojarzenia plików](user-menu.md)
+- [Wtyczki](plugins.md): włączanie, wyłączanie, instalowanie i usuwanie, katalog, `nav plugin`
 
 Narzędzia:
 

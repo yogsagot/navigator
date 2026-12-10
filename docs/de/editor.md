@@ -177,7 +177,7 @@ Der Server kennt auch die Namen im Text: wo jeder definiert ist, wo er verwendet
 |---|---|
 | `Alt+Down` | Zum nächsten Problem gehen, nach dem letzten wieder zum ersten; seine Meldung wird im Vorbeigehen angezeigt |
 | `Alt+Up` | Zum vorigen gehen |
-| `F12` | Dorthin gehen, wo der Name am Cursor definiert ist, und seine Datei öffnen, wenn es eine andere ist -- in einem Projekt in einem Reiter des Projektfensters; mehrere Stellen werden in einem Dialog angeboten |
+| `F12` | Dorthin gehen, wo der Name am Cursor definiert ist, und seine Datei öffnen, wenn es eine andere ist -- in einem Projekt (Plugin *projects*) in einem Reiter des Projektfensters; mehrere Stellen werden in einem Dialog angeboten |
 | `Shift+F12` | Jede Stelle, an der der Name am Cursor verwendet wird, in einem Dialog; wählen Sie eine, um dorthin zu gehen |
 | `Ctrl+Alt+Left` | Dorthin zurückgehen, von wo das letzte `F12` oder die letzte Verwendung aufgerufen wurde; erneut für die davor |
 | `Ctrl+Shift+I` | Was der Server über den Namen am Cursor sagt -- seinen Typ, seine Dokumentation -- daneben, bis zur nächsten Taste |

@@ -19,8 +19,11 @@ roʻyxatini yana ulanish uchun saqlaydi; uning qutisi [Ulanishlar](connections.m
 | *GVfs/KIO ulanishi* | Ish stoli yeta oladigan har qanday joyga, masalan MTP orqali telefon yoki WebDAV serveriga |
 
 Band uchun kerakli dastur oʻrnatilmagan boʻlsa, u xira boʻladi; uning maslahatida dastur nomi bor.
+[Plaginlar](plugins.md#navigatorning-oʻz-plaginlari) yana bandlar qoʻshadi: FTP, SMB, Amazon S3, rclone masofaviy xotiralari, Docker va Podman konteynerlari,
+Android qurilmalari va boshqalar.
 
-Jild soʻralgan joyga manzilni ham yozish mumkin, masalan `sftp://user@host/dir` yoki `smb://host/share`.
+Jild soʻralgan joyga manzilni ham yozish mumkin, masalan `sftp://user@host/dir`, yoki plagin
+manzilini, masalan `smb://host/share`.
 
 *Yordamchi dasturlar > Masofaviy shell* serverda, konteynerda yoki qurilmada shell ochadi. *Yordamchi dasturlar >
 Uzish*, `Alt+H`, ulanishni yopadi; uni koʻrsatib turgan panel diskka qaytadi.

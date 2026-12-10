@@ -170,7 +170,7 @@ Serwer tekstdäki atlary hem bilýär: her biriniň nirede kesgitlenendigini, ni
 |---|---|
 | `Alt+Down` | Indiki meselä geçýär, soňundan birinjä aýlanýar; habary geçip barýarka görkezilýär |
 | `Alt+Up` | Öňki meselä geçýär |
-| `F12` | Kursordaky adyň kesgitlenen ýerine geçýär, başga faýlda bolsa şol faýly açýar -- taslamada taslamanyň penjiresiniň sahypasynda; birnäçe ýer bolsa dialogda hödürlenýär |
+| `F12` | Kursordaky adyň kesgitlenen ýerine geçýär, başga faýlda bolsa şol faýly açýar -- taslamada (*projects* plagini) taslamanyň penjiresiniň sahypasynda; birnäçe ýer bolsa dialogda hödürlenýär |
 | `Shift+F12` | Kursordaky adyň ulanylýan her ýerini dialogda görkezýär; birini saýlaň, şoňa geçersiňiz |
 | `Ctrl+Alt+Left` | Soňky `F12` ýa-da salgylanma alnan ýere gaýdýar; ýene bir gezek basyp öňkä gaýdýar |
 | `Ctrl+Shift+I` | Kursordaky ad barada serweriň aýdýanlaryny -- onuň görnüşini, resminamasyny -- ýanynda, indiki düwmä çenli görkezýär |

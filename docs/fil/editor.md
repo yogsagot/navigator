@@ -176,7 +176,7 @@ Alam din ng server ang mga pangalan sa teksto: kung saan tinukoy ang bawat isa, 
 |---|---|
 | `Alt+Down` | Pumunta sa susunod na problema, paikot hanggang sa una; lumalabas ang mensahe nito habang dumaraan |
 | `Alt+Up` | Pumunta sa nauna |
-| `F12` | Pumunta sa kung saan tinukoy ang pangalang nasa cursor, at buksan ang file nito kung ibang file -- sa isang proyekto, sa tab ng window ng proyekto; maraming lugar ang iaalok sa isang box |
+| `F12` | Pumunta sa kung saan tinukoy ang pangalang nasa cursor, at buksan ang file nito kung ibang file -- sa isang proyekto (ang plugin na *projects*), sa tab ng window ng proyekto; maraming lugar ang iaalok sa isang box |
 | `Shift+F12` | Bawat lugar na ginagamit ang pangalang nasa cursor, sa isang box; pumili ng isa para pumunta rito |
 | `Ctrl+Alt+Left` | Bumalik sa pinagmulan ng huling `F12` o reference; ulitin para sa nauna pa |
 | `Ctrl+Shift+I` | Ang sinasabi ng server tungkol sa pangalang nasa cursor -- ang uri nito, ang dokumentasyon nito -- sa tabi nito, hanggang sa susunod na key |

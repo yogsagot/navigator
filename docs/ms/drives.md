@@ -19,9 +19,11 @@ buat, untuk bersambung semula; [Sambungan](connections.md) menerangkan kotaknya.
 | *Pautan GVfs/KIO* | Apa sahaja yang dapat dicapai oleh desktop, seperti telefon melalui MTP atau pelayan WebDAV |
 
 Entri berwarna kelabu apabila program yang diperlukannya tidak dipasang; tip alatnya menamakan program itu.
+[Pemalam](plugins.md#pemalam-navigator-sendiri) menambah entri lain: FTP, SMB, Amazon S3, remote rclone, bekas Docker dan Podman, peranti Android
+dan lain-lain.
 
-Anda juga boleh menaip alamat di tempat direktori diminta, seperti `sftp://user@host/dir` atau
-`smb://host/share`.
+Anda juga boleh menaip alamat di tempat direktori diminta, seperti `sftp://user@host/dir`, atau alamat
+sesuatu pemalam, seperti `smb://host/share`.
 
 *Utiliti > Shell jauh* membuka shell pada pelayan, dalam bekas atau pada peranti. *Utiliti >
 Putuskan*, `Alt+H`, menutup sambungan; panel yang menunjukkannya kembali ke cakera.

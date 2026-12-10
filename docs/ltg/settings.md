@@ -131,8 +131,7 @@ tai pat, kai redaktoram.
 
 ![Īstatejumu lūgs Skotuoja tipu lopā: kotrs faila vaids, kuru F3 ruoda īpaši, ar lauku, kas jū īslādz, i juo failu maskom](shots/settings-viewer-types.svg)
 
-Kurus failus `F3` ruoda cytaiž nakai jūs tekstu: Markdown, reStructuredText i HTML kai lopu, PDF kai juo tekstu,
-attālus kai attālus, CSV i TSV kai tabulu, i struktureitūs failus (JSON, YAML, TOML, XML) kai kūku. Kotram ir
+Kurus failus `F3` ruoda cytaiž nakai jūs tekstu: Markdown i HTML kai lopu, attālus kai attālus, CSV i TSV kai tabulu, i struktureitūs failus (JSON, YAML, TOML, XML) kai kūku. Kotram ir
 lauks, kas jū īslādz, i rinda ar [failu maskom](panels.md#failu-maskys), kuras saka, kam tys atteicas. *SQLite
 datubazis* ir maska failim, kurus attaisīt kai datubazi.
 

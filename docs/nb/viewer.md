@@ -58,11 +58,12 @@ teksten, og et klikk på det bytter også.
 
 ![En Markdown-fil vist som en side: en understreket overskrift, et avsnitt, en liste med punkter og en tabell, og {Markdown} på den nederste rammen](shots/markup-view.svg)
 
-- **Markdown, reStructuredText og HTML** vises som en side: overskrifter, lister, tabeller, sitater og kodeblokker
+- **Markdown og HTML** vises som en side: overskrifter, lister, tabeller, sitater og kodeblokker
   er lagt ut, og avsnittene brytes til vinduets bredde. Terminalen din kan åpne en lenke på siden.
   Et søk med `F7` søker i filens egen tekst og viser stedet på siden.
-- **En PDF** vises som teksten sin, side for side. Bilder i den utelates, og `F7` finner ikke teksten i en PDF,
-  som er pakket inne i filen.
+- Med [programtillegget](plugins.md) *documents* vises også **reStructuredText-, EPUB-, Word- og OpenDocument-filer** som en side,
+  og **en PDF** som teksten sin, side for side: bilder i den utelates, og `F7` finner ikke teksten i en PDF, som er
+  pakket inne i filen.
 - **Et bilde** tegnes som et bilde på en terminal som kan tegne det, gjennom kittys grafikkprotokoll eller
   sixel. De fleste bildetyper trenger Python-pakken Pillow (`pip install navigator-fm[images]`);
   uten den tegnes bare en PNG på kitty. Ellers vises bildets byte. `--graphics` på
@@ -70,7 +71,7 @@ teksten, og et klikk på det bytter også.
 - **JSON, YAML, TOML, XML og property lists** åpnes som tekst, og `Shift+F3` viser dem som et [datatre](#datatreet).
 - **dBase-, SQLite- og CSV-filer** åpnes som en [tabell](#tabeller) med oppføringer i et eget vindu.
 
-En fil større enn 4 MB, eller en PDF eller et bilde større enn 64 MB, vises som tekst. Innstillingene
+En fil større enn 4 MB, eller et bilde større enn 64 MB, vises som tekst. Innstillingene
 [Visningstyper](settings.md#visningstyper) sier hvilke typer som vises spesielt, og med hvilke filmasker.
 
 ## Hurtigvisning

@@ -3,6 +3,16 @@ name: navigator-website
 description: Navigator's website -- tools/website/build.py turning Help's Markdown (docs/CODE/*.md, the F1 pages) into a static HTML site in Navigator's look (the VGA font, double frames, a file panel's tree for the contents, the Help window's colours, the menu bar and key bar), palette.css generated from default.nss, the site's own pages (tools/website/pages/: the front page and Install), relative links so one build serves navigatorfm.org and yogsagot.github.io/navigator/, --base-url, --check, and the release workflow publishing it on gh-pages beside the apt/dnf repositories. Use when changing the site's look, its generator, its own pages, or how it is published.
 ---
 
+## Plugins' manuals (2026-12-10)
+
+`help_pages()` also builds every `plugins/*/navigator_plugin_*/docs/CODE/*.md` (`plugin_docs()`), named by its Help
+prefix (`plugin_ID/README.md`, the topic F1 opens it by) and written to `CODE/plugin_ID/`; English stands in where a
+plugin has no translation (`fallback`). A plugin page's pictures go beside it (`Page.docs`/`Page.prefix` in
+`rewrite`); its `../page.md` links reach Help's own pages, as they do in F1. `contents_of()` appends a group of them
+(`plugin_contents()`, by title), captioned as the contents page names `plugins.md`. `--check` covers them: a broken
+anchor in a plugin's translated manual fails the site.
+
+
 # The website
 
 **Help's pages are the site.** `tools/website/build.py` renders every page under `docs/CODE/` (every language in

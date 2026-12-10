@@ -57,11 +57,12 @@ the text, and a click on it switches too.
 
 ![A Markdown file shown as a page: a heading underlined, a paragraph, a list with bullets and a table, and {Markdown} on the bottom frame](shots/markup-view.svg)
 
-- **Markdown, reStructuredText and HTML** are shown as a page: headings, lists, tables, quotes and code blocks laid
+- **Markdown and HTML** are shown as a page: headings, lists, tables, quotes and code blocks laid
   out, and paragraphs flowed to the width of the window. Your terminal may open a link on the page.
   Searching with `F7` searches the text of the file itself and shows the place on the page.
-- **A PDF** is shown as its text, page by page. Pictures in it are left out, and `F7` does not find the text of a
-  PDF, which is packed inside the file.
+- With the *documents* [plugin](plugins.md), **reStructuredText, EPUB, Word and OpenDocument files** are shown as a
+  page too, and **a PDF** as its text, page by page: pictures in it are left out, and `F7` does not find the text of
+  a PDF, which is packed inside the file.
 - **A picture** is drawn as a picture on a terminal that can draw one, through kitty's graphics protocol or
   sixel. Most kinds of picture need the Python package Pillow (`pip install navigator-fm[images]`);
   without it only a PNG on kitty is drawn. Elsewhere the picture's bytes are shown. `--graphics` on the
@@ -70,7 +71,7 @@ the text, and a click on it switches too.
   tree](#the-data-tree).
 - **dBase, SQLite and CSV files** open as a [table](#tables) of records in a window of their own.
 
-A file larger than 4 MB, or a PDF or a picture larger than 64 MB, is shown as its text. The
+A file larger than 4 MB, or a picture larger than 64 MB, is shown as its text. The
 [Viewer types](settings.md#viewer-types) settings say which kinds are shown specially, and by which file masks.
 
 ## Quick view

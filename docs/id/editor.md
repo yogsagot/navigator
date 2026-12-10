@@ -177,7 +177,7 @@ Server juga mengenal nama-nama di dalam teks: di mana masing-masing didefinisika
 |---|---|
 | `Alt+Down` | Pergi ke masalah berikutnya, berputar kembali ke yang pertama; pesannya ditampilkan sekilas |
 | `Alt+Up` | Pergi ke masalah sebelumnya |
-| `F12` | Pergi ke tempat nama di kursor didefinisikan, membuka berkasnya jika berkas lain -- dalam proyek, di tab jendela proyek; beberapa tempat ditawarkan dalam sebuah kotak |
+| `F12` | Pergi ke tempat nama di kursor didefinisikan, membuka berkasnya jika berkas lain -- dalam proyek (plugin *projects*), di tab jendela proyek; beberapa tempat ditawarkan dalam sebuah kotak |
 | `Shift+F12` | Setiap tempat nama di kursor dipakai, dalam sebuah kotak; pilih salah satu untuk pergi ke sana |
 | `Ctrl+Alt+Left` | Kembali ke tempat asal `F12` atau referensi terakhir; tekan lagi untuk yang sebelumnya |
 | `Ctrl+Shift+I` | Apa yang dikatakan server tentang nama di kursor -- tipenya, dokumentasinya -- di sampingnya, sampai tombol berikutnya |

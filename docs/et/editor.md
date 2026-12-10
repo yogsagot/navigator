@@ -168,7 +168,7 @@ Server teab ka tekstis olevaid nimesid: kus iga on defineeritud, kus seda kasuta
 |---|---|
 | `Alt+Down` | Läheb järgmise probleemi juurde, ringiga esimese juurde; selle teade näidatakse möödaminnes |
 | `Alt+Up` | Läheb eelmise juurde |
-| `F12` | Läheb kohta, kus kursori all olev nimi on defineeritud, avades selle faili, kui see on teine -- projektis projekti akna kaardil; mitu kohta pakutakse kastis |
+| `F12` | Läheb kohta, kus kursori all olev nimi on defineeritud, avades selle faili, kui see on teine -- projektis (lisamoodul *projects*) projekti akna kaardil; mitu kohta pakutakse kastis |
 | `Shift+F12` | Kõik kohad, kus kursori all olevat nime kasutatakse, kastis; valige üks, et sinna minna |
 | `Ctrl+Alt+Left` | Läheb tagasi sinna, kust viimane `F12` või viide võeti; uuesti eelmise juurde |
 | `Ctrl+Shift+I` | Mida server kursori all olevast nimest ütleb -- selle tüüp, dokumentatsioon -- selle kõrval, kuni järgmise klahvini |

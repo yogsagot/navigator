@@ -19,8 +19,11 @@ que heu fet, per tornar-hi a connectar; [Connexions](connections.md) en descriu 
 | *Enllaç GVfs/KIO* | Tot allò que l'escriptori pot abastar, com un telèfon per MTP o un servidor WebDAV |
 
 Una entrada apareix en gris quan el programa que necessita no és instal·lat; el seu consell emergent n'indica el nom.
+Els [connectors](plugins.md#els-connectors-propis-del-navigator) hi afegeixen més entrades: FTP, SMB, Amazon S3, els remots de rclone, contenidors de Docker i
+Podman, dispositius Android i d'altres.
 
-També podeu escriure una adreça allà on es demana un directori, com `sftp://user@host/dir` o `smb://host/share`.
+També podeu escriure una adreça allà on es demana un directori, com `sftp://user@host/dir`, o la d'un connector, com
+`smb://host/share`.
 
 *Utilitats > Intèrpret remot* obre un intèrpret al servidor, al contenidor o al dispositiu. *Utilitats >
 Desconnecta*, `Alt+H`, tanca una connexió; un plafó que la mostrava torna al disc.

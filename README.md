@@ -4,8 +4,9 @@
 
 Navigator (`nav`) brings back the desktop of overlapping windows from 1990s DOS Navigator, over a console that is
 always there behind it (`Ctrl+O`). Its menus, panels, viewer, editor, dialogs, key bindings and colour palettes are
-transcribed from the original Pascal source. Around that core it reaches what a file manager needs today: servers and
-cloud storage, containers and phones, archives of every common kind, PDFs and pictures, and sixty-three languages.
+transcribed from the original Pascal source. Around that core it reaches what a file manager needs today: servers over
+SSH, phones and everything the desktop mounts, archives of every common kind, pictures, and sixty-three languages --
+and [plugins](#plugins) for cloud storage, containers, git and much more.
 
 <!-- screenshot:begin -->
 ![Navigator, 80x24](https://raw.githubusercontent.com/yogsagot/navigator/master/docs/screenshot.svg)
@@ -98,7 +99,7 @@ Every run-time dependency is pure Python. Three optional extras add more:
 | `navigator-fm[keyring]` | Saving passwords in the desktop keyring |
 | `navigator-fm[images]` | Every kind of picture in the viewer on kitty and sixel terminals (Pillow) |
 
-Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`, `gpg`, `age`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
+Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
 and it names what to install.
 
 -->
@@ -135,13 +136,12 @@ explains how to set them up.
 **[Panels](https://github.com/yogsagot/navigator/blob/master/docs/en/panels.md)**: brief, detailed and list views;
 Miller columns with a preview (`Alt+F12`); quick view (`Ctrl+Q`) and the information panel; tagging, quick search,
 filters and masks; find file with replace in files; find duplicates; panelize; directory history and bookmarks;
-[directory trees](https://github.com/yogsagot/navigator/blob/master/docs/en/trees.md) and an ncdu-style directory
-sizes view. Panels refresh when the directory changes on disk.
+[directory trees](https://github.com/yogsagot/navigator/blob/master/docs/en/trees.md). Panels refresh when the directory changes on disk.
 
 **[File operations](https://github.com/yogsagot/navigator/blob/master/docs/en/file-operations.md)**: copy, move,
 rename and multi-rename, symbolic and hard links, and erase, all run in the background with `Ctrl+Z` undo; the
 freedesktop Trash; attributes with ACLs, extended attributes and file flags; split and combine; UU encoding;
-checksums; encryption with GnuPG or age; text encoding conversion. A step refused for lack of permission can be
+checksums; text encoding conversion. A step refused for lack of permission can be
 [done again as root](https://github.com/yogsagot/navigator/blob/master/docs/en/as-root.md) through sudo or pkexec.
 
 **[Places other than the disk](https://github.com/yogsagot/navigator/blob/master/docs/en/drives.md)**: a panel can
@@ -149,24 +149,25 @@ show:
 
 - [archives](https://github.com/yogsagot/navigator/blob/master/docs/en/archives.md), entered with `Enter`: ZIP, TAR
   in every compression, 7Z, RAR, Debian and RPM packages, CPIO, SquashFS and AppImages
-- servers over SFTP, FTP/FTPS and SMB, with a
+- servers over SFTP, with a
   [link manager](https://github.com/yogsagot/navigator/blob/master/docs/en/connections.md), saved links, host-key
   checks and port forwards
-- any of rclone's seventy-odd remotes: Google Drive, OneDrive, Dropbox and more
 - whatever GVfs or KDE's KIO reach (MTP phones, WebDAV and others); volumes can be mounted and ejected, and disk
   images attached
 
-`Utilities > Remote shell` opens a shell on the server, in the container or on the device.
+- the freedesktop Trash
+
+`Utilities > Remote shell` opens a shell on the server.
 
 **[Viewer](https://github.com/yogsagot/navigator/blob/master/docs/en/viewer.md)** (`F3`): text, hex and dump views,
-wrapping, code pages, and regex search on a background thread. It shows Markdown, reStructuredText, HTML and PDF as
+wrapping, code pages, and regex search on a background thread. It shows Markdown and HTML as
 laid-out pages, and JSON, YAML, TOML and XML as a collapsible data tree. dBase, SQLite and CSV files open as tables.
 On kitty and sixel terminals it draws pictures as pictures.
 
 **[Editor](https://github.com/yogsagot/navigator/blob/master/docs/en/editor.md)** (`F4`): DOS Navigator's editor,
 with WordStar block keys, find and replace, margins, syntax highlighting for hundreds of languages, a live preview
 beside Markdown and HTML, and [macros](https://github.com/yogsagot/navigator/blob/master/docs/en/macros.md). Files
-round-trip byte for byte. *File > Projects* opens a tree of a project's files beside tabs of open files.
+round-trip byte for byte.
 
 **[Console and command line](https://github.com/yogsagot/navigator/blob/master/docs/en/console.md)**: one shell lives
 on through the whole session, so `cd`, variables and aliases persist. It has Tab completion, command and directory
@@ -177,8 +178,7 @@ synchronize them recursively, or compare two files side by side.
 
 **[Utilities](https://github.com/yogsagot/navigator/blob/master/docs/en/utilities.md)**: a
 [calculator](https://github.com/yogsagot/navigator/blob/master/docs/en/calculator.md) with DN's classic face and
-simple, scientific and programmer's faces; a process list with a tree and signals; services for systemd, OpenRC,
-runit and SysVinit; a system monitor; a calendar in many calendar systems; a character table; SmartPad; the
+simple, scientific and programmer's faces; a calendar in many calendar systems; a character table; SmartPad; the
 environment editor; and DOS Navigator's own falling-blocks
 [game](https://github.com/yogsagot/navigator/blob/master/docs/en/game.md).
 
@@ -215,7 +215,7 @@ Hebrew, Arabic, Japanese, Chinese, German, French, Spanish, Portuguese, Italian,
 <td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/calculator-scientific.svg" alt="The scientific calculator"><br>The calculator (<code>Ctrl+F6</code>)</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/process-list.svg" alt="The process list with CPU and memory columns"><br>Process list</td>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/info-panel.svg" alt="The information panel: the directory, the file under the cursor, the disk and the memory"><br>The information panel (<code>Ctrl+L</code>)</td>
 <td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/screenshot-zh.svg" alt="Navigator's desktop in Chinese"><br>The same desktop in Chinese</td>
 </tr>
 </table>
@@ -234,6 +234,21 @@ that fails is logged and left out; `nav --no-plugins` starts without any.
 [PLUGINS.md](https://github.com/yogsagot/navigator/blob/master/PLUGINS.md) is the guide, and
 [examples/plugins/protect](https://github.com/yogsagot/navigator/blob/master/examples/plugins/protect/navigator_plugin_protect/__init__.py) a
 working example.
+
+### Navigator's own plugins
+
+These are written alongside Navigator, in [`plugins/`](https://github.com/yogsagot/navigator/tree/master/plugins), but
+are not part of the `navigator-fm` package, its `.deb` or its `.rpm`. Install one with `nav plugin install ID`, or
+from *Options > Plugins > Catalogue*; it is there from the next start.
+
+| Area | Plugins |
+|---|---|
+| Places | `ftp` (FTP/FTPS), `smb` (Windows and Samba shares), `s3` (Amazon S3 and compatible), `rclone` (Google Drive, OneDrive, Dropbox and seventy more), `containers` (Docker, Podman, Android over adb), `k8s` (Kubernetes pods), `httpindex` (web directory listings), `backups` (restic, borg), `snapshots` (snapper, Timeshift, ZFS), `vaults` (gocryptfs, CryFS, VeraCrypt), `packages` (`pkg://`), `mail` (`.eml`, `.mbox`) |
+| Files | `encryption` (GnuPG, age), `dirsizes` (ncdu's directory sizes), `tags` (Dolphin's tags), `photos` (EXIF, rename by date), `music` (song tags), `pdftools` (merge, split, rotate PDFs), `share` (a web share with a QR code) |
+| Viewer | `documents` (EPUB, Word, OpenDocument, FictionBook, notebooks, reStructuredText, PDF), `binaries` (ELF, PE, Mach-O) |
+| Development | `git` (log, commit, branches), `vcs` (Mercurial, Subversion, Jujutsu status), `projects` (File > Projects: a folder's tree beside the editor, its files in tabs) |
+| System | `processes` (process list, system monitor), `services` (systemd, OpenRC, runit, SysVinit), `cron` (cron jobs and timers), `player` (music through mpv) |
+| Other | `assistant` (Claude explains files and writes commands), games: `fifteen`, `snake`, `mines`, `sudoku`, `reversi`, `klondike` |
 
 ## How it's built
 

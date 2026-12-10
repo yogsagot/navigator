@@ -57,10 +57,11 @@ văn bản, và nhấp chuột vào nó cũng chuyển đổi.
 
 ![Một tệp Markdown hiển thị như một trang: tiêu đề được gạch chân, một đoạn văn, một danh sách có dấu đầu dòng và một bảng, cùng {Markdown} trên khung dưới](shots/markup-view.svg)
 
-- **Markdown, reStructuredText và HTML** được hiển thị như một trang: tiêu đề, danh sách, bảng, trích dẫn và khối
+- **Markdown và HTML** được hiển thị như một trang: tiêu đề, danh sách, bảng, trích dẫn và khối
   mã được dàn trang, còn các đoạn văn được dàn theo chiều rộng của cửa sổ. Terminal của bạn có thể mở một liên kết
   trên trang. Tìm bằng `F7` sẽ tìm trong văn bản của chính tệp và chỉ ra vị trí đó trên trang.
-- **Tệp PDF** được hiển thị dưới dạng văn bản, từng trang một. Hình ảnh trong đó bị bỏ qua, và `F7` không tìm
+- Với [plugin](plugins.md) *documents*, **các tệp reStructuredText, EPUB, Word và OpenDocument** cũng được hiển thị như một
+  trang, còn **tệp PDF** dưới dạng văn bản, từng trang một: hình ảnh trong đó bị bỏ qua, và `F7` không tìm
   được văn bản của PDF, vốn được nén bên trong tệp.
 - **Hình ảnh** được vẽ thành hình trên terminal có khả năng vẽ, qua giao thức đồ họa của kitty hoặc sixel. Phần
   lớn các loại hình cần gói Python Pillow (`pip install navigator-fm[images]`); không có gói này thì chỉ vẽ được
@@ -70,7 +71,7 @@ văn bản, và nhấp chuột vào nó cũng chuyển đổi.
   dữ liệu](#cây-dữ-liệu).
 - **Tệp dBase, SQLite và CSV** mở dưới dạng [bảng](#bảng) các bản ghi trong một cửa sổ riêng.
 
-Tệp lớn hơn 4 MB, hoặc tệp PDF hay hình ảnh lớn hơn 64 MB, được hiển thị dưới dạng văn bản. Phần cài đặt
+Tệp lớn hơn 4 MB, hoặc hình ảnh lớn hơn 64 MB, được hiển thị dưới dạng văn bản. Phần cài đặt
 [Kiểu xem](settings.md#kiểu-xem) cho biết loại tệp nào được hiển thị đặc biệt, và theo những mặt nạ tệp nào.
 
 ## Xem nhanh

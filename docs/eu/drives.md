@@ -21,9 +21,11 @@ konexioen zerrenda gordetzen du, berriro konektatzeko; [Konexioak](connections.m
 
 Sarrera bat grisez agertzen da behar duen programa instalatuta ez dagoenean; bere aholkuak programaren izena
 esaten du.
+[Osagarriek](plugins.md#navigatorren-osagarri-propioak) sarrera gehiago gehitzen dituzte: FTP, SMB, Amazon S3, rclone-ren urrunekoak, Docker eta Podman
+edukiontziak, Android gailuak eta beste batzuk.
 
-Helbide bat ere idatz dezakezu karpeta bat eskatzen den lekuan, adibidez `sftp://user@host/dir` edo
-`smb://host/share`.
+Helbide bat ere idatz dezakezu karpeta bat eskatzen den lekuan, adibidez `sftp://user@host/dir`, edo osagarri batena,
+adibidez `smb://host/share`.
 
 *Tresnak > Urruneko shell-a* aukerak shell bat irekitzen du zerbitzarian, edukiontzian edo gailuan. *Tresnak >
 Deskonektatu* aukerak, `Alt+H`, konexio bat ixten du; hura erakusten ari zen panela diskora itzultzen da.

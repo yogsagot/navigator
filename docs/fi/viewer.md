@@ -57,11 +57,12 @@ näet tekstin, ja sen napsautus vaihtaa myös.
 
 ![Markdown-tiedosto sivuna: alleviivattu otsikko, kappale, luettelo luettelomerkein ja taulukko sekä {Markdown} alareunan kehyksessä](shots/markup-view.svg)
 
-- **Markdown, reStructuredText ja HTML** näytetään sivuna: otsikot, luettelot, taulukot, lainaukset ja
+- **Markdown ja HTML** näytetään sivuna: otsikot, luettelot, taulukot, lainaukset ja
   koodilohkot asetellaan, ja kappaleet rivitetään ikkunan leveyteen. Pääte voi avata sivulla olevan linkin.
   Haku `F7`:llä etsii tiedoston omasta tekstistä ja näyttää paikan sivulla.
-- **PDF** näytetään tekstinä sivu kerrallaan. Sen kuvat jätetään pois, eikä `F7` löydä PDF:n tekstiä, koska se on
-  pakattu tiedoston sisään.
+- [Laajennuksen](plugins.md) *documents* avulla myös **reStructuredText-, EPUB-, Word- ja OpenDocument-tiedostot** näytetään sivuna
+  ja **PDF** tekstinä sivu kerrallaan: sen kuvat jätetään pois, eikä `F7` löydä PDF:n tekstiä, koska se on pakattu
+  tiedoston sisään.
 - **Kuva** piirretään kuvana päätteessä, joka osaa piirtää sen, kittyn grafiikkaprotokollan tai
   sixelin avulla. Useimmat kuvatyypit tarvitsevat Python-paketin Pillow (`pip install navigator-fm[images]`);
   ilman sitä piirretään vain PNG kittyssä. Muualla näytetään kuvan tavut. `--graphics`
@@ -70,7 +71,7 @@ näet tekstin, ja sen napsautus vaihtaa myös.
   [datapuuna](#datapuu).
 - **dBase-, SQLite- ja CSV-tiedostot** avautuvat tietueiden [taulukkona](#taulukot) omaan ikkunaansa.
 
-Yli 4 Mt:n tiedosto tai yli 64 Mt:n PDF tai kuva näytetään tekstinä. [Katselutyypit](settings.md#katselutyypit)-asetukset
+Yli 4 Mt:n tiedosto tai yli 64 Mt:n kuva näytetään tekstinä. [Katselutyypit](settings.md#katselutyypit)-asetukset
 kertovat, mitkä lajit näytetään erityisellä tavalla ja millä tiedostomaskeilla.
 
 ## Pikakatselu

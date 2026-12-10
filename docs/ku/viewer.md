@@ -51,13 +51,13 @@ Hin pel wekî tiştekî ji nivîsa xwe cuda tên nîşandan. `Shift+F3`, an *Dî
 
 ![Pelekî Markdown wekî rûpel: sernavek bi xêz, paragrafek, lîsteyek bi xalan û tabloyek, û {Markdown} li ser çarçoveya jêrîn](shots/markup-view.svg)
 
-- **Markdown, reStructuredText û HTML** wekî rûpel têne nîşandan: sernav, lîste, tablo, gotin û blokên kodê hatine rêzkirin, û paragraf li gorî firehiya paceyê hatine rijandin. Termînala we dikare girêdanek li ser rûpelê veke. Lêgerîna bi `F7` nivîsa pelê bi xwe dinihêre û cih li ser rûpelê nîşan dide.
-- **PDF** wekî nivîsa xwe, rûpel bi rûpel, tê nîşandan. Wêneyên tê de nayên nîşandan, û `F7` nivîsa PDF-ê nabîne, ji ber ku ew di nav pelê de pakkirî ye.
+- **Markdown û HTML** wekî rûpel têne nîşandan: sernav, lîste, tablo, gotin û blokên kodê hatine rêzkirin, û paragraf li gorî firehiya paceyê hatine rijandin. Termînala we dikare girêdanek li ser rûpelê veke. Lêgerîna bi `F7` nivîsa pelê bi xwe dinihêre û cih li ser rûpelê nîşan dide.
+- Bi [pêveka](plugins.md) *documents*, **pelên reStructuredText, EPUB, Word û OpenDocument** jî wekî rûpel têne nîşandan, û **PDF** wekî nivîsa xwe, rûpel bi rûpel: wêneyên tê de nayên nîşandan, û `F7` nivîsa PDF-ê nabîne, ji ber ku ew di nav pelê de pakkirî ye.
 - **Wêne** li ser termînalekî ku dikare wêneyekî xêz bike, bi protokola grafîkê ya kitty an bi sixel, wekî wêne tê xêzkirin. Piraniya cureyên wêneyan pakêta Python Pillow hewce dikin (`pip install navigator-fm[images]`); bêyî wê tenê PNG li ser kitty tê xêzkirin. Li derekî din baytên wêne tên nîşandan. Gava pirsîna termînalê xelet derkeve, `--graphics` li ser [rêza fermanê](command-line.md#reng-û-tîp) dibêje ku termînal çi dikare bike.
 - **JSON, YAML, TOML, XML û lîsteyên taybetiyan** wekî nivîs vedibin, û `Shift+F3` wan wekî [darê daneyan](#darê-daneyan) nîşan dide.
 - **Pelên dBase, SQLite û CSV** wekî [tabloya](#tablo) tomaran di paceyeke xwe de vedibin.
 
-Pelê ji 4 MB mezintir, an PDF an wêneyê ji 64 MB mezintir, wekî nivîsa xwe tê nîşandan. Mîhengên [Cureyên nîşanderê](settings.md#cureyên-nîşanderê) dibêjin kîjan cure bi taybetî û bi kîjan maskên pelan têne nîşandan.
+Pelê ji 4 MB mezintir, an wêneyê ji 64 MB mezintir, wekî nivîsa xwe tê nîşandan. Mîhengên [Cureyên nîşanderê](settings.md#cureyên-nîşanderê) dibêjin kîjan cure bi taybetî û bi kîjan maskên pelan têne nîşandan.
 
 ## Dîtina bilez
 

@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` och `RIGHT` är de kataloger som de två panelerna öppnas i. Med en öppnas båda panelerna där; utan någon
 öppnas båda i den aktuella katalogen. Båda kan vara en adress till en annan plats än disken, till exempel
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` eller `trash:///`; se
+`sftp://user@host/dir` eller `trash:///`, eller en som ett [tillägg](plugins.md) lägger till, som `ftp://host/`; se
 [Andra platser än disken](drives.md).
 
 Ett alternativ som anges på kommandoraden gäller bara för den sessionen. Det går före

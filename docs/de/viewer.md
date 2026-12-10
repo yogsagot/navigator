@@ -58,10 +58,11 @@ wechselt zwischen dieser Darstellung und dem eigenen Text der Datei; eine Markie
 
 ![Eine Markdown-Datei als Seite: eine unterstrichene Überschrift, ein Absatz, eine Liste mit Aufzählungszeichen und eine Tabelle, und {Markdown} auf dem unteren Rahmen](shots/markup-view.svg)
 
-- **Markdown, reStructuredText und HTML** werden als Seite gezeigt: Überschriften, Listen, Tabellen, Zitate und
+- **Markdown und HTML** werden als Seite gezeigt: Überschriften, Listen, Tabellen, Zitate und
   Codeblöcke gesetzt und Absätze auf die Breite des Fensters umbrochen. Ihr Terminal kann einen Link auf der Seite
   öffnen. Die Suche mit `F7` durchsucht den Text der Datei selbst und zeigt die Stelle auf der Seite.
-- **Ein PDF** wird als sein Text gezeigt, Seite für Seite. Bilder darin werden ausgelassen, und `F7` findet den Text
+- Mit dem [Plugin](plugins.md) *documents* werden auch **reStructuredText-, EPUB-, Word- und OpenDocument-Dateien** als Seite
+  gezeigt, und **ein PDF** als sein Text, Seite für Seite: Bilder darin werden ausgelassen, und `F7` findet den Text
   eines PDF nicht, da er in der Datei gepackt ist.
 - **Ein Bild** wird als Bild gezeichnet, auf einem Terminal, das eines zeichnen kann, über das Grafikprotokoll von
   kitty oder über Sixel. Die meisten Bildarten brauchen das Python-Paket Pillow (`pip install navigator-fm[images]`);
@@ -71,7 +72,7 @@ wechselt zwischen dieser Darstellung und dem eigenen Text der Datei; eine Markie
   [Datenbaum](#der-datenbaum).
 - **dBase-, SQLite- und CSV-Dateien** öffnen sich als [Tabelle](#tabellen) von Datensätzen in einem eigenen Fenster.
 
-Eine Datei über 4 MB, oder ein PDF oder Bild über 64 MB, wird als ihr Text gezeigt. Die Einstellungen
+Eine Datei über 4 MB, oder ein Bild über 64 MB, wird als ihr Text gezeigt. Die Einstellungen
 [Betrachtertypen](settings.md#betrachtertypen) legen fest, welche Arten besonders dargestellt werden und anhand welcher
 Dateimasken.
 

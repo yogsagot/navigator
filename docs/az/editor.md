@@ -171,7 +171,7 @@ Server mətndəki adları da bilir: hər birinin harada təyin olunduğunu, hara
 |---|---|
 | `Alt+Down` | Növbəti problemə keçir, sonuncudan sonra birinciyə; mesajı yolüstü göstərilir |
 | `Alt+Up` | Əvvəlkinə keçir |
-| `F12` | Kursorun altındakı adın təyin olunduğu yerə keçir, başqa fayldadırsa onu açır -- layihədə layihə pəncərəsinin sekmasında; bir neçə yer olarsa pəncərədə təklif olunur |
+| `F12` | Kursorun altındakı adın təyin olunduğu yerə keçir, başqa fayldadırsa onu açır -- layihədə (*projects* plagini) layihə pəncərəsinin sekmasında; bir neçə yer olarsa pəncərədə təklif olunur |
 | `Shift+F12` | Kursorun altındakı adın işləndiyi hər yeri pəncərədə göstərir; ora keçmək üçün birini seçin |
 | `Ctrl+Alt+Left` | Sonuncu `F12` və ya istinadın götürüldüyü yerə qayıdır; yenidən basanda əvvəlkinə |
 | `Ctrl+Shift+I` | Server kursorun altındakı ad barədə nə deyir -- növü, sənədləşdirməsi -- yanında, növbəti düyməyə qədər |

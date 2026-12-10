@@ -168,7 +168,7 @@ Serveris zyna ari vuordus tekstā: kur kotrs ir defināts, kur tys lītuots i ka
 |---|---|
 | `Alt+Down` | Puorīt iz nuokamū problemu, riņķī iz pyrmū; jōs zinuojums īsi paruodās |
 | `Alt+Up` | Puorīt iz tū, kurs bejs pyrma |
-| `F12` | Puorīt iz vītu, kur ir defināts vuords zam kursora, attaisūt jō failu, ja tys ir cyts -- projektā projekta lūga šķierklī; vairokys vītys piedovoj lūgā |
+| `F12` | Puorīt iz vītu, kur ir defināts vuords zam kursora, attaisūt jō failu, ja tys ir cyts -- projektā (spraudnis *projects*) projekta lūga šķierklī; vairokys vītys piedovoj lūgā |
 | `Shift+F12` | Vysys vītys, kur lītuots vuords zam kursora, lūgā; izaleseit vīnu, kab puorītu iz jū |
 | `Ctrl+Alt+Left` | Atpakaļ iz vītu, nu kurys paņemts pādejais `F12` voi atsauce; vēļreiz iz tū, kurs bejs pyrma |
 | `Ctrl+Shift+I` | Kū serveris soka par vuordu zam kursora -- jō tips, dokumentacejis -- pi jō, kolīdz nuokamais tausteņs |

@@ -135,8 +135,8 @@ opcións* é como a do editor.
 
 ![A caixa Configuración na súa páxina Tipos de visor: cada clase de ficheiro que F3 mostra de maneira especial, cunha caixa para activala e as súas máscaras de ficheiros](shots/settings-viewer-types.svg)
 
-Que ficheiros mostra `F3` como algo distinto do seu texto: Markdown, reStructuredText e HTML como unha páxina, PDF
-como o seu texto, as imaxes como imaxes, CSV e TSV como unha táboa, e os ficheiros estruturados (JSON, YAML, TOML,
+Que ficheiros mostra `F3` como algo distinto do seu texto: Markdown e HTML como unha páxina,
+as imaxes como imaxes, CSV e TSV como unha táboa, e os ficheiros estruturados (JSON, YAML, TOML,
 XML) como unha árbore. Cada un ten unha caixa para activalo e unha liña de [máscaras de ficheiros](panels.md#máscaras-de-ficheiros)
 que di a que ficheiros se aplica. *Bases de datos SQLite* é a máscara dos ficheiros que se abren como base de
 datos.

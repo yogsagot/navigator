@@ -57,10 +57,11 @@ juu yake wakati unaona maandishi, na kubofya alama hiyo pia hubadilisha.
 
 ![Faili ya Markdown ikionyeshwa kama ukurasa: kichwa chenye mstari chini, aya, orodha yenye vitone na jedwali, na {Markdown} kwenye fremu ya chini](shots/markup-view.svg)
 
-- **Markdown, reStructuredText na HTML** huonyeshwa kama ukurasa: vichwa, orodha, majedwali, manukuu na vipande vya msimbo
+- **Markdown na HTML** huonyeshwa kama ukurasa: vichwa, orodha, majedwali, manukuu na vipande vya msimbo
   vimepangwa, na aya zimepangwa kulingana na upana wa dirisha. Terminal yako inaweza kufungua kiungo kilicho kwenye ukurasa.
   Kutafuta kwa `F7` hutafuta katika maandishi ya faili yenyewe na huonyesha mahali kwenye ukurasa.
-- **PDF** huonyeshwa kama maandishi yake, ukurasa kwa ukurasa. Picha zilizomo huachwa, na `F7` haipati maandishi ya
+- Ukiwa na [programu-jalizi](plugins.md) ya *documents*, **faili za reStructuredText, EPUB, Word na OpenDocument** huonyeshwa kama
+  ukurasa pia, na **PDF** kama maandishi yake, ukurasa kwa ukurasa: picha zilizomo huachwa, na `F7` haipati maandishi ya
   PDF, kwa kuwa yamefungashwa ndani ya faili.
 - **Picha** huchorwa kama picha kwenye terminal inayoweza kuchora, kupitia itifaki ya picha ya kitty au
   sixel. Aina nyingi za picha zinahitaji kifurushi cha Python Pillow (`pip install navigator-fm[images]`);
@@ -70,7 +71,7 @@ juu yake wakati unaona maandishi, na kubofya alama hiyo pia hubadilisha.
   data](#mti-wa-data).
 - **Faili za dBase, SQLite na CSV** hufunguka kama [jedwali](#majedwali) la rekodi katika dirisha lake lenyewe.
 
-Faili kubwa kuliko MB 4, au PDF au picha kubwa kuliko MB 64, huonyeshwa kama maandishi yake. Mipangilio ya
+Faili kubwa kuliko MB 4, au picha kubwa kuliko MB 64, huonyeshwa kama maandishi yake. Mipangilio ya
 [Aina za kitazamaji](settings.md#aina-za-kitazamaji) husema ni aina zipi huonyeshwa kwa namna maalum, na kwa vinyago vipi vya faili.
 
 ## Quick view

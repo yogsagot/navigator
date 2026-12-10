@@ -66,6 +66,7 @@ Travailler avec Navigator :
 - [Réglages](settings.md) : chaque page de Options > Réglages
 - [Touches et couleurs](customizing.md) : les raccourcis clavier, les couleurs d'un thème
 - [Le menu utilisateur et les associations de fichiers](user-menu.md)
+- [Extensions](plugins.md) : les activer, les désactiver, les installer et les supprimer, le catalogue, `nav plugin`
 
 Outils :
 

@@ -136,8 +136,7 @@ isə redaktorunku kimidir.
 
 ![Parametrlər pəncərəsi Baxış növləri səhifəsində: F3-ün xüsusi göstərdiyi hər fayl növü, onu açıb-bağlamaq üçün qutu və fayl maskaları](shots/settings-viewer-types.svg)
 
-`F3`-ün mətni əvəzinə başqa şey kimi göstərdiyi fayllar: Markdown, reStructuredText və HTML səhifə kimi, PDF öz mətni
-kimi, şəkillər şəkil kimi, CSV və TSV cədvəl kimi, strukturlaşdırılmış fayllar (JSON, YAML, TOML, XML) isə ağac
+`F3`-ün mətni əvəzinə başqa şey kimi göstərdiyi fayllar: Markdown və HTML səhifə kimi, şəkillər şəkil kimi, CSV və TSV cədvəl kimi, strukturlaşdırılmış fayllar (JSON, YAML, TOML, XML) isə ağac
 kimi. Hər birinin onu açmaq üçün qutusu və hansı fayllara aid olduğunu bildirən [fayl maskaları](panels.md#fayl-maskaları)
 sətri var. *SQLite bazaları* verilənlər bazası kimi açılacaq fayllar üçün maskadır.
 

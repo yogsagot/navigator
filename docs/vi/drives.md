@@ -19,9 +19,11 @@ tệp ra khỏi nó, hoặc vào nó, bằng `F5`. [Tệp nén](archives.md) tr�
 | *Liên kết GVfs/KIO* | Bất cứ thứ gì màn hình nền có thể truy cập, chẳng hạn điện thoại qua MTP hoặc máy chủ WebDAV |
 
 Một mục bị tô xám khi chương trình nó cần chưa được cài đặt; chú thích của nó cho biết tên chương trình.
+Các [plugin](plugins.md#các-plugin-của-chính-navigator) thêm nhiều mục khác: FTP, SMB, Amazon S3, các remote của rclone, container Docker và Podman,
+thiết bị Android và những thứ khác.
 
-Bạn cũng có thể gõ một địa chỉ ở nơi được hỏi một thư mục, chẳng hạn `sftp://user@host/dir` hoặc
-`smb://host/share`.
+Bạn cũng có thể gõ một địa chỉ ở nơi được hỏi một thư mục, chẳng hạn `sftp://user@host/dir`, hoặc
+địa chỉ của một plugin, chẳng hạn `smb://host/share`.
 
 *Tiện ích > Shell từ xa* mở một shell trên máy chủ, trong container hoặc trên thiết bị. *Tiện ích > Ngắt kết nối*,
 `Alt+H`, đóng một kết nối; bảng đang hiển thị nó sẽ quay về đĩa.

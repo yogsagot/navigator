@@ -58,11 +58,12 @@ enquanto você vê o texto, e um clique nela também alterna.
 
 ![Um arquivo Markdown mostrado como página: um título sublinhado, um parágrafo, uma lista com marcadores e uma tabela, e {Markdown} na moldura inferior](shots/markup-view.svg)
 
-- **Markdown, reStructuredText e HTML** são mostrados como uma página: títulos, listas, tabelas, citações e blocos
+- **Markdown e HTML** são mostrados como uma página: títulos, listas, tabelas, citações e blocos
   de código diagramados, e parágrafos ajustados à largura da janela. Seu terminal pode abrir um link da página.
   A busca com `F7` procura no texto do próprio arquivo e mostra o lugar na página.
-- **Um PDF** é mostrado como o seu texto, página por página. As imagens dele ficam de fora, e `F7` não encontra o
-  texto de um PDF, que está compactado dentro do arquivo.
+- Com o [plugin](plugins.md) *documents*, **arquivos reStructuredText, EPUB, Word e OpenDocument** também são mostrados como uma
+  página, e **um PDF** como o seu texto, página por página: as imagens dele ficam de fora, e `F7` não encontra o texto
+  de um PDF, que está compactado dentro do arquivo.
 - **Uma imagem** é desenhada como imagem num terminal capaz disso, pelo protocolo gráfico do kitty ou por sixel. A
   maioria dos tipos de imagem precisa do pacote Python Pillow (`pip install navigator-fm[images]`); sem ele, só um
   PNG no kitty é desenhado. Nos demais casos são mostrados os bytes da imagem. `--graphics` na [linha de
@@ -72,7 +73,7 @@ enquanto você vê o texto, e um clique nela também alterna.
   dados](#a-árvore-de-dados).
 - **Arquivos dBase, SQLite e CSV** abrem como uma [tabela](#tabelas) de registros, numa janela própria.
 
-Um arquivo maior que 4 MB, ou um PDF ou uma imagem maior que 64 MB, é mostrado como texto. As configurações
+Um arquivo maior que 4 MB, ou uma imagem maior que 64 MB, é mostrado como texto. As configurações
 [Tipos de visualização](settings.md#tipos-de-visualização) dizem quais tipos são mostrados de forma especial, e por quais
 máscaras de arquivo.
 

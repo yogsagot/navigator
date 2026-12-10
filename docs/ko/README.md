@@ -57,6 +57,7 @@ Navigator로 작업하기:
 - [설정](settings.md): 옵션 > 설정의 모든 페이지
 - [키와 색](customizing.md): 키 바인딩, 테마의 색
 - [사용자 메뉴와 파일 연결](user-menu.md)
+- [플러그인](plugins.md): 켜기, 끄기, 설치와 제거, 카탈로그, `nav plugin`
 
 도구:
 

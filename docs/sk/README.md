@@ -63,6 +63,7 @@ Práca s Navigatorom:
 - [Nastavenia](settings.md): každá stránka Možnosti > Nastavenia
 - [Klávesy a farby](customizing.md): klávesové skratky, farby motívu
 - [Používateľská ponuka a asociácie súborov](user-menu.md)
+- [Zásuvné moduly](plugins.md): povolenie, zakázanie, inštalácia a odstránenie, katalóg, `nav plugin`
 
 Nástroje:
 

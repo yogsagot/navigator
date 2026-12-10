@@ -133,8 +133,7 @@ của trình soạn thảo.
 
 ![Hộp thoại Cài đặt ở trang Kiểu xem: mỗi loại tệp mà F3 hiện theo cách riêng, với một hộp kiểm để bật/tắt và các mặt nạ tệp của nó](shots/settings-viewer-types.svg)
 
-Những tệp mà `F3` hiện ở dạng khác văn bản của chúng: Markdown, reStructuredText và HTML như một trang, PDF dưới
-dạng văn bản của nó, hình ảnh như hình ảnh, CSV và TSV như một bảng, và các tệp có cấu trúc (JSON, YAML, TOML, XML)
+Những tệp mà `F3` hiện ở dạng khác văn bản của chúng: Markdown và HTML như một trang, hình ảnh như hình ảnh, CSV và TSV như một bảng, và các tệp có cấu trúc (JSON, YAML, TOML, XML)
 như một cây. Mỗi loại có một hộp kiểm để bật nó và một dòng [mặt nạ tệp](panels.md#mặt-nạ-tệp) cho biết nó áp dụng
 cho những tệp nào. *Cơ sở dữ liệu SQLite* là mặt nạ cho các tệp được mở như một cơ sở dữ liệu.
 

@@ -6,7 +6,7 @@ Ferman `nav` e:
 nav [LEFT] [RIGHT] [options]
 ```
 
-`LEFT` û `RIGHT` peldankên ku du panel li ser vedibin in. Bi yekê, her du li wir vedibin; bêyî yekê, her du li peldanka heyî vedibin. Her yek dikare navnîşana cihekî ji dîskê cuda be, mîna `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` an `trash:///`; li [Cihên ji dîskê cuda](drives.md) binêrin.
+`LEFT` û `RIGHT` peldankên ku du panel li ser vedibin in. Bi yekê, her du li wir vedibin; bêyî yekê, her du li peldanka heyî vedibin. Her yek dikare navnîşana cihekî ji dîskê cuda be, mîna `sftp://user@host/dir` an `trash:///`, an yeka ku [pêvekek](plugins.md) lê zêde dike, mîna `ftp://host/`; li [Cihên ji dîskê cuda](drives.md) binêrin.
 
 Vebijarkek ku li ser rêza fermanê hatiye dayîn tenê ji bo wê rûniştinê derbasdar e. Ew ji [mîhengan](settings.md) pêşdetir e û tu car li wan nayê nivîsandin.
 

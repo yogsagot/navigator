@@ -19,8 +19,10 @@ birikmeleriň sanawyny saklaýar; onuň gutusy [Birikmeler](connections.md) sahy
 | *GVfs/KIO baglanyşygy* | Iş stolunyň ýetip bilýän ähli zadyna, mysal üçin MTP arkaly telefona ýa-da WebDAV serwerine |
 
 Element zerur programma gurlan bolmasa çal reňkde; onuň maslahaty programmanyň adyny aýdýar.
+[Plaginler](plugins.md#navigator-yň-öz-plaginleri) başga elementleri hem goşýar: FTP, SMB, Amazon S3, rclone-yň uzak ýerleri, Docker we
+Podman konteýnerleri, Android enjamlary we başgalar.
 
-Bukja soralýan ýerinde salgy hem ýazyp bilersiňiz, mysal üçin `sftp://user@host/dir` ýa-da `smb://host/share`.
+Bukja soralýan ýerinde salgy hem ýazyp bilersiňiz, mysal üçin `sftp://user@host/dir`, ýa-da bir plaginiň salgysyny, mysal üçin `smb://host/share`.
 
 *Gurallar > Uzak gabyk* serwerde, konteýnerde ýa-da enjamda gabyk açýar. *Gurallar > Aýyrmak*, `Alt+H`,
 birikmäni ýapýar; ony görkezýän panel diske yzyna gaýdýar.

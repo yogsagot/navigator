@@ -16,8 +16,9 @@
 | *GVfs/KIO 連結* | 桌面環境能連到的任何位置，例如透過 MTP 連線的手機或 WebDAV 伺服器 |
 
 所需程式未安裝時，該項目會以灰色顯示；其工具提示會指出所需的程式。
+[外掛](plugins.md#navigator-自己的外掛)還會新增更多項目：FTP、SMB、Amazon S3、rclone 的遠端、Docker 和 Podman 容器、Android 裝置等。
 
-您也可以在要求輸入目錄的地方輸入位址，例如 `sftp://user@host/dir` 或 `smb://host/share`。
+您也可以在要求輸入目錄的地方輸入位址，例如 `sftp://user@host/dir`，或外掛的位址，例如 `smb://host/share`。
 
 *工具 > 遠端 Shell* 在伺服器上、容器中或裝置上開啟 shell。*工具 > 中斷連線*（`Alt+H`）關閉連線；原本顯示該連線的面板會回到磁碟。
 

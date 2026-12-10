@@ -169,7 +169,7 @@ Poslužitelj zna i imena u tekstu: gdje je svako definirano, gdje se koristi i �
 |---|---|
 | `Alt+Down` | Odlazi na sljedeći problem, a s kraja na prvi; njegova se poruka prikaže usput |
 | `Alt+Up` | Odlazi na prethodni |
-| `F12` | Odlazi na mjesto gdje je definirano ime pod pokazivačem, otvarajući njegovu datoteku ako je druga -- u projektu, u kartici prozora projekta; više mjesta nudi se u okviru |
+| `F12` | Odlazi na mjesto gdje je definirano ime pod pokazivačem, otvarajući njegovu datoteku ako je druga -- u projektu (dodatak *projects*), u kartici prozora projekta; više mjesta nudi se u okviru |
 | `Shift+F12` | Svako mjesto na kojem se koristi ime pod pokazivačem, u okviru; odaberite jedno da odete na njega |
 | `Ctrl+Alt+Left` | Vraća na mjesto s kojeg je zadnji `F12` ili referenca uzet; ponovno za onaj prije |
 | `Ctrl+Shift+I` | Što poslužitelj kaže o imenu pod pokazivačem -- njegov tip, dokumentacija -- pokraj njega, do sljedeće tipke |

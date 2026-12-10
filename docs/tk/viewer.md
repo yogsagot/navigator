@@ -56,10 +56,11 @@ Käbir faýllar tekst hökmünde däl, başga görnüşde görkezilýär. `Shift
 
 ![Sahypa hökmünde görkezilen Markdown faýly: aşagyna çyzylan sözbaşy, abzas, nokatly sanaw we tablisa, aşaky çarçuwada {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText we HTML** sahypa hökmünde görkezilýär: sözbaşylar, sanawlar, tablisalar, sitatalar we kod
+- **Markdown we HTML** sahypa hökmünde görkezilýär: sözbaşylar, sanawlar, tablisalar, sitatalar we kod
   bloklary ýerleşdirilýär, abzaslar penjiräniň giňligine laýyk ýaýradylýar. Terminalyňyz sahypadaky baglanyşygy açyp biler.
   `F7` bilen gözleg faýlyň öz tekstinde geçýär we ýeri sahypada görkezýär.
-- **PDF** sahypa-sahypa teksti hökmünde görkezilýär. Onuň içindäki suratlar taşlanýar we `F7` PDF-iň tekstini tapmaýar,
+- *documents* [plagini](plugins.md) bilen **reStructuredText, EPUB, Word we OpenDocument faýllary** hem sahypa hökmünde, **PDF** bolsa
+  sahypa-sahypa teksti hökmünde görkezilýär: onuň içindäki suratlar taşlanýar we `F7` PDF-iň tekstini tapmaýar,
   sebäbi ol faýlyň içinde gaplanan.
 - **Surat** surat çekip bilýän terminalda surat hökmünde çekilýär, kitty-niň grafika protokoly ýa-da
   sixel arkaly. Suratlaryň köp görnüşi Pillow Python paketini talap edýär (`pip install navigator-fm[images]`);
@@ -69,7 +70,7 @@ Käbir faýllar tekst hökmünde däl, başga görnüşde görkezilýär. `Shift
   agajy](#maglumat-agajy) hökmünde görkezýär.
 - **dBase, SQLite we CSV faýllary** ýazgylaryň [tablisasy](#tablisalar) hökmünde aýratyn penjirede açylýar.
 
-4 MB-dan uly faýl, ýa-da 64 MB-dan uly PDF ýa-da surat tekst hökmünde görkezilýär. Haýsy görnüşleriň aýratyn görkezilýänini we
+4 MB-dan uly faýl ýa-da 64 MB-dan uly surat tekst hökmünde görkezilýär. Haýsy görnüşleriň aýratyn görkezilýänini we
 haýsy faýl maskalary boýunça edilýänini [Görüji görnüşleri](settings.md#görüji-görnüşleri) sazlamalary aýdýar.
 
 ## Çalt görmek

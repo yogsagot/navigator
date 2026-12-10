@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` i `RIGHT` són els directoris en què s'obren els dos plafons. Amb un de sol, tots dos s'obren allà; sense cap,
 tots dos s'obren al directori actual. Qualsevol dels dos pot ser l'adreça d'un lloc que no sigui el disc, com ara
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` o `trash:///`; vegeu
+`sftp://user@host/dir` o `trash:///`, o una que afegeix un [connector](plugins.md), com ara `ftp://host/`; vegeu
 [Llocs que no són el disc](drives.md).
 
 Una opció donada a la línia d'ordres val només per a aquella sessió. Preval sobre la

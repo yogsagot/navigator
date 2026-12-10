@@ -112,7 +112,7 @@ Voľby prehliadača: *Šestnástkový* otvára súbory v hexadecimálnom zobraze
 
 ![Okno Nastavenia na stránke Typy náhľadov: každý druh súboru, ktorý F3 zobrazuje osobitne, s políčkom na jeho zapnutie a jeho maskami súborov](shots/settings-viewer-types.svg)
 
-Ktoré súbory `F3` zobrazí ako niečo iné než ich text: Markdown, reStructuredText a HTML ako stránku, PDF ako jeho text, obrázky ako obrázky, CSV a TSV ako tabuľku a štruktúrované súbory (JSON, YAML, TOML, XML) ako strom. Každý druh má políčko na zapnutie a riadok [masiek súborov](panels.md#masky-súborov), ktorý určuje, na ktoré súbory sa vzťahuje. *Databázy SQLite* je maska súborov, ktoré sa majú otvoriť ako databáza.
+Ktoré súbory `F3` zobrazí ako niečo iné než ich text: Markdown a HTML ako stránku, obrázky ako obrázky, CSV a TSV ako tabuľku a štruktúrované súbory (JSON, YAML, TOML, XML) ako strom. Každý druh má políčko na zapnutie a riadok [masiek súborov](panels.md#masky-súborov), ktorý určuje, na ktoré súbory sa vzťahuje. *Databázy SQLite* je maska súborov, ktoré sa majú otvoriť ako databáza.
 
 ## Panely súborov
 

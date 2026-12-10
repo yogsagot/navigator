@@ -112,7 +112,7 @@ Fremviserens indstillinger: *Hextilstand* åbner filer som hex, *Ombryd linjer* 
 
 ![Dialogboksen Indstillinger på siden Fremvisertyper: hver slags fil, som F3 viser særligt, med et felt til at slå den til og dens filmasker](shots/settings-viewer-types.svg)
 
-Hvilke filer `F3` viser som noget andet end deres tekst: Markdown, reStructuredText og HTML som en side, PDF som sin tekst, billeder som billeder, CSV og TSV som en tabel og strukturerede filer (JSON, YAML, TOML, XML) som et træ. Hver har et felt til at slå den til og en linje med [filmasker](panels.md#filmasker), der siger, hvilke filer den gælder for. *SQLite-databaser* er masken for filer, der skal åbnes som en database.
+Hvilke filer `F3` viser som noget andet end deres tekst: Markdown og HTML som en side, billeder som billeder, CSV og TSV som en tabel og strukturerede filer (JSON, YAML, TOML, XML) som et træ. Hver har et felt til at slå den til og en linje med [filmasker](panels.md#filmasker), der siger, hvilke filer den gælder for. *SQLite-databaser* er masken for filer, der skal åbnes som en database.
 
 ## Filpaneler
 

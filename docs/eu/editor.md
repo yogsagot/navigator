@@ -174,7 +174,7 @@ Zerbitzariak testuko izenak ere ezagutzen ditu: non definitzen den bakoitza, non
 |---|---|
 | `Alt+Down` | Hurrengo arazora joan, itzulia eginez lehenera; bere mezua pasatzean erakusten da |
 | `Alt+Up` | Aurrekora joan |
-| `F12` | Kurtsorearen azpiko izena definitzen den lekura joan, bere fitxategia irekiz beste bat bada -- proiektu batean, proiektuaren leihoko fitxa batean; leku asko eskaintzen dira koadro batean |
+| `F12` | Kurtsorearen azpiko izena definitzen den lekura joan, bere fitxategia irekiz beste bat bada -- proiektu batean (*projects* osagarria), proiektuaren leihoko fitxa batean; leku asko eskaintzen dira koadro batean |
 | `Shift+F12` | Kurtsorearen azpiko izena erabiltzen den leku guztiak, koadro batean; aukeratu bat harantz joateko |
 | `Ctrl+Alt+Left` | Azken `F12` edo erreferentzia hartu zen lekura itzuli; berriro aurrekora |
 | `Ctrl+Shift+I` | Zerbitzariak kurtsorearen azpiko izenaz dioena -- bere mota, bere dokumentazioa -- ondoan, hurrengo tekla arte |

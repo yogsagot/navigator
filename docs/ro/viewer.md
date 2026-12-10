@@ -57,11 +57,12 @@ cu o linie cât timp vedeți textul, iar un clic pe el comută de asemenea.
 
 ![Un fișier Markdown afișat ca pagină: un titlu subliniat, un paragraf, o listă cu buline și un tabel, iar {Markdown} pe marginea de jos](shots/markup-view.svg)
 
-- **Markdown, reStructuredText și HTML** sunt afișate ca pagină: titlurile, listele, tabelele, citatele și blocurile
+- **Markdown și HTML** sunt afișate ca pagină: titlurile, listele, tabelele, citatele și blocurile
   de cod sunt așezate în pagină, iar paragrafele sunt rearanjate la lățimea ferestrei. Terminalul dumneavoastră poate
   deschide o legătură din pagină. Căutarea cu `F7` caută în textul fișierului însuși și arată locul pe pagină.
-- **Un PDF** este afișat ca text, pagină cu pagină. Imaginile din el sunt omise, iar `F7` nu găsește textul unui
-  PDF, care este împachetat în interiorul fișierului.
+- Cu [pluginul](plugins.md) *documents*, **fișierele reStructuredText, EPUB, Word și OpenDocument** sunt afișate tot ca pagină,
+  iar **un PDF** ca text, pagină cu pagină: imaginile din el sunt omise, iar `F7` nu găsește textul unui PDF, care
+  este împachetat în interiorul fișierului.
 - **O imagine** este desenată ca imagine pe un terminal care poate desena una, prin protocolul grafic kitty sau
   sixel. Majoritatea tipurilor de imagini au nevoie de pachetul Python Pillow (`pip install navigator-fm[images]`);
   fără el este desenat doar un PNG pe kitty. În rest sunt afișați octeții imaginii. `--graphics` din
@@ -71,7 +72,7 @@ cu o linie cât timp vedeți textul, iar un clic pe el comută de asemenea.
   [arbore de date](#arborele-de-date).
 - **Fișierele dBase, SQLite și CSV** se deschid ca [tabel](#tabele) de înregistrări, într-o fereastră proprie.
 
-Un fișier mai mare de 4 MB, sau un PDF ori o imagine mai mare de 64 MB, este afișat ca text. Setările
+Un fișier mai mare de 4 MB, sau o imagine mai mare de 64 MB, este afișat ca text. Setările
 [Tipuri vizualizare](settings.md#tipuri-vizualizare) spun ce tipuri sunt afișate în mod special și după ce măști de fișiere.
 
 ## Vizualizare rapidă

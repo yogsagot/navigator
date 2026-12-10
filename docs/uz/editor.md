@@ -140,7 +140,7 @@ Server matndagi nomlarni ham biladi: har biri qayerda eʼlon qilingan, qayerda i
 |---|---|
 | `Alt+Down` | Keyingi muammoga oʻtish, oxirgisidan keyin birinchisiga; uning xabari oʻtayotganda koʻrinadi |
 | `Alt+Up` | Oldingisiga oʻtish |
-| `F12` | Kursordagi nom eʼlon qilingan joyga oʻtish, boshqa fayl boʻlsa uni ochib — loyihada loyiha oynasining varagʻida; bir nechta joy qutida taklif qilinadi |
+| `F12` | Kursordagi nom eʼlon qilingan joyga oʻtish, boshqa fayl boʻlsa uni ochib — loyihada (*projects* plagini) loyiha oynasining varagʻida; bir nechta joy qutida taklif qilinadi |
 | `Shift+F12` | Kursordagi nom ishlatilgan har bir joy, qutida; biriga oʻtish uchun tanlang |
 | `Ctrl+Alt+Left` | Oxirgi `F12` yoki havola olingan joyga qaytish; yana bosilsa, undan oldingisiga |
 | `Ctrl+Shift+I` | Server kursordagi nom haqida nima deydi — uning turi, hujjati — yoniga, keyingi tugmagacha |

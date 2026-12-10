@@ -112,7 +112,7 @@ Možnosti pregledovalnika: *Heks način* odpre datoteke v šestnajstiškem prika
 
 ![Okno Nastavitve na strani Vrste pregledov: vsaka vrsta datotek, ki jo F3 pokaže posebej, s poljem za vklop in njenimi maskami datotek](shots/settings-viewer-types.svg)
 
-Katere datoteke `F3` pokaže drugače kot njihovo besedilo: Markdown, reStructuredText in HTML kot stran, PDF kot njegovo besedilo, slike kot slike, CSV in TSV kot tabelo ter strukturirane datoteke (JSON, YAML, TOML, XML) kot drevo. Vsaka ima polje za vklop in vrstico [mask datotek](panels.md#datotečne-maske), ki pove, za katere datoteke velja. *Zbirke SQLite* je maska za datoteke, ki se odprejo kot zbirka podatkov.
+Katere datoteke `F3` pokaže drugače kot njihovo besedilo: Markdown in HTML kot stran, slike kot slike, CSV in TSV kot tabelo ter strukturirane datoteke (JSON, YAML, TOML, XML) kot drevo. Vsaka ima polje za vklop in vrstico [mask datotek](panels.md#datotečne-maske), ki pove, za katere datoteke velja. *Zbirke SQLite* je maska za datoteke, ki se odprejo kot zbirka podatkov.
 
 ## Plošči datotek
 

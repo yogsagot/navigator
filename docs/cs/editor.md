@@ -171,7 +171,7 @@ Server zná také jména v textu: kde je každé definováno, kde je použito a 
 |---|---|
 | `Alt+Down` | Přejde na další problém, za posledním na první; jeho zpráva se mimochodem zobrazí |
 | `Alt+Up` | Přejde na předchozí |
-| `F12` | Přejde tam, kde je definováno jméno pod kurzorem, a otevře jeho soubor, je-li jiný -- v projektu v kartě okna projektu; více míst nabídne v dialogovém okně |
+| `F12` | Přejde tam, kde je definováno jméno pod kurzorem, a otevře jeho soubor, je-li jiný -- v projektu (zásuvný modul *projects*) v kartě okna projektu; více míst nabídne v dialogovém okně |
 | `Shift+F12` | Všechna místa, kde je jméno pod kurzorem použito, v dialogovém okně; vyberte jedno a přejdete na ně |
 | `Ctrl+Alt+Left` | Vrátí se tam, odkud byl proveden poslední `F12` nebo odkaz; znovu pro ten předchozí |
 | `Ctrl+Shift+I` | Co server říká o jméně pod kurzorem -- jeho typ, jeho dokumentaci -- vedle něj, až do další klávesy |

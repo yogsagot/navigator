@@ -19,8 +19,11 @@ verbindingen die u hebt gemaakt, om opnieuw te verbinden; [Verbindingen](connect
 | *GVfs/KIO-link* | Alles wat het bureaublad kan bereiken, zoals een telefoon via MTP of een WebDAV-server |
 
 Een item is grijs als het programma dat het nodig heeft niet is geïnstalleerd; de tooltip noemt het programma.
+[Plug-ins](plugins.md#de-eigen-plug-ins-van-navigator) voegen meer items toe: FTP, SMB, Amazon S3, de remotes van rclone, Docker- en Podman-containers,
+Android-apparaten en andere.
 
-U kunt ook een adres typen waar om een map wordt gevraagd, zoals `sftp://user@host/dir` of `smb://host/share`.
+U kunt ook een adres typen waar om een map wordt gevraagd, zoals `sftp://user@host/dir`, of dat van een plug-in, zoals
+`smb://host/share`.
 
 *Hulpmiddelen > Externe shell* opent een shell op de server, in de container of op het apparaat. *Hulpmiddelen >
 Verbinding verbreken*, `Alt+H`, sluit een verbinding; een paneel dat die toonde, gaat terug naar de schijf.

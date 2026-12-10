@@ -57,10 +57,11 @@ sa kohë shihni tekstin, dhe një klikim mbi të e kalon po ashtu.
 
 ![Një skedar Markdown i shfaqur si faqe: një titull i nënvizuar, një paragraf, një listë me pika dhe një tabelë, dhe {Markdown} në kornizën e poshtme](shots/markup-view.svg)
 
-- **Markdown, reStructuredText dhe HTML** shfaqen si faqe: titujt, listat, tabelat, citimet dhe blloqet e kodit të
+- **Markdown dhe HTML** shfaqen si faqe: titujt, listat, tabelat, citimet dhe blloqet e kodit të
   paraqitura, dhe paragrafët të shtruar sipas gjerësisë së dritares. Terminali juaj mund ta hapë një lidhje në faqe.
   Kërkimi me `F7` kërkon në tekstin e vetë skedarit dhe e tregon vendin në faqe.
-- **Një PDF** shfaqet si teksti i tij, faqe pas faqeje. Figurat në të lihen jashtë, dhe `F7` nuk e gjen tekstin e një
+- Me [shtojcën](plugins.md) *documents*, edhe **skedarët reStructuredText, EPUB, Word dhe OpenDocument** shfaqen si faqe, dhe
+  **një PDF** si teksti i tij, faqe pas faqeje: figurat në të lihen jashtë, dhe `F7` nuk e gjen tekstin e një
   PDF-je, sepse ai është i paketuar brenda skedarit.
 - **Një figurë** vizatohet si figurë në një terminal që mund ta vizatojë, përmes protokollit grafik të kitty-t ose
   sixel. Shumica e llojeve të figurave kërkojnë paketën Python Pillow (`pip install navigator-fm[images]`);
@@ -70,7 +71,7 @@ sa kohë shihni tekstin, dhe një klikim mbi të e kalon po ashtu.
   dhënash](#pema-e-të-dhënave).
 - **Skedarët dBase, SQLite dhe CSV** hapen si [tabelë](#tabelat) regjistrimesh në një dritare më vete.
 
-Një skedar më i madh se 4 MB, ose një PDF ose figurë më e madhe se 64 MB, shfaqet si tekst. Cilësimet
+Një skedar më i madh se 4 MB, ose një figurë më e madhe se 64 MB, shfaqet si tekst. Cilësimet
 [Llojet e shikuesit](settings.md#llojet-e-shikuesit) tregojnë cilat lloje shfaqen në mënyrë të veçantë dhe me cilat maska skedarësh.
 
 ## Shikimi i shpejtë

@@ -16,8 +16,9 @@ Binubuksan ng *Mga Utility > Link* ang panel sa ibang makina o serbisyo. Pinapan
 | *GVfs/KIO link* | Anumang naaabot ng desktop, tulad ng telepono sa MTP o WebDAV server |
 
 Naka-grey ang isang entry kapag hindi naka-install ang program na kailangan nito; pinangangalanan ng tooltip nito ang program.
+Nagdadagdag ang mga [plugin](plugins.md#ang-sariling-mga-plugin-ng-navigator) ng iba pang entry: FTP, SMB, Amazon S3, mga remote ng rclone, mga container ng Docker at Podman, mga Android device at iba pa.
 
-Maaari ka ring mag-type ng address kung saan hinihingi ang direktoryo, tulad ng `sftp://user@host/dir` o `smb://host/share`.
+Maaari ka ring mag-type ng address kung saan hinihingi ang direktoryo, tulad ng `sftp://user@host/dir`, o address ng isang plugin, tulad ng `smb://host/share`.
 
 Binubuksan ng *Mga Utility > Remote shell* ang shell sa server, sa container o sa device. Isinasara ng *Mga Utility > Diskonekta*, `Alt+H`, ang isang koneksyon; ang panel na nagpapakita nito ay bumabalik sa disk.
 

@@ -58,11 +58,12 @@ mentre vedi il testo, e anche un clic su di esso fa passare dall'una all'altro.
 
 ![Un file Markdown mostrato come pagina: un titolo sottolineato, un paragrafo, un elenco puntato e una tabella, e {Markdown} sulla cornice inferiore](shots/markup-view.svg)
 
-- **Markdown, reStructuredText e HTML** sono mostrati come pagina: titoli, elenchi, tabelle, citazioni e blocchi
+- **Markdown e HTML** sono mostrati come pagina: titoli, elenchi, tabelle, citazioni e blocchi
   di codice impaginati, e paragrafi distribuiti sulla larghezza della finestra. Il tuo terminale potrebbe aprire
   un collegamento sulla pagina. La ricerca con `F7` cerca nel testo del file stesso e mostra il punto sulla pagina.
-- **Un PDF** è mostrato come il suo testo, pagina per pagina. Le immagini contenute vengono omesse, e `F7` non
-  trova il testo di un PDF, che è compresso all'interno del file.
+- Con il [plugin](plugins.md) *documents*, anche **i file reStructuredText, EPUB, Word e OpenDocument** sono mostrati come pagina, e
+  **un PDF** come il suo testo, pagina per pagina: le immagini contenute vengono omesse, e `F7` non trova il testo di
+  un PDF, che è compresso all'interno del file.
 - **Un'immagine** è disegnata come immagine su un terminale in grado di farlo, tramite il protocollo grafico di
   kitty o sixel. La maggior parte dei tipi di immagine richiede il pacchetto Python Pillow
   (`pip install navigator-fm[images]`); senza di esso si disegna solo un PNG su kitty. Altrove vengono mostrati i
@@ -72,7 +73,7 @@ mentre vedi il testo, e anche un clic su di esso fa passare dall'una all'altro.
   come [albero dei dati](#lalbero-dei-dati).
 - **I file dBase, SQLite e CSV** si aprono come [tabella](#tabelle) di record in una finestra a sé.
 
-Un file più grande di 4 MB, o un PDF o un'immagine più grande di 64 MB, viene mostrato come testo. Le impostazioni
+Un file più grande di 4 MB, o un'immagine più grande di 64 MB, viene mostrato come testo. Le impostazioni
 [Tipi di visore](settings.md#tipi-di-visore) dicono quali tipi vengono mostrati in modo speciale, e con quali maschere
 di file.
 

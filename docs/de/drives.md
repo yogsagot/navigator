@@ -21,9 +21,11 @@ seinen Dialog.
 
 Ein Eintrag ist ausgegraut, wenn das Programm, das er braucht, nicht installiert ist; sein Tooltip nennt das
 Programm.
+[Plugins](plugins.md#navigators-eigene-plugins) fügen weitere Einträge hinzu: FTP, SMB, Amazon S3, die Remotes von rclone, Docker- und Podman-Container,
+Android-Geräte und andere.
 
-Sie können auch dort, wo nach einem Verzeichnis gefragt wird, eine Adresse eintippen, etwa
-`sftp://user@host/dir` oder `smb://host/share`.
+Sie können auch dort, wo nach einem Verzeichnis gefragt wird, eine Adresse eintippen, etwa `sftp://user@host/dir`,
+oder die eines Plugins, etwa `smb://host/share`.
 
 *Extras > Remote-Shell* öffnet eine Shell auf dem Server, im Container oder auf dem Gerät. *Extras > Trennen*,
 `Alt+H`, schließt eine Verbindung; ein Panel, das sie gezeigt hat, kehrt zur Festplatte zurück.

@@ -53,6 +53,7 @@ Navigator 是為現代終端機重新打造的 DOS Navigator 雙面板檔案管�
 - [設定](settings.md)：選項 > 設定的每一頁
 - [按鍵與顏色](customizing.md)：按鍵繫結、主題的顏色
 - [使用者選單與檔案關聯](user-menu.md)
+- [外掛](plugins.md)：啟用、停用、安裝與刪除外掛，目錄，`nav plugin`
 
 工具：
 

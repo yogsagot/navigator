@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` we `RIGHT` iki paneliň açylýan bukjalary. Biri berilse, iki panel hem şol ýerde açylýar; hiç biri berilmese,
 ikisi hem häzirki bukjada açylýar. Haýsy hem bolsa biri diskden başga ýeriň salgysy bolup biler, meselem
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ýa-da `trash:///`; seret
+`sftp://user@host/dir` ýa-da `trash:///`, ýa-da bir [plaginiň](plugins.md) goşýan salgysy, meselem `ftp://host/`; seret
 [Diskden başga ýerler](drives.md).
 
 Buýruk setirinde berlen opsiýa diňe şol sessiýa üçin ýaramly. Ol [sazlamalardan](settings.md) ileri geçýär we hiç wagt

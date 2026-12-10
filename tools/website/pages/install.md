@@ -52,9 +52,12 @@ exist.
 pipx install navigator-fm
 ```
 
-Four optional extras add more: `navigator-fm[sftp]` (SSH connections), `navigator-fm[smb]` (Windows shares),
-`navigator-fm[keyring]` (passwords in the desktop keyring) and `navigator-fm[images]` (every kind of picture in the
-viewer).
+Three optional extras add more: `navigator-fm[sftp]` (SSH connections), `navigator-fm[keyring]` (passwords in the
+desktop keyring) and `navigator-fm[images]` (every kind of picture in the viewer).
+
+Navigator's own plugins -- FTP, SMB, S3 and rclone drives, containers, git, encryption, projects, the process list,
+services and more -- are not in any of these packages. Install one with `nav plugin install ID` or from *Options >
+Plugins > Catalogue*.
 
 ## Which copy am I running?
 

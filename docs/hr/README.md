@@ -64,6 +64,7 @@ Rad s Navigatorom:
 - [Postavke](settings.md): svaka stranica izbornika Mogućnosti > Postavke
 - [Tipke i boje](customizing.md): prečaci tipkovnice, boje teme
 - [Korisnički izbornik i pridruživanja datoteka](user-menu.md)
+- [Dodaci](plugins.md): omogućavanje, onemogućavanje, instaliranje i uklanjanje, katalog, `nav plugin`
 
 Alati:
 

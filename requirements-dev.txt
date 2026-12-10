@@ -3,7 +3,7 @@
 pytest>=8.0
 # The SFTP drive's tests run against paramiko's own server (tests/sftp_server.py).
 paramiko>=3.4
-# The FTP drive's tests run against pyftpdlib's server (tests/ftp_server.py).
+# The ftp plugin's tests run against pyftpdlib's server (plugins/ftp/tests/ftp_server.py).
 pyftpdlib>=2.0
 # The s3 plugin's tests run against moto's S3 server in a thread (plugins/s3/tests);
 # moto brings boto3, the plugin's dependency.

@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` en `RIGHT` zijn de mappen waarop de twee panelen openen. Met één openen beide panelen daar; met geen openen
 beide op de huidige map. Elk van beide kan een adres zijn van een plaats buiten de schijf, zoals
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` of `trash:///`; zie
+`sftp://user@host/dir` of `trash:///`, of een die een [plug-in](plugins.md) toevoegt, zoals `ftp://host/`; zie
 [Plaatsen buiten de schijf](drives.md).
 
 Een optie die op de opdrachtregel wordt gegeven, geldt alleen voor die sessie. Ze gaat boven de

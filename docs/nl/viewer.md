@@ -58,11 +58,12 @@ is doorgestreept zolang u de tekst ziet, en een klik erop wisselt ook.
 
 ![Een Markdown-bestand getoond als pagina: een onderstreepte kop, een alinea, een lijst met opsommingstekens en een tabel, en {Markdown} op het onderste kader](shots/markup-view.svg)
 
-- **Markdown, reStructuredText en HTML** worden als pagina getoond: koppen, lijsten, tabellen, citaten en
+- **Markdown en HTML** worden als pagina getoond: koppen, lijsten, tabellen, citaten en
   codeblokken opgemaakt, en alinea's doorlopend tot de breedte van het venster. Uw terminal kan een koppeling
   op de pagina openen. Zoeken met `F7` doorzoekt de tekst van het bestand zelf en toont de plaats op de pagina.
-- **Een PDF** wordt getoond als zijn tekst, pagina voor pagina. Afbeeldingen erin worden weggelaten, en `F7`
-  vindt de tekst van een PDF niet, omdat die in het bestand ingepakt zit.
+- Met de [plug-in](plugins.md) *documents* worden ook **reStructuredText-, EPUB-, Word- en OpenDocument-bestanden** als pagina
+  getoond, en **een PDF** als zijn tekst, pagina voor pagina: afbeeldingen erin worden weggelaten, en `F7` vindt de
+  tekst van een PDF niet, omdat die in het bestand ingepakt zit.
 - **Een afbeelding** wordt als afbeelding getekend op een terminal die er een kan tekenen, via het
   grafische protocol van kitty of via sixel. De meeste soorten afbeeldingen hebben het Python-pakket Pillow nodig
   (`pip install navigator-fm[images]`); zonder dat wordt alleen een PNG op kitty getekend. Elders worden de bytes
@@ -72,7 +73,7 @@ is doorgestreept zolang u de tekst ziet, en een klik erop wisselt ook.
   [gegevensboom](#de-gegevensboom).
 - **dBase-, SQLite- en CSV-bestanden** openen als een [tabel](#tabellen) met records in een eigen venster.
 
-Een bestand groter dan 4 MB, of een PDF of afbeelding groter dan 64 MB, wordt als zijn tekst getoond. De
+Een bestand groter dan 4 MB, of een afbeelding groter dan 64 MB, wordt als zijn tekst getoond. De
 instellingen [Viewertypen](settings.md#viewertypen) bepalen welke soorten bijzonder worden getoond, en bij welke
 bestandsmaskers.
 

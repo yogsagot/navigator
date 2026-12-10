@@ -62,6 +62,7 @@ Navigator ilə işləmək:
 - [Parametrlər](settings.md): Seçimlər > Parametrlər-in hər səhifəsi
 - [Düymələr və rənglər](customizing.md): düymə təyinatları, mövzunun rəngləri
 - [İstifadəçi menyusu və fayl əlaqələri](user-menu.md)
+- [Plaginlər](plugins.md): onların aktivləşdirilməsi, deaktivləşdirilməsi, quraşdırılması və silinməsi, kataloq, `nav plugin`
 
 Alətlər:
 

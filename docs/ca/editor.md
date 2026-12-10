@@ -172,7 +172,7 @@ El servidor també coneix els noms del text: on es defineix cadascun, on s'usa, 
 |---|---|
 | `Alt+Down` | Va al problema següent, i en acabar torna al primer; el seu missatge es mostra de passada |
 | `Alt+Up` | Va a l'anterior |
-| `F12` | Va on es defineix el nom que hi ha sota el cursor, obrint-ne el fitxer si és un altre -- en un projecte, en una pestanya de la finestra del projecte; si hi ha diversos llocs s'ofereixen en un quadre |
+| `F12` | Va on es defineix el nom que hi ha sota el cursor, obrint-ne el fitxer si és un altre -- en un projecte (el connector *projects*), en una pestanya de la finestra del projecte; si hi ha diversos llocs s'ofereixen en un quadre |
 | `Shift+F12` | Tots els llocs on s'usa el nom que hi ha sota el cursor, en un quadre; trieu-ne un per anar-hi |
 | `Ctrl+Alt+Left` | Torna al lloc des d'on es va fer l'últim `F12` o referència; de nou per al d'abans |
 | `Ctrl+Shift+I` | Què diu el servidor del nom que hi ha sota el cursor -- el seu tipus, la seva documentació -- al costat, fins a la tecla següent |

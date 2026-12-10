@@ -58,11 +58,12 @@ görürken üstü çizili olur ve üzerine tıklamak da geçiş yapar.
 
 ![Sayfa olarak gösterilen bir Markdown dosyası: altı çizili bir başlık, bir paragraf, madde işaretli bir liste ve bir tablo, alt çerçevede {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText ve HTML** bir sayfa olarak gösterilir: başlıklar, listeler, tablolar, alıntılar ve kod
+- **Markdown ve HTML** bir sayfa olarak gösterilir: başlıklar, listeler, tablolar, alıntılar ve kod
   blokları yerleştirilir, paragraflar pencerenin genişliğine göre akıtılır. Terminaliniz sayfadaki bir bağlantıyı
   açabilir. `F7` ile arama, dosyanın kendi metninde arar ve yeri sayfada gösterir.
-- **Bir PDF**, sayfa sayfa metni olarak gösterilir. İçindeki resimler atlanır ve `F7`, dosyanın içinde paketlenmiş
-  olan PDF metnini bulamaz.
+- *documents* [eklentisiyle](plugins.md) **reStructuredText, EPUB, Word ve OpenDocument dosyaları** da bir sayfa olarak,
+  **bir PDF** ise sayfa sayfa metni olarak gösterilir: içindeki resimler atlanır ve `F7`, dosyanın içinde
+  paketlenmiş olan PDF metnini bulamaz.
 - **Bir resim**, resim çizebilen bir terminalde kitty'nin grafik protokolü ya da sixel üzerinden resim olarak çizilir.
   Çoğu resim türü Python paketi Pillow'u gerektirir (`pip install navigator-fm[images]`); o olmadan yalnızca
   kitty'de bir PNG çizilir. Başka yerlerde resmin baytları gösterilir. Terminale sormak ters giderse,
@@ -71,7 +72,7 @@ görürken üstü çizili olur ve üzerine tıklamak da geçiş yapar.
   ağacı](#veri-ağacı) olarak gösterir.
 - **dBase, SQLite ve CSV dosyaları** kendi penceresinde kayıtlardan oluşan bir [tablo](#tablolar) olarak açılır.
 
-4 MB'tan büyük bir dosya ya da 64 MB'tan büyük bir PDF veya resim, metni olarak gösterilir.
+4 MB'tan büyük bir dosya ya da 64 MB'tan büyük bir resim, metni olarak gösterilir.
 [Görüntüleme türleri](settings.md#görüntüleme-türleri) ayarları hangi türlerin özel olarak, hangi dosya maskeleriyle
 gösterileceğini belirler.
 

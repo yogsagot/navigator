@@ -62,6 +62,7 @@ Navigatoriga töötamine:
 - [Seaded](settings.md): kõik Valikud > Seaded lehed
 - [Klahvid ja värvid](customizing.md): klahviseosed, teema värvid
 - [Kasutajamenüü ja failiseosed](user-menu.md)
+- [Lisamoodulid](plugins.md): lubamine, keelamine, paigaldamine ja eemaldamine, kataloog, `nav plugin`
 
 Tööriistad:
 

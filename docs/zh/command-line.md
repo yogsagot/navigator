@@ -6,7 +6,7 @@
 nav [LEFT] [RIGHT] [options]
 ```
 
-`LEFT` 和 `RIGHT` 是两个面板打开时所在的目录。只给出一个时，两个面板都在那里打开；都不给出时，两个面板都在当前目录打开。二者都可以是磁盘以外某个位置的地址，例如 `sftp://user@host/dir`、`ftp://host/`、`smb://host/share` 或 `trash:///`；参见[磁盘以外的位置](drives.md)。
+`LEFT` 和 `RIGHT` 是两个面板打开时所在的目录。只给出一个时，两个面板都在那里打开；都不给出时，两个面板都在当前目录打开。二者都可以是磁盘以外某个位置的地址，例如 `sftp://user@host/dir` 或 `trash:///`，也可以是[插件](plugins.md)添加的地址，例如 `ftp://host/`；参见[磁盘以外的位置](drives.md)。
 
 命令行上给出的选项只对本次会话有效。它优先于[设置](settings.md)，并且永远不会写回设置。
 

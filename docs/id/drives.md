@@ -20,9 +20,11 @@ Anda buat, untuk tersambung lagi; [Koneksi](connections.md) menjelaskan kotaknya
 
 Sebuah entri ditampilkan kelabu jika program yang diperlukannya tidak terpasang; keterangan alatnya menyebutkan
 program itu.
+[Plugin](plugins.md#plugin-milik-navigator-sendiri) menambahkan entri lain: FTP, SMB, Amazon S3, remote rclone, kontainer Docker dan Podman,
+perangkat Android, dan lainnya.
 
-Anda juga dapat mengetikkan alamat di tempat yang meminta direktori, seperti `sftp://user@host/dir` atau
-`smb://host/share`.
+Anda juga dapat mengetikkan alamat di tempat yang meminta direktori, seperti `sftp://user@host/dir`, atau alamat
+sebuah plugin, seperti `smb://host/share`.
 
 *Utilitas > Shell jarak jauh* membuka shell di server, di dalam kontainer, atau di perangkat. *Utilitas >
 Putuskan*, `Alt+H`, menutup koneksi; panel yang sedang menampilkannya kembali ke disk.

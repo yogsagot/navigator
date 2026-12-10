@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` i `RIGHT` to katalogi, w których otwierają się oba panele. Przy jednym z nich oba panele otwierają się w
 tym katalogu; bez żadnego oba otwierają się w katalogu bieżącym. Każdy może być adresem miejsca innego niż dysk,
-na przykład `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` lub `trash:///`; zob.
+na przykład `sftp://user@host/dir` lub `trash:///`, albo adresem dodanym przez [wtyczkę](plugins.md), jak `ftp://host/`; zob.
 [Miejsca inne niż dysk](drives.md).
 
 Opcja podana w wierszu poleceń obowiązuje tylko w danej sesji. Ma pierwszeństwo przed

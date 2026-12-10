@@ -59,11 +59,12 @@ tant que vous voyez le texte, et un clic dessus bascule aussi.
 
 ![Un fichier Markdown affiché comme une page : un titre souligné, un paragraphe, une liste à puces et un tableau, et {Markdown} sur le cadre du bas](shots/markup-view.svg)
 
-- **Markdown, reStructuredText et HTML** sont affichés comme une page : titres, listes, tableaux, citations et
+- **Markdown et HTML** sont affichés comme une page : titres, listes, tableaux, citations et
   blocs de code mis en page, et paragraphes répartis sur la largeur de la fenêtre. Votre terminal peut ouvrir un
   lien de la page. La recherche avec `F7` porte sur le texte du fichier lui-même et montre l'endroit sur la page.
-- **Un PDF** est affiché comme son texte, page par page. Les images qu'il contient sont omises, et `F7` ne trouve
-  pas le texte d'un PDF, qui est compressé dans le fichier.
+- Avec l'[extension](plugins.md) *documents*, **les fichiers reStructuredText, EPUB, Word et OpenDocument** sont eux aussi affichés
+  comme une page, et **un PDF** comme son texte, page par page : les images qu'il contient sont omises, et `F7` ne
+  trouve pas le texte d'un PDF, qui est compressé dans le fichier.
 - **Une image** est dessinée en tant qu'image sur un terminal capable d'en dessiner, au moyen du protocole graphique
   de kitty ou de sixel. La plupart des types d'image nécessitent le paquet Python Pillow
   (`pip install navigator-fm[images]`) ; sans lui, seul un PNG est dessiné, et seulement sur kitty. Ailleurs, ce
@@ -74,7 +75,7 @@ tant que vous voyez le texte, et un clic dessus bascule aussi.
   d'[arbre de données](#larbre-de-données).
 - **Les fichiers dBase, SQLite et CSV** s'ouvrent en [tableau](#tableaux) d'enregistrements, dans une fenêtre à part.
 
-Un fichier de plus de 4 Mo, ou un PDF ou une image de plus de 64 Mo, est affiché comme son texte. Les réglages
+Un fichier de plus de 4 Mo, ou une image de plus de 64 Mo, est affiché comme son texte. Les réglages
 [Types de vue](settings.md#types-de-vue) indiquent quels types sont affichés à part, et selon quels masques de
 fichiers.
 

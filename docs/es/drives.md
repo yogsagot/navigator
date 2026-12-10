@@ -20,9 +20,11 @@ que ha establecido, para volver a conectarse; [Conexiones](connections.md) descr
 
 Una entrada aparece en gris cuando el programa que necesita no está instalado; su información emergente nombra el
 programa.
+Los [complementos](plugins.md#los-complementos-propios-de-navigator) añaden más entradas: FTP, SMB, Amazon S3, los remotos de rclone, contenedores de Docker y Podman,
+dispositivos Android y otras.
 
-También puede escribir una dirección donde se pide un directorio, como `sftp://user@host/dir` o
-`smb://host/share`.
+También puede escribir una dirección donde se pide un directorio, como `sftp://user@host/dir`, o la de un complemento,
+como `smb://host/share`.
 
 *Utilidades > Shell remoto* abre un shell en el servidor, en el contenedor o en el dispositivo. *Utilidades >
 Desconectar*, `Alt+H`, cierra una conexión; un panel que la mostraba vuelve al disco.

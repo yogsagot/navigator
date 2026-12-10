@@ -19,8 +19,11 @@ gert, til að tengjast aftur; [Tengingar](connections.md) lýsir glugga hennar.
 | *GVfs/KIO-tenging* | Því sem skjáborðið nær til, eins og síma yfir MTP eða WebDAV-netþjóns |
 
 Færsla er grá þegar forritið sem hún þarfnast er ekki uppsett; ábendingin hennar nefnir forritið.
+[Viðbætur](plugins.md#eigin-viðbætur-navigator) bæta við fleiri færslum: FTP, SMB, Amazon S3, fjarhýsingum rclone, Docker- og Podman-gámum,
+Android-tækjum og fleiru.
 
-Þú getur líka skrifað vistfang þar sem beðið er um möppu, eins og `sftp://user@host/dir` eða `smb://host/share`.
+Þú getur líka skrifað vistfang þar sem beðið er um möppu, eins og `sftp://user@host/dir`, eða vistfang viðbótar,
+eins og `smb://host/share`.
 
 *Tól > Fjarskel* opnar skel á netþjóninum, í gámnum eða á tækinu. *Tól > Aftengja*, `Alt+H`, lokar tengingu; spjald
 sem sýndi hana fer aftur á diskinn.

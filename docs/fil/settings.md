@@ -142,8 +142,7 @@ linya, at ang *Strip ng opsyon* ay gaya ng sa editor.
 
 ![Ang Settings box sa pahina nitong Uri ng viewer: bawat uri ng file na espesyal na ipinapakita ng F3, na may box para i-on ito at ang mga file mask nito](shots/settings-viewer-types.svg)
 
-Aling mga file ang ipinapakita ng `F3` bilang iba maliban sa text nila: Markdown, reStructuredText at HTML bilang
-pahina, PDF bilang text nito, mga larawan bilang larawan, CSV at TSV bilang talahanayan, at mga structured na file
+Aling mga file ang ipinapakita ng `F3` bilang iba maliban sa text nila: Markdown at HTML bilang pahina, mga larawan bilang larawan, CSV at TSV bilang talahanayan, at mga structured na file
 (JSON, YAML, TOML, XML) bilang puno. Bawat isa ay may box para i-on ito at isang linya ng
 [mga file mask](panels.md#mga-mask-ng-file) na nagsasabi kung aling mga file ang sakop nito. Ang *Mga SQLite database* ay ang
 mask ng mga file na bubuksan bilang database.

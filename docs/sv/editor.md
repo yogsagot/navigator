@@ -172,7 +172,7 @@ Servern känner också till namnen i texten: var vart och ett definieras, var de
 |---|---|
 | `Alt+Down` | Gå till nästa problem, runt till det första; dess meddelande visas i förbigående |
 | `Alt+Up` | Gå till det föregående |
-| `F12` | Gå dit där namnet vid markören definieras, och öppna dess fil om det är en annan -- i ett projekt i en flik i projektets fönster; flera ställen erbjuds i en dialogruta |
+| `F12` | Gå dit där namnet vid markören definieras, och öppna dess fil om det är en annan -- i ett projekt (tillägget *projects*) i en flik i projektets fönster; flera ställen erbjuds i en dialogruta |
 | `Shift+F12` | Varje ställe där namnet vid markören används, i en dialogruta; välj ett för att gå dit |
 | `Ctrl+Alt+Left` | Gå tillbaka dit där senaste `F12` eller referens togs ifrån; igen för den före |
 | `Ctrl+Shift+I` | Vad servern säger om namnet vid markören -- dess typ, dess dokumentation -- bredvid det, tills nästa tangent |

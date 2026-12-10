@@ -182,7 +182,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - See what a terminal sends while it is in Navigator's modes (raw, mouse, bracketed paste, kitty flags):
   `./venv/bin/python tools/keyprobe.py [--legacy] [--no-mouse]`, `q` twice or Ctrl+C quits -- the way to find out whether a key
   the terminal binds for itself (Ctrl+Shift+V) arrives as a paste or as a key
-- Build the website (Help's pages as static HTML in Navigator's look, `navigator-website` skill):
+- Build the website (Help's pages, and the `plugins/` plugins' manuals under `CODE/plugin_ID/`, as static HTML in
+  Navigator's look, `navigator-website` skill):
   `./venv/bin/python tools/website/build.py [--base-url https://navigatorfm.org/]` into `build/site/`; `--check`
   exits 1 on a broken link or anchor (a test builds two languages). The release workflow publishes it on gh-pages,
   and so does `.github/workflows/site.yml` (by hand, or on a push changing `docs/`, `devdocs/` or `tools/website/`)

@@ -62,6 +62,7 @@ Bekerja dengan Navigator:
 - [Tetapan](settings.md): setiap halaman Pilihan > Tetapan
 - [Kekunci dan warna](customizing.md): kekunci pintas, warna sesuatu tema
 - [Menu pengguna dan perkaitan fail](user-menu.md)
+- [Pemalam](plugins.md): mendayakan, menyahdayakan, memasang dan membuangnya, katalog, `nav plugin`
 
 Alat:
 

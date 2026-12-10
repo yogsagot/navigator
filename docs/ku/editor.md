@@ -140,7 +140,7 @@ Pêşkêşkar navên di nivîsê de jî dizane: li ku hatine pênase kirin, li k
 |---|---|
 | `Alt+Down` | Dibe pirsgirêka paşê, bi dorê ji yekemê dest pê dike; peyama wê di derbasbûnê de tê nîşandan |
 | `Alt+Up` | Dibe ya berê |
-| `F12` | Dibe cihê ku navê di bin nîşankerê de lê hatiye pênase kirin, pelê wî vedike heke yekî din be -- di projeyekê de, di tabekê ya paceya projeyê de; çend cih di qutiyekê de têne pêşkêş kirin |
+| `F12` | Dibe cihê ku navê di bin nîşankerê de lê hatiye pênase kirin, pelê wî vedike heke yekî din be -- di projeyekê de (pêveka *projects*), di tabekê ya paceya projeyê de; çend cih di qutiyekê de têne pêşkêş kirin |
 | `Shift+F12` | Her cihê ku navê di bin nîşankerê de tê bikaranîn, di qutiyekê de; yekê hilbijêre da biçî wî |
 | `Ctrl+Alt+Left` | Vedigere cihê ku `F12` an referansa dawîn jê hat girtin; dîsa ji bo ya berê |
 | `Ctrl+Shift+I` | Pêşkêşkar derbarê navê di bin nîşankerê de çi dibêje -- cureyê wî, belgekirina wî -- li kêleka wî, heta bişkojka paşê |

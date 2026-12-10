@@ -16,8 +16,11 @@ Un panel pode mostrar algo máis que os directorios do seu disco. Estea onde est
 | *Ligazón GVfs/KIO* | O que o escritorio poida alcanzar, como un teléfono por MTP ou un servidor WebDAV |
 
 Unha entrada aparece en gris cando o programa que necesita non está instalado; a súa axuda emerxente nomea o programa.
+Os [complementos](plugins.md#os-complementos-propios-de-navigator) engaden máis entradas: FTP, SMB, Amazon S3, os remotos de rclone, contedores de Docker e
+Podman, dispositivos Android e outros.
 
-Tamén pode escribir un enderezo onde se pide un directorio, como `sftp://user@host/dir` ou `smb://host/share`.
+Tamén pode escribir un enderezo onde se pide un directorio, como `sftp://user@host/dir`, ou o dun complemento,
+como `smb://host/share`.
 
 *Utilidades > Shell remoto* abre un shell no servidor, no contedor ou no dispositivo. *Utilidades > Desconectar*, `Alt+H`, pecha unha conexión; un panel que a mostraba volve ao disco.
 

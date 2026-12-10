@@ -172,7 +172,7 @@ Sunucu metindeki adları da bilir: her birinin nerede tanımlandığını, nered
 |---|---|
 | `Alt+Down` | Sonraki soruna gider, sondan başa döner; iletisi geçerken gösterilir |
 | `Alt+Up` | Bir öncekine gider |
-| `F12` | İmleçteki adın tanımlandığı yere gider, başka bir dosyadaysa onu açar -- bir projede, projenin penceresindeki bir sekmede; birkaç yer varsa bir kutuda sunulur |
+| `F12` | İmleçteki adın tanımlandığı yere gider, başka bir dosyadaysa onu açar -- bir projede (*projects* eklentisi), projenin penceresindeki bir sekmede; birkaç yer varsa bir kutuda sunulur |
 | `Shift+F12` | İmleçteki adın kullanıldığı her yeri bir kutuda gösterir; birini seçince oraya gider |
 | `Ctrl+Alt+Left` | Son `F12`'nin ya da başvurunun alındığı yere geri döner; yeniden basınca bir öncekine |
 | `Ctrl+Shift+I` | Sunucunun imleçteki ad hakkında söylediklerini -- türünü, belgelerini -- bir sonraki tuşa kadar yanında gösterir |

@@ -19,8 +19,11 @@ qoşulmaların siyahısını saxlayır; onun pəncərəsi [Bağlantılar](connec
 | *GVfs/KIO bağlantısı* | İş masasının çata bildiyi hər şey, məsələn MTP ilə telefon və ya WebDAV serveri |
 
 Bəndin ehtiyac duyduğu proqram quraşdırılmayıbsa, o boz olur; alət məsləhəti proqramın adını göstərir.
+[Plaginlər](plugins.md#navigator-un-öz-plaginləri) daha çox bənd əlavə edir: FTP, SMB, Amazon S3, rclone-un uzaq yaddaşları, Docker və Podman konteynerləri,
+Android cihazları və başqaları.
 
-Qovluq soruşulan yerdə ünvan da yaza bilərsiniz, məsələn `sftp://user@host/dir` və ya `smb://host/share`.
+Qovluq soruşulan yerdə ünvan da yaza bilərsiniz, məsələn `sftp://user@host/dir`, yaxud plaginin
+ünvanını, məsələn `smb://host/share`.
 
 *Utilitlər > Uzaq shell* serverdə, konteynerdə və ya cihazda shell açır. *Utilitlər > Ayrıl*, `Alt+H`, bağlantını
 bağlayır; onu göstərən panel diskə qayıdır.

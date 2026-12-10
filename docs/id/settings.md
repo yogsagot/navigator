@@ -140,8 +140,7 @@ opsi* sama seperti milik editor.
 
 ![Kotak Pengaturan pada halaman Jenis penampil: setiap jenis berkas yang ditampilkan F3 secara khusus, dengan kotak centang untuk mengaktifkannya dan masker berkasnya](shots/settings-viewer-types.svg)
 
-Berkas mana yang ditampilkan `F3` sebagai sesuatu selain teksnya: Markdown, reStructuredText dan HTML sebagai
-halaman, PDF sebagai teksnya, gambar sebagai gambar, CSV dan TSV sebagai tabel, dan berkas terstruktur (JSON,
+Berkas mana yang ditampilkan `F3` sebagai sesuatu selain teksnya: Markdown dan HTML sebagai halaman, gambar sebagai gambar, CSV dan TSV sebagai tabel, dan berkas terstruktur (JSON,
 YAML, TOML, XML) sebagai pohon. Masing-masing memiliki kotak centang untuk mengaktifkannya dan baris
 [masker berkas](panels.md#masker-berkas) yang menyatakan berkas mana yang dicakupnya. *Basis data SQLite* adalah
 masker untuk berkas yang dibuka sebagai basis data.

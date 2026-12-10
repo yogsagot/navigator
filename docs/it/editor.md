@@ -171,7 +171,7 @@ Il server conosce anche i nomi nel testo: dove ciascuno è definito, dove è usa
 |---|---|
 | `Alt+Down` | Va al problema successivo, ripartendo dal primo; il suo messaggio appare di passaggio |
 | `Alt+Up` | Va a quello precedente |
-| `F12` | Va dove è definito il nome sotto il cursore, aprendone il file se è un altro -- in un progetto, in una scheda della finestra del progetto; più punti vengono proposti in un riquadro |
+| `F12` | Va dove è definito il nome sotto il cursore, aprendone il file se è un altro -- in un progetto (plugin *projects*), in una scheda della finestra del progetto; più punti vengono proposti in un riquadro |
 | `Shift+F12` | Ogni punto in cui è usato il nome sotto il cursore, in un riquadro; scegline uno per andarci |
 | `Ctrl+Alt+Left` | Torna al punto da cui si è partiti con l'ultimo `F12` o riferimento; di nuovo per quello prima |
 | `Ctrl+Shift+I` | Ciò che il server dice del nome sotto il cursore -- il suo tipo, la sua documentazione -- accanto a esso, fino al tasto successivo |

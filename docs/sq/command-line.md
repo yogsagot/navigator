@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` dhe `RIGHT` janë dosjet ku hapen dy panelet. Me një të vetme, të dy panelet hapen aty; pa asnjë, të dy
 hapen në dosjen aktuale. Secila mund të jetë adresë e një vendi tjetër nga disku, si
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ose `trash:///`; shih
+`sftp://user@host/dir` ose `trash:///`, ose një që shton një [shtojcë](plugins.md), si `ftp://host/`; shih
 [Vende të tjera nga disku](drives.md).
 
 Një opsion i dhënë në rreshtin e komandave vlen vetëm për atë seancë. Ai ka përparësi mbi

@@ -20,8 +20,10 @@ você fez, para conectar de novo; [Conexões](connections.md) descreve a sua cai
 
 Um item aparece acinzentado quando o programa de que ele precisa não está instalado; a sua dica de ferramenta diz
 o nome do programa.
+[Plugins](plugins.md#os-plugins-do-próprio-navigator) acrescentam mais itens: FTP, SMB, Amazon S3, os remotos do rclone, contêineres Docker e Podman, dispositivos
+Android e outros.
 
-Você também pode digitar um endereço onde um diretório é pedido, como `sftp://user@host/dir` ou
+Você também pode digitar um endereço onde um diretório é pedido, como `sftp://user@host/dir`, ou o de um plugin, como
 `smb://host/share`.
 
 *Utilitários > Shell remoto* abre um shell no servidor, no contêiner ou no dispositivo. *Utilitários >

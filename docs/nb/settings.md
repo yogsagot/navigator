@@ -135,10 +135,10 @@ redigererens.
 
 ![Innstillinger-boksen på siden Visningstyper: hver filtype F3 viser spesielt, med en boks for å slå den på og filmaskene sine](shots/settings-viewer-types.svg)
 
-Hvilke filer `F3` viser som noe annet enn teksten sin: Markdown, reStructuredText og HTML som en side, PDF som
-teksten sin, bilder som bilder, CSV og TSV som en tabell, og strukturerte filer (JSON, YAML, TOML, XML) som et
-tre. Hver har en boks for å slå den på og en linje med [filmasker](panels.md#filmasker) som sier hvilke filer den
-gjelder for. *SQLite-databaser* er masken for filer som skal åpnes som en database.
+Hvilke filer `F3` viser som noe annet enn teksten sin: Markdown og HTML som en side, bilder som bilder, CSV og TSV som
+en tabell, og strukturerte filer (JSON, YAML, TOML, XML) som et tre. Hver har en boks for å slå den på og en linje med
+[filmasker](panels.md#filmasker) som sier hvilke filer den gjelder for. *SQLite-databaser* er masken for filer som
+skal åpnes som en database.
 
 ## Filpaneler
 

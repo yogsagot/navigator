@@ -64,6 +64,7 @@ Bekerja dengan Navigator:
 - [Pengaturan](settings.md): setiap halaman Opsi > Pengaturan
 - [Tombol dan warna](customizing.md): tombol pintas, warna sebuah tema
 - [Menu pengguna dan asosiasi berkas](user-menu.md)
+- [Plugin](plugins.md): mengaktifkan, menonaktifkan, memasang, dan menghapusnya, katalog, `nav plugin`
 
 Alat:
 

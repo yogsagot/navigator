@@ -174,7 +174,7 @@ Serverul cunoaște și numele din text: unde este definit fiecare, unde este fol
 |---|---|
 | `Alt+Down` | Merge la următoarea problemă, revenind la prima; mesajul ei apare în treacăt |
 | `Alt+Up` | Merge la cea dinainte |
-| `F12` | Merge acolo unde este definit numele de la cursor, deschizându-i fișierul dacă este altul -- într-un proiect, într-o filă a ferestrei proiectului; mai multe locuri sunt oferite într-o casetă |
+| `F12` | Merge acolo unde este definit numele de la cursor, deschizându-i fișierul dacă este altul -- într-un proiect (pluginul *projects*), într-o filă a ferestrei proiectului; mai multe locuri sunt oferite într-o casetă |
 | `Shift+F12` | Fiecare loc în care este folosit numele de la cursor, într-o casetă; alegeți unul pentru a merge la el |
 | `Ctrl+Alt+Left` | Se întoarce acolo de unde a fost făcut ultimul `F12` sau ultima referință; din nou, pentru cel dinainte |
 | `Ctrl+Shift+I` | Ce spune serverul despre numele de la cursor -- tipul său, documentația -- alături de el, până la următoarea tastă |

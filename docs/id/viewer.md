@@ -58,10 +58,11 @@ Anda melihat teksnya, dan mengekliknya juga beralih.
 
 ![Berkas Markdown ditampilkan sebagai halaman: judul bergaris bawah, sebuah paragraf, daftar berbutir dan tabel, serta {Markdown} pada bingkai bawah](shots/markup-view.svg)
 
-- **Markdown, reStructuredText, dan HTML** ditampilkan sebagai halaman: judul, daftar, tabel, kutipan, dan blok
+- **Markdown dan HTML** ditampilkan sebagai halaman: judul, daftar, tabel, kutipan, dan blok
   kode ditata, dan paragraf dialirkan selebar jendela. Terminal Anda mungkin dapat membuka tautan di halaman itu.
   Pencarian dengan `F7` mencari di teks berkas itu sendiri dan menunjukkan tempatnya di halaman.
-- **PDF** ditampilkan sebagai teksnya, halaman demi halaman. Gambar di dalamnya dilewati, dan `F7` tidak menemukan
+- Dengan [plugin](plugins.md) *documents*, **berkas reStructuredText, EPUB, Word, dan OpenDocument** juga ditampilkan sebagai
+  halaman, dan **PDF** sebagai teksnya, halaman demi halaman: gambar di dalamnya dilewati, dan `F7` tidak menemukan
   teks PDF, yang tersimpan terkompresi di dalam berkas.
 - **Gambar** digambar sebagai gambar pada terminal yang mampu, melalui protokol grafis kitty atau sixel.
   Sebagian besar jenis gambar memerlukan paket Python Pillow (`pip install navigator-fm[images]`); tanpanya hanya
@@ -71,7 +72,7 @@ Anda melihat teksnya, dan mengekliknya juga beralih.
   data](#pohon-data).
 - **Berkas dBase, SQLite, dan CSV** dibuka sebagai [tabel](#tabel) catatan di jendelanya sendiri.
 
-Berkas yang lebih besar dari 4 MB, atau PDF atau gambar yang lebih besar dari 64 MB, ditampilkan sebagai teksnya.
+Berkas yang lebih besar dari 4 MB, atau gambar yang lebih besar dari 64 MB, ditampilkan sebagai teksnya.
 Pengaturan [Jenis penampil](settings.md#jenis-penampil) menentukan jenis mana yang ditampilkan secara khusus, dan
 dengan masker berkas apa.
 

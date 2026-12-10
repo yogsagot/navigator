@@ -64,6 +64,7 @@ Puna me Navigator:
 - [Cilësimet](settings.md): çdo faqe e Opsione > Cilësimet
 - [Tastet dhe ngjyrat](customizing.md): tastet e shkurtra, ngjyrat e një teme
 - [Menyja e përdoruesit dhe lidhjet e skedarëve](user-menu.md)
+- [Shtojcat](plugins.md): aktivizimi, çaktivizimi, instalimi dhe heqja e tyre, katalogu, `nav plugin`
 
 Mjetet:
 

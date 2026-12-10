@@ -7,7 +7,7 @@ Source: [`navml/widgets/tab_strip/tab_strip.py`](https://github.com/yogsagot/nav
 A row of tabs, one a document, each with its own close mark -- a component in Python alone.
 
 Not Turbo Vision's or DOS Navigator's, which had neither tabs nor more than a
-file a window: what a project's editor window (`ProjectWindow`) shows above
+file a window: what a project's editor window (the projects plugin's `ProjectWindow`) shows above
 its text.  [`TabView`](../dialog/tab_view/tab_view.md#tabview) is a dialog's pages
 and owns them; this owns nothing but its captions, and says what the mouse
 asked for as events, for the window to act on:

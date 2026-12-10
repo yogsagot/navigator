@@ -19,9 +19,11 @@ tilkoblingene du har gjort, slik at du kan koble til igjen; [Tilkoblinger](conne
 | *GVfs/KIO-kobling* | Det skrivebordet kan nå, for eksempel en telefon over MTP eller en WebDAV-server |
 
 En oppføring er grået ut når programmet den trenger, ikke er installert; verktøytipset navngir programmet.
+[Programtillegg](plugins.md#navigators-egne-programtillegg) legger til flere oppføringer: FTP, SMB, Amazon S3, rclones fjernlagre, Docker- og Podman-containere,
+Android-enheter og andre.
 
-Du kan også skrive en adresse der en mappe etterspørres, for eksempel `sftp://user@host/dir` eller
-`smb://host/share`.
+Du kan også skrive en adresse der en mappe etterspørres, for eksempel `sftp://user@host/dir`, eller et
+programtilleggs, for eksempel `smb://host/share`.
 
 *Verktøy > Eksternt skall* åpner et skall på serveren, i containeren eller på enheten. *Verktøy > Koble fra*,
 `Alt+H`, lukker en tilkobling; et panel som viste den, går tilbake til disken.

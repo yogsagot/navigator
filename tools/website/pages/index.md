@@ -4,8 +4,9 @@
 
 Navigator (`nav`) brings back the desktop of overlapping windows from 1990s DOS Navigator, over a console that is
 always there behind it (`Ctrl+O`). Its menus, panels, viewer, editor, dialogs, key bindings and colour palettes are
-transcribed from the original Pascal source. Around that core it reaches what a file manager needs today: servers and
-cloud storage, containers and phones, archives of every common kind, PDFs and pictures, and sixty-three languages.
+transcribed from the original Pascal source. Around that core it reaches what a file manager needs today: servers over
+SSH, phones and everything the desktop mounts, archives of every common kind, pictures, and sixty-three languages --
+and plugins for cloud storage, containers, git and much more.
 
 ![Navigator's desktop: two file panels, the About box over them, the command line and the key bar](/docs/screenshot.svg)
 

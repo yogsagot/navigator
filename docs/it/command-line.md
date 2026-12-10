@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` e `RIGHT` sono le directory su cui si aprono i due pannelli. Con una sola, entrambi i pannelli si aprono lì;
 con nessuna, entrambi si aprono sulla directory corrente. Ciascuna può essere l'indirizzo di un luogo diverso dal
-disco, come `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` o `trash:///`; vedi
+disco, come `sftp://user@host/dir` o `trash:///`, o uno aggiunto da un [plugin](plugins.md), come `ftp://host/`; vedi
 [Luoghi diversi dal disco](drives.md).
 
 Un'opzione data sulla riga di comando vale solo per quella sessione. Prevale sulle

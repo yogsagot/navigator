@@ -55,10 +55,11 @@ apakšejā rūmī, pīmāram `{Markdown}`, ir puorsvytruota, kamēr radzams teks
 
 ![Markdown fails, rōdeits kai lopa: pasvytruots viersroksts, rindkopa, saraksts ar aplim un tabula, un {Markdown} apakšejā rūmī](shots/markup-view.svg)
 
-- **Markdown, reStructuredText un HTML** teik rōdeiti kai lopa: viersroksti, saraksti, tabulys, citati un kodu bloki ir izkōrtuoti,
+- **Markdown un HTML** teik rōdeiti kai lopa: viersroksti, saraksti, tabulys, citati un kodu bloki ir izkōrtuoti,
   rindkopys saguldeitys pa lūga plotumu. Termināls var attaiseit saiti lopā.
   Meklešona ar `F7` meklej faila pošā tekstā un ruoda vītu lopā.
-- **PDF** teik rōdeits kai teksts, lopu pa lopai. Attāli tymā teik izlaisti, un `F7` PDF tekstu naatrūn, jo tys ir
+- Ar [spraudni](plugins.md) *documents* **reStructuredText, EPUB, Word un OpenDocument faili** ari teik rōdeiti kai lopa, a **PDF**
+  kai teksts, lopu pa lopai: attāli tymā teik izlaisti, un `F7` PDF tekstu naatrūn, jo tys ir
   saspīsts failā.
 - **Attāls** teik zeimāts kai attāls terminālā, kas var zeimēt, ar kitty grafikys protokolu voi sixel. Lelokajai daļai
   attālu vajag Python pakotni Pillow (`pip install navigator-fm[images]`);
@@ -68,7 +69,7 @@ apakšejā rūmī, pīmāram `{Markdown}`, ir puorsvytruota, kamēr radzams teks
   kūku](#datu-kūks).
 - **dBase, SQLite un CSV faili** attaisās kai īrakstu [tabula](#tabulys) sovā lūgā.
 
-Fails, kas leluoks par 4 MB, voi PDF voi attāls, kas leluoks par 64 MB, teik rōdeits kai teksts. Īstatejumu
+Fails, kas leluoks par 4 MB, voi attāls, kas leluoks par 64 MB, teik rōdeits kai teksts. Īstatejumu
 [Skotuoja tipi](settings.md#skotuoja-tipi) pasaka, kuri veidi teik rōdeiti ipaši un pa kurom failu maskom.
 
 ## Uotrais apsavērums

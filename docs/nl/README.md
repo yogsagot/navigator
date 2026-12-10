@@ -65,6 +65,7 @@ Werken met Navigator:
 - [Instellingen](settings.md): elke pagina van Opties > Instellingen
 - [Toetsen en kleuren](customizing.md): toetsenbindingen, de kleuren van een thema
 - [Het gebruikersmenu en bestandskoppelingen](user-menu.md)
+- [Plug-ins](plugins.md): in- en uitschakelen, installeren en verwijderen, de catalogus, `nav plugin`
 
 Hulpmiddelen:
 

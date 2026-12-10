@@ -140,11 +140,10 @@ is als die van de editor.
 
 ![Het venster Instellingen op de pagina Viewertypen: elk soort bestand dat F3 op een bijzondere manier toont, met een vakje om het aan te zetten en de bestandsmaskers ervan](shots/settings-viewer-types.svg)
 
-Welke bestanden `F3` anders toont dan als hun tekst: Markdown, reStructuredText en HTML als pagina, PDF als zijn
-tekst, afbeeldingen als afbeeldingen, CSV en TSV als tabel, en gestructureerde bestanden (JSON, YAML, TOML, XML)
-als boom. Elk heeft een vakje om het aan te zetten en een regel met [bestandsmaskers](panels.md#bestandsmaskers) die
-zegt op welke bestanden het van toepassing is. *SQLite-databases* is het masker voor bestanden die als database
-moeten openen.
+Welke bestanden `F3` anders toont dan als hun tekst: Markdown en HTML als pagina, afbeeldingen als afbeeldingen, CSV
+en TSV als tabel, en gestructureerde bestanden (JSON, YAML, TOML, XML) als boom. Elk heeft een vakje om het aan te
+zetten en een regel met [bestandsmaskers](panels.md#bestandsmaskers) die zegt op welke bestanden het van toepassing
+is. *SQLite-databases* is het masker voor bestanden die als database moeten openen.
 
 ## Bestandspanelen
 

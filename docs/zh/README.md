@@ -53,6 +53,7 @@ Navigator 是为现代终端重新打造的 DOS Navigator 双面板文件管理�
 - [设置](settings.md)：选项 > 设置 的每一页
 - [按键和颜色](customizing.md)：键绑定、主题的颜色
 - [用户菜单和文件关联](user-menu.md)
+- [插件](plugins.md)：启用、禁用、安装和删除插件，目录，`nav plugin`
 
 工具：
 

@@ -18,9 +18,11 @@ sarakstu, lai pieslēgtos atkal; [Savienojumi](connections.md) apraksta tā lodz
 | *GVfs/KIO savienojums* | Visu, ko var sasniegt darbvirsma, piemēram, tālruni pār MTP vai WebDAV serveri |
 
 Ieraksts ir pelēks, ja tam vajadzīgā programma nav instalēta; tā rīka padoms nosauc programmu.
+[Spraudņi](plugins.md#paša-navigator-spraudņi) pievieno vēl citus ierakstus: FTP, SMB, Amazon S3, rclone attālās krātuves, Docker un Podman konteinerus,
+Android ierīces un citus.
 
-Adresi var ierakstīt arī tur, kur tiek prasīta direktorija, piemēram, `sftp://user@host/dir` vai
-`smb://host/share`.
+Adresi var ierakstīt arī tur, kur tiek prasīta direktorija, piemēram, `sftp://user@host/dir`, vai kāda spraudņa
+adresi, piemēram, `smb://host/share`.
 
 *Rīki > Attālā čaula* atver čaulu serverī, konteinerā vai ierīcē. *Rīki > Atvienot*, `Alt+H`, aizver savienojumu;
 panelis, kas to rādīja, atgriežas uz disku.

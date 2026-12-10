@@ -59,6 +59,7 @@ Làm việc với Navigator:
 - [Cài đặt](settings.md): mọi trang của Tùy chọn > Cài đặt
 - [Phím và màu sắc](customizing.md): phím tắt, màu sắc của một chủ đề
 - [Menu người dùng và liên kết kiểu tệp](user-menu.md)
+- [Plugin](plugins.md): bật, tắt, cài đặt và gỡ bỏ chúng, danh mục, `nav plugin`
 
 Công cụ:
 

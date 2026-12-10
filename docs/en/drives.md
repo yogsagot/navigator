@@ -19,8 +19,10 @@ have made, to connect again; [Connections](connections.md) describes its box.
 | *GVfs/KIO link* | Whatever the desktop can reach, such as a phone over MTP or a WebDAV server |
 
 An entry is greyed when the program it needs is not installed; its tooltip names the program.
+[Plugins](plugins.md#navigators-own-plugins) add more entries: FTP, SMB, Amazon S3, rclone's remotes, Docker and
+Podman containers, Android devices and others.
 
-You can also type an address where a directory is asked for, such as `sftp://user@host/dir` or
+You can also type an address where a directory is asked for, such as `sftp://user@host/dir`, or a plugin's, such as
 `smb://host/share`.
 
 *Utilities > Remote shell* opens a shell on the server, in the container or on the device. *Utilities >

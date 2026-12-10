@@ -173,7 +173,7 @@ Server pozná aj názvy v texte: kde je každý definovaný, kde sa používa a 
 |---|---|
 | `Alt+Down` | Prejde na ďalší problém, dokola k prvému; jeho správa sa mimochodom zobrazí |
 | `Alt+Up` | Prejde na predchádzajúci |
-| `F12` | Prejde tam, kde je definovaný názov pri kurzore, a ak je v inom súbore, otvorí ho -- v projekte na karte okna projektu; viac miest sa ponúkne v dialógovom okne |
+| `F12` | Prejde tam, kde je definovaný názov pri kurzore, a ak je v inom súbore, otvorí ho -- v projekte (zásuvný modul *projects*) na karte okna projektu; viac miest sa ponúkne v dialógovom okne |
 | `Shift+F12` | Každé miesto, kde sa názov pri kurzore používa, v dialógovom okne; vyberte jedno a prejdite naň |
 | `Ctrl+Alt+Left` | Vráti sa tam, odkiaľ sa naposledy použilo `F12` alebo odkaz; opakovaním k tomu predtým |
 | `Ctrl+Shift+I` | Čo hovorí server o názve pri kurzore -- jeho typ, dokumentáciu -- vedľa neho, až do ďalšieho klávesu |

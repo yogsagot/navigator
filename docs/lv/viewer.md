@@ -57,11 +57,12 @@ tekstu, un arī klikšķis uz tās pārslēdz.
 
 ![Markdown fails parādīts kā lapa: pasvītrots virsraksts, rindkopa, saraksts ar punktiem un tabula, un {Markdown} apakšējā rāmī](shots/markup-view.svg)
 
-- **Markdown, reStructuredText un HTML** tiek rādīti kā lapa: virsraksti, saraksti, tabulas, citāti un koda bloki
+- **Markdown un HTML** tiek rādīti kā lapa: virsraksti, saraksti, tabulas, citāti un koda bloki
   izkārtoti, un rindkopas pielāgotas loga platumam. Jūsu terminālis var atvērt lapā esošu saiti.
   Meklēšana ar `F7` meklē paša faila tekstā un parāda atrasto vietu lapā.
-- **PDF** tiek rādīts kā tā teksts, lapu pa lapai. Attēli tajā tiek izlaisti, un `F7` neatrod PDF tekstu, kas faila
-  iekšienē ir saspiests.
+- Ar [spraudni](plugins.md) *documents* kā lapa tiek rādīti arī **reStructuredText, EPUB, Word un OpenDocument faili**, bet **PDF**
+  — kā tā teksts, lapu pa lapai: attēli tajā tiek izlaisti, un `F7` neatrod PDF tekstu, kas faila iekšienē ir
+  saspiests.
 - **Attēls** tiek uzzīmēts kā attēls terminālī, kas to prot, ar kitty grafikas protokolu vai sixel. Vairumam attēlu
   veidu vajag Python pakotni Pillow (`pip install navigator-fm[images]`); bez tās tiek zīmēts tikai PNG kitty
   terminālī. Citur tiek rādīti attēla baiti. `--graphics` [komandrindā](command-line.md#krāsas-un-rakstzīmes)
@@ -70,7 +71,7 @@ tekstu, un arī klikšķis uz tās pārslēdz.
   koku](#datu-koks).
 - **dBase, SQLite un CSV faili** atveras kā ierakstu [tabula](#tabulas) savā logā.
 
-Fails, kas lielāks par 4 MB, vai PDF vai attēls, kas lielāks par 64 MB, tiek rādīts kā teksts. Iestatījumi
+Fails, kas lielāks par 4 MB, vai attēls, kas lielāks par 64 MB, tiek rādīts kā teksts. Iestatījumi
 [Skatītāja tipi](settings.md#skatītāja-tipi) nosaka, kurus veidus rādīt īpaši un pēc kādām failu maskām.
 
 ## Ātrā apskate

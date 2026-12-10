@@ -171,7 +171,7 @@ Máy chủ cũng biết các tên trong văn bản: mỗi tên được định 
 |---|---|
 | `Alt+Down` | Đến vấn đề tiếp theo, quay vòng về vấn đề đầu tiên; thông báo của nó hiện thoáng qua |
 | `Alt+Up` | Đến vấn đề trước đó |
-| `F12` | Đến nơi tên dưới con trỏ được định nghĩa, mở tệp của nó nếu đó là tệp khác -- trong một dự án, thì trong một thẻ của cửa sổ dự án; nếu có nhiều nơi, chúng được đưa ra trong một hộp thoại |
+| `F12` | Đến nơi tên dưới con trỏ được định nghĩa, mở tệp của nó nếu đó là tệp khác -- trong một dự án (plugin *projects*), thì trong một thẻ của cửa sổ dự án; nếu có nhiều nơi, chúng được đưa ra trong một hộp thoại |
 | `Shift+F12` | Mọi nơi tên dưới con trỏ được dùng, trong một hộp thoại; chọn một nơi để đến đó |
 | `Ctrl+Alt+Left` | Quay lại nơi đã rời đi ở lần `F12` hoặc tham chiếu gần nhất; nhấn lần nữa để về nơi trước đó |
 | `Ctrl+Shift+I` | Những gì máy chủ nói về tên dưới con trỏ -- kiểu của nó, tài liệu của nó -- hiện bên cạnh, cho tới phím kế tiếp |

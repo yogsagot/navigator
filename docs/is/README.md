@@ -61,6 +61,7 @@ Að vinna með Navigator:
 - [Stillingar](settings.md): hver síða í Valkostir > Stillingar
 - [Lyklar og litir](customizing.md): flýtilyklar, litir þema
 - [Notandavalmyndin og skráatengsl](user-menu.md)
+- [Viðbætur](plugins.md): að virkja þær, óvirkja, setja upp og fjarlægja, safnið, `nav plugin`
 
 Tól:
 

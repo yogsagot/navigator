@@ -19,8 +19,10 @@ da ku dîsa girê bidî; [Girêdan](connections.md) qutiya wê vedibêje.
 | *Girêdana GVfs/KIO* | Tiştê ku sermase digihîje wî, wekî telefonek bi MTP an serverekî WebDAV |
 
 Tomar gewr e gava bernameya ku pê divê sazkirî nîne; şîreya wê navê bernameyê dide.
+[Pêvek](plugins.md#pêvekên-navigator-bi-xwe) tomarên din lê zêde dikin: FTP, SMB, Amazon S3, cihên dûr ên rclone, konteynerên Docker û
+Podman, amûrên Android û yên din.
 
-Tu dikarî navnîşanekê jî binivîsî li cihê ku peldankek tê xwestin, wekî `sftp://user@host/dir` an
+Tu dikarî navnîşanekê jî binivîsî li cihê ku peldankek tê xwestin, wekî `sftp://user@host/dir`, an ya pêvekekê, wekî
 `smb://host/share`.
 
 *Amûr > Şêla dûr* şêlekê li ser server, di konteynerê de an li ser amûrê vedike. *Amûr > Qet bike*, `Alt+H`, girêdanekê

@@ -174,7 +174,7 @@ Seva pia inajua majina yaliyo kwenye maandishi: kila moja linapofafanuliwa, lina
 |---|---|
 | `Alt+Down` | Nenda kwenye tatizo linalofuata, ukirudi kwa la kwanza; ujumbe wake huonyeshwa ukipita |
 | `Alt+Up` | Nenda kwenye lile la kabla |
-| `F12` | Nenda mahali ambapo jina lililo kwenye kielekezi linafafanuliwa, ukifungua faili yake ikiwa ni nyingine -- katika mradi, kwenye kichupo cha dirisha la mradi; mahali kadhaa hutolewa kwenye kisanduku |
+| `F12` | Nenda mahali ambapo jina lililo kwenye kielekezi linafafanuliwa, ukifungua faili yake ikiwa ni nyingine -- katika mradi (programu-jalizi ya *projects*), kwenye kichupo cha dirisha la mradi; mahali kadhaa hutolewa kwenye kisanduku |
 | `Shift+F12` | Kila mahali ambapo jina lililo kwenye kielekezi linatumika, kwenye kisanduku; chagua kimoja ili kwenda huko |
 | `Ctrl+Alt+Left` | Rudi mahali ambapo `F12` au rejeleo la mwisho lilichukuliwa; tena kwa lile la kabla |
 | `Ctrl+Shift+I` | Seva inachosema kuhusu jina lililo kwenye kielekezi -- aina yake, nyaraka zake -- kando yake, hadi kitufe kinachofuata |

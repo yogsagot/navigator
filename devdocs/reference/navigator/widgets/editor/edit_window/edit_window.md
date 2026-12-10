@@ -69,7 +69,7 @@ property area_left: 1
 
 Where the edit area (the gutter, then the text) starts inside the
 frame: the frame's own column and row here, further in for a window
-that puts something beside or above it (`ProjectWindow`'s tree and
+that puts something beside or above it (the projects plugin's `ProjectWindow`: its tree and
 tab strip).
 
 #### `EditWindow.area_top`

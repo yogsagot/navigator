@@ -19,9 +19,11 @@ naredili, da se lahko znova povežete; njegovo okno opisujejo [Povezave](connect
 | *Povezava GVfs/KIO* | Karkoli, kar doseže namizje, na primer telefon prek MTP ali strežnik WebDAV |
 
 Vnos je zatemnjen, kadar program, ki ga potrebuje, ni nameščen; njegov namig imenuje program.
+[Vtičniki](plugins.md#navigatorjevi-lastni-vtičniki) dodajo še druge vnose: FTP, SMB, Amazon S3, oddaljene shrambe rclone, vsebnike Docker in Podman,
+naprave Android in drugo.
 
-Naslov lahko vtipkate tudi tam, kjer se zahteva mapa, na primer `sftp://user@host/dir` ali
-`smb://host/share`.
+Naslov lahko vtipkate tudi tam, kjer se zahteva mapa, na primer `sftp://user@host/dir`, ali naslov vtičnika,
+kot je `smb://host/share`.
 
 *Orodja > Oddaljena lupina* odpre lupino na strežniku, v vsebniku ali na napravi. *Orodja > Prekini povezavo*,
 `Alt+H`, zapre povezavo; plošča, ki jo je prikazovala, se vrne na disk.

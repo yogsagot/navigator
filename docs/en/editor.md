@@ -169,7 +169,7 @@ The server also knows the names in the text: where each is defined, where it is 
 |---|---|
 | `Alt+Down` | Go to the next problem, round to the first; its message shows in passing |
 | `Alt+Up` | Go to the one before |
-| `F12` | Go to where the name at the cursor is defined, opening its file if it is another -- in a project, in a tab of the project's window; several places are offered in a box |
+| `F12` | Go to where the name at the cursor is defined, opening its file if it is another -- in a project (the *projects* plugin), in a tab of the project's window; several places are offered in a box |
 | `Shift+F12` | Every place the name at the cursor is used, in a box; choose one to go to it |
 | `Ctrl+Alt+Left` | Go back to where the last `F12` or reference was taken from; again for the one before |
 | `Ctrl+Shift+I` | What the server says about the name at the cursor -- its type, its documentation -- beside it, until the next key |

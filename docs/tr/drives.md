@@ -19,8 +19,11 @@ bağlantıların bir listesini tutar; kutusunu [Bağlantılar](connections.md) a
 | *GVfs/KIO bağlantısı* | Masaüstünün ulaşabildiği her şey, örneğin MTP üzerinden bir telefon ya da bir WebDAV sunucusu |
 
 Gerektirdiği program kurulu olmadığında bir öğe soluk gösterilir; ipucu o programın adını verir.
+[Eklentiler](plugins.md#navigatorın-kendi-eklentileri) başka öğeler de ekler: FTP, SMB, Amazon S3, rclone'un uzak depoları, Docker ve Podman kapsayıcıları,
+Android aygıtları ve diğerleri.
 
-Bir dizin istenen yere `sftp://user@host/dir` ya da `smb://host/share` gibi bir adres de yazabilirsiniz.
+Bir dizin istenen yere `sftp://user@host/dir` gibi bir adres ya da bir eklentinin `smb://host/share` gibi bir
+adresini de yazabilirsiniz.
 
 *Araçlar > Uzak kabuk* sunucuda, kapsayıcıda ya da aygıtta bir kabuk açar. *Araçlar > Bağlantıyı kes*, `Alt+H`,
 bir bağlantıyı kapatır; onu gösteren bir panel diske geri döner.

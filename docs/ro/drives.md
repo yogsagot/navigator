@@ -19,9 +19,11 @@ conexiunilor pe care le-ați făcut, pentru reconectare; [Conexiuni](connections
 | *Legătură GVfs/KIO* | Orice poate accesa desktopul, de exemplu un telefon prin MTP sau un server WebDAV |
 
 O intrare este afișată în gri când programul de care are nevoie nu este instalat; indicația ei numește programul.
+[Pluginurile](plugins.md#pluginurile-proprii-ale-lui-navigator) adaugă și alte intrări: FTP, SMB, Amazon S3, depozitele la distanță ale rclone, containere Docker și
+Podman, dispozitive Android și altele.
 
-Puteți tasta și o adresă acolo unde se cere un director, de exemplu `sftp://user@host/dir` sau
-`smb://host/share`.
+Puteți tasta și o adresă acolo unde se cere un director, de exemplu `sftp://user@host/dir`, ori adresa unui plugin,
+cum ar fi `smb://host/share`.
 
 *Utilitare > Shell la distanță* deschide un shell pe server, în container sau pe dispozitiv. *Utilitare >
 Deconectare*, `Alt+H`, închide o conexiune; un panou care o afișa revine pe disc.

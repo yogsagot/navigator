@@ -53,6 +53,7 @@ Dorbs ar Navigatoru:
 - [Īstatejumi](settings.md): kotra lopa no Īstatejumi > Īstatejumi
 - [Tausteni i kruosys](customizing.md): taustenu pīsaistes, temys kruosys
 - [Lītuotuoja izvieļnis i failu asociacejis](user-menu.md)
+- [Spraudni](plugins.md): jūs īslēgšona, atslēgšona, instalēšona i nūjimšona, katalogs, `nav plugin`
 
 Reiki:
 

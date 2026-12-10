@@ -58,11 +58,12 @@ gdy widać tekst, a kliknięcie go również przełącza widok.
 
 ![Plik Markdown pokazany jako strona: podkreślony nagłówek, akapit, lista z punktorami i tabela, a na dolnej ramce {Markdown}](shots/markup-view.svg)
 
-- **Markdown, reStructuredText i HTML** są pokazywane jako strona: nagłówki, listy, tabele, cytaty i bloki kodu są
+- **Markdown i HTML** są pokazywane jako strona: nagłówki, listy, tabele, cytaty i bloki kodu są
   rozmieszczone, a akapity dopasowane do szerokości okna. Terminal może otworzyć odnośnik na stronie.
   Wyszukiwanie przez `F7` przeszukuje tekst samego pliku i pokazuje znalezione miejsce na stronie.
-- **PDF** jest pokazywany jako jego tekst, strona po stronie. Obrazy w nim są pomijane, a `F7` nie znajduje tekstu
-  PDF-a, który jest w pliku spakowany.
+- Z [wtyczką](plugins.md) *documents* jako strona pokazywane są też **pliki reStructuredText, EPUB, Word i OpenDocument**, a **PDF**
+  jako jego tekst, strona po stronie: obrazy w nim są pomijane, a `F7` nie znajduje tekstu PDF-a, który jest w pliku
+  spakowany.
 - **Obraz** jest rysowany jako obraz w terminalu, który to potrafi, przez protokół graficzny kitty lub sixel.
   Większość rodzajów obrazów wymaga pakietu Pythona Pillow (`pip install navigator-fm[images]`); bez niego rysowany
   jest tylko PNG w kitty. W pozostałych przypadkach pokazywane są bajty obrazu. Opcja `--graphics` w
@@ -71,7 +72,7 @@ gdy widać tekst, a kliknięcie go również przełącza widok.
   jako [drzewo danych](#drzewo-danych).
 - **Pliki dBase, SQLite i CSV** otwierają się jako [tabela](#tabele) rekordów we własnym oknie.
 
-Plik większy niż 4 MB, a PDF lub obraz większy niż 64 MB, jest pokazywany jako tekst. Ustawienia
+Plik większy niż 4 MB, a obraz większy niż 64 MB, jest pokazywany jako tekst. Ustawienia
 [Typy podglądu](settings.md#typy-podglądu) określają, które rodzaje są pokazywane w szczególny sposób i według
 jakich masek plików.
 

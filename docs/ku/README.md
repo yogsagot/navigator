@@ -61,6 +61,7 @@ Xebat bi Navigator re:
 - [Mîheng](settings.md): her rûpelek ji Vebijark > Mîheng
 - [Bişkojk û reng](customizing.md): girêdanên bişkojkan, rengên temayekê
 - [Menuya bikarhêner û girêdana pelan](user-menu.md)
+- [Pêvek](plugins.md): çalakkirin, neçalakkirin, sazkirin û rakirina wan, katalog, `nav plugin`
 
 Amûr:
 

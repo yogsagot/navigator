@@ -53,6 +53,7 @@ Navigatorin käyttö:
 - [Asetukset](settings.md): jokainen Valinnat > Asetukset -sivu
 - [Näppäimet ja värit](customizing.md): näppäinsidokset, teeman värit
 - [Käyttäjävalikko ja tiedostoliitokset](user-menu.md)
+- [Laajennukset](plugins.md): käyttöön ottaminen, käytöstä poistaminen, asentaminen ja poistaminen, luettelo, `nav plugin`
 
 Työkalut:
 

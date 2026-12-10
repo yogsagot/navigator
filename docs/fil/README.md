@@ -53,6 +53,7 @@ Paggamit ng Navigator:
 - [Mga setting](settings.md): bawat pahina ng Mga opsyon > Mga Setting
 - [Mga key at kulay](customizing.md): mga key binding, ang mga kulay ng tema
 - [Ang user menu at mga file association](user-menu.md)
+- [Mga plugin](plugins.md): pag-enable, pag-disable, pag-install at pag-alis ng mga ito, ang katalogo, `nav plugin`
 
 Mga tool:
 

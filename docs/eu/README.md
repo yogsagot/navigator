@@ -63,6 +63,7 @@ Navigatorrekin lan egitea:
 - [Ezarpenak](settings.md): Aukerak > Ezarpenak menuaren orri guztiak
 - [Teklak eta koloreak](customizing.md): laster-teklak, gai baten koloreak
 - [Erabiltzaile-menua eta fitxategi-elkarteak](user-menu.md)
+- [Osagarriak](plugins.md): gaitzea, desgaitzea, instalatzea eta kentzea, katalogoa, `nav plugin`
 
 Tresnak:
 

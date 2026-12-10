@@ -17,6 +17,30 @@ plugin is installed, with Navigator's own game first. What a plugin adds to anot
 submenu (`Utilities > Plugins`, `Disk > Plugins`), as what it adds to a right-click menu is in that menu's *Plugins*
 submenu. Each appears only when some plugin has put something in it.
 
+A feature that was part of Navigator before it became one of [Navigator's own plugins](#navigators-own-plugins)
+keeps its old place: *File > Projects*, *File > Encoding > Encryption*, *Disk > Directory sizes*, and the entries of
+*Utilities > Link* and *Utilities > Remote shell*.
+
+## Navigator's own plugins
+
+Navigator's authors write these plugins too, but they are not part of Navigator's packages: install one from [the
+catalogue](#the-catalogue) or with `nav plugin install ID`. Once installed, its manual is listed under *Plugins* at
+the end of Help's contents.
+
+| Plugin | What it adds |
+|---|---|
+| `ftp`, `smb`, `s3`, `rclone` | FTP and FTPS servers, Windows and Samba shares, Amazon S3 and compatible storage, and every remote rclone has |
+| `containers`, `k8s` | Docker and Podman containers, Android devices over adb, Kubernetes pods |
+| `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument and others shown as a page by `F3` |
+| `encryption` | *File > Encoding > Encryption*, with GnuPG or age |
+| `dirsizes` | *Disk > Directory sizes*: what takes the room under a directory |
+| `projects` | *File > Projects*: a folder's tree beside the editor, its files in tabs |
+| `processes`, `services` | The process list and the system monitor; the system's services |
+| `git`, `vcs` | git's log, commits and branches; status letters for git, Mercurial, Subversion and Jujutsu |
+
+The catalogue lists the rest: backups, snapshots, vaults, tags, photos, music, PDF tools, a music player, cron jobs, a
+web share, an assistant and games.
+
 ## The Plugins box
 
 `Options > Plugins` lists every plugin, with its version and its state:

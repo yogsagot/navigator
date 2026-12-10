@@ -173,7 +173,7 @@ Pelayan juga mengetahui nama dalam teks: di mana setiap satu ditakrifkan, di man
 |---|---|
 | `Alt+Down` | Pergi ke masalah seterusnya, berpusing ke yang pertama; mesejnya dipaparkan semasa melalui |
 | `Alt+Up` | Pergi ke yang sebelumnya |
-| `F12` | Pergi ke tempat nama di kursor ditakrifkan, membuka failnya jika ia fail lain -- dalam projek, dalam tab tetingkap projek; beberapa tempat ditawarkan dalam kotak |
+| `F12` | Pergi ke tempat nama di kursor ditakrifkan, membuka failnya jika ia fail lain -- dalam projek (pemalam *projects*), dalam tab tetingkap projek; beberapa tempat ditawarkan dalam kotak |
 | `Shift+F12` | Setiap tempat nama di kursor digunakan, dalam kotak; pilih satu untuk pergi ke sana |
 | `Ctrl+Alt+Left` | Kembali ke tempat `F12` atau rujukan terakhir diambil; sekali lagi untuk yang sebelumnya |
 | `Ctrl+Shift+I` | Apa yang dikatakan pelayan tentang nama di kursor -- jenisnya, dokumentasinya -- di sebelahnya, sehingga kekunci seterusnya |

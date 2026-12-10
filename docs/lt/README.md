@@ -63,6 +63,7 @@ Darbas su Navigator:
 - [Nustatymai](settings.md): visi puslapiai skiltyje Parinktys > Nustatymai
 - [Klavišai ir spalvos](customizing.md): klavišų priskyrimai, temos spalvos
 - [Vartotojo meniu ir failų susiejimai](user-menu.md)
+- [Papildiniai](plugins.md): įjungimas, išjungimas, diegimas ir šalinimas, katalogas, `nav plugin`
 
 Įrankiai:
 

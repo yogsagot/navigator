@@ -140,8 +140,7 @@ koʻchiradi, *Parametrlar paneli* esa muharrirnikidek.
 
 ![Sozlamalar oynasi Koʻruvchi turlari sahifasida: F3 alohida koʻrsatadigan har bir fayl turi, uni yoqish bayroqchasi va fayl niqoblari](shots/settings-viewer-types.svg)
 
-`F3` qaysi fayllarni matni oʻrniga boshqacha koʻrsatadi: Markdown, reStructuredText va HTML sahifa sifatida, PDF
-matni sifatida, rasmlar rasm sifatida, CSV va TSV jadval sifatida, tuzilmali fayllar (JSON, YAML, TOML, XML)
+`F3` qaysi fayllarni matni oʻrniga boshqacha koʻrsatadi: Markdown va HTML sahifa sifatida, rasmlar rasm sifatida, CSV va TSV jadval sifatida, tuzilmali fayllar (JSON, YAML, TOML, XML)
 daraxt sifatida. Har birida uni yoqish uchun bayroqcha va u qaysi fayllarga tegishli ekanini bildiruvchi
 [fayl niqoblari](panels.md#fayl-niqoblari) satri bor. *SQLite bazalari* — baza sifatida ochiladigan fayllar niqobi.
 
