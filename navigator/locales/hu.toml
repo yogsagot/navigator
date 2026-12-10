@@ -2429,18 +2429,10 @@ flag = "HU"
 "A server, a share, a container or a phone: its files in the active panel" = "Egy kiszolgáló, megosztás, konténer vagy telefon: fájljai az aktív panelen"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows-megosztás)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Egy telefon, egy WebDAV-megosztás, a Google Drive: bármi, amit az asztal csatolni tud"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone távoli..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox és még vagy hetven, rclone confignal beállítva"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "~T~ávoli héj"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "HU"
 "SUB-DIR" = "AL-KVT"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Az archívum e tag előtt véget ér"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: a parancs nem található"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Adjon meg egy távolit: rclone://TÁVOLI/útvonal"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "Az rclone listremotes nem válaszolt"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Az rclone konfigurációja titkosított: csatlakozzon egy távolihoz a jelszavának megadásához"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "Az rclone rcd nem indult el"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "Az rclone abbahagyta a küldést: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "Az rclone-nak nincs {host} nevű távolija"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "Az rclone nem válaszolt erre: {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Egyik meghajtó sem beszéli ezt: {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "HU"
 "{name} is not an archive Navigator can read" = "A(z) {name} nem olyan archívum, amelyet a Navigator olvasni tud"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol}-kapcsolat"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~M~egosztás/kvt."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~T~ávoli"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-kapcsolat ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO-kapcsolat szerkesztése ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH-kapcsolat szerkesztése (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP-kapcsolat"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "FTP-kapcsolat szerkesztése"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB-kapcsolat (Windows-megosztás)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "SMB-kapcsolat szerkesztése (Windows-megosztás)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone távoli"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "rclone távoli kapcsolatának szerkesztése"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO-kapcsolat"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "HU"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Porttovábbítások (-L, -R, -D), a panel kapcsolatával és a távoli héj ssh-jával nyitva"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "A nyilvános kulcsa felrakása a kiszolgálóra (ssh-copy-id), hogy ne kérjen jelszót"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "M~e~gosztás/kvt."
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Táv~o~li"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Egy távoli neve, ahogy az rclone config beállította"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Üres: a távoli gyökere"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Távolik beállítása, módosítása vagy eltávolítása rclone confignal, ablakban"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Írja be a csatlakozás gazdagépét"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "HU"
 "Save" = "Mentés"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Futnak"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Írja be egy távoli nevét, vagy válasszon lent"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Írja be egy konténer nevét, vagy válasszon lent"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Az ssh-copy-id nincs telepítve (az OpenSSH-ügyféllel érkezik)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "Titk~o~sítás TLS-sel (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "Az rclone-nak nincsenek távolijai: a Beállítás... készít egyet"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Egy konténer sem fut"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "HU"
 "Changed — Save keeps it" = "Módosítva — a Mentés megtartja"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Csatlakozva"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Beállítva"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Egy másik kapcsolat neve „{name}”"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "HU"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Új ~G~Vfs/KIO-kapcsolat (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Ú~j~ SSH-kapcsolat (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Új ~F~TP-kapcsolat..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Új S~M~B-kapcsolat (Windows-megosztás)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Új kapcsolat"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "HU"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Bont"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "HU"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Komm"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Háttér"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "HU"
 "Remote drive {name} is not accessible: {reason}" = "A(z) {name} távoli meghajtó nem érhető el: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "A jelszó nem került a kulcstartóba: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Hibás jelszó az rclone konfigurációjához. Próbálja újra:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Az rclone konfigurációjának jelszava:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Hibás jelmondat ehhez: {key}. Próbálja újra:"
 # navigator/widgets/shell/shell/links.py:308

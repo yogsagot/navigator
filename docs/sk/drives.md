@@ -16,9 +16,6 @@ ktoré ste vytvorili, aby sa dalo pripojiť znova; jej okno opisuje časť [Prip
 | Položka | Čo sprístupní |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Server cez SSH |
-| *FTP* | Server FTP alebo FTPS |
-| *SMB* | Zdieľanie Windows |
-| *Vzdialené úložisko rclone* | Ľubovoľné úložisko nastavené v `rclone`, napríklad Google Drive alebo Dropbox |
 | *Pripojenie GVfs/KIO* | Čokoľvek, čo dokáže sprístupniť pracovné prostredie, napríklad telefón cez MTP alebo server WebDAV |
 
 Položka je zašednutá, keď program, ktorý potrebuje, nie je nainštalovaný; jeho názov uvádza bublinová nápoveda.

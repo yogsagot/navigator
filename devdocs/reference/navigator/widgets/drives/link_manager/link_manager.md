@@ -20,12 +20,12 @@ Leaving a changed connection asks whether to save it.  *Connect* answers a
 [`ConnectRequest`](../connect_dialog/connect_dialog.md#connectrequest), Cancel None.
 
 What differs between protocols is [`FAMILIES`](#families)' and [`LinkManagerDialog._dress()`](#linkmanagerdialog_dress)'s:
-the schemes listed, the captions, the TLS box (FTP's `ftps`), the share as
-the first name of SMB's directory, and GVfs/KIO's single URI line.  A
-plugin's protocol says the same through its `sessions.LinkForm` (S3's
-`s3`/`s3+http`, its endpoint to start from, the bucket).
+the schemes listed, the captions and GVfs/KIO's single URI line.  A plugin's
+protocol says the rest through its `sessions.LinkForm`: a TLS box (FTP's
+`ftps`, S3's `s3+http`), the share or bucket as the directory's first
+name, the host to start from, a button (rclone's *Configure...*).
 
-A *live* family -- rclone's, and a plugin's (the containers plugin's
+A *live* family -- a plugin's (rclone's remotes, the containers plugin's
 Docker, Podman and Android) -- lists below its kept connections what is
 there now: the remotes configured, the containers running, read on a thread when the box
 opens and again on Ctrl+R.  Choosing one of those fills the lines as a
@@ -48,8 +48,8 @@ One protocol's manager: what it lists and how its lines read.
 key: str
 ```
 
-The family's name, its menu item's scheme: `sftp`, `ftp`, `smb`,
-`gvfs` or a plugin's.
+The family's name, its menu item's scheme: `sftp`, `gvfs` or a
+plugin's.
 
 #### `Family.schemes`
 
@@ -105,8 +105,8 @@ A plugin's protocol's `sessions.LinkForm`: its lines' captions, the host to star
 class LinkManagerDialog(Dialog)
 ```
 
-Utilities > *SSH link*, *FTP link*, *SMB link*, *GVfs/KIO link*, a
-plugin's protocol and *Remote shell*: one protocol's connection manager.
+Utilities > *SSH link*, *GVfs/KIO link*, a plugin's protocol and
+*Remote shell*: one protocol's connection manager.
 
 Markup: [`link_manager.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/drives/link_manager/link_manager.nml)
 
@@ -124,7 +124,7 @@ Markup: [`link_manager.nml`](https://github.com/yogsagot/navigator/blob/master/n
 - `forwards_button`: `Button` -- SSH's: the connection's port forwards (`-L`/`-R`/`-D`), edited in `ForwardsDialog`; opened with the panel's connection and passed to Remote shell's `ssh`. Its caption counts them.
 - `copy_key`: `Button` -- SSH's: `ssh-copy-id` -- a public key put on the server, so the next connection asks no password.
 - `configure`: `Button` -- rclone's: `rclone config` in a window, which sets remotes up.
-- `secure`: `CheckBoxes` -- FTP's and a plugin's `LinkForm`'s: the connection under TLS -- `ftps://`, `s3://`.
+- `secure`: `CheckBoxes` -- A plugin's `LinkForm`'s: the connection under TLS -- FTP's `ftps://`, S3's `s3://`.
 - `missing`: `StaticText` -- Why a connection cannot be made, the state (one-off, changed), or what a button just did.
 - `create`: `Button`
 - `save`: `Button`
@@ -343,9 +343,9 @@ What the lines say, as a connection, host or none -- named by
 *Name*, else *fallback*, else the host.
 
 A user or port written into the Host line (`user@host:port`) wins
-over the Login and Port lines.  The TLS box picks the scheme; SMB's
-share and S3's bucket are the directory's first name; GVfs/KIO's URI
-is all of it.
+over the Login and Port lines.  The TLS box picks the scheme; a
+rooted form's directory starts with its share or bucket; GVfs/KIO's
+URI is all of it.
 
 #### `LinkManagerDialog._uri_entry()`
 
@@ -478,9 +478,10 @@ chosen connection is then *changed* until saved.
 async def configure_remotes() -> None
 ```
 
-rclone's *Configure...*: the box answers a request for ``rclone
-config``, which the caller runs in a command window (windows are the
-desktop's, under every dialog) -- a changed connection settled first.
+A plugin protocol's button (`LinkForm.button`; rclone's
+*Configure...*): the box answers a request for its `pressed`, which
+the caller runs -- a command window is the desktop's, under every
+dialog -- a changed connection settled first.
 
 #### `LinkManagerDialog.copy_key_to_server()`
 
@@ -544,7 +545,7 @@ On a thread: it asks the engine.  Raises `OSError` with its words.
 def family_of(scheme: str) -> str
 ```
 
-The family a scheme's connections are kept in: `ftps` is FTP's.
+The family a scheme's connections are kept in: a plugin's *plain* scheme (`ftp`) its TLS one's.
 
 ### `schemes_of()`
 
@@ -600,7 +601,7 @@ Where *request* opens: its directory, or the home directory there.
 ### `FAMILIES`
 
 ```python
-FAMILIES: dict[str, Family] = {'sftp': Family('sftp', ('sftp',), history='ssh'), 'ftp': Family('ftp', ('ftp...
+FAMILIES: dict[str, Family] = {'sftp': Family('sftp', ('sftp',), history='ssh'), 'gvfs': Family('gvfs', his...
 ```
 
 Every family, by its key.

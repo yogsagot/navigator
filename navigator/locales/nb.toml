@@ -2429,18 +2429,10 @@ flag = "NO"
 "A server, a share, a container or a phone: its files in the active panel" = "En server, en deling, en container eller en telefon: filene i det aktive panelet"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows-deling)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "En telefon, en WebDAV-deling, Google Drive: alt skrivebordet kan montere"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone-fjern..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox og rundt sytti til, satt opp med rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Eksternt ~s~kall"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "NO"
 "SUB-DIR" = "UNDERM."
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arkivet slutter før dette medlemmet gjør"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: kommandoen finnes ikke"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Angi en fjern: rclone://FJERN/sti"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes svarte ikke"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "rclones konfigurasjon er kryptert: koble til en fjern for å oppgi passordet"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd startet ikke"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone sluttet å sende: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone har ingen fjern som heter {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone svarte ikke på {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ingen stasjon snakker {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "NO"
 "{name} is not an archive Navigator can read" = "{name} er ikke et arkiv Navigator kan lese"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol}-kobling"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~D~eling/mappe"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-kobling ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Rediger GVfs/KIO-kobling ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Rediger SSH-kobling (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP-kobling"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Rediger FTP-kobling"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB-kobling (Windows-deling)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Rediger SMB-kobling (Windows-deling)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone-fjern"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Rediger rclone-fjernkobling"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO-kobling"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "NO"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Portvideresendinger (-L, -R, -D) åpnet med panelets tilkobling og det eksterne skallets ssh"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Legg den offentlige nøkkelen din på serveren (ssh-copy-id), så det ikke spørres om passord"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "Del~i~ng/mappe"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "En fjerns navn, slik rclone config satte den opp"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Tomt: fjernens rot"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Sett opp, endre eller fjern fjerne med rclone config, i et vindu"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Skriv en vert å koble til"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "NO"
 "Save" = "Lagre"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Kjører"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Skriv en fjerns navn, eller velg en nedenfor"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Skriv en containers navn, eller velg en nedenfor"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id er ikke installert (det følger med OpenSSH-klienten)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "Krypter med T~L~S (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone har ingen fjerne: Konfigurer... setter opp en"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ingen container kjører"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "NO"
 "Changed — Save keeps it" = "Endret — Lagre beholder det"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Tilkoblet"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Konfigurert"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "En annen tilkobling heter \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "NO"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Ny ~G~Vfs/KIO-kobling (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~N~y SSH-kobling (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Ny ~F~TP-kobling..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Ny S~M~B-kobling (Windows-deling)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Ny kobling"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "NO"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Koble fra"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "NO"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Komm."
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Bakgr"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "NO"
 "Remote drive {name} is not accessible: {reason}" = "Den eksterne stasjonen {name} er ikke tilgjengelig: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Passordet ble ikke lagret i nøkkelringen: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Feil passord for rclones konfigurasjon. Prøv igjen:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Passord for rclones konfigurasjon:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Feil passfrase for {key}. Prøv igjen:"
 # navigator/widgets/shell/shell/links.py:308

@@ -16,9 +16,6 @@ roʻyxatini yana ulanish uchun saqlaydi; uning qutisi [Ulanishlar](connections.m
 | Band | Nimaga ulanadi |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | SSH orqali serverga |
-| *FTP* | FTP yoki FTPS serveriga |
-| *SMB* | Windows ulushiga |
-| *rclone masofaviy joyi* | `rclone` da sozlangan istalgan masofaviy joyga, masalan Google Drive yoki Dropbox |
 | *GVfs/KIO ulanishi* | Ish stoli yeta oladigan har qanday joyga, masalan MTP orqali telefon yoki WebDAV serveriga |
 
 Band uchun kerakli dastur oʻrnatilmagan boʻlsa, u xira boʻladi; uning maslahatida dastur nomi bor.

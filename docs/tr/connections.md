@@ -27,8 +27,6 @@ SSH yöneticisinde üç tane daha vardır:
 - *Yönlendirmeler* bağlantının [port yönlendirmelerini](#port-yönlendirmeleri) belirler.
 - *Anahtar gönder*, ortak anahtarlarınızdan birini sunucuya koyar; böylece sonraki bağlantılar parola gerektirmez.
 
-rclone yöneticisinin *Yapılandır* düğmesi, uzak hedefleri ayarlamak için `rclone config` çalıştırır.
-
 ## Bir bağlantı
 
 ![Doldurulmuş SSH bağlantı kutusu: sunucu, kullanıcı, port, dizin ve ad, ayrıca Bağlantı listesinde tut](shots/connect.svg)

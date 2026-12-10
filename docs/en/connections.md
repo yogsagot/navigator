@@ -25,8 +25,6 @@ The SSH manager has three more:
 - *Forwards* sets the connection's [port forwards](#port-forwards).
 - *Copy key* puts one of your public keys on the server, so that later connections need no password.
 
-The rclone manager's *Configure* runs `rclone config` to set remotes up.
-
 ## A connection
 
 ![The SSH link box filled in: host, login, port, directory and name, and Keep in the Link list](shots/connect.svg)

@@ -16,9 +16,6 @@ uuesti ühendada; selle kasti kirjeldab [Ühendused](connections.md).
 | Kirje | Mida see ulatab |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Server SSH kaudu |
-| *FTP* | FTP- või FTPS-server |
-| *SMB* | Windowsi jagatud kaust |
-| *rclone kaug* | Mis tahes kaug, mis on `rclone`-is seadistatud, näiteks Google Drive või Dropbox |
 | *GVfs/KIO-ühendus* | Kõik, mida töölaud ulatab, näiteks telefon MTP kaudu või WebDAV-server |
 
 Kirje on hall, kui selle vajalik programm pole paigaldatud; selle kohtspikker nimetab programmi.

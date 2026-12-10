@@ -16,9 +16,6 @@ bağlantıların bir listesini tutar; kutusunu [Bağlantılar](connections.md) a
 | Öğe | Neye ulaşır |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | SSH üzerinden bir sunucu |
-| *FTP* | Bir FTP ya da FTPS sunucusu |
-| *SMB* | Bir Windows paylaşımı |
-| *rclone uzak birimi* | `rclone`'da kurulmuş herhangi bir uzak birim, örneğin Google Drive ya da Dropbox |
 | *GVfs/KIO bağlantısı* | Masaüstünün ulaşabildiği her şey, örneğin MTP üzerinden bir telefon ya da bir WebDAV sunucusu |
 
 Gerektirdiği program kurulu olmadığında bir öğe soluk gösterilir; ipucu o programın adını verir.

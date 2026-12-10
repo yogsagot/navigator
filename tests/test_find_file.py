@@ -562,10 +562,9 @@ def test_on_a_drive_that_is_no_system_the_names_count_for_nothing(system):
 def test_which_drives_are_a_systems_root():
     from navigator.lib.drives.archive import ArchiveDrive
     from navigator.lib.drives.execdrive import ExecDrive
-    from navigator.lib.drives.ftp import FtpDrive
     from navigator.lib.drives.sftp import SftpDrive
 
-    assert SftpDrive.system_root and FtpDrive.system_root and ExecDrive.system_root
+    assert SftpDrive.system_root and ExecDrive.system_root
     assert not ArchiveDrive.system_root
 
 

@@ -16,9 +16,6 @@ você fez, para conectar de novo; [Conexões](connections.md) descreve a sua cai
 | Item | O que alcança |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Um servidor por SSH |
-| *FTP* | Um servidor FTP ou FTPS |
-| *SMB* | Um compartilhamento do Windows |
-| *Remoto do rclone* | Qualquer remoto configurado no `rclone`, como Google Drive ou Dropbox |
 | *Conexão GVfs/KIO* | O que o desktop conseguir alcançar, como um telefone por MTP ou um servidor WebDAV |
 
 Um item aparece acinzentado quando o programa de que ele precisa não está instalado; a sua dica de ferramenta diz

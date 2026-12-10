@@ -13,9 +13,6 @@ Paneeli voi näyttää muutakin kuin levysi hakemistot. Missä tahansa se onkin,
 | Kohta | Mihin se ulottuu |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Palvelimeen SSH:n kautta |
-| *FTP* | FTP- tai FTPS-palvelimeen |
-| *SMB* | Windows-jakoon |
-| *rclone-etäkohde* | Mihin tahansa `rclone`ssa määritettyyn etäkohteeseen, kuten Google Driveen tai Dropboxiin |
 | *GVfs/KIO-yhteys* | Mihin tahansa, mihin työpöytä yltää, kuten puhelimeen MTP:llä tai WebDAV-palvelimeen |
 
 Kohta on harmaana, kun sen tarvitsemaa ohjelmaa ei ole asennettu; sen vihje nimeää ohjelman.

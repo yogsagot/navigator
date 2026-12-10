@@ -1,6 +1,6 @@
 ---
 name: navigator-drives
-description: Remote and virtual drives -- navigator/lib/drives/ (Location and Site, Drive/LocalDrive/MemoryDrive/SftpDrive/FtpDrive/SmbDrive/ArchiveDrive/TrashDrive (trash:///), ExecDrive (every step a process run elsewhere; the containers plugin's Docker/Podman/adb drives and k8s's build on it), capabilities, zip and tar archives (and 7z/rar through 7-Zip's, unrar's and rar's command lines) entered with Enter (DN's TArcDrive), Extract to / Test / Shift+F2, archive columns, drive_of/mount/unmount, listing.py with DirEntry and the local scan), SESSIONS (connect and its NeedPassword/NeedPassphrase/UnknownHostKey questions, the SFTP channel pool, the transport watcher and one silent reconnect, idle reaping, closing → panels fall back like DN's cmCloseLinked), credentials (ssh config/agent/keys, known_hosts, optional keyring), RemoteProfile, UseFile temp copies and upload-back, copy/erase across drives through the one copier, Panel.location vs Panel.path, Manager's _LOCAL_ONLY gate, Utilities > Link > SSH/FTP/SMB/GVfs/rclone and plugins' link managers (Alt+F11 for SSH; a plugin's read through sessions.LinkForm) / Remote shell > SSH and plugins' (ssh -t; DN's cmTerminal) / Disconnect (Alt+H), the Link part of the Alt+F1/F2 box, Options > Configuration > Communications, and how to add a protocol. Use when touching anything that may not be a local path.
+description: Remote and virtual drives -- navigator/lib/drives/ (Location and Site, Drive/LocalDrive/MemoryDrive/SftpDrive/FtpDrive/SmbDrive/ArchiveDrive/TrashDrive (trash:///), ExecDrive (every step a process run elsewhere; the containers plugin's Docker/Podman/adb drives and k8s's build on it), capabilities, zip and tar archives (and 7z/rar through 7-Zip's, unrar's and rar's command lines) entered with Enter (DN's TArcDrive), Extract to / Test / Shift+F2, archive columns, drive_of/mount/unmount, listing.py with DirEntry and the local scan), SESSIONS (connect and its NeedPassword/NeedPassphrase/UnknownHostKey questions, the SFTP channel pool, the transport watcher and one silent reconnect, idle reaping, closing → panels fall back like DN's cmCloseLinked), credentials (ssh config/agent/keys, known_hosts, optional keyring), RemoteProfile, UseFile temp copies and upload-back, copy/erase across drives through the one copier, Panel.location vs Panel.path, Manager's _LOCAL_ONLY gate, Utilities > Link > SSH/GVfs and plugins' (FTP, SMB, rclone, S3, containers...) link managers (Alt+F11 for SSH; a plugin's read through sessions.LinkForm) / Remote shell > SSH and plugins' (ssh -t; DN's cmTerminal) / Disconnect (Alt+H), the Link part of the Alt+F1/F2 box, Options > Configuration > Communications, and how to add a protocol. Use when touching anything that may not be a local path.
 ---
 
 # Drives
@@ -148,7 +148,7 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   `alive`/`_closing`; `_new_channel` uses the transport as it is then (`_Between` while there is none). Reads `prefetch()`, writes `set_pipelined(True)`;
   `replace` is `posix-rename@openssh.com`, falling back to remove+rename. `mkdir` turns SFTP v3's bare *Failure* into
   `EEXIST` when the name is there. Owners come from the server's `ls -l` line (`DirEntry.owner`).
-- **`ftp.py`** (`ftp://`, `ftps://`; stdlib `ftplib`, nothing to install). `_Pool` (over `pool.Pool`; `remake()`
+- **`ftp.py`** -- **the `ftp` plugin's since 2026-12-10** (`plugins/ftp`, `drive.py`; registers `ftp` then `ftps` with a `LinkForm(plain="ftp", plain_first=True)`) -- (`ftp://`, `ftps://`; stdlib `ftplib`, nothing to install). `_Pool` (over `pool.Pool`; `remake()`
   `adopt`s the one made in place of a dropped one): up to `CONNECTIONS` logged-in
   control connections, each one thread's (`FtpDrive._client()`); a file read or written (`_Transfer`, `RETR`/`STOR`/
   `APPE` over `transfercmd`) holds its connection until the reply after it. A connection is `NOOP`ed when taken and
@@ -159,7 +159,7 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   Replies map to `OSError` (`_os_error`: 530 → `EACCES`, 550 → `ENOENT`/`EEXIST` by its words, 421 → reconnect).
   `chmod` is `SITE CHMOD` (also after `STOR` for a new file), `utime` is `MFMT`; no symlinks. FTPS is explicit
   TLS (`AUTH TLS`, `PROT P`) checked against the system's certificates. Title `FTP:host:/path`.
-- **`smb.py`** (`smb://user@host/share/path`; `smbprotocol`'s `smbclient`, the `navigator-fm[smb]` extra). **The
+- **`smb.py`** -- **the `smb` plugin's since 2026-12-10** (`plugins/smb`, `drive.py` and `dcerpc.py`; `LinkForm(rooted=True)`, the share line's captions; `smbprotocol` its dependency, the `[smb]` extra gone) -- (`smb://user@host/share/path`; `smbprotocol`'s `smbclient`). **The
   first name of a path is the share**; the root lists the server's disk shares, asked once per drive over RPC
   (`_ask_shares`: `smbclient.open_file("\\\\host\\IPC$\\srvsvc", mode="r+b", buffering=0, file_type="pipe")` and
   **`dcerpc.share_enum`**, a hand-written bind + `NetrShareEnum` level 1 -- smbprotocol has no RPC, impacket is
@@ -181,7 +181,12 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   box's, whose other captions hold other hotkeys -- S3 kept both boxes' old translated captions), `hidden`, `start`
   (the host a new link opens on) and `password(who, wrong)` (`reach()`'s question; S3's *Secret key for ...*).
   `sessions.form_entry(scheme)` finds the entry for either scheme. Saved S3 links stay in the database without the
-  plugin; their scheme is then spoken by nothing.
+  plugin; their scheme is then spoken by nothing. Later fields: `tooltips`, `title`/`edit_title`, `live_heading`/
+  `live_empty`/`missing_host` (the containers plugin), `shell_title`, `plain_first` (FTP's box starts unticked),
+  `whole_host` (rclone's remote name is the whole line, no `user@`/`:port` taken out) and `button`/`pressed` (rclone's
+  *Configure...*: the manager closes answering `ConnectRequest(scheme, configure=True)` and `Shell.link_manager`
+  runs `pressed(shell)`). With FTP, SMB and rclone gone too (2026-12-10), the base's own families are SSH and GVfs/KIO
+  alone; `FAMILIES`, `titles()` and the connect box know no other protocol by name.
 - **Containers and devices** (`execdrive.py` in the base; `docker.py`, `podman.py`, `adb.py` are the **`containers`
   plugin's** since 2026-12-10, `plugins/containers/navigator_plugin_containers/`, registered through `register_scheme`
   with `live=`, `shell=`, `closes=` and a `LinkForm` -- captions, hidden lines, live heading and empty message,
@@ -223,7 +228,7 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
     test finds the developer's SDK; the lookup's own tests put back `adb.SDK_DIRS`.
   - What is there now: `docker.list_containers(engine)` (`ps --format '{{json .}}'`, Docker's lines and
     Podman's array with `Names` a list -- `parse_ps`) and `adb.list_devices()` (`devices -l`, `parse_devices`).
-- **rclone** (`rclone.py`, `rclone://REMOTE/path`; the `rclone` command, nothing to pip-install). **One
+- **rclone** -- **the `rclone` plugin's since 2026-12-10** (`plugins/rclone`, `drive.py`; `live=`, `LinkForm(whole_host=True, button=..., pressed=configure, password=...)`: *Configure...* and the encrypted configuration's question are the form's now, not the base's) -- (`rclone://REMOTE/path`; the `rclone` command, nothing to pip-install). **One
   `rclone rcd` a connection** (`Daemon`), on a Unix socket of its own (`_socket_path`: `$XDG_RUNTIME_DIR`, else
   `private_dir()`, else a `mkdtemp` -- the first whose path fits `sun_path`, `_SOCKET_LIMIT` 100; pytest's
   `tmp_path` would not) with `--rc-no-auth` (the directory, this user's alone, is the guard), `--rc-serve` and

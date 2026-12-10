@@ -25,8 +25,6 @@ SSH menecerində daha üçü var:
 - *Yönləndirmələr* bağlantının [port yönləndirmələrini](#port-yönləndirmələri) təyin edir.
 - *Açarı kopyala* açıq açarlarınızdan birini serverə qoyur ki, sonrakı bağlantılar parol tələb etməsin.
 
-rclone menecerinin *Konfiqurasiya* düyməsi remote-ları qurmaq üçün `rclone config` işlədir.
-
 ## Bağlantı
 
 ![Doldurulmuş SSH link pəncərəsi: host, login, port, qovluq və ad, və Bağlantı siyahısında saxla](shots/connect.svg)

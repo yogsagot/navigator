@@ -16,9 +16,6 @@ navázali, abyste se mohli připojit znovu; jeho dialogové okno popisuje strán
 | Položka | Kam se dostane |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Na server přes SSH |
-| *FTP* | Na server FTP nebo FTPS |
-| *SMB* | Ke sdílené složce Windows |
-| *rclone úložiště* | K libovolnému úložišti nastavenému v `rclone`, například Google Drive nebo Dropbox |
 | *Spojení GVfs/KIO* | Kamkoli, kam dosáhne pracovní plocha, například k telefonu přes MTP nebo k serveru WebDAV |
 
 Položka je zašedlá, když program, který potřebuje, není nainstalován; její popisek tento program uvádí.

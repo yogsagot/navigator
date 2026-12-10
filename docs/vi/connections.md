@@ -25,8 +25,6 @@ Trình quản lý SSH có thêm ba mục:
 - *Chuyển tiếp* cài đặt các [chuyển tiếp cổng](#chuyển-tiếp-cổng) của kết nối.
 - *Chép khóa* đặt một khóa công khai của bạn lên máy chủ, để các lần kết nối sau không cần mật khẩu.
 
-*Cấu hình* của trình quản lý rclone chạy `rclone config` để thiết lập các remote.
-
 ## Một kết nối
 
 ![Hộp thoại liên kết SSH đã điền: máy chủ, tên đăng nhập, cổng, thư mục và tên, và Giữ trong danh sách Liên kết](shots/connect.svg)

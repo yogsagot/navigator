@@ -16,9 +16,6 @@ que ha establecido, para volver a conectarse; [Conexiones](connections.md) descr
 | Entrada | Qué alcanza |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Un servidor mediante SSH |
-| *FTP* | Un servidor FTP o FTPS |
-| *SMB* | Un recurso compartido de Windows |
-| *Remoto rclone* | Cualquier remoto configurado en `rclone`, como Google Drive o Dropbox |
 | *Conexión GVfs/KIO* | Todo lo que alcanza el escritorio, como un teléfono por MTP o un servidor WebDAV |
 
 Una entrada aparece en gris cuando el programa que necesita no está instalado; su información emergente nombra el

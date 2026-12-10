@@ -27,8 +27,6 @@ Il gestore SSH ne ha altre tre:
 - *Copia chiave* mette una delle tue chiavi pubbliche sul server, così che le connessioni successive non
   richiedano password.
 
-*Configura* del gestore rclone esegue `rclone config` per configurare i remoti.
-
 ## Una connessione
 
 ![Il riquadro Collegamento SSH compilato: host, utente, porta, directory e nome, e Memorizza tra i collegamenti](shots/connect.svg)

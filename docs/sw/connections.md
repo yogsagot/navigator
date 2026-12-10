@@ -28,8 +28,6 @@ Kidhibiti cha SSH kina vingine vitatu:
 - *Nakili ufunguo...* huweka mojawapo ya funguo zako za umma kwenye seva, ili miunganisho ya baadaye isihitaji
   nenosiri.
 
-*Sanidi* ya kidhibiti cha rclone huendesha `rclone config` ili kuweka remote.
-
 ## Muunganisho
 
 ![Kisanduku cha kiungo cha SSH kilichojazwa: mpangishi, mtumiaji, poti, folda na jina, na Weka katika orodha ya Viungo](shots/connect.svg)

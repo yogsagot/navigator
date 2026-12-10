@@ -2429,18 +2429,10 @@ flag = "KZ"
 "A server, a share, a container or a phone: its files in the active panel" = "Сервер, ортақ бума, контейнер немесе телефон: файлдары белсенді панельде"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows share)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, WebDAV бума, Google Drive: жұмыс үстелі тіркей алатын бәрі"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone қашықтағы орны..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox және тағы жетпісшақты, rclone config арқылы бапталған"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Қашықтағы ~s~hell"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "KZ"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Мұрағат бұл мүше аяқталмай тұрып аяқталады"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: пәрмен табылмады"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Қашықтағы орынды атаңыз: rclone://REMOTE/path"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes жауап бермеді"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "rclone конфигурациясы шифрланған: құпиясөзін беру үшін қашықтағы орынға қосылыңыз"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd іске қосылмады"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone жіберуді тоқтатты: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone-да {host} деген қашықтағы орын жоқ"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone {method} сұрауына жауап бермеді"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ешбір диск {scheme}:// білмейді"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "KZ"
 "{name} is not an archive Navigator can read" = "{name} Navigator оқи алатын мұрағат емес"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} байланысы"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~О~ртақ бума"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO байланысы ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO байланысын түзету ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH байланысын түзету (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP байланысы"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "FTP байланысын түзету"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB байланысы (Windows ортақ бумасы)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "SMB байланысын түзету (Windows ортақ бумасы)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone қашықтағы орны"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "rclone қашықтағы орны байланысын түзету"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO байланысы"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "KZ"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Панель байланысымен және Қашықтағы shell ssh-ымен ашылатын порт бағыттаулары (-L, -R, -D)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Ашық кілтіңізді серверге қойыңыз (ssh-copy-id), құпиясөз сұралмас үшін"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "О~р~тақ бума"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "rclone config баптаған қашықтағы орын аты"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Бос: қашықтағы орын түбірі"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "rclone config арқылы қашықтағы орындарды баптау, өзгерту немесе алу, терезеде"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Қосылу үшін хост жазыңыз"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "KZ"
 "Save" = "Сақтау"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Жұмыс істеуде"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Қашықтағы орын атын жазыңыз немесе төменнен таңдаңыз"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Контейнер атын жазыңыз немесе төменнен таңдаңыз"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id орнатылмаған (ол OpenSSH клиентімен бірге келеді)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "TLS арқылы ~ш~ифрлау (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone-да қашықтағы орын жоқ: Баптау... біреуін баптайды"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ешбір контейнер жұмыс істемейді"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "KZ"
 "Changed — Save keeps it" = "Өзгерген — Сақтау оны сақтайды"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Қосылған"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Бапталған"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Басқа байланыстың аты \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "KZ"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Жаңа ~G~Vfs/KIO байланысы (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Жаңа SSH ~б~айланысы (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Жаңа ~F~TP байланысы..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Жаңа S~M~B байланысы (Windows ортақ бумасы)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Жаңа байланыс"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "KZ"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Ажырату"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "KZ"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Байланыс"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Фон"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "KZ"
 "Remote drive {name} is not accessible: {reason}" = "{name} қашықтағы дискісіне қатынау жоқ: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Құпиясөз кілттер қоймасында сақталмады: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "rclone конфигурациясының құпиясөзі қате. Қайталаңыз:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "rclone конфигурациясының құпиясөзі:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} үшін құпия фраза қате. Қайталаңыз:"
 # navigator/widgets/shell/shell/links.py:308

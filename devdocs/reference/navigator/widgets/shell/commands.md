@@ -1586,29 +1586,6 @@ plugin's command run there in a command window.
 scheme: str = ''
 ```
 
-### `RcloneLink`
-
-```python
-class RcloneLink(Command)
-```
-
-Utilities > *Link* > *rclone remote*: any remote `rclone config` has
-set up -- Google Drive, OneDrive, Dropbox, B2... -- through one ``rclone
-rcd`` ([`navigator.lib.drives.rclone`](../../lib/drives/rclone.md)), and the active panel sent
-there.  Not DN's.
-
-#### `RcloneLink.title`
-
-```python
-title = 'rclone'
-```
-
-#### `RcloneLink.scheme`
-
-```python
-scheme = 'rclone'
-```
-
 ### `HangUp`
 
 ```python
@@ -1685,28 +1662,6 @@ Options > Configuration > *Communications*: where DN had `cmSetupModem`
 title = 'Comms'
 ```
 
-### `FtpLink`
-
-```python
-class FtpLink(Command)
-```
-
-Utilities > *FTP link*: a connection to an FTP server -- FTPS when *Encrypt
-with TLS* is ticked -- and the active panel sent there.  DN had none; its
-link was the cable's (`cmNavyLink`).
-
-#### `FtpLink.title`
-
-```python
-title = 'FTP'
-```
-
-#### `FtpLink.scheme`
-
-```python
-scheme = 'ftp'
-```
-
 ### `GvfsLink`
 
 ```python
@@ -1730,27 +1685,6 @@ title = 'GVfs'
 
 ```python
 scheme = 'gvfs'
-```
-
-### `SmbLink`
-
-```python
-class SmbLink(Command)
-```
-
-Utilities > *SMB link (Windows share)*: a connection to a Windows -- or
-Samba -- share, and the active panel sent there.
-
-#### `SmbLink.title`
-
-```python
-title = 'SMB'
-```
-
-#### `SmbLink.scheme`
-
-```python
-scheme = 'smb'
 ```
 
 ### `ShowBackground`

@@ -30,7 +30,8 @@ class ConnectRequest:
     #: *generate_key* (``ssh-keygen``).
     copy_key: str = ""
     generate_key: bool = False
-    #: rclone's *Configure...*: not a connection but ``rclone config`` to run.
+    #: A plugin protocol's ``LinkForm.button`` pressed (rclone's *Configure...*):
+    #: not a connection but its ``pressed`` to run.
     configure: bool = False
 
 
@@ -53,13 +54,9 @@ def split_host(text: str) -> tuple[str, str, int]:
 def titles(scheme: str) -> tuple[str, str]:
     """The box's title for *scheme*, connecting and editing: always the
     protocol, never in doubt."""
-    family = "ftp" if scheme in ("ftp", "ftps") else scheme
     return {
         "sftp": (tr("SSH link (SFTP)"), tr("Edit SSH link (SFTP)")),
-        "ftp": (tr("FTP link"), tr("Edit FTP link")),
-        "smb": (tr("SMB link (Windows share)"), tr("Edit SMB link (Windows share)")),
-        "rclone": (tr("rclone remote"), tr("Edit rclone remote link")),
-    }.get(family) or _plugin_titles(scheme) or _desktop_titles(scheme)
+    }.get(scheme) or _plugin_titles(scheme) or _desktop_titles(scheme)
 
 
 def _plugin_titles(scheme: str) -> tuple[str, str] | None:
@@ -102,9 +99,9 @@ class ConnectDialog(Dialog):
         *editing* is F2 on a profile in the *Link* list: the same lines, kept
         under the name and nothing connected -- so *Keep* is not asked, and
         OK needs a name.  *scheme* is the protocol, a *request*'s if given:
-        FTP's box has *Encrypt with TLS*, SMB's directory starts with the share,
-        and a plugin's protocol reads as its ``sessions.LinkForm`` says (S3's
-        endpoint, access key, bucket and HTTPS)."""
+        a plugin's protocol reads as its ``sessions.LinkForm`` says (FTP's
+        *Encrypt with TLS*, SMB's share, S3's endpoint and bucket, rclone's
+        remote)."""
         super().__init__(**kwargs)
         self.editing = editing
         if request is not None:
@@ -114,11 +111,6 @@ class ConnectDialog(Dialog):
         self.title = edit_title if editing else connect_title
         if editing:
             self.keep.visible = False
-        if scheme in ("ftp", "ftps"):
-            self.secure.visible = True
-            self.secure.value = 1 if scheme == "ftps" else 0
-        if scheme == "smb":
-            self.directory.label_text = tr("~S~hare/dir")
         from navigator.lib.drives.sessions import form_entry
 
         added = form_entry(scheme)
@@ -135,14 +127,9 @@ class ConnectDialog(Dialog):
             if form.plain:
                 self.secure.items = [form.box_tls or form.tls or tr("Encr~y~pt with TLS")]
                 self.secure.visible = True
-                self.secure.value = 0 if scheme == form.plain else 1
+                self.secure.value = 0 if scheme == form.plain or (request is None and form.plain_first) else 1
             if request is None:
                 self.host.value = form.start
-        if scheme == "rclone":
-            # The remote's name, as rclone config set it up; no user or port.
-            self.host.label_text = tr("~R~emote")
-            self.user.visible = False
-            self.port.visible = False
         self._recent = list(recent)
         self.host.choices = [link.text() for link in self._recent]
         # The list's choice fills the one line it drops from; a connection is
@@ -167,8 +154,7 @@ class ConnectDialog(Dialog):
         self.port.value = str(link.port) if link.port else ""
         self.directory.value = link.path
         if self.secure.visible:
-            plain = self.form.plain if self.form is not None else "ftp"
-            self.secure.value = 0 if link.scheme == plain else 1
+            self.secure.value = 0 if self.form is not None and link.scheme == self.form.plain else 1
         self.host.entry.select_all()
         self.host.entry.focus()
 
@@ -176,26 +162,25 @@ class ConnectDialog(Dialog):
         if self._missing:
             return None
         user, host, port = split_host(self.host.value)
-        if self.scheme == "rclone":
-            # A remote's name is all of the line: it may hold an @.
+        whole = self.form is not None and self.form.whole_host
+        if whole:
+            # A name that is all of the line (an rclone remote's may hold an @).
             user, host, port = "", self.host.value.strip(), 0
         if not host:
             return None
         typed_port = self.port.value.strip()
-        if typed_port.isdigit() and self.scheme != "rclone":
+        if typed_port.isdigit() and not whole:
             port = int(typed_port)
         name = self.label.value.strip()
         keep = bool(self.keep.value & 1) or self.editing
         if self.editing and not name:
             name = host
         scheme = self.scheme
-        if scheme in ("ftp", "ftps"):
-            scheme = "ftps" if self.secure.value & 1 else "ftp"
         form = self.form
         if form is not None and form.plain:
             scheme = self._ticked if self.secure.value & 1 else form.plain
         directory = self.directory.value.strip()
-        rooted = scheme == "smb" or (form is not None and form.rooted)
+        rooted = form is not None and form.rooted
         if rooted and directory and not directory.startswith("/"):
             directory = "/" + directory  # the share, the bucket, is the first name
         return ConnectRequest(

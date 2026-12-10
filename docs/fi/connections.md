@@ -27,8 +27,6 @@ SSH-hallinnassa on kolme lisäpainiketta:
 - *Kopioi avain* asettaa yhden julkisista avaimistasi palvelimelle, jotta myöhemmät yhteydet eivät tarvitse
   salasanaa.
 
-rclone-hallinnan *Määritä* suorittaa komennon `rclone config` etäkohteiden määrittämiseksi.
-
 ## Yhteys
 
 ![Täytetty SSH-yhteys-ikkuna: isäntä, käyttäjä, portti, hakemisto ja nimi sekä valinta Tallenna yhteysluetteloon](shots/connect.svg)

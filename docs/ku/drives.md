@@ -16,9 +16,6 @@ da ku dîsa girê bidî; [Girêdan](connections.md) qutiya wê vedibêje.
 | Tomar | Çi digihîje |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Serverekî bi SSH |
-| *FTP* | Serverekî FTP an FTPS |
-| *SMB* | Parvekirineke Windows |
-| *Depoya dûr a rclone* | Her depoya dûr a ku di `rclone` de hatiye sazkirin, wekî Google Drive an Dropbox |
 | *Girêdana GVfs/KIO* | Tiştê ku sermase digihîje wî, wekî telefonek bi MTP an serverekî WebDAV |
 
 Tomar gewr e gava bernameya ku pê divê sazkirî nîne; şîreya wê navê bernameyê dide.

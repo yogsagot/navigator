@@ -27,8 +27,6 @@ O gerenciador SSH tem mais três:
 - *Copiar chave* coloca uma das suas chaves públicas no servidor, para que as conexões seguintes não precisem de
   senha.
 
-O *Configurar* do gerenciador do rclone executa `rclone config` para configurar remotos.
-
 ## Uma conexão
 
 ![A caixa de conexão SSH preenchida: servidor, usuário, porta, diretório e nome, e Manter na lista de conexões](shots/connect.svg)

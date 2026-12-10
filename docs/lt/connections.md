@@ -21,8 +21,6 @@ SSH tvarkytuvė turi dar tris:
 - *Peradresavimai* nustato ryšio [prievadų peradresavimus](#prievadų-peradresavimai).
 - *Kopijuoti raktą* įdeda vieną jūsų viešųjų raktų į serverį, kad vėlesniems ryšiams nereikėtų slaptažodžio.
 
-rclone tvarkytuvės *Konfigūruoti* paleidžia `rclone config` nuotolinėms vietoms nustatyti.
-
 ## Ryšys
 
 ![Užpildytas SSH ryšio langas: kompiuteris, naudotojas, prievadas, katalogas ir vardas bei Įrašyti į ryšių sąrašą](shots/connect.svg)

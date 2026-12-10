@@ -2429,18 +2429,10 @@ flag = "PH"
 "A server, a share, a container or a phone: its files in the active panel" = "Isang server, share, container o telepono: ang mga file nito sa aktibong panel"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows share)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Isang telepono, WebDAV share, Google Drive: anumang kayang i-mount ng desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone remote..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox at mga pitumpu pa, inayos gamit ang rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Rem~o~te shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "PH"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Natapos ang archive bago matapos ang member na ito"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: hindi nahanap ang utos"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Pangalanan ang remote: rclone://REMOTE/path"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "Hindi sumagot ang rclone listremotes"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Naka-encrypt ang configuration ng rclone: kumonekta sa isang remote para ibigay ang password nito"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "Hindi nagsimula ang rclone rcd"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "Huminto sa pagpapadala ang rclone: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "Walang remote ang rclone na tinatawag na {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "Hindi sumagot ang rclone sa {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Walang drive na nagsasalita ng {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "PH"
 "{name} is not an archive Navigator can read" = "Hindi archive na kayang basahin ng Navigator ang {name}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} link"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO link ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "I-edit ang GVfs/KIO link ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "I-edit ang SSH link (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP link"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "I-edit ang FTP link"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB link (Windows share)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "I-edit ang SMB link (Windows share)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone remote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "I-edit ang link ng rclone remote"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO link"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "PH"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Mga port forward (-L, -R, -D) na binubuksan kasabay ng koneksyon ng panel at ng ssh ng Remote shell"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Ilagay ang public key mo sa server (ssh-copy-id), para hindi na itanong ang password"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "Sh~a~re/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Pangalan ng remote, gaya ng itinakda ng rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Walang laman: ang root ng remote"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Mag-set up, magbago o mag-alis ng remote gamit ang rclone config, sa isang window"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "I-type ang host na kokonektahan"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "PH"
 "Save" = "I-save"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Tumatakbo"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "I-type ang pangalan ng remote, o pumili sa ibaba"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "I-type ang pangalan ng container, o pumili sa ibaba"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Hindi naka-install ang ssh-copy-id (kasama ito ng OpenSSH client)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "I-encr~y~pt gamit ang TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "Walang remote ang rclone: gumagawa ng isa ang I-configure..."
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Walang tumatakbong container"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "PH"
 "Changed — Save keeps it" = "Binago — itatago ito ng I-save"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Nakakonekta"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Naka-configure"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "May ibang koneksyong nagngangalang \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "PH"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Bagong ~G~Vfs/KIO link (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~B~agong SSH link (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Bagong ~F~TP link..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Bagong S~M~B link (Windows share)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Bagong link"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "PH"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Diskonek"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "PH"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Komun"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Backgr"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "PH"
 "Remote drive {name} is not accessible: {reason}" = "Hindi ma-access ang remote drive na {name}: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Hindi na-save sa keyring ang password: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Maling password para sa configuration ng rclone. Subukan muli:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Password para sa configuration ng rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Maling passphrase para sa {key}. Subukan muli:"
 # navigator/widgets/shell/shell/links.py:308

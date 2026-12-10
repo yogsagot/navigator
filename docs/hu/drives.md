@@ -17,9 +17,6 @@ kapcsolatokról, hogy újra csatlakozhasson; a párbeszédablakát a [Kapcsolato
 | Bejegyzés | Mit ér el |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Egy kiszolgálót SSH-n át |
-| *FTP* | Egy FTP- vagy FTPS-kiszolgálót |
-| *SMB* | Egy Windows-megosztást |
-| *rclone távoli* | Bármely `rclone`-ban beállított távoli tárolót, például a Google Drive-ot vagy a Dropboxot |
 | *GVfs/KIO-kapcsolat* | Bármit, amit az asztali környezet elér, például egy telefont MTP-n át vagy egy WebDAV-kiszolgálót |
 
 Egy bejegyzés szürke, ha a szükséges program nincs telepítve; az elemleírása megnevezi a programot.

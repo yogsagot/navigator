@@ -634,7 +634,6 @@ __all__ = [
     "CopyCommandLine",
     "EditLinks",
     "GvfsLink",
-    "RcloneLink",
     "SaversSetup",
     "CountrySetup",
     "ToggleTrashCan",
@@ -898,16 +897,6 @@ class PluginShell(Command):
     scheme: str = ""
 
 
-class RcloneLink(Command):
-    """Utilities > *Link* > *rclone remote*: any remote ``rclone config`` has
-    set up -- Google Drive, OneDrive, Dropbox, B2... -- through one ``rclone
-    rcd`` (:mod:`navigator.lib.drives.rclone`), and the active panel sent
-    there.  Not DN's."""
-
-    title = "rclone"
-    scheme = "rclone"
-
-
 class HangUp(Command):
     """Utilities > *Disconnect*, Alt+H: DN's ``cmHangUp``.  Closes a connection
     -- the one, or one chosen of several -- and its panels go back to the disk,
@@ -949,15 +938,6 @@ class SetupLink(Command):
     title = "Comms"
 
 
-class FtpLink(Command):
-    """Utilities > *FTP link*: a connection to an FTP server -- FTPS when *Encrypt
-    with TLS* is ticked -- and the active panel sent there.  DN had none; its
-    link was the cable's (``cmNavyLink``)."""
-
-    title = "FTP"
-    scheme = "ftp"
-
-
 class GvfsLink(Command):
     """Utilities > *GVfs/KIO link*: a place the desktop's GVfs -- or KDE's
     KIO -- reaches -- a phone over MTP, a WebDAV, AFP or NFS share, Google
@@ -968,14 +948,6 @@ class GvfsLink(Command):
 
     title = "GVfs"
     scheme = "gvfs"
-
-
-class SmbLink(Command):
-    """Utilities > *SMB link (Windows share)*: a connection to a Windows -- or
-    Samba -- share, and the active panel sent there."""
-
-    title = "SMB"
-    scheme = "smb"
 
 
 class ShowBackground(Command):

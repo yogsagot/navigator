@@ -28,8 +28,6 @@ De SSH-beheerder heeft er nog drie:
 - *Sleutel kopiëren* zet een van uw publieke sleutels op de server, zodat latere verbindingen geen wachtwoord nodig
   hebben.
 
-*Configureren* in de rclone-beheerder voert `rclone config` uit om remotes in te stellen.
-
 ## Een verbinding
 
 ![Het ingevulde venster SSH-verbinding: host, gebruiker, poort, map en naam, en Bewaren in de verbindingslijst](shots/connect.svg)

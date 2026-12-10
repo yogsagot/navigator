@@ -16,9 +16,6 @@ zip이나 tar 파일 같은 압축 파일에서 `Enter`를 누르면 디렉터�
 | 항목 | 연결 대상 |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | SSH로 접속하는 서버 |
-| *FTP* | FTP 또는 FTPS 서버 |
-| *SMB* | Windows 공유 |
-| *rclone 원격* | `rclone`에 설정한 모든 원격(Google Drive, Dropbox 등) |
 | *GVfs/KIO 링크* | 데스크톱이 닿을 수 있는 모든 곳(MTP로 연결한 휴대폰, WebDAV 서버 등) |
 
 필요한 프로그램이 설치되어 있지 않으면 항목이 회색으로 나오며, 도구 설명에 그 프로그램의 이름이 나옵니다.

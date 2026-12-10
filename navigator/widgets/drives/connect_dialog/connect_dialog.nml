@@ -75,7 +75,7 @@ ConnectDialog(Dialog):
         items: ["~K~eep in the Link list"]
         tooltips: ["Save it under its name in the Link list, to connect again in one step"]
 
-    #: FTP's only: the session and the data under TLS, ``ftps://``.
+    #: A plugin's ``LinkForm``'s TLS box: FTP's ``ftps://``, S3's ``s3://``.
     CheckBoxes:
         id: secure
         y: 10

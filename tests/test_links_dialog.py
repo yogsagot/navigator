@@ -99,14 +99,14 @@ def test_add_asks_the_protocol_then_its_box(desk):
 
     run_app(desk, [
         open_links, Until(modal_is("LinksDialog")),
-        KeyEvent("insert"), Until(modal_is("PopupMenu")), KeyEvent("down"), KeyEvent("enter"),  # FTP
+        KeyEvent("insert"), Until(modal_is("PopupMenu")), KeyEvent("enter"),  # SSH, Navigator's own
         Until(modal_is("ConnectDialog")), answer_add, KeyEvent("enter"),
         Until(modal_is("LinksDialog")),
         lambda a: a.modal.close(a.modal.accept()),
         Until(lambda a: "box" in names(), timeout=3),
     ])
     assert names() == ["web", "box", "nas", "mirror"]
-    assert profiles.find("box").scheme == "ftp"
+    assert profiles.find("box").scheme == "sftp"
 
 
 def test_add_takes_a_gvfs_or_kio_link_by_its_uri(desk, monkeypatch):

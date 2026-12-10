@@ -21,8 +21,6 @@ SSH dolandyryjysynda üç sany goşmaça bar:
 - *Ugrukdyrmalar* baglanyşygyň [port ugrukdyrmalaryny](#port-ugrukdyrmalary) kesgitleýär.
 - *Açary göçürmek* açyk açaryňyzyň birini serwere goýýar, şeýdip soňky baglanyşyklara parol gerek bolmaýar.
 
-rclone dolandyryjysynyň *Sazlamak* düwmesi uzak ýerleri sazlamak üçin `rclone config` işledýär.
-
 ## Baglanyşyk
 
 ![Doldurylan SSH baglanyşyk gutusy: serwer, ulanyjy, port, bukja we at, we Baglanyşyklar sanawynda saklamak](shots/connect.svg)

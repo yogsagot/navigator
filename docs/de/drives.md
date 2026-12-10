@@ -17,9 +17,6 @@ seinen Dialog.
 | Eintrag | Was er erreicht |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Einen Server über SSH |
-| *FTP* | Einen FTP- oder FTPS-Server |
-| *SMB* | Eine Windows-Freigabe |
-| *rclone-Remote* | Jedes in `rclone` eingerichtete Remote, etwa Google Drive oder Dropbox |
 | *GVfs/KIO-Verbindung* | Alles, was der Desktop erreichen kann, etwa ein Telefon über MTP oder einen WebDAV-Server |
 
 Ein Eintrag ist ausgegraut, wenn das Programm, das er braucht, nicht installiert ist; sein Tooltip nennt das

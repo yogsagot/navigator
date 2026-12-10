@@ -25,8 +25,6 @@ Menaxheri SSH ka tri të tjera:
 - *Përcjellje* cakton [përcjelljet e portave](#përcjellje-portash) të lidhjes.
 - *Kopjo çelësin* vë një nga çelësat tuaj publikë në server, që lidhjet e mëvonshme të mos kërkojnë fjalëkalim.
 
-*Konfiguro* i menaxherit rclone ekzekuton `rclone config` për të vendosur remote-t.
-
 ## Një lidhje
 
 ![Kutia e lidhjes SSH e plotësuar: hosti, përdoruesi, porta, dosja dhe emri, dhe Ruaje në listën e lidhjeve](shots/connect.svg)

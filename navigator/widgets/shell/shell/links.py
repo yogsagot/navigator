@@ -21,10 +21,7 @@ from navigator.widgets.shell.commands import (
     PluginShell,
     EditLinks,
     GvfsLink,
-    RcloneLink,
-    FtpLink,
     NavyLink,
-    SmbLink,
 )
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.manager import Manager
@@ -45,24 +42,10 @@ class Links(_Base):
         (:meth:`navy_link`)."""
         return self._link_command("sftp")
 
-    async def on_ftp_link(self, event: FtpLink) -> bool:
-        """Utilities > *FTP link*: an FTP server asked for, and the active panel sent there (:meth:`navy_link`)."""
-        return self._link_command("ftp")
-
-    async def on_smb_link(self, event: SmbLink) -> bool:
-        """Utilities > *SMB link*: a Windows or Samba share asked for, and the active panel sent there
-        (:meth:`navy_link`)."""
-        return self._link_command("smb")
-
     async def on_gvfs_link(self, event: GvfsLink) -> bool:
         """Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active
         panel sent there (:meth:`navy_link`)."""
         return self._link_command("gvfs")
-
-    async def on_rclone_link(self, event: RcloneLink) -> bool:
-        """Utilities > *Link* > *rclone remote*: a remote ``rclone config`` has picked, and the active panel
-        sent there (:meth:`navy_link`)."""
-        return self._link_command("rclone")
 
     async def on_plugin_link(self, event: PluginLink) -> bool:
         """Utilities > *Link* > a plugin's protocol: its connect box or link manager, and the active panel sent
@@ -144,7 +127,12 @@ class Links(_Base):
             self.copy_ssh_key(request)
             return False
         if request.configure:
-            self.configure_rclone()
+            # A plugin protocol's button (rclone's *Configure...*): its own action.
+            from navigator.lib.drives.sessions import form_entry
+
+            added = form_entry(request.scheme)
+            if added is not None and added.form.pressed is not None:
+                added.form.pressed(self)
             return False
         target = location_of(request)
         if family == "gvfs" and target.path == PurePosixPath("."):
@@ -287,10 +275,6 @@ class Links(_Base):
                     if added is not None and added.form.password is not None:
                         # A plugin's protocol's own words: S3's password is the access key's secret.
                         prompt = added.form.password(escape_caption(who), needed.wrong)
-                    elif site.scheme == "rclone":
-                        # rclone's password is its encrypted configuration's, not the remote's.
-                        prompt = (tr("Wrong password for rclone's configuration. Try again:") if needed.wrong
-                                  else tr("Password for rclone's configuration:"))
                     else:
                         prompt = (tr("Wrong {protocol} password for {who}. Try again:") if needed.wrong
                                   else tr("{protocol} password for {who}:")).format(
@@ -444,16 +428,6 @@ class Links(_Base):
         return self.run_in_window(
             remote_shell.copy_id_command(site, request.copy_key, request.options, generate=request.generate_key),
             closes=False, title=f"ssh-copy-id {remote_shell.login(site)}")
-
-    def configure_rclone(self) -> Any:
-        """The rclone link manager's *Configure...*: ``rclone config``, rclone's
-        own interactive setup, in a command window that stays to show how it
-        went.  Returns the window."""
-        import shlex
-
-        from navigator.lib.drives import rclone
-
-        return self.run_in_window(shlex.join(rclone.configure_command()), closes=False, title="rclone config")
 
     async def hang_up(self) -> None:
         """Utilities > *Disconnect*: ``cmHangUp`` -- the one connection closed

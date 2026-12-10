@@ -2430,18 +2430,10 @@ direction = "rtl"
 "A server, a share, a container or a phone: its files in the active panel" = "یک سرور، اشتراک، کانتینر یا گوشی: فایل‌هایش در پنل فعال"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows share)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "گوشی، اشتراک WebDAV، Google Drive: هر چه میزکار بتواند سوار کند"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "دوردست ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive، OneDrive، Dropbox و حدود هفتاد مورد دیگر، تنظیم‌شده با rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "پوسته ~د~وردست"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3110,22 +3102,6 @@ direction = "rtl"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "بایگانی پیش از پایان این عضو تمام می‌شود"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: فرمان یافت نشد"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "یک دوردست نام ببرید: rclone://REMOTE/path"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes پاسخ نداد"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "پیکربندی rclone رمزنگاری شده: برای دادن گذرواژه به یک دوردست وصل شوید"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd آغاز نشد"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone فرستادن را متوقف کرد: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone دوردستی به نام {host} ندارد"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone به {method} پاسخ نداد"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "هیچ درایوی {scheme}:// را نمی‌شناسد"
 # navigator/lib/drives/sftp.py:243
@@ -3724,28 +3700,12 @@ direction = "rtl"
 "{name} is not an archive Navigator can read" = "{name} بایگانی‌ای نیست که Navigator بتواند بخواند"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "پیوند {protocol}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~ا~شتراک/پوشه"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "پیوند GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "ویرایش پیوند GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "ویرایش پیوند SSH (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "پیوند FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "ویرایش پیوند FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "پیوند SMB (اشتراک Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "ویرایش پیوند SMB (اشتراک Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "دوردست rclone"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "ویرایش پیوند دوردست rclone"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "پیوند GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3800,16 +3760,6 @@ direction = "rtl"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "هدایت‌های درگاه (-L، -R، -D) که با اتصال پنل و ssh پوسته دوردست باز می‌شوند"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "کلید عمومی خود را روی سرور بگذارید (ssh-copy-id) تا گذرواژه پرسیده نشود"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "ا~ش~تراک/پوشه"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "نام یک دوردست، همان‌گونه که rclone config تنظیمش کرد"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "خالی: ریشه دوردست"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "تنظیم، تغییر یا حذف دوردست‌ها با rclone config، در یک پنجره"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "میزبانی برای اتصال تایپ کنید"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3826,16 +3776,10 @@ direction = "rtl"
 "Save" = "ذخیره"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "در حال اجرا"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "نام دوردست را تایپ کنید، یا از زیر برگزینید"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "نام کانتینر را تایپ کنید، یا از زیر برگزینید"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id نصب نیست (با کلاینت OpenSSH می‌آید)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "~ر~مزنگاری با TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone دوردستی ندارد: پیکربندی... یکی می‌سازد"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "هیچ کانتینری در حال اجرا نیست"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3854,8 +3798,6 @@ direction = "rtl"
 "Changed — Save keeps it" = "تغییر کرده — ذخیره نگهش می‌دارد"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "وصل"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "پیکربندی‌شده"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "اتصال دیگری \"{name}\" نام دارد"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3876,10 +3818,6 @@ direction = "rtl"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "پیوند ~G~Vfs/KIO تازه (MTP، WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "پیوند ~S~SH تازه (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "پیوند ~F~TP تازه..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "پیوند S~M~B تازه (اشتراک Windows)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "پیوند تازه"
 # navigator/widgets/drives/use_file.py:137
@@ -5453,8 +5391,6 @@ direction = "rtl"
 "Term" = "پایانه"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "قطع"
 # navigator/widgets/shell/commands.py:1031
@@ -5463,12 +5399,8 @@ direction = "rtl"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "ارتباط"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "پس‌زمینه"
 # navigator/widgets/shell/console/console.py:232
@@ -5647,10 +5579,6 @@ direction = "rtl"
 "Remote drive {name} is not accessible: {reason}" = "درایو دوردست {name} در دسترس نیست: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "گذرواژه در کلیددان ذخیره نشد: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "گذرواژه پیکربندی rclone نادرست است. دوباره امتحان کنید:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "گذرواژه پیکربندی rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "عبارت رمز {key} نادرست است. دوباره امتحان کنید:"
 # navigator/widgets/shell/shell/links.py:308

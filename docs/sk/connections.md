@@ -26,8 +26,6 @@ Správca SSH má ďalšie tri:
 - *Presmerovania* nastavujú [presmerovania portov](#presmerovania-portov) pripojenia.
 - *Kopírovať kľúč* vloží jeden z vašich verejných kľúčov na server, aby ďalšie pripojenia nepotrebovali heslo.
 
-*Konfigurovať* v správcovi rclone spustí `rclone config` na nastavenie vzdialených úložísk.
-
 ## Pripojenie
 
 ![Dialógové okno pripojenia SSH vyplnené: host, používateľ, port, adresár a názov a Uchovať v zozname pripojení](shots/connect.svg)

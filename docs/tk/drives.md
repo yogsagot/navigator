@@ -16,9 +16,6 @@ birikmeleriň sanawyny saklaýar; onuň gutusy [Birikmeler](connections.md) sahy
 | Element | Nämä ýetýär |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | SSH arkaly serwere |
-| *FTP* | FTP ýa-da FTPS serwerine |
-| *SMB* | Windows paýlaşylan bukjasyna |
-| *rclone uzak ammary* | `rclone`-da sazlanan islendik uzak ammara, mysal üçin Google Drive ýa-da Dropbox |
 | *GVfs/KIO baglanyşygy* | Iş stolunyň ýetip bilýän ähli zadyna, mysal üçin MTP arkaly telefona ýa-da WebDAV serwerine |
 
 Element zerur programma gurlan bolmasa çal reňkde; onuň maslahaty programmanyň adyny aýdýar.

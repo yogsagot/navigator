@@ -16,9 +16,6 @@ połączeń, aby można było połączyć się ponownie; jej okno opisuje strona
 | Pozycja | Do czego daje dostęp |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Serwer przez SSH |
-| *FTP* | Serwer FTP lub FTPS |
-| *SMB* | Udział Windows |
-| *Zdalny rclone* | Dowolne zdalne miejsce skonfigurowane w `rclone`, na przykład Google Drive lub Dropbox |
 | *Połączenie GVfs/KIO* | Wszystko, do czego sięga pulpit, na przykład telefon przez MTP lub serwer WebDAV |
 
 Pozycja jest wyszarzona, gdy potrzebny jej program nie jest zainstalowany; jej podpowiedź podaje nazwę programu.

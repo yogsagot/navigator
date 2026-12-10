@@ -16,9 +16,6 @@ des connexions que vous avez établies, pour vous reconnecter ; [Connexions](con
 | Entrée | Ce qu'elle atteint |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Un serveur par SSH |
-| *FTP* | Un serveur FTP ou FTPS |
-| *SMB* | Un partage Windows |
-| *Distant rclone* | Tout distant configuré dans `rclone`, comme Google Drive ou Dropbox |
 | *Lien GVfs/KIO* | Tout ce que le bureau peut atteindre, comme un téléphone par MTP ou un serveur WebDAV |
 
 Une entrée est grisée quand le programme dont elle a besoin n'est pas installé ; son infobulle nomme le programme.

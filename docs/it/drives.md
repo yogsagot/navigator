@@ -17,9 +17,6 @@ di dialogo.
 | Voce | Che cosa raggiunge |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Un server tramite SSH |
-| *FTP* | Un server FTP o FTPS |
-| *SMB* | Una condivisione Windows |
-| *Remoto rclone* | Qualsiasi remoto configurato in `rclone`, come Google Drive o Dropbox |
 | *Collegamento GVfs/KIO* | Tutto ciò che il desktop può raggiungere, come un telefono tramite MTP o un server WebDAV |
 
 Una voce è in grigio quando il programma di cui ha bisogno non è installato; il suo suggerimento indica il

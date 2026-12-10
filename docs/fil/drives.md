@@ -13,9 +13,6 @@ Binubuksan ng *Mga Utility > Link* ang panel sa ibang makina o serbisyo. Pinapan
 | Entry | Ano ang naaabot nito |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Isang server sa pamamagitan ng SSH |
-| *FTP* | Isang FTP o FTPS server |
-| *SMB* | Isang Windows share |
-| *rclone remote* | Anumang remote na naitakda sa `rclone`, tulad ng Google Drive o Dropbox |
 | *GVfs/KIO link* | Anumang naaabot ng desktop, tulad ng telepono sa MTP o WebDAV server |
 
 Naka-grey ang isang entry kapag hindi naka-install ang program na kailangan nito; pinangangalanan ng tooltip nito ang program.

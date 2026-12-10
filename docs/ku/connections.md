@@ -25,8 +25,6 @@ Rêvebirê SSH sê tiştên din heye:
 - *Şandin* [şandinên portê](#şandinên-portê) yên girêdanê diyar dike.
 - *Kilîtê kopî bike* yek ji kilîtên te yên giştî datîne ser pêşkêşkar, da ku girêdanên paşê şîfreyê nexwazin.
 
-*Rêk bixe* a rêvebirê rclone `rclone config` dixebitîne da ku dûran saz bike.
-
 ## Girêdanek
 
 ![Qutiya girêdana SSH tije: mêvandar, bikarhêner, port, peldank û nav, û Di lîsteya girêdanan de bihêle](shots/connect.svg)

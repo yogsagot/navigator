@@ -28,8 +28,6 @@ Pengurus SSH mempunyai tiga lagi:
 - *Salin kunci* meletakkan salah satu kunci awam anda pada pelayan, supaya sambungan berikutnya tidak memerlukan
   kata laluan.
 
-*Konfigurasi* pengurus rclone menjalankan `rclone config` untuk menyediakan remote.
-
 ## Satu sambungan
 
 ![Kotak pautan SSH yang telah diisi: host, login, port, direktori dan nama, dan Simpan di senarai Pautan](shots/connect.svg)

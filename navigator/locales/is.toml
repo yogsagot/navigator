@@ -2429,18 +2429,10 @@ flag = "IS"
 "A server, a share, a container or a phone: its files in the active panel" = "Þjónn, deild, gámur eða sími: skrár hans í virka spjaldinu"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows-deild)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Sími, WebDAV-deild, Google Drive: allt sem skjáborðið getur tengt"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone-fjarstaður..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox og um sjötíu fleiri, sett upp með rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "F~j~arskel"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "IS"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Safnskráin endar á undan þessum hluta"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: skipun fannst ekki"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Nefndu fjarstað: rclone://FJARSTAÐUR/slóð"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes svaraði ekki"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Uppsetning rclone er dulkóðuð: tengstu fjarstað til að gefa lykilorðið"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd ræstist ekki"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone hætti að senda: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone hefur engan fjarstað sem heitir {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone svaraði ekki {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ekkert drif talar {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "IS"
 "{name} is not an archive Navigator can read" = "{name} er ekki safnskrá sem Navigator getur lesið"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol}-tenging"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~D~eild/mappa"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-tenging ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Breyta GVfs/KIO-tengingu ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Breyta SSH-tengingu (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP-tenging"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Breyta FTP-tengingu"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB-tenging (Windows-deild)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Breyta SMB-tengingu (Windows-deild)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone-fjarstaður"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Breyta tengingu rclone-fjarstaðar"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO-tenging"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "IS"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Framsendingar gátta (-L, -R, -D) opnaðar með tengingu spjaldsins og ssh fjarskeljar"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Settu dreifilykilinn þinn á þjóninn (ssh-copy-id), svo ekki sé spurt um lykilorð"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "~D~eild/mappa"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Heiti fjarstaðar, eins og rclone config setti hann upp"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Tómt: rót fjarstaðarins"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Setja upp, breyta eða fjarlægja fjarstaði með rclone config, í glugga"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Sláðu inn vél til að tengjast"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "IS"
 "Save" = "Vista"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Keyrandi"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Sláðu inn heiti fjarstaðar, eða veldu einn hér fyrir neðan"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Sláðu inn heiti gáms, eða veldu einn hér fyrir neðan"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id er ekki uppsett (það fylgir OpenSSH-biðlaranum)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "~D~ulkóða með TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone hefur enga fjarstaði: Stilla... býr til einn"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Enginn gámur keyrir"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "IS"
 "Changed — Save keeps it" = "Breytt — Vista geymir"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Tengt"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Uppsett"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Önnur tenging heitir \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "IS"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Ný ~G~Vfs/KIO-tenging (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Ný ~S~SH-tenging (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Ný ~F~TP-tenging..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Ný S~M~B-tenging (Windows-deild)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Ný tenging"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "IS"
 "Term" = "Útst."
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Aftengja"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "IS"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Samsk."
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Bakgr."
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "IS"
 "Remote drive {name} is not accessible: {reason}" = "Fjardrifið {name} er ekki aðgengilegt: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Lykilorðið var ekki vistað í lyklakippunni: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Rangt lykilorð fyrir uppsetningu rclone. Reyndu aftur:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Lykilorð fyrir uppsetningu rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Rangur lykilfrasi fyrir {key}. Reyndu aftur:"
 # navigator/widgets/shell/shell/links.py:308

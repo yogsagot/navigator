@@ -14,12 +14,12 @@ Leaving a changed connection asks whether to save it.  *Connect* answers a
 :class:`~navigator.widgets.drives.connect_dialog.ConnectRequest`, Cancel None.
 
 What differs between protocols is :data:`FAMILIES`' and :meth:`LinkManagerDialog._dress`'s:
-the schemes listed, the captions, the TLS box (FTP's ``ftps``), the share as
-the first name of SMB's directory, and GVfs/KIO's single URI line.  A
-plugin's protocol says the same through its ``sessions.LinkForm`` (S3's
-``s3``/``s3+http``, its endpoint to start from, the bucket).
+the schemes listed, the captions and GVfs/KIO's single URI line.  A plugin's
+protocol says the rest through its ``sessions.LinkForm``: a TLS box (FTP's
+``ftps``, S3's ``s3+http``), the share or bucket as the directory's first
+name, the host to start from, a button (rclone's *Configure...*).
 
-A *live* family -- rclone's, and a plugin's (the containers plugin's
+A *live* family -- a plugin's (rclone's remotes, the containers plugin's
 Docker, Podman and Android) -- lists below its kept connections what is
 there now: the remotes configured, the containers running, read on a thread when the box
 opens and again on Ctrl+R.  Choosing one of those fills the lines as a
@@ -52,8 +52,8 @@ from navigator.widgets.drives.connect_dialog.connect_dialog import ConnectReques
 class Family:
     """One protocol's manager: what it lists and how its lines read."""
 
-    #: The family's name, its menu item's scheme: ``sftp``, ``ftp``, ``smb``,
-    #: ``gvfs`` or a plugin's.
+    #: The family's name, its menu item's scheme: ``sftp``, ``gvfs`` or a
+    #: plugin's.
     key: str
     #: The schemes it lists and writes; GVfs/KIO's are the backend's (:func:`schemes_of`).
     schemes: tuple[str, ...] = ()
@@ -72,10 +72,7 @@ class Family:
 #: Every family, by its key.
 FAMILIES: dict[str, Family] = {
     "sftp": Family("sftp", ("sftp",), history="ssh"),
-    "ftp": Family("ftp", ("ftp", "ftps"), secure=("ftps", "ftp"), history="ftp"),
-    "smb": Family("smb", ("smb",), rooted=True, history="smb"),
     "gvfs": Family("gvfs", history="gvfs"),
-    "rclone": Family("rclone", ("rclone",), history="rclone", live=True),
 }
 
 
@@ -112,13 +109,6 @@ def live_targets(family: str) -> list[tuple[str, Entry]]:
     """What *family* can connect to now -- the containers running, the
     devices attached -- each as its row's caption and the lines it fills.
     On a thread: it asks the engine.  Raises ``OSError`` with its words."""
-    if family == "rclone":
-        from navigator.lib.drives import rclone
-
-        found = rclone.list_remotes()
-        width = max((len(each.name) for each in found), default=0)
-        return [(f"{each.name.ljust(width)}  {each.kind}".rstrip(), Entry(each.name, "rclone", each.name))
-                for each in found]
     provider = LIVE_PROVIDERS.get(family)
     if provider is not None:
         # A plugin's: its own words when it cannot say, as the engines' are.
@@ -127,7 +117,7 @@ def live_targets(family: str) -> list[tuple[str, Entry]]:
 
 
 def family_of(scheme: str) -> str:
-    """The family a scheme's connections are kept in: ``ftps`` is FTP's."""
+    """The family a scheme's connections are kept in: a plugin's *plain* scheme (``ftp``) its TLS one's."""
     for family in FAMILIES.values():
         if scheme in family.schemes:
             return family.key
@@ -177,8 +167,8 @@ def unique_name(base: str, taken: set[str]) -> str:
 
 
 class LinkManagerDialog(Dialog):
-    """Utilities > *SSH link*, *FTP link*, *SMB link*, *GVfs/KIO link*, a
-    plugin's protocol and *Remote shell*: one protocol's connection manager."""
+    """Utilities > *SSH link*, *GVfs/KIO link*, a plugin's protocol and
+    *Remote shell*: one protocol's connection manager."""
 
     def __init__(self, entries: list[Entry] | None = None, *, family: str = "sftp", mode: str = "panel",
                  missing: str | None = None, **kwargs: Any) -> None:
@@ -254,8 +244,6 @@ class LinkManagerDialog(Dialog):
             self.copy_key.tooltip = tr("Put your public key on the server (ssh-copy-id), so no password is asked")
             # Under the two buttons, one line above the box's own.
             self.missing.y, self.missing.height = 15, 1
-        if key == "smb":
-            self.directory.label_text = tr("Sh~a~re/dir")
         form = self.family.form
         if form is not None:
             # A plugin's protocol: its captions (translated by the plugin), its unused lines hidden.
@@ -268,16 +256,11 @@ class LinkManagerDialog(Dialog):
                 lines[name].entry.tooltip = tip
         if self.family.secure is not None:
             self.secure.visible = True
-            self.secure.items = [form.tls if form is not None and form.tls else tr("Encr~y~pt with TLS (FTPS)")]
-        if key == "rclone":
-            # Letters free in the box: ~N~ame, ~S~aved, ~D~irectory, Ne~w~, Sav~e~, Dele~t~e, ~C~onnect.
-            self.host.label_text = tr("Re~m~ote")
-            self.host.entry.tooltip = tr("A remote's name, as rclone config set it up")
-            self.user.visible = False
-            self.port.visible = False
-            self.directory.entry.tooltip = tr("Empty: the remote's root")
+            self.secure.items = [form.tls if form is not None and form.tls else tr("Encr~y~pt with TLS")]
+        if form is not None and form.button is not None:
+            # A plugin's button (rclone's *Configure...*), under the lines.
+            self.configure.text, self.configure.tooltip = form.button
             self.configure.visible = True
-            self.configure.tooltip = tr("Set up, change or remove remotes with rclone config, in a window")
             # Under the button, one line above the box's own.
             self.missing.y, self.missing.height = 15, 1
         if key == "gvfs":
@@ -300,9 +283,9 @@ class LinkManagerDialog(Dialog):
         protocol has one -- what ``ConnectDialog`` started from."""
         form = self.family.form
         if form is not None:
-            return Entry("", self.family.key, form.start)
-        scheme = self.family.secure[1] if self.family.key == "ftp" else self.family.key
-        return Entry("", "" if self.family.key == "gvfs" else scheme, "")
+            scheme = form.plain if form.plain and form.plain_first else self.family.key
+            return Entry("", scheme, form.start)
+        return Entry("", "" if self.family.key == "gvfs" else self.family.key, "")
 
     def key_hints(self) -> list[tuple[str, str]]:
         return [("Ins", tr("New")), ("F2", tr("Save")), ("Del", tr("Delete"))]
@@ -367,8 +350,7 @@ class LinkManagerDialog(Dialog):
         rows = [escape_caption(entry.name) for entry in self.entries]
         if self.family.live and self.live:
             form = self.family.form
-            heading = (form.live_heading if form is not None and form.live_heading
-                       else tr("Configured") if self.family.key == "rclone" else tr("Running"))
+            heading = form.live_heading if form is not None and form.live_heading else tr("Running")
             rows.append(f"── {heading} ──")
             rows.extend(escape_caption(caption) for caption, _ in self.live)
         return rows
@@ -400,8 +382,7 @@ class LinkManagerDialog(Dialog):
         if not live and not error:
             form = self.family.form
             self._live_error = (form.live_empty if form is not None and form.live_empty
-                                else tr("rclone has no remotes: Configure... sets one up")
-                                if self.family.key == "rclone" else tr("No container is running"))
+                                else tr("No container is running"))
         self._list_rows()
         self._show_state()
 
@@ -499,15 +480,16 @@ class LinkManagerDialog(Dialog):
         *Name*, else *fallback*, else the host.
 
         A user or port written into the Host line (``user@host:port``) wins
-        over the Login and Port lines.  The TLS box picks the scheme; SMB's
-        share and S3's bucket are the directory's first name; GVfs/KIO's URI
-        is all of it."""
+        over the Login and Port lines.  The TLS box picks the scheme; a
+        rooted form's directory starts with its share or bucket; GVfs/KIO's
+        URI is all of it."""
         if self.family.key == "gvfs":
             return self._uri_entry(fallback)
-        if self.family.key == "rclone":
-            # A remote's name is all of the line: it may hold an @.
+        form = self.family.form
+        if form is not None and form.whole_host:
+            # A name that is all of the line (an rclone remote's may hold an @).
             host = self.host.value.strip()
-            return Entry(self.label.value.strip() or fallback or host, "rclone", host, "", 0,
+            return Entry(self.label.value.strip() or fallback or host, self.family.key, host, "", 0,
                          self.directory.value.strip())
         user, host, port = split_host(self.host.value)
         typed = self.port.value.strip()
@@ -545,8 +527,6 @@ class LinkManagerDialog(Dialog):
             form = self.family.form
             if form is not None and form.missing_host:
                 return form.missing_host
-            if self.family.key == "rclone":
-                return tr("Type a remote's name, or choose one below")
             if self.family.live:
                 return tr("Type a container's name, or choose one below")
             return tr("Type a host to connect to")
@@ -713,12 +693,13 @@ class LinkManagerDialog(Dialog):
         self.forwards_button.focus()
 
     async def configure_remotes(self) -> None:
-        """rclone's *Configure...*: the box answers a request for ``rclone
-        config``, which the caller runs in a command window (windows are the
-        desktop's, under every dialog) -- a changed connection settled first."""
+        """A plugin protocol's button (``LinkForm.button``; rclone's
+        *Configure...*): the box answers a request for its ``pressed``, which
+        the caller runs -- a command window is the desktop's, under every
+        dialog -- a changed connection settled first."""
         if not await self._settle():
             return
-        self.close(ConnectRequest("rclone", "", configure=True))
+        self.close(ConnectRequest(self.family.key, "", configure=True))
 
     async def copy_key_to_server(self) -> None:
         """*Copy key...*: which public key -- the only one, one chosen, or

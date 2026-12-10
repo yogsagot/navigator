@@ -15,9 +15,6 @@ sarakstu, lai pieslēgtos atkal; [Savienojumi](connections.md) apraksta tā lodz
 | Ieraksts | Ko tas sasniedz |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Serveri pār SSH |
-| *FTP* | FTP vai FTPS serveri |
-| *SMB* | Windows koplietojumu |
-| *rclone krātuve* | Jebkuru `rclone` iestatītu attālo krātuvi, piemēram, Google Drive vai Dropbox |
 | *GVfs/KIO savienojums* | Visu, ko var sasniegt darbvirsma, piemēram, tālruni pār MTP vai WebDAV serveri |
 
 Ieraksts ir pelēks, ja tam vajadzīgā programma nav instalēta; tā rīka padoms nosauc programmu.

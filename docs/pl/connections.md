@@ -29,8 +29,6 @@ Menedżer SSH ma jeszcze trzy:
 - *Kopiuj klucz* umieszcza jeden z Twoich kluczy publicznych na serwerze, dzięki czemu późniejsze połączenia nie
   wymagają hasła.
 
-*Konfiguruj* w menedżerze rclone uruchamia `rclone config`, aby skonfigurować zdalne zasoby.
-
 ## Połączenie
 
 ![Wypełnione okno Połączenie SSH (SFTP): host, login, port, katalog i nazwa oraz Zapamiętaj na liście połączeń](shots/connect.svg)

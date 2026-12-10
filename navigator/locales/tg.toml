@@ -2429,18 +2429,10 @@ flag = "TJ"
 "A server, a share, a container or a phone: its files in the active panel" = "Сервер, ҷузвдони умумӣ, контейнер ё телефон: файлҳояш дар панели фаъол"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (ҷузвдони умумии Windows)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, ҷузвдони умумии WebDAV, Google Drive: ҳар чизе, ки мизи корӣ васл карда метавонад"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "Анбори дурдасти ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox ва тақрибан ҳафтод дигар, ки бо rclone config танзим шудаанд"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "П~ӯ~сти дурдаст"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "TJ"
 "SUB-DIR" = "ЗЕРҶУЗВ"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Бойгонӣ пеш аз ин узв анҷом меёбад"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: фармон ёфт нашуд"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Анбори дурдастро номбар кунед: rclone://НОМ/роҳ"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes ҷавоб надод"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Конфигуратсияи rclone рамзгузорӣ шудааст: барои додани паролаш ба анбори дурдаст пайваст шавед"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd оғоз нашуд"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone фиристоданро қатъ кард: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone анбори дурдасти {host} надорад"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone ба {method} ҷавоб надод"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ҳеҷ диск {scheme}:// намедонад"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "TJ"
 "{name} is not an archive Navigator can read" = "{name} бойгоние нест, ки Navigator хонда тавонад"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "Пайвасти {protocol}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~Ҷ~узвдони умумӣ/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~А~нбори дурдаст"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Пайвасти GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Таҳрири пайвасти GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Таҳрири пайвасти SSH (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "Пайвасти FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Таҳрири пайвасти FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "Пайвасти SMB (ҷузвдони умумии Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Таҳрири пайвасти SMB (ҷузвдони умумии Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "Анбори дурдасти rclone"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Таҳрири пайвасти анбори rclone"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Пайвасти GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "TJ"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Интиқоли портҳо (-L, -R, -D), ки бо пайвасти панел ва ssh-и пӯсти дурдаст кушода мешаванд"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Калиди кушодаи худро дар сервер гузоштан (ssh-copy-id), то парол пурсида нашавад"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "Ҷузвдони ~у~мумӣ/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Анбори д~у~рдаст"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Номи анбори дурдаст, чунон ки rclone config танзим кардааст"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Холӣ: решаи анбор"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Анборҳоро бо rclone config дар тиреза танзим, иваз ё хориҷ кардан"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Хостро барои пайваст нависед"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "TJ"
 "Save" = "Захира"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Фаъол"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Номи анборро нависед ё аз поён интихоб кунед"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Номи контейнерро нависед ё аз поён интихоб кунед"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id насб нашудааст (он бо мизоҷи OpenSSH меояд)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "Бо TLS ~р~амзгузорӣ (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone анбор надорад: Танзим... якеро месозад"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ягон контейнер кор намекунад"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "TJ"
 "Changed — Save keeps it" = "Тағйир ёфт — Захира онро нигоҳ медорад"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Пайваст"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Танзимшуда"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Пайвасти дигар \"{name}\" ном дорад"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "TJ"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Пайвасти нави ~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Пайвасти ~н~ави SSH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Пайвасти нави ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Пайвасти нави S~M~B (ҷузвдони умумии Windows)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Пайванди нав"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "TJ"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Ҷудо"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "TJ"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Алоқа"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Замина"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "TJ"
 "Remote drive {name} is not accessible: {reason}" = "Диски дурдасти {name} дастрас нест: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Парол дар калидсоз захира нашуд: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Пароли конфигуратсияи rclone нодуруст аст. Боз кӯшиш кунед:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Пароли конфигуратсияи rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Ибораи пароли {key} нодуруст аст. Боз кӯшиш кунед:"
 # navigator/widgets/shell/shell/links.py:308

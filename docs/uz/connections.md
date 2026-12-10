@@ -27,8 +27,6 @@ SSH menejerida yana uchtasi bor:
 - *Yoʻnaltirishlar* ulanishning [port yoʻnaltirishlari](#port-yoʻnaltirishlari) ni belgilaydi.
 - *Kalitni nusxalash* ochiq kalitlaringizdan birini serverga qoʻyadi, shunda keyingi ulanishlar parol talab qilmaydi.
 
-rclone menejerining *Sozlash* i masofaviy xizmatlarni sozlash uchun `rclone config` ni ishga tushiradi.
-
 ## Ulanish
 
 ![Toʻldirilgan SSH ulanishi oynasi: host, login, port, jild va nom hamda Ulanishlar roʻyxatida saqlash](shots/connect.svg)

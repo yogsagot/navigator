@@ -37,8 +37,8 @@ What the user calls it; the profile's key.
 field scheme: str
 ```
 
-The drive: `sftp`, `ftp`/`ftps`, `smb`, or a plugin's
-(`s3`/`s3+http`, the s3 plugin's).
+The drive: `sftp`, or a plugin's (`ftp`/`ftps`, `smb`, `rclone`,
+`s3`/`s3+http`...).
 
 #### `RemoteProfile.host`
 

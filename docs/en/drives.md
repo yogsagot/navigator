@@ -16,9 +16,6 @@ have made, to connect again; [Connections](connections.md) describes its box.
 | Entry | What it reaches |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | A server over SSH |
-| *FTP* | An FTP or FTPS server |
-| *SMB* | A Windows share |
-| *rclone remote* | Any remote set up in `rclone`, such as Google Drive or Dropbox |
 | *GVfs/KIO link* | Whatever the desktop can reach, such as a phone over MTP or a WebDAV server |
 
 An entry is greyed when the program it needs is not installed; its tooltip names the program.

@@ -90,17 +90,15 @@ EOF
 sudo dnf install navigator-fm
 ```
 
-Every run-time dependency is pure Python. Four optional extras add more:
+Every run-time dependency is pure Python. Three optional extras add more:
 
 | Extra | Adds |
 |---|---|
 | `navigator-fm[sftp]` | SSH/SFTP connections (paramiko) |
-| `navigator-fm[smb]` | Windows shares (smbprotocol) |
 | `navigator-fm[keyring]` | Saving passwords in the desktop keyring |
 | `navigator-fm[images]` | Every kind of picture in the viewer on kitty and sixel terminals (Pillow) |
 
-Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`,
-`rclone`, `gpg`, `age`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
+Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`, `gpg`, `age`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
 and it names what to install.
 
 -->
@@ -111,7 +109,7 @@ and it names what to install.
 nav                              # both panels on the current directory
 nav ~/src /tmp                   # left and right
 nav -e notes.txt                 # open a file in the editor at the start
-nav sftp://user@host/var/log     # a side on a server (also ftp://, smb://)
+nav sftp://user@host/var/log     # a side on a server
 nav --theme nord                 # one of 25 colour schemes; --list-themes names them
 ```
 

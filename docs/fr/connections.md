@@ -30,8 +30,6 @@ Le gestionnaire SSH en a trois de plus :
 - *Copier la clé* place l'une de vos clés publiques sur le serveur, afin que les connexions suivantes n'aient pas
   besoin de mot de passe.
 
-*Configurer* dans le gestionnaire rclone exécute `rclone config` pour configurer des distants.
-
 ## Une connexion
 
 ![La boîte Lien SSH remplie : hôte, identifiant, port, répertoire et nom, et Conserver dans la liste des liens](shots/connect.svg)

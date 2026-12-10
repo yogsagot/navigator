@@ -2428,18 +2428,10 @@ name = "Kurmancî"
 "A server, a share, a container or a phone: its files in the active panel" = "Pêşkêşkar, parvekirin, konteyner an telefon: pelên wê di panela çalak de"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (parvekirina Windows)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, parvekirina WebDAV, Google Drive: her tiştê ku sermase dikare girê bide"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "Depoya dûr a ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox û nêzîkî heftê yên din, bi rclone config hatine sazkirin"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Şêla ~d~ûr"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3108,22 +3100,6 @@ name = "Kurmancî"
 "SUB-DIR" = "BINPELD."
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arşîv berî ku ev endam biqede diqede"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: ferman nehat dîtin"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Depoyeke dûr bi nav bike: rclone://NAV/rêç"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes bersiv neda"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Veavakirina rclone şîfrekirî ye: ji bo dayîna şîfreyê bi depoyeke dûr ve girê bide"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd dest pê nekir"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone şandin rawestand: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone depoyeke dûr bi navê {host} tune"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone bersiva {method} neda"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Tu dîsk {scheme}:// nizane"
 # navigator/lib/drives/sftp.py:243
@@ -3722,28 +3698,12 @@ name = "Kurmancî"
 "{name} is not an archive Navigator can read" = "{name} ne arşîveke ku Navigator dikare bixwîne ye"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "Girêdana {protocol}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~P~arvekirin/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~D~epoya dûr"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Girêdana GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Girêdana GVfs/KIO biguherîne ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Girêdana SSH biguherîne (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "Girêdana FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Girêdana FTP biguherîne"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "Girêdana SMB (parvekirina Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Girêdana SMB biguherîne (parvekirina Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "Depoya dûr a rclone"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Girêdana depoya rclone biguherîne"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Girêdana GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3798,16 +3758,6 @@ name = "Kurmancî"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Şandinên portê (-L, -R, -D) yên bi girêdana panelê û ssh ya şêla dûr vedibin"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Kilîta xwe ya giştî li ser pêşkêşkar deyne (ssh-copy-id), da ku şîfre neyê pirsîn"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "Pa~r~vekirin/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Depoya d~û~r"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Navê depoyeke dûr, wekî ku rclone config saz kiriye"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Vala: koka depoyê"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Depoyan bi rclone config di paceyekê de saz bike, biguherîne an rake"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Mêvandarê ji bo girêdanê binivîse"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3824,16 +3774,10 @@ name = "Kurmancî"
 "Save" = "Tomar"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Dixebite"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Navê depoyê binivîse, an ji jêr hilbijêre"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Navê konteynerê binivîse, an ji jêr hilbijêre"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ne sazkirî ye (bi klîentê OpenSSH re tê)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "Bi TLS ~ş~îfre bike (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone depoyên dûr tune: Rêk bixe... yekê saz dike"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Tu konteyner naxebite"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3852,8 +3796,6 @@ name = "Kurmancî"
 "Changed — Save keeps it" = "Guherî — Tomar bike wê dihêle"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Girêdayî"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Sazkirî"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Girêdaneke din bi navê \"{name}\" heye"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3874,10 +3816,6 @@ name = "Kurmancî"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Girêdana nû ya ~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Girêdana ~n~û ya SSH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Girêdana nû ya ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Girêdana nû ya S~M~B (parvekirina Windows)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Girêdana nû"
 # navigator/widgets/drives/use_file.py:137
@@ -5451,8 +5389,6 @@ name = "Kurmancî"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Qet bike"
 # navigator/widgets/shell/commands.py:1031
@@ -5461,12 +5397,8 @@ name = "Kurmancî"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Ragihandin"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Paşperde"
 # navigator/widgets/shell/console/console.py:232
@@ -5645,10 +5577,6 @@ name = "Kurmancî"
 "Remote drive {name} is not accessible: {reason}" = "Dîska dûr {name} nayê gihîştin: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Şîfre di kilîtdankê de nehat tomarkirin: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Şîfreya veavakirina rclone çewt e. Dîsa biceribîne:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Şîfreya veavakirina rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Rista şîfreyê ya {key} çewt e. Dîsa biceribîne:"
 # navigator/widgets/shell/shell/links.py:308

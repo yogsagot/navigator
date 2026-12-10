@@ -25,8 +25,6 @@ Upravitelj SSH ima še tri:
 - *Posredovanja* določajo [posredovanja vrat](#posredovanja-vrat) povezave.
 - *Kopiraj ključ* postavi enega od vaših javnih ključev na strežnik, tako da poznejše povezave ne potrebujejo gesla.
 
-*Nastavi* v upravitelju rclone zažene `rclone config` za nastavitev oddaljenih virov.
-
 ## Povezava
 
 ![Pogovorno okno SSH, izpolnjeno: gostitelj, prijava, vrata, mapa in ime ter Obdrži na seznamu povezav](shots/connect.svg)

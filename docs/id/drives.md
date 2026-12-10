@@ -16,9 +16,6 @@ Anda buat, untuk tersambung lagi; [Koneksi](connections.md) menjelaskan kotaknya
 | Entri | Yang dijangkaunya |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Server melalui SSH |
-| *FTP* | Server FTP atau FTPS |
-| *SMB* | Share Windows |
-| *Remote rclone* | Remote apa pun yang diatur di `rclone`, seperti Google Drive atau Dropbox |
 | *Tautan GVfs/KIO* | Apa pun yang dapat dijangkau desktop, seperti ponsel melalui MTP atau server WebDAV |
 
 Sebuah entri ditampilkan kelabu jika program yang diperlukannya tidak terpasang; keterangan alatnya menyebutkan

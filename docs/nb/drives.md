@@ -16,9 +16,6 @@ tilkoblingene du har gjort, slik at du kan koble til igjen; [Tilkoblinger](conne
 | Oppføring | Hva den når |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | En server over SSH |
-| *FTP* | En FTP- eller FTPS-server |
-| *SMB* | En Windows-deling |
-| *rclone-fjern* | Hvilken som helst fjern som er satt opp i `rclone`, for eksempel Google Drive eller Dropbox |
 | *GVfs/KIO-kobling* | Det skrivebordet kan nå, for eksempel en telefon over MTP eller en WebDAV-server |
 
 En oppføring er grået ut når programmet den trenger, ikke er installert; verktøytipset navngir programmet.

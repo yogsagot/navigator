@@ -13,9 +13,6 @@ Un panel pode mostrar algo máis que os directorios do seu disco. Estea onde est
 | Entrada | A que chega |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Un servidor por SSH |
-| *FTP* | Un servidor FTP ou FTPS |
-| *SMB* | Unha compartición de Windows |
-| *Remoto rclone* | Calquera remoto configurado en `rclone`, como Google Drive ou Dropbox |
 | *Ligazón GVfs/KIO* | O que o escritorio poida alcanzar, como un teléfono por MTP ou un servidor WebDAV |
 
 Unha entrada aparece en gris cando o programa que necesita non está instalado; a súa axuda emerxente nomea o programa.

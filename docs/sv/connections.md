@@ -26,8 +26,6 @@ SSH-hanteraren har tre till:
 - *Kopiera nyckel* lägger en av dina publika nycklar på servern, så att senare anslutningar inte behöver något
   lösenord.
 
-rclone-hanterarens *Konfigurera* kör `rclone config` för att ställa in fjärrplatser.
-
 ## En anslutning
 
 ![Dialogrutan SSH-länk ifylld: värd, användare, port, katalog och namn, samt Behåll i länklistan](shots/connect.svg)

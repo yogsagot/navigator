@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "rclone"
+name = "rclone"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_rclone:RclonePlugin"
+description = "Any remote rclone config has set up -- Google Drive, OneDrive, Dropbox and some seventy more -- in a panel (rclone://)."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/rclone"
+license = "MIT"
+category = "files"
+tags = ["rclone", "cloud", "google-drive", "onedrive", "dropbox", "remote"]
+
+# What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys (its saved links are Navigator's).
+[data]
+settings = false
+tables = false
+keybindings = false

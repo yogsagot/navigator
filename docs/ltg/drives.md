@@ -13,9 +13,6 @@ Paneļs var ruodeit vairuok nakai tikai jiusu diska direktorejis. Kur tys nabyut
 | Īroksts | Kū tys sasnādz |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Serveri, lītojūt SSH |
-| *FTP* | FTP voi FTPS serveri |
-| *SMB* | Windows kūplītuošonys mapi |
-| *rclone kruotuve* | Jebkaidu `rclone` īstatātū attuoli, piemāram Google Drive voi Dropbox |
 | *GVfs/KIO savīnuojums* | Kū dorbavērsma var sasnēgt, piemāram tolruni pa MTP voi WebDAV serveri |
 
 Īroksts ir pelēks, ja programa, kuras tam vajag, nav īinstaleita; jō īrīču padūmus nūsauc programu.

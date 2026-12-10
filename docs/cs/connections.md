@@ -25,8 +25,6 @@ Správce SSH má ještě tři:
 - *Tunely* nastaví [přesměrování portů](#přesměrování-portů) spojení.
 - *Klíč na server* umístí jeden z vašich veřejných klíčů na server, aby další připojení nepotřebovala heslo.
 
-Tlačítko *Konfigurovat* správce rclone spustí `rclone config`, kterým se nastavují vzdálená úložiště.
-
 ## Spojení
 
 ![Vyplněné dialogové okno Spojení SSH: hostitel, uživatel, port, adresář a název a volba Zachovat v seznamu spojení](shots/connect.svg)

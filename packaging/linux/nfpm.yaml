@@ -36,15 +36,14 @@ description: |
 # is the whole reason the dependency is vendored instead.
 depends:
   - python3 (>= 3.12)
-# SSH (SFTP) and SMB links and *Save in keyring*: optional, and not vendored
-# -- paramiko and smbprotocol need `cryptography', which is compiled.  The launcher's -s keeps
+# SSH (SFTP) links and *Save in keyring*: optional, and not vendored
+# -- paramiko needs `cryptography', which is compiled.  The launcher's -s keeps
 # the system's dist-packages on the path, so the distribution's own do.
 # 7-Zip's command line reads 7z and rar archives and writes 7z (arctool.py).
 # Pillow, compiled too, lets F3 show pictures other than a PNG on kitty
 # (navigator/lib/viewer/image.py); Debian calls it python3-pil.
 suggests:
   - python3-paramiko
-  - python3-smbprotocol
   - python3-keyring
   - python3-pil
   - 7zip
@@ -54,7 +53,6 @@ overrides:
       - python3 >= 3.12
     suggests:
       - python3-paramiko
-      - python3-smbprotocol
       - python3-keyring
       - python3-pillow
       - 7zip

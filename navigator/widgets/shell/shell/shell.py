@@ -36,15 +36,12 @@ from navigator.widgets.shell.commands import (
     PluginLink,
     PluginShell,
     GvfsLink,
-    RcloneLink,
-    FtpLink,
     HangUp,
     Terminal,
     CloseRootAccess,
     ToggleRootAccess,
     ShowBackground,
     NavyLink,
-    SmbLink,
     ToggleTrashCan,
     OpenTrash,
     EmptyTrash,
@@ -376,14 +373,8 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
             from navigator.lib.system.background import BACKGROUND
 
             return "" if BACKGROUND.jobs else tr("Nothing is running in the background")
-        if isinstance(command, (NavyLink, FtpLink, SmbLink, OpenTrash, EmptyTrash)):
+        if isinstance(command, (NavyLink, OpenTrash, EmptyTrash)):
             return "" if self.active_manager is not None else no_manager
-        if isinstance(command, RcloneLink):
-            from navigator.lib.drives import sessions
-
-            if self.active_manager is None:
-                return no_manager
-            return sessions.available(command.scheme) or ""
         if isinstance(command, GvfsLink):
             from navigator.lib.system import desktop
 

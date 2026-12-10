@@ -2429,18 +2429,10 @@ flag = "BD"
 "A server, a share, a container or a phone: its files in the active panel" = "সার্ভার, শেয়ার, কন্টেইনার বা ফোন: তার ফাইল সক্রিয় প্যানেলে"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows share)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "ফোন, WebDAV শেয়ার, Google Drive: ডেস্কটপ যা মাউন্ট করতে পারে"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "rclone রিমোট(~R~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox ও আরও প্রায় সত্তরটি, rclone config দিয়ে সেট করা"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "রিমোট শেল(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "BD"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "এই সদস্য শেষ হওয়ার আগেই আর্কাইভ শেষ"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: কমান্ড পাওয়া যায়নি"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "একটি রিমোটের নাম দিন: rclone://REMOTE/path"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes উত্তর দেয়নি"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "rclone-এর কনফিগারেশন এনক্রিপ্ট করা: পাসওয়ার্ড দিতে কোনো রিমোটে সংযোগ করুন"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd শুরু হয়নি"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone পাঠানো বন্ধ করেছে: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone-এ {host} নামের কোনো রিমোট নেই"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone {method}-এর উত্তর দেয়নি"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "কোনো ড্রাইভ {scheme}:// বোঝে না"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "BD"
 "{name} is not an archive Navigator can read" = "{name} এমন আর্কাইভ নয় যা Navigator পড়তে পারে"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} লিংক"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO লিংক ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO লিংক সম্পাদনা ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH লিংক সম্পাদনা (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP লিংক"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "FTP লিংক সম্পাদনা"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB লিংক (Windows শেয়ার)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "SMB লিংক সম্পাদনা (Windows শেয়ার)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone রিমোট"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "rclone রিমোট লিংক সম্পাদনা"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO লিংক"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "BD"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "প্যানেলের সংযোগ ও রিমোট শেলের ssh-এর সাথে খোলা পোর্ট ফরওয়ার্ড (-L, -R, -D)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "আপনার পাবলিক কী সার্ভারে রাখুন (ssh-copy-id), যাতে পাসওয়ার্ড না চায়"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "Sh~a~re/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "রিমোটের নাম, rclone config যেভাবে সেট করেছে"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "খালি: রিমোটের মূল"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "rclone config দিয়ে রিমোট সেট, বদল বা সরান, একটি উইন্ডোতে"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "সংযোগের হোস্ট লিখুন"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "BD"
 "Save" = "সংরক্ষণ"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "চলছে"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "রিমোটের নাম লিখুন, বা নিচে থেকে বাছুন"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "কন্টেইনারের নাম লিখুন, বা নিচে থেকে বাছুন"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ইনস্টল নেই (এটি OpenSSH ক্লায়েন্টের সাথে আসে)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "TLS (FTPS) দিয়ে এনক্রিপ্ট(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone-এ কোনো রিমোট নেই: কনফিগার... একটি তৈরি করে"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "কোনো কন্টেইনার চলছে না"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "BD"
 "Changed — Save keeps it" = "বদলানো — সংরক্ষণ এটি রাখে"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "সংযুক্ত"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "কনফিগার করা"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "অন্য একটি সংযোগের নাম \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "BD"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "নতুন GVfs/KIO লিংক (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "নতুন SSH লিংক (SFTP)(~N~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "নতুন FTP লিংক(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "নতুন SMB লিংক (Windows শেয়ার)(~M~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "নতুন লিংক"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "BD"
 "Term" = "টার্ম"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "বিচ্ছিন্ন"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "BD"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "যোগাযোগ"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "পটভূমি"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "BD"
 "Remote drive {name} is not accessible: {reason}" = "দূরবর্তী ড্রাইভ {name} প্রবেশযোগ্য নয়: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "পাসওয়ার্ড keyring-এ সংরক্ষিত হয়নি: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "rclone-এর কনফিগারেশনের পাসওয়ার্ড ভুল। আবার চেষ্টা করুন:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "rclone-এর কনফিগারেশনের পাসওয়ার্ড:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key}-এর পাসফ্রেজ ভুল। আবার চেষ্টা করুন:"
 # navigator/widgets/shell/shell/links.py:308

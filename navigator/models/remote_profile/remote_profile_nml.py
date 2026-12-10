@@ -58,8 +58,8 @@ class RemoteProfile(Model):    # remote_profile.nml:9
     #: What the user calls it; the profile's key.
     name: str    # remote_profile.nml:12
 
-    #: The drive: ``sftp``, ``ftp``/``ftps``, ``smb``, or a plugin's
-    #: (``s3``/``s3+http``, the s3 plugin's).
+    #: The drive: ``sftp``, or a plugin's (``ftp``/``ftps``, ``smb``, ``rclone``,
+    #: ``s3``/``s3+http``...).
     scheme: str    # remote_profile.nml:15
 
     #: The host name or address to connect to; for S3, the endpoint.

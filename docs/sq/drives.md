@@ -16,9 +16,6 @@ t'u lidhur sërish; [Lidhjet](connections.md) përshkruan kutinë e tij.
 | Zëri | Çfarë arrin |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Një server nëpërmjet SSH |
-| *FTP* | Një server FTP ose FTPS |
-| *SMB* | Një ndarje Windows |
-| *E largët rclone* | Çdo e largët e caktuar në `rclone`, si Google Drive ose Dropbox |
 | *Lidhje GVfs/KIO* | Çfarë arrin desktopi, si një telefon nëpërmjet MTP ose një server WebDAV |
 
 Një zë është gri kur programi që i duhet nuk është i instaluar; këshilla e tij emërton programin.

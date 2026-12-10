@@ -28,8 +28,6 @@ Pengelola SSH memiliki tiga lagi:
 - *Salin kunci* menaruh salah satu kunci publik Anda di server, sehingga koneksi berikutnya tidak memerlukan kata
   sandi.
 
-*Konfigurasi* pada pengelola rclone menjalankan `rclone config` untuk menyiapkan remote.
-
 ## Sebuah koneksi
 
 ![Kotak tautan SSH yang terisi: host, login, port, direktori, dan nama, serta Simpan di daftar Tautan](shots/connect.svg)

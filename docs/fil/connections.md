@@ -29,8 +29,6 @@ Tatlo pa ang nasa SSH manager:
 - Inilalagay ng *Kopyahin ang key* ang isa sa mga pampublikong key mo sa server, para hindi na kailanganin ng
   password ng mga susunod na koneksyon.
 
-Pinapatakbo ng *Configure* ng rclone manager ang `rclone config` para i-set up ang mga remote.
-
 ## Isang koneksyon
 
 ![Ang SSH link box na may laman: host, login, port, direktoryo at pangalan, at Keep in the Link list](shots/connect.svg)

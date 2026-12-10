@@ -2429,18 +2429,10 @@ flag = "CN"
 "A server, a share, a container or a phone: its files in the active panel" = "服务器、共享、容器或手机: 在活动面板中显示其文件"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "SSH (SFTP)(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "FTP(~F~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "SMB (Windows 共享)(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "手机、WebDAV 共享、Google Drive：桌面能挂载的任何东西"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "rclone 远程(~R~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive、OneDrive、Dropbox 等约七十种, 用 rclone config 设置"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "远程 Shell(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "CN"
 "SUB-DIR" = "子目录"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "归档在该成员结束之前就结束了"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: 找不到命令"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "请指定远程: rclone://远程/路径"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes 没有响应"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "rclone 的配置已加密: 请连接到一个远程以输入其密码"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd 没有启动"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone 停止了发送: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone 没有名为 {host} 的远程"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone 没有响应 {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "没有驱动器支持 {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "CN"
 "{name} is not an archive Navigator can read" = "{name} 不是 Navigator 能读取的压缩包"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} 链接"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "共享/目录(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "远程(~R~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO 链接 ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "编辑 GVfs/KIO 链接 ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "编辑 SSH 链接 (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP 链接"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "编辑 FTP 链接"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB 链接 (Windows 共享)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "编辑 SMB 链接 (Windows 共享)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone 远程"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "编辑 rclone 远程链接"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO 链接"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "CN"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "随面板连接和远程 shell 的 ssh 一起打开的端口转发(-L、-R、-D)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "把你的公钥放到服务器上(ssh-copy-id),以后不再询问密码"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "共享/目录(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "远程(~M~)"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "rclone config 中设置的远程名称"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "留空: 远程的根目录"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "在窗口中用 rclone config 添加、修改或删除远程"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "请输入要连接的主机"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "CN"
 "Save" = "保存"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "运行中"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "输入远程名称, 或在下方选择一个"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "输入容器名称, 或在下方选择一个"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "未安装 ssh-copy-id(它随 OpenSSH 客户端提供)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "使用 TLS 加密 (FTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone 没有远程: 用「配置...」添加"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "没有正在运行的容器"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "CN"
 "Changed — Save keeps it" = "已更改 — “保存”可保存"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "已连接"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "已配置"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "已有名为“{name}”的连接"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "CN"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "新建 GVfs/KIO 链接(~G~) (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "新建 SSH 链接(~N~) (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "新建 FTP 链接(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "新建 SMB 链接(~M~) (Windows 共享)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "新建链接"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "CN"
 "Term" = "终端"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "断开"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "CN"
 "Root" = "root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "通信"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "后台"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "CN"
 "Remote drive {name} is not accessible: {reason}" = "远程驱动器 {name} 无法访问: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "密码未保存到密钥环: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "rclone 配置密码错误。请重试："
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "rclone 配置密码："
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} 的口令错误。请重试："
 # navigator/widgets/shell/shell/links.py:308

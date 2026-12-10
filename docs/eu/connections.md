@@ -28,8 +28,6 @@ SSH kudeatzaileak beste hiru ditu:
 - *Kopiatu gakoa* aukerak zure gako publikoetako bat zerbitzarian jartzen du, geroko konexioek pasahitzik behar ez
   dezaten.
 
-rclone kudeatzailearen *Konfiguratu* aukerak `rclone config` exekutatzen du urruneko diskoak ezartzeko.
-
 ## Konexio bat
 
 ![Beteta dagoen SSH esteka koadroa: ostalaria, erabiltzailea, ataka, karpeta eta izena, eta Gorde esteken zerrendan](shots/connect.svg)

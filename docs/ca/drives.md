@@ -16,9 +16,6 @@ que heu fet, per tornar-hi a connectar; [Connexions](connections.md) en descriu 
 | Entrada | Què abasta |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Un servidor per SSH |
-| *FTP* | Un servidor FTP o FTPS |
-| *SMB* | Un recurs compartit de Windows |
-| *Remot rclone* | Qualsevol remot configurat a `rclone`, com Google Drive o Dropbox |
 | *Enllaç GVfs/KIO* | Tot allò que l'escriptori pot abastar, com un telèfon per MTP o un servidor WebDAV |
 
 Una entrada apareix en gris quan el programa que necessita no és instal·lat; el seu consell emergent n'indica el nom.

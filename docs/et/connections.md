@@ -24,8 +24,6 @@ SSH halduril on veel kolm:
 - *Edastused* määrab ühenduse [pordiedastused](#pordiedastused).
 - *Kopeeri võti* paneb ühe teie avalikest võtmetest serverisse, nii et hilisemad ühendused ei vaja parooli.
 
-rclone halduri *Seadista* käivitab `rclone config`, et kaugkohti seadistada.
-
 ## Ühendus
 
 ![Täidetud SSH ühenduse aken: host, kasutaja, port, kataloog ja nimi ning Salvesta ühenduste loendisse](shots/connect.svg)

@@ -182,7 +182,7 @@ def test_ended_well_is_every_ssh_exit_but_its_own_failure():
 def test_utilities_has_a_link_and_a_remote_shell_submenu(tmp_path, monkeypatch):
     """Navigator's own protocols in Utilities > Link and Remote shell; the
     containers, S3 and the rest are plugins', filled in as the menu opens."""
-    from navigator.widgets.shell.commands import FtpLink, GvfsLink, NavyLink, RcloneLink, SmbLink
+    from navigator.widgets.shell.commands import GvfsLink, NavyLink
 
     app = make(tmp_path, monkeypatch)
     seen = {}
@@ -196,7 +196,7 @@ def test_utilities_has_a_link_and_a_remote_shell_submenu(tmp_path, monkeypatch):
                     top=commands(menu.utilities))
 
     run_app(app, [look])
-    assert seen["link"] == [NavyLink, FtpLink, SmbLink, GvfsLink, RcloneLink]
+    assert seen["link"] == [NavyLink, GvfsLink]
     assert seen["shell"] == [Terminal]
     assert not {NavyLink, Terminal} & set(seen["top"])
 

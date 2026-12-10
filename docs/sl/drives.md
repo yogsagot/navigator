@@ -16,9 +16,6 @@ naredili, da se lahko znova povežete; njegovo okno opisujejo [Povezave](connect
 | Vnos | Kaj doseže |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Strežnik prek SSH |
-| *FTP* | Strežnik FTP ali FTPS |
-| *SMB* | Skupna raba Windows |
-| *Oddaljeno rclone* | Vsak oddaljeni vir, nastavljen v `rclone`, na primer Google Drive ali Dropbox |
 | *Povezava GVfs/KIO* | Karkoli, kar doseže namizje, na primer telefon prek MTP ali strežnik WebDAV |
 
 Vnos je zatemnjen, kadar program, ki ga potrebuje, ni nameščen; njegov namig imenuje program.

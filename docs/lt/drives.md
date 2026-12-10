@@ -16,9 +16,6 @@ sąrašą, kad galėtumėte prisijungti vėl; jo dėžę aprašo [Ryšiai](conne
 | Punktas | Ką pasiekia |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Serverį per SSH |
-| *FTP* | FTP ar FTPS serverį |
-| *SMB* | „Windows“ bendrinamą išteklių |
-| *rclone nuotolinis* | Bet kurį `rclone` nustatytą nuotolinį išteklių, pavyzdžiui, Google Drive ar Dropbox |
 | *GVfs/KIO ryšys* | Viską, ką pasiekia darbalaukis, pavyzdžiui, telefoną per MTP ar WebDAV serverį |
 
 Punktas rodomas pilkas, kai neįdiegta jam reikalinga programa; jo paaiškinimas nurodo programą.

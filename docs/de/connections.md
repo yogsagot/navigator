@@ -31,8 +31,6 @@ Der SSH-Manager hat drei weitere:
 - *Schlüssel kopieren* legt einen Ihrer öffentlichen Schlüssel auf dem Server ab, sodass spätere Verbindungen kein
   Passwort brauchen.
 
-*Konfigurieren* im rclone-Manager führt `rclone config` aus, um Remotes einzurichten.
-
 ## Eine Verbindung
 
 ![Der ausgefüllte SSH-Verbindungsdialog: Host, Benutzer, Port, Verzeichnis und Name, und In Linkliste speichern](shots/connect.svg)

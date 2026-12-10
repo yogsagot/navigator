@@ -24,8 +24,6 @@ SSH-stjórinn hefur þrjú í viðbót:
 - *Framsendingar* stilla [gáttarframsendingar](#gáttarframsendingar) tengingarinnar.
 - *Afrita lykil* setur einn af opinberu lyklunum þínum á netþjóninn, svo síðari tengingar þurfi ekkert lykilorð.
 
-*Stilla* í rclone-stjóranum keyrir `rclone config` til að setja upp fjarstaði.
-
 ## Tenging
 
 ![SSH-tengingarglugginn útfylltur: vél, notandi, gátt, mappa og nafn, og Geyma í tengingalista](shots/connect.svg)

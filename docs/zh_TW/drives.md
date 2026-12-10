@@ -13,9 +13,6 @@
 | 項目 | 可連到的位置 |
 |---|---|
 | *SSH (SFTP)*、`Alt+F11` | 透過 SSH 連線的伺服器 |
-| *FTP* | FTP 或 FTPS 伺服器 |
-| *SMB* | Windows 共用資料夾 |
-| *rclone 遠端* | 在 `rclone` 中設定的任何遠端，例如 Google Drive 或 Dropbox |
 | *GVfs/KIO 連結* | 桌面環境能連到的任何位置，例如透過 MTP 連線的手機或 WebDAV 伺服器 |
 
 所需程式未安裝時，該項目會以灰色顯示；其工具提示會指出所需的程式。

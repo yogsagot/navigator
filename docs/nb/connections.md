@@ -26,8 +26,6 @@ SSH-behandleren har tre til:
 - *Kopier nøkkel* legger en av de offentlige nøklene dine på tjeneren, slik at senere tilkoblinger ikke trenger
   passord.
 
-rclone-behandlerens *Konfigurer* kjører `rclone config` for å sette opp eksterne lagre.
-
 ## En tilkobling
 
 ![Boksen SSH-kobling utfylt: vert, bruker, port, mappe og navn, og Behold i koblingslisten](shots/connect.svg)

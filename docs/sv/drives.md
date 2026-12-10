@@ -16,9 +16,6 @@ har gjort, så att du kan ansluta igen; [Anslutningar](connections.md) beskriver
 | Post | Vad den når |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | En server via SSH |
-| *FTP* | En FTP- eller FTPS-server |
-| *SMB* | En Windows-utdelning |
-| *rclone-fjärr* | Valfri fjärrplats som ställts in i `rclone`, till exempel Google Drive eller Dropbox |
 | *GVfs/KIO-länk* | Allt som skrivbordet kan nå, till exempel en telefon via MTP eller en WebDAV-server |
 
 En post är nedtonad när programmet den behöver inte är installerat; dess verktygstips anger programmet.

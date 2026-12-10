@@ -2429,18 +2429,10 @@ flag = "ID"
 "A server, a share, a container or a phone: its files in the active panel" = "Server, share, kontainer atau ponsel: berkasnya di panel aktif"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (share Windows)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Ponsel, share WebDAV, Google Drive: apa saja yang bisa dipasang desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "Remote ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox dan sekitar tujuh puluh lainnya, diatur dengan rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Shell ~j~arak jauh"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "ID"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arsip berakhir sebelum anggota ini berakhir"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: perintah tidak ditemukan"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Sebutkan remote: rclone://REMOTE/jalur"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes tidak menjawab"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Konfigurasi rclone terenkripsi: sambungkan ke remote untuk memberi kata sandinya"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd tidak mulai"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone berhenti mengirim: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone tidak punya remote bernama {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone tidak menjawab {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Tidak ada drive yang berbicara {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "ID"
 "{name} is not an archive Navigator can read" = "{name} bukan arsip yang dapat dibaca Navigator"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "Tautan {protocol}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Tautan GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Edit tautan GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Edit tautan SSH (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "Tautan FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Edit tautan FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "Tautan SMB (share Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Edit tautan SMB (share Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "Remote rclone"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Edit tautan remote rclone"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Tautan GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "ID"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Penerusan port (-L, -R, -D) dibuka bersama sambungan panel dan ssh Shell jarak jauh"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Taruh kunci publik Anda di server (ssh-copy-id), agar kata sandi tidak ditanyakan"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "Sh~a~re/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Nama remote, seperti diatur rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Kosong: root remote"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Atur, ubah atau hapus remote dengan rclone config, di jendela"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Ketik host untuk disambungkan"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "ID"
 "Save" = "Simpan"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Berjalan"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Ketik nama remote, atau pilih di bawah"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Ketik nama kontainer, atau pilih di bawah"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id tidak terpasang (ikut dengan klien OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "Enkr~i~psi dengan TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone tidak punya remote: Konfigurasi... membuatnya"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Tidak ada kontainer yang berjalan"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "ID"
 "Changed — Save keeps it" = "Diubah — Simpan menyimpannya"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Tersambung"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Terkonfigurasi"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Sambungan lain bernama \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "ID"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Tautan ~G~Vfs/KIO baru (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Tautan SSH ~b~aru (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Tautan ~F~TP baru..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Tautan S~M~B baru (share Windows)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Tautan baru"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "ID"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Putus"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "ID"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Komun"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Latar"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "ID"
 "Remote drive {name} is not accessible: {reason}" = "Drive jarak jauh {name} tidak dapat diakses: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Kata sandi tidak disimpan di keyring: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Kata sandi konfigurasi rclone salah. Coba lagi:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Kata sandi konfigurasi rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Frasa sandi untuk {key} salah. Coba lagi:"
 # navigator/widgets/shell/shell/links.py:308

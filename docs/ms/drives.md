@@ -16,9 +16,6 @@ buat, untuk bersambung semula; [Sambungan](connections.md) menerangkan kotaknya.
 | Entri | Apa yang dicapainya |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Pelayan melalui SSH |
-| *FTP* | Pelayan FTP atau FTPS |
-| *SMB* | Kongsi Windows |
-| *Remote rclone* | Mana-mana remote yang disediakan dalam `rclone`, seperti Google Drive atau Dropbox |
 | *Pautan GVfs/KIO* | Apa sahaja yang dapat dicapai oleh desktop, seperti telefon melalui MTP atau pelayan WebDAV |
 
 Entri berwarna kelabu apabila program yang diperlukannya tidak dipasang; tip alatnya menamakan program itu.

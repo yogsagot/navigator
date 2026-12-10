@@ -96,7 +96,8 @@ generate_key: bool = False
 configure: bool = False
 ```
 
-rclone's *Configure...*: not a connection but `rclone config` to run.
+A plugin protocol's `LinkForm.button` pressed (rclone's *Configure...*):
+not a connection but its `pressed` to run.
 
 ### `ConnectDialog`
 
@@ -116,7 +117,7 @@ Markup: [`connect_dialog.nml`](https://github.com/yogsagot/navigator/blob/master
 - `directory`: `Field`
 - `label`: `Field`
 - `keep`: `CheckBoxes`
-- `secure`: `CheckBoxes` -- FTP's only: the session and the data under TLS, `ftps://`.
+- `secure`: `CheckBoxes` -- A plugin's `LinkForm`'s TLS box: FTP's `ftps://`, S3's `s3://`.
 - `missing`: `StaticText` -- Why a connection cannot be made here: the extra that is missing.
 
 #### `ConnectDialog.__init__()`
@@ -134,9 +135,9 @@ line's list, each filling host, login, port and directory at once.
 *editing* is F2 on a profile in the *Link* list: the same lines, kept
 under the name and nothing connected -- so *Keep* is not asked, and
 OK needs a name.  *scheme* is the protocol, a *request*'s if given:
-FTP's box has *Encrypt with TLS*, SMB's directory starts with the share,
-and a plugin's protocol reads as its `sessions.LinkForm` says (S3's
-endpoint, access key, bucket and HTTPS).
+a plugin's protocol reads as its `sessions.LinkForm` says (FTP's
+*Encrypt with TLS*, SMB's share, S3's endpoint and bucket, rclone's
+remote).
 
 #### `ConnectDialog.accept()`
 

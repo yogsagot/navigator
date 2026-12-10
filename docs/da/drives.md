@@ -16,9 +16,6 @@ forbindelser, du har oprettet, så du kan forbinde igen; [Forbindelser](connecti
 | Punkt | Hvad det når |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | En server over SSH |
-| *FTP* | En FTP- eller FTPS-server |
-| *SMB* | En Windows-deling |
-| *rclone-fjern* | Ethvert fjernlager, der er sat op i `rclone`, fx Google Drive eller Dropbox |
 | *GVfs/KIO-link* | Alt, skrivebordet kan nå, fx en telefon over MTP eller en WebDAV-server |
 
 Et punkt er gråt, når det program, det kræver, ikke er installeret; dets værktøjstip nævner programmet.

@@ -361,43 +361,7 @@ def test_each_manager_lists_its_own_protocol(every_protocol, monkeypatch):
                         __import__("navigator.widgets.drives.link_manager.link_manager",
                                    fromlist=["FAMILIES"]).FAMILIES[family].schemes)
     assert [e.name for e in entries_for("sftp")] == ["web", "box"]
-    assert [e.name for e in entries_for("ftp")] == ["mirror", "vault"]
-    assert [e.name for e in entries_for("smb")] == ["nas"]
     assert [e.name for e in entries_for("gvfs")] == ["phone"]
-
-
-def test_ftp_s_tls_box_is_its_scheme(every_protocol, desk):
-    from navigator.widgets.drives.link_manager import entries_for
-
-    dialog = LinkManagerDialog(entries_for("ftp"), family="ftp")
-    assert dialog.title == "FTP link" and dialog.secure.visible and dialog.secure.value == 0
-    dialog._fill(1)
-    assert dialog.secure.value == 1 and lines(dialog) == ("secure.example", "eve", "990", "/pub", "vault")
-    dialog.secure.value = 0
-    assert dialog.changed
-    dialog.secure.value = 1
-    dialog.host.value = "other.example"
-    assert dialog.accept() == ConnectRequest("ftps", "other.example", "eve", 990, "/pub")
-
-
-def test_ftp_saves_the_scheme_its_box_says(every_protocol, desk):
-    from navigator.widgets.drives.link_manager import entries_for
-
-    dialog = LinkManagerDialog(entries_for("ftp"), family="ftp")
-    run_app(desk, [lambda a: a.spawn(dialog.execute(a)), Until(lambda a: a.modal is dialog),
-                   lambda a: dialog._fill(0), lambda a: setattr(dialog.secure, "value", 1),
-                   lambda a: a.spawn(dialog.save_link()), Until(lambda a: "saved" in dialog.missing.text),
-                   KeyEvent("escape")])
-    assert profiles.find("mirror").scheme == "ftps"
-
-
-def test_smb_s_share_is_the_directory_s_first_name(desk):
-    dialog = LinkManagerDialog([], family="smb")
-    assert dialog.title == "SMB link (Windows share)" and dialog.directory.label_text == "Sh~a~re/dir"
-    assert not dialog.secure.visible
-    dialog.host.value = "alice@nas"
-    dialog.directory.value = "public/docs"
-    assert dialog.accept() == ConnectRequest("smb", "nas", "alice", 0, "/public/docs")
 
 
 @pytest.fixture
@@ -409,8 +373,8 @@ def formed():
     form = sessions.LinkForm(plain="obj+http", tls="Encr~y~pt with TLS (HTTPS)", rooted=True,
                              start="objects.example", labels={"host": "End~p~oint", "user": "~A~ccess key"},
                              hidden=("port",), password=lambda who, wrong: f"Secret for {who}")
-    sessions.register_scheme("obj+http", "navigator.lib.drives.ftp", sign="OBJ", name="Objects")
-    sessions.register_scheme("obj", "navigator.lib.drives.ftp", sign="OBJ", name="Objects",
+    sessions.register_scheme("obj+http", "navigator.lib.drives.sftp", sign="OBJ", name="Objects")
+    sessions.register_scheme("obj", "navigator.lib.drives.sftp", sign="OBJ", name="Objects",
                              caption="~O~bjects...", manager=True, form=form)
     yield form
     sessions.unregister_scheme("obj")
@@ -497,7 +461,7 @@ def test_gvfs_refuses_what_it_does_not_reach(gvfs_schemes, desk):
 def test_ssh_options_are_ssh_s_alone_and_kept_with_the_connection(desk):
     dialog = LinkManagerDialog(sftp_entries())
     assert dialog.options.visible
-    assert not LinkManagerDialog([], family="ftp").options.visible
+    assert not LinkManagerDialog([], family="gvfs").options.visible
     run_app(desk, [lambda a: a.spawn(dialog.execute(a)), Until(lambda a: a.modal is dialog),
                    lambda a: dialog._fill(0), lambda a: setattr(dialog.options, "value", "-A -J jump"),
                    lambda a: a.spawn(dialog.save_link()), Until(lambda a: "saved" in dialog.missing.text),
@@ -524,8 +488,8 @@ def test_forwards_are_ssh_s_and_edited_in_their_own_box_then_kept_by_save(desk):
     from navigator.lib.drives.forwards import Forward
     from navigator.widgets.drives.forwards_dialog import ForwardDialog, ForwardsDialog
 
-    assert not LinkManagerDialog([], family="ftp").forwards_button.visible
-    assert not LinkManagerDialog([], family="ftp").copy_key.visible
+    assert not LinkManagerDialog([], family="gvfs").forwards_button.visible
+    assert not LinkManagerDialog([], family="gvfs").copy_key.visible
     seen = {}
 
     def fill(a):

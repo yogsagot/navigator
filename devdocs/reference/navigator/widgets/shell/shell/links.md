@@ -29,23 +29,6 @@ async def on_navy_link(event: NavyLink) -> bool
 Utilities > *SSH link (SFTP)*, Alt+F11: where to connect asked, and the active panel sent there
 ([`navy_link()`](#linksnavy_link)).
 
-#### `Links.on_ftp_link()`
-
-```python
-async def on_ftp_link(event: FtpLink) -> bool
-```
-
-Utilities > *FTP link*: an FTP server asked for, and the active panel sent there ([`navy_link()`](#linksnavy_link)).
-
-#### `Links.on_smb_link()`
-
-```python
-async def on_smb_link(event: SmbLink) -> bool
-```
-
-Utilities > *SMB link*: a Windows or Samba share asked for, and the active panel sent there
-([`navy_link()`](#linksnavy_link)).
-
 #### `Links.on_gvfs_link()`
 
 ```python
@@ -54,15 +37,6 @@ async def on_gvfs_link(event: GvfsLink) -> bool
 
 Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active
 panel sent there ([`navy_link()`](#linksnavy_link)).
-
-#### `Links.on_rclone_link()`
-
-```python
-async def on_rclone_link(event: RcloneLink) -> bool
-```
-
-Utilities > *Link* > *rclone remote*: a remote `rclone config` has picked, and the active panel
-sent there ([`navy_link()`](#linksnavy_link)).
 
 #### `Links.on_plugin_link()`
 
@@ -200,16 +174,6 @@ The SSH link manager's *Copy key...*: `ssh-copy-id` putting
 *request*'s public key on its server, in a command window that stays
 to show how it went (`ssh` asks the password there, `ssh-keygen`
 a passphrase first when the key is being made).  Returns the window.
-
-#### `Links.configure_rclone()`
-
-```python
-def configure_rclone() -> Any
-```
-
-The rclone link manager's *Configure...*: `rclone config`, rclone's
-own interactive setup, in a command window that stays to show how it
-went.  Returns the window.
 
 #### `Links.hang_up()`
 

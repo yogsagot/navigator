@@ -16,9 +16,6 @@ miunganisho uliyofanya, ili uunganishe tena; [Miunganisho](connections.md) inael
 | Kipengee | Kinafikia nini |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Seva kupitia SSH |
-| *FTP* | Seva ya FTP au FTPS |
-| *SMB* | Sehemu inayoshirikiwa ya Windows |
-| *Rimoti ya rclone* | Rimoti yoyote iliyowekwa katika `rclone`, kama Google Drive au Dropbox |
 | *Kiungo cha GVfs/KIO* | Chochote ambacho eneo-kazi linaweza kufikia, kama simu kupitia MTP au seva ya WebDAV |
 
 Kipengee huonyeshwa kwa kijivu wakati programu inayohitaji haijasakinishwa; kidokezo chake hutaja programu

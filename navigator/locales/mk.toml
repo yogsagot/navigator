@@ -2429,18 +2429,10 @@ flag = "MK"
 "A server, a share, a container or a phone: its files in the active panel" = "Сервер, споделување, контејнер или телефон: неговите датотеки во активниот панел"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows споделување)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, WebDAV споделување, Google Drive: сè што работната површина може да монтира"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone оддалечен..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox и уште седумдесетина, поставени со rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "~О~ддалечена школка"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "MK"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Архивата завршува пред овој член"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: командата не е пронајдена"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Наведете оддалечен: rclone://ОДДАЛЕЧЕН/патека"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes не одговори"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Конфигурацијата на rclone е шифрирана: поврзете се со оддалечен за да ја дадете лозинката"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd не се вклучи"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone престана да испраќа: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone нема оддалечен наречен {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone не одговори на {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ниеден диск не зборува {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "MK"
 "{name} is not an archive Navigator can read" = "{name} не е архива што Navigator може да ја прочита"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} врска"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~С~поделување/папка"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO врска ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Уреди GVfs/KIO врска ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Уреди SSH врска (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP врска"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Уреди FTP врска"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB врска (Windows споделување)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Уреди SMB врска (Windows споделување)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone оддалечен"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Уреди врска до rclone оддалечен"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO врска"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "MK"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Препраќања порти (-L, -R, -D) отворени со врската на панелот и ssh на оддалечената школка"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Ставете го вашиот јавен клуч на серверот (ssh-copy-id), за да не се бара лозинка"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "~С~поделување/папка"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Името на оддалечен, како што го постави rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Празно: коренот на оддалечениот"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Постави, смени или отстрани оддалечени со rclone config, во прозорец"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Напишете сервер за поврзување"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "MK"
 "Save" = "Зачувај"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Работи"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Напишете го името на оддалечениот, или изберете еден подолу"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Напишете го името на контејнерот, или изберете еден подолу"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id не е инсталиран (доаѓа со клиентот OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "~Ш~ифрирај со TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone нема оддалечени: Подеси... создава еден"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ниеден контејнер не работи"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "MK"
 "Changed — Save keeps it" = "Сменето — Зачувај го задржува"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Поврзано"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Поставено"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Друга врска се вика \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "MK"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Нова ~G~Vfs/KIO врска (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Нова ~S~SH врска (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Нова ~F~TP врска..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Нова S~M~B врска (Windows споделување)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Нова врска"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "MK"
 "Term" = "Терм"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Прекин"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "MK"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Комун"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Задн"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "MK"
 "Remote drive {name} is not accessible: {reason}" = "Оддалечениот диск {name} не е достапен: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Лозинката не е зачувана во прстенот на клучеви: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Погрешна лозинка за конфигурацијата на rclone. Обидете се повторно:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Лозинка за конфигурацијата на rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Погрешна лозинска фраза за {key}. Обидете се повторно:"
 # navigator/widgets/shell/shell/links.py:308

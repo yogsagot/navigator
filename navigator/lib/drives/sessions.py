@@ -42,10 +42,6 @@ from navigator.lib.drives.location import Site
 #: ``connect(site, answers) -> Drive``.
 SCHEMES: dict[str, str] = {
     "sftp": "navigator.lib.drives.sftp",
-    "ftp": "navigator.lib.drives.ftp",
-    "ftps": "navigator.lib.drives.ftp",
-    "smb": "navigator.lib.drives.smb",
-    "rclone": "navigator.lib.drives.rclone",
 }
 
 #: The module of every scheme GVfs reaches (:data:`navigator.lib.system.gio.GVFS_SCHEMES`):
@@ -59,9 +55,6 @@ KIO = "navigator.lib.drives.kio"
 #: What a menu says beside a scheme that is not there: the extra to install.
 EXTRA_HINT: dict[str, str] = {
     "sftp": "navigator-fm[sftp]",
-    "smb": "navigator-fm[smb]",
-    # Not an extra but a program: the menu names the command to install.
-    "rclone": "rclone",
 }
 
 #: What each scheme is called wherever a connection is named -- the menu, the
@@ -71,11 +64,6 @@ EXTRA_HINT: dict[str, str] = {
 #: translated.
 PROTOCOLS: dict[str, tuple[str, str]] = {
     "sftp": ("SFTP", "SFTP (SSH)"),
-    "ftp": ("FTP", "FTP"),
-    "ftps": ("FTPS", "FTPS (FTP over TLS)"),
-    "smb": ("SMB", "SMB (Windows share)"),
-    # Any remote rclone's configuration has (navigator.lib.drives.rclone).
-    "rclone": ("RCLONE", "rclone remote"),
     # GVfs's (navigator.lib.drives.gvfs).
     "mtp": ("MTP", "MTP (phone or player)"),
     "gphoto2": ("PTP", "PTP (camera)"),
@@ -121,7 +109,15 @@ class LinkForm:
     *live_heading* above what is there now (else *Running*) and
     *live_empty* when nothing is; *missing_host* is what an empty host line
     is told.  *shell_title* -- ``shell_title(site) -> str`` -- titles its
-    Remote shell's window (``docker exec web``)."""
+    Remote shell's window (``docker exec web``).
+
+    *plain_first*: a new connection starts with the TLS box unticked (FTP's;
+    S3's starts ticked).  *whole_host*: the host line is the name entire --
+    no ``user@`` nor ``:port`` taken out of it, and no port (an rclone
+    remote's name may hold an ``@``).  *button* -- ``(caption, tooltip)`` --
+    shows a button in the link manager, which closes the box asking for
+    *pressed* -- ``pressed(shell)`` -- to be run (rclone's *Configure...*
+    runs ``rclone config`` in a window)."""
 
     plain: str = ""
     tls: str = ""
@@ -139,6 +135,10 @@ class LinkForm:
     live_empty: str = ""
     missing_host: str = ""
     shell_title: Callable[[Site], str] | None = None
+    plain_first: bool = False
+    whole_host: bool = False
+    button: tuple[str, str] | None = None
+    pressed: Callable[[Any], Any] | None = None
 
 
 @dataclass(frozen=True)

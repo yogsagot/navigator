@@ -2429,18 +2429,10 @@ flag = "BY"
 "A server, a share, a container or a phone: its files in the active panel" = "Сервер, рэсурс, кантэйнер або тэлефон: яго файлы ў актыўнай панэлі"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (рэсурс Windows)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Тэлефон, рэсурс WebDAV, Google Drive: усё, што стол можа змантаваць"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "Аддалены ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox і яшчэ каля сямідзесяці, наладжаныя праз rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "~А~ддаленая абалонка"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "BY"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Архіў заканчваецца раней за гэты член"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: каманда не знойдзена"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Назавіце аддалены: rclone://АДДАЛЕНЫ/шлях"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes не адказаў"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Канфігурацыя rclone зашыфравана: злучыцеся з аддаленым, каб даць яе пароль"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd не запусціўся"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone спыніў перадачу: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "У rclone няма аддаленага з імем {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone не адказаў на {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ніводзін дыск не размаўляе на {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "BY"
 "{name} is not an archive Navigator can read" = "{name} — не архіў, які Navigator можа прачытаць"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "Злучэнне {protocol}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~Р~эсурс/тэчка"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Злучэнне GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Змяніць злучэнне GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Змяніць злучэнне SSH (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "Злучэнне FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Змяніць злучэнне FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "Злучэнне SMB (рэсурс Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Змяніць злучэнне SMB (рэсурс Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "Аддалены rclone"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Змяніць злучэнне з аддаленым rclone"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Злучэнне GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "BY"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Пракіды партоў (-L, -R, -D), адкрытыя са злучэннем панэлі і ssh аддаленай абалонкі"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Пакладзіце свой публічны ключ на сервер (ssh-copy-id), каб пароль не пытаўся"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "~Р~эсурс/тэчка"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Імя аддаленага, як яго наладзіў rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Пуста: корань аддаленага"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Наладжваць, змяняць або выдаляць аддаленыя праз rclone config, у акне"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Увядзіце сервер для злучэння"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "BY"
 "Save" = "Захаваць"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Працуе"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Увядзіце імя аддаленага, або выберыце ніжэй"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Увядзіце імя кантэйнера, або выберыце ніжэй"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id не ўсталяваны (ён ідзе з кліентам OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "~Ш~ыфраваць праз TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "У rclone няма аддаленых: Наладзіць... стварае"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ніводзін кантэйнер не запушчаны"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "BY"
 "Changed — Save keeps it" = "Зменена — Захаваць захоўвае"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Злучана"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Наладжана"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Іншае злучэнне называецца \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "BY"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Новае злучэнне ~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Новае злучэнне ~S~SH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Новае злучэнне ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Новае злучэнне S~M~B (рэсурс Windows)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Новае злучэнне"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "BY"
 "Term" = "Тэрм"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Адлуч"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "BY"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Сувязь"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Фон"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "BY"
 "Remote drive {name} is not accessible: {reason}" = "Аддалены дыск {name} недаступны: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Пароль не захаваны ў сховішчы ключоў: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Няправільны пароль канфігурацыі rclone. Паспрабуйце зноў:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Пароль канфігурацыі rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Няправільная парольная фраза для {key}. Паспрабуйце зноў:"
 # navigator/widgets/shell/shell/links.py:308

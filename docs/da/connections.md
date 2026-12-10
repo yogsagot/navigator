@@ -27,8 +27,6 @@ SSH-håndteringen har tre mere:
 - *Kopiér nøgle* lægger en af dine offentlige nøgler på serveren, så senere forbindelser ikke behøver nogen
   adgangskode.
 
-rclone-håndteringens *Konfigurér* kører `rclone config` for at sætte fjernlagre op.
-
 ## En forbindelse
 
 ![Boksen SSH-link udfyldt: host, bruger, port, mappe og navn samt Gem i linklisten](shots/connect.svg)

@@ -26,8 +26,6 @@ O xestor de SSH ten tres máis:
 - *Copiar clave* pon unha das súas claves públicas no servidor, para que as conexións posteriores non necesiten
   contrasinal.
 
-*Configurar* no xestor de rclone executa `rclone config` para configurar os remotos.
-
 ## Unha conexión
 
 ![A caixa de ligazón SSH cuberta: servidor, usuario, porto, directorio e nome, e Gardar na lista de ligazóns](shots/connect.svg)

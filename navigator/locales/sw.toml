@@ -2429,18 +2429,10 @@ flag = "KE"
 "A server, a share, a container or a phone: its files in the active panel" = "Seva, kushiriki, kontena au simu: faili zake katika paneli amilifu"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (kushiriki kwa Windows)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Simu, kushiriki kwa WebDAV, Google Drive: chochote eneo-kazi linaweza kuweka"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "Mbali ya ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox na zaidi ya sabini nyingine, zilizowekwa kwa rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "~G~anda la mbali"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "KE"
 "SUB-DIR" = "NDANI"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Jalada linaisha kabla ya mwanachama huyu kuisha"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: amri haipatikani"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Taja mbali: rclone://MBALI/njia"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes haikujibu"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "Usanidi wa rclone umesimbwa fiche: unganisha na mbali ili kutoa nenosiri lake"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd haikuanza"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone imeacha kutuma: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone haina mbali inayoitwa {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone haikujibu {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Hakuna hifadhi inayozungumza {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "KE"
 "{name} is not an archive Navigator can read" = "{name} si jalada ambalo Navigator inaweza kusoma"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "Kiungo cha {protocol}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~S~hiriki/folda"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~R~imoti"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Kiungo cha GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Hariri kiungo cha GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Hariri kiungo cha SSH (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "Kiungo cha FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Hariri kiungo cha FTP"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "Kiungo cha SMB (kushiriki kwa Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Hariri kiungo cha SMB (kushiriki kwa Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "Rimoti ya rclone"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Hariri kiungo cha rimoti ya rclone"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Kiungo cha GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "KE"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Uelekezaji wa milango (-L, -R, -D) hufunguliwa pamoja na muunganisho wa paneli na ssh ya Ganda la mbali"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Weka ufunguo wako wa umma kwenye seva (ssh-copy-id), ili nenosiri lisiulizwe"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "~S~hiriki/folda"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "~R~imoti"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Jina la rimoti, kama rclone config ilivyoiweka"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Tupu: mzizi wa rimoti"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Weka, badilisha au ondoa rimoti kwa rclone config, kwenye dirisha"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Andika mpangishi wa kuunganisha"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "KE"
 "Save" = "Hifadhi"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Inaendeshwa"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Andika jina la rimoti, au chagua moja hapa chini"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Andika jina la kontena, au chagua moja hapa chini"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id haijasakinishwa (huja pamoja na mteja wa OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "~S~imba fiche kwa TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone haina rimoti: Sanidi... huweka moja"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Hakuna kontena linaloendeshwa"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "KE"
 "Changed — Save keeps it" = "Imebadilishwa — Hifadhi huiweka"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Imeunganishwa"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Imesanidiwa"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Muunganisho mwingine unaitwa \"{name}\""
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "KE"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Kiungo kipya cha ~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Kiungo kipya cha ~S~SH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Kiungo kipya cha ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Kiungo kipya cha S~M~B (kushiriki kwa Windows)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Kiungo kipya"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "KE"
 "Term" = "Kituo"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Tenga"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "KE"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Mawas."
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Nyuma"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "KE"
 "Remote drive {name} is not accessible: {reason}" = "Hifadhi ya mbali {name} haifikiki: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Nenosiri halikuhifadhiwa kwenye keyring: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Nenosiri si sahihi kwa usanidi wa rclone. Jaribu tena:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "Nenosiri la usanidi wa rclone:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Kaulisiri si sahihi kwa {key}. Jaribu tena:"
 # navigator/widgets/shell/shell/links.py:308

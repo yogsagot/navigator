@@ -16,9 +16,6 @@ gert, til að tengjast aftur; [Tengingar](connections.md) lýsir glugga hennar.
 | Færsla | Hverju hún nær til |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Netþjóns yfir SSH |
-| *FTP* | FTP- eða FTPS-netþjóns |
-| *SMB* | Windows-deilingar |
-| *rclone-fjarstaður* | Hvaða fjarstað sem er settur upp í `rclone`, eins og Google Drive eða Dropbox |
 | *GVfs/KIO-tenging* | Því sem skjáborðið nær til, eins og síma yfir MTP eða WebDAV-netþjóns |
 
 Færsla er grá þegar forritið sem hún þarfnast er ekki uppsett; ábendingin hennar nefnir forritið.

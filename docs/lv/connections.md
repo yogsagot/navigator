@@ -27,8 +27,6 @@ SSH pārvaldniekam ir vēl trīs:
 - *Kopēt atslēgu* ievieto serverī vienu no jūsu publiskajām atslēgām, lai turpmākiem savienojumiem nebūtu vajadzīga
   parole.
 
-rclone pārvaldnieka *Konfigurēt* palaiž `rclone config`, lai iestatītu attālās vietas.
-
 ## Savienojums
 
 ![Aizpildīts SSH savienojuma lodziņš: serveris, lietotājs, ports, direktorija un vārds, un Paturēt savienojumu sarakstā](shots/connect.svg)

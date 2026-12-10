@@ -185,7 +185,7 @@ LinkManagerDialog(Dialog):
         visible: False
         on_click: root.spawn(root.configure_remotes())
 
-    #: FTP's and a plugin's ``LinkForm``'s: the connection under TLS -- ``ftps://``, ``s3://``.
+    #: A plugin's ``LinkForm``'s: the connection under TLS -- FTP's ``ftps://``, S3's ``s3://``.
     CheckBoxes:
         id: secure
         y: 12

@@ -24,8 +24,6 @@ SSH upravitelj ima još tri:
 - *Prosljeđivanja* određuju [prosljeđivanja portova](#prosljeđivanja-portova) veze.
 - *Kopiraj ključ* stavlja jedan od vaših javnih ključeva na poslužitelj, tako da kasnije veze ne trebaju lozinku.
 
-*Konfiguriraj* u rclone upravitelju pokreće `rclone config` za postavljanje udaljenih lokacija.
-
 ## Veza
 
 ![Ispunjen okvir SSH veze: host, korisnik, port, mapa i naziv te Zadrži na popisu veza](shots/connect.svg)

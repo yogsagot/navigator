@@ -26,8 +26,6 @@ Az SSH-kezelőben még három van:
 - A *Továbbítások* a kapcsolat [porttovábbításait](#porttovábbítások) állítja be.
 - A *Kulcs másolása* az egyik nyilvános kulcsát a kiszolgálóra teszi, hogy a későbbi kapcsolatokhoz ne kelljen jelszó.
 
-Az rclone-kezelő *Beállítás* gombja a `rclone config` parancsot futtatja a távoli helyek beállításához.
-
 ## Egy kapcsolat
 
 ![A kitöltött SSH-kapcsolat párbeszédablak: gazdagép, felhasználó, port, könyvtár és név, valamint a Mentés a kapcsolatlistába](shots/connect.svg)

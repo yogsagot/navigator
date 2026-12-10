@@ -27,8 +27,6 @@ El gestor SSH en té tres més:
 - *Copia la clau* posa una de les vostres claus públiques al servidor, de manera que les connexions posteriors no
   necessitin contrasenya.
 
-*Configura* del gestor rclone executa `rclone config` per configurar els remots.
-
 ## Una connexió
 
 ![El quadre d'enllaç SSH omplert: servidor, usuari, port, directori i nom, i Desa a la llista d'enllaços](shots/connect.svg)

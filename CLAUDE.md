@@ -33,11 +33,11 @@ layered in three parts, each depending only on the one below:
 `from navigator.__main__ import Panel` would import a second copy with a second `Panel` class. A widget a document
 names has to be importable by its own name.
 
-Drives (`navigator/lib/drives/`, DN's `TDrive`) put a panel on the disk, on a server over SFTP, FTP/FTPS or SMB
-(Utilities > Link > SSH (SFTP), Alt+F11; FTP; SMB), through commands run somewhere else (`navigator/lib/drives/execdrive.py`,
-the base the `containers` and `k8s` plugins' drives build on), on any remote `rclone config` has set up (`rclone://REMOTE/path`,
-Utilities > Link > rclone remote: Google Drive, OneDrive, Dropbox and some seventy more, through one `rclone rcd` a
-connection, `navigator/lib/drives/rclone.py`), anywhere the desktop's GVfs or KDE's KIO reaches (GVfs/KIO link:
+Drives (`navigator/lib/drives/`, DN's `TDrive`) put a panel on the disk, on a server over SFTP (Utilities > Link >
+SSH (SFTP), Alt+F11), through commands run somewhere else (`navigator/lib/drives/execdrive.py`, the base the
+`containers` and `k8s` plugins' drives build on), on a plugin's protocol (FTP, SMB, S3, rclone, containers...: each
+listed under Utilities > Link through `register_scheme`, its link manager the generic one read through a
+`sessions.LinkForm`), anywhere the desktop's GVfs or KDE's KIO reaches (GVfs/KIO link:
 `mtp://`, `dav://`, `webdav://`, `google-drive://`..., through the `gio` command or KDE's `kioclient`/kio-fuse, one of them
 by `[system] desktop_vfs` through `navigator/lib/system/desktop.py` -- `navigator-gio` and `navigator-kio` skills, which also
 have Volumes' Mount/Eject, udisks2's `udisksctl` doing it where neither can, and attaching an `.iso`/`.img` Enter mounts (`loop-setup`), and opening files in desktop applications), inside a zip or tar (Enter on it), in the freedesktop Trash (`trash:///`; F8 moves files there when File
@@ -58,17 +58,16 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   tags (`navigator/lib/system/mediainfo.py`); without it those lines are left out
 - squashfs-tools' `unsquashfs`, when installed, reads a `.squashfs`/`.sqfs` image and an AppImage's (Ctrl+PgDn) as an
   archive; deb, rpm, cpio and single `.gz/.bz2/.xz/.zst` files need nothing (`navigator-drives`)
-- `rclone`, when installed, is the rclone drive's; without it Utilities > Link > rclone remote is greyed
 - A language server (`pylsp`, `clangd`, `rust-analyzer`...), when installed and named in `lsp.ini`, is what the
   editor's Editor > Options > *Language server* talks to over stdio (`navigator/lib/editor/lsp/`, off by default;
   `navigator-editor`, *Language servers*)
-- Four optional extras, each greyed out with what to install when missing: `navigator-fm[sftp]` (paramiko),
-  `navigator-fm[smb]` (smbprotocol) -- both need the compiled `cryptography` -- `navigator-fm[keyring]` (*Save in
+- Three optional extras, each greyed out with what to install when missing: `navigator-fm[sftp]` (paramiko,
+  needing the compiled `cryptography`), `navigator-fm[keyring]` (*Save in
   keyring*) and `navigator-fm[images]` (Pillow, compiled: F3 and Ctrl+Q show pictures on a kitty or sixel terminal;
-  without it only a PNG on kitty -- `navigator-viewer` skill); FTP is the standard library's. `requirements-dev.txt`
+  without it only a PNG on kitty -- `navigator-viewer` skill). `requirements-dev.txt`
   adds paramiko, pyftpdlib, moto and Pillow, so
-  `tests/test_sftp.py`, `tests/test_ftp.py` and `plugins/s3/tests` run (else they are skipped). `nav
-  sftp://user@host/dir` (or `ftp://`, `smb://host/share`) opens a side there
+  `tests/test_sftp.py`, `plugins/ftp/tests` and `plugins/s3/tests` run (else they are skipped). `nav
+  sftp://user@host/dir` (or a plugin's `ftp://`, `smb://host/share`, `rclone://REMOTE/`) opens a side there
   (`navigator-drives` skill)
 - Plugins from the command line: `./venv/bin/python -m navigator plugin {list,info,search,install,update,remove,enable,disable,new,check}`
   (`navigator/lib/plugins/cli.py`; only those verbs after `plugin`, so `nav plugin` alone still opens a directory of that
@@ -88,7 +87,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `s3` (Amazon S3 and compatible endpoints as `s3://`/`s3+http://`; boto3 -- Navigator's own drive until
   2026-12-10, its link manager the generic one read through a `sessions.LinkForm`), `containers` (Docker and
   Podman containers and Android devices over adb as `docker://`/`podman://`/`adb://`, each with a live link manager
-  and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`), `dirsizes` (Disk > Directory
+  and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`), `ftp` (`ftp://`/`ftps://`, ftplib), `smb` (`smb://`, smbprotocol; once the
+  `[smb]` extra), `rclone` (`rclone://REMOTE/path`, one `rclone rcd` a connection, *Configure...* through
+  `LinkForm.button`) -- the three Navigator's own until 2026-12-10 --, `dirsizes` (Disk > Directory
   sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place), `encryption` (File >
   Encoding > Encryption over gpg/age; Navigator's own until 2026-12-10, through the Manager's public operation
   helpers -- `run_in_box`, `ask_over_targets`, `writes_allowed`, `again_as_root`, `untag_done`, `say_errors`...),

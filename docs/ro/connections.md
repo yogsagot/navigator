@@ -29,8 +29,6 @@ Managerul SSH mai are trei:
 - *Copiere cheie* pune una dintre cheile dumneavoastră publice pe server, astfel încât conexiunile ulterioare să nu
   mai ceară parolă.
 
-Butonul *Configurare* al managerului rclone rulează `rclone config` pentru a configura remote-urile.
-
 ## O conexiune
 
 ![Caseta Legătură SSH completată: gazda, utilizatorul, portul, directorul și numele, și Salvare în lista de legături](shots/connect.svg)

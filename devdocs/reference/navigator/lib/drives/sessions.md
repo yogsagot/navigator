@@ -57,6 +57,14 @@ link"`).  A live protocol's (`register_scheme(live=)``) list says
 is told.  *shell_title* -- `shell_title(site) -> str` -- titles its
 Remote shell's window (`docker exec web`).
 
+*plain_first*: a new connection starts with the TLS box unticked (FTP's;
+S3's starts ticked).  *whole_host*: the host line is the name entire --
+no `user@` nor `:port` taken out of it, and no port (an rclone
+remote's name may hold an `@`).  *button* -- `(caption, tooltip)` --
+shows a button in the link manager, which closes the box asking for
+*pressed* -- `pressed(shell)` -- to be run (rclone's *Configure...*
+runs `rclone config` in a window).
+
 #### `LinkForm.plain`
 
 ```python
@@ -151,6 +159,30 @@ missing_host: str = ''
 
 ```python
 shell_title: Callable[[Site], str] | None = None
+```
+
+#### `LinkForm.plain_first`
+
+```python
+plain_first: bool = False
+```
+
+#### `LinkForm.whole_host`
+
+```python
+whole_host: bool = False
+```
+
+#### `LinkForm.button`
+
+```python
+button: tuple[str, str] | None = None
+```
+
+#### `LinkForm.pressed`
+
+```python
+pressed: Callable[[Any], Any] | None = None
 ```
 
 ### `LinkEntry`
@@ -588,7 +620,7 @@ Why *scheme* cannot be connected to here, or None if it can.
 ### `SCHEMES`
 
 ```python
-SCHEMES: dict[str, str] = {'sftp': 'navigator.lib.drives.sftp', 'ftp': 'navigator.lib.drives.ftp', 'ftp...
+SCHEMES: dict[str, str] = {'sftp': 'navigator.lib.drives.sftp'}
 ```
 
 The schemes a connection can be made to, and the module that makes it.
@@ -617,7 +649,7 @@ where the desktop's plumbing is KDE's.
 ### `EXTRA_HINT`
 
 ```python
-EXTRA_HINT: dict[str, str] = {'sftp': 'navigator-fm[sftp]', 'smb': 'navigator-fm[smb]', 'rclone': 'rclone'}
+EXTRA_HINT: dict[str, str] = {'sftp': 'navigator-fm[sftp]'}
 ```
 
 What a menu says beside a scheme that is not there: the extra to install.
@@ -625,7 +657,7 @@ What a menu says beside a scheme that is not there: the extra to install.
 ### `PROTOCOLS`
 
 ```python
-PROTOCOLS: dict[str, tuple[str, str]] = {'sftp': ('SFTP', 'SFTP (SSH)'), 'ftp': ('FTP', 'FTP'), 'ftps': ('FTPS', 'FTP...
+PROTOCOLS: dict[str, tuple[str, str]] = {'sftp': ('SFTP', 'SFTP (SSH)'), 'mtp': ('MTP', 'MTP (phone or player)'), 'gp...
 ```
 
 What each scheme is called wherever a connection is named -- the menu, the

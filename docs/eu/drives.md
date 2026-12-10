@@ -17,9 +17,6 @@ konexioen zerrenda gordetzen du, berriro konektatzeko; [Konexioak](connections.m
 | Sarrera | Zer atzitzen duen |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Zerbitzari bat SSH bidez |
-| *FTP* | FTP edo FTPS zerbitzari bat |
-| *SMB* | Windows partekatze bat |
-| *rclone urrunekoa* | `rclone`-n ezarritako edozein urruneko, adibidez Google Drive edo Dropbox |
 | *GVfs/KIO esteka* | Mahaigainak atzi dezakeen edozer, adibidez telefono bat MTP bidez edo WebDAV zerbitzari bat |
 
 Sarrera bat grisez agertzen da behar duen programa instalatuta ez dagoenean; bere aholkuak programaren izena

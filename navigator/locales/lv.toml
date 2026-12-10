@@ -2429,18 +2429,10 @@ flag = "LV"
 "A server, a share, a container or a phone: its files in the active panel" = "Serveris, koplietojums, konteiners vai tālrunis: tā faili aktīvajā panelī"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "S~M~B (Windows koplietojums)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "G~V~fs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Tālrunis, WebDAV koplietojums, Google Drive: viss, ko darbvirsma var piemontēt"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "~r~clone krātuve..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox un vēl kādas septiņdesmit, iestatītas ar rclone config"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Attālā ~č~aula"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "LV"
 "SUB-DIR" = "APAKŠMAPE"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arhīvs beidzas ātrāk par šo elementu"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: komanda nav atrasta"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "Norādiet attālo krātuvi: rclone://NOSAUKUMS/ceļš"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes neatbildēja"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "rclone konfigurācija ir šifrēta: savienojieties ar attālo krātuvi, lai ievadītu tās paroli"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd nepalaidās"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone pārstāja sūtīt: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone nav attālās krātuves ar nosaukumu {host}"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone neatbildēja uz {method}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Neviens disks neprot {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "LV"
 "{name} is not an archive Navigator can read" = "{name} nav arhīvs, ko Navigator var nolasīt"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} savienojums"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "~K~oplietojums/dir."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "~A~ttālā krātuve"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO savienojums ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Labot GVfs/KIO savienojumu ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Labot SSH savienojumu (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP savienojums"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "Labot FTP savienojumu"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB savienojums (Windows koplietojums)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "Labot SMB savienojumu (Windows koplietojums)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone krātuve"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "Rediģēt rclone krātuves savienojumu"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO savienojums"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "LV"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Portu pārsūtīšana (-L, -R, -D), atverta ar paneļa savienojumu un attālās čaulas ssh"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Novietot jūsu publisko atslēgu serverī (ssh-copy-id), lai parole vairs netiktu prasīta"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "~K~oplietojums/dir."
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "~A~ttālā krātuve"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "Krātuves nosaukums, kā to iestatīja rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "Tukšs: krātuves sakne"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "Iestatīt, mainīt vai dzēst krātuves ar rclone config, logā"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "Ierakstiet serveri, kuram pievienoties"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "LV"
 "Save" = "Saglab."
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Strādā"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "Ierakstiet krātuves nosaukumu vai izvēlieties zemāk"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Ierakstiet konteinera nosaukumu vai izvēlieties zemāk"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id nav instalēts (tas ir OpenSSH klientā)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "Šif~r~ēt ar TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone nav krātuvju: Konfigurēt... tādu iestata"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Neviens konteiners nestrādā"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "LV"
 "Changed — Save keeps it" = "Mainīts — “Saglabāt” to saglabās"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Pieslēgts"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "Iestatītās"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Savienojums \"{name}\" jau ir"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "LV"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Jauns G~V~fs/KIO savienojums (MTP, WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~J~auns SSH savienojums (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "Jauns ~F~TP savienojums..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "Jauns S~M~B savienojums (Windows koplietojums)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Jauna saite"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "LV"
 "Term" = "Term"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "Atvien"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "LV"
 "Root" = "Root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "Sakari"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "Fonā"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "LV"
 "Remote drive {name} is not accessible: {reason}" = "Attālais disks {name} nav pieejams: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Parole netika saglabāta atslēgu saišķī: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "Nepareiza rclone konfigurācijas parole. Mēģiniet vēlreiz:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "rclone konfigurācijas parole:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Nepareiza ieejas frāze atslēgai {key}. Mēģiniet vēlreiz:"
 # navigator/widgets/shell/shell/links.py:308

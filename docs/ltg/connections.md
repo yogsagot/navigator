@@ -24,8 +24,6 @@ SSH pōrvaldnīkam ir vēļ treis:
 - *Puorsyuteišona* nūsoka savīnuojuma [portu puorsyuteišonu](#portu-puorsyuteišona).
 - *Kopēt atslāgu* īlīk vīnu nu jiusu publiskajom atslāgom iz serveri, tai ka vēļuokī savīnuojumi paroli navaicoj.
 
-rclone pōrvaldnīka *Konfigurēt* palaiž `rclone config`, lai īstateitu attuolinūs.
-
 ## Savīnuojums
 
 ![SSH savīnuojuma lūgs aizpiļdeits: serveris, lītuotuojs, ports, direktoreja i vuords, i Paturēt savīnuojumu sarokstā](shots/connect.svg)

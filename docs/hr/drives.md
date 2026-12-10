@@ -16,9 +16,6 @@ ponovnog spajanja; njezin okvir opisuje [Veze](connections.md).
 | Stavka | Što dohvaća |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Poslužitelj preko SSH-a |
-| *FTP* | FTP ili FTPS poslužitelj |
-| *SMB* | Windows dijeljenje |
-| *rclone udaljeno* | Bilo koji udaljeni izvor postavljen u `rclone`, na primjer Google Drive ili Dropbox |
 | *GVfs/KIO veza* | Sve što radna površina može dosegnuti, na primjer telefon preko MTP-a ili WebDAV poslužitelj |
 
 Stavka je siva kad program koji joj treba nije instaliran; njezin opis navodi taj program.

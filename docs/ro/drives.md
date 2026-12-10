@@ -16,9 +16,6 @@ conexiunilor pe care le-ați făcut, pentru reconectare; [Conexiuni](connections
 | Intrare | Ce accesează |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | Un server prin SSH |
-| *FTP* | Un server FTP sau FTPS |
-| *SMB* | O partajare Windows |
-| *Distanță rclone* | Orice locație la distanță configurată în `rclone`, cum ar fi Google Drive sau Dropbox |
 | *Legătură GVfs/KIO* | Orice poate accesa desktopul, de exemplu un telefon prin MTP sau un server WebDAV |
 
 O intrare este afișată în gri când programul de care are nevoie nu este instalat; indicația ei numește programul.

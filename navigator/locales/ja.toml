@@ -2429,18 +2429,10 @@ flag = "JP"
 "A server, a share, a container or a phone: its files in the active panel" = "サーバー、共有、コンテナ、電話: そのファイルをアクティブパネルに"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
 "~S~SH (SFTP)..." = "SSH (SFTP)(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"~F~TP..." = "FTP(~F~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:397
-"S~M~B (Windows share)..." = "SMB (Windows 共有)(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP、WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "スマートフォン、WebDAV 共有、Google Drive など、デスクトップがマウントできるもの"
-# navigator/widgets/shell/main_menu/main_menu.nml:412
-"~r~clone remote..." = "rclone リモート(~R~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive、OneDrive、Dropbox ほか約 70 種類 (rclone config で設定)"
 # navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "リモートシェル(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
@@ -3109,22 +3101,6 @@ flag = "JP"
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "このメンバーの終わりより先にアーカイブが終わっています"
-# navigator/lib/drives/rclone.py:213, navigator/lib/drives/rclone.py:375
-"rclone: command not found" = "rclone: コマンドが見つかりません"
-# navigator/lib/drives/rclone.py:948
-"Name a remote: rclone://REMOTE/path" = "リモートを指定してください: rclone://リモート/パス"
-# navigator/lib/drives/rclone.py:218
-"rclone listremotes did not answer" = "rclone listremotes が応答しませんでした"
-# navigator/lib/drives/rclone.py:222
-"rclone's configuration is encrypted: connect to a remote to give its password" = "rclone の設定は暗号化されています: リモートに接続してパスワードを入力してください"
-# navigator/lib/drives/rclone.py:397
-"rclone rcd did not start" = "rclone rcd が起動しませんでした"
-# navigator/lib/drives/rclone.py:814
-"rclone stopped sending: {error}" = "rclone の送信が止まりました: {error}"
-# navigator/lib/drives/rclone.py:974
-"rclone has no remote called {host}" = "rclone に {host} という名前のリモートはありません"
-# navigator/lib/drives/rclone.py:422
-"rclone did not answer {method}" = "rclone が {method} に応答しませんでした"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "{scheme}:// を扱えるドライブはありません"
 # navigator/lib/drives/sftp.py:243
@@ -3723,28 +3699,12 @@ flag = "JP"
 "{name} is not an archive Navigator can read" = "{name} は Navigator が読めるアーカイブではありません"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
 "{protocol} link" = "{protocol} リンク"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
-"~S~hare/dir" = "共有/ディレクトリ(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
-"~R~emote" = "リモート(~R~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO リンク ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO リンクの編集 ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH リンクの編集 (SFTP)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"FTP link" = "FTP リンク"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:59
-"Edit FTP link" = "FTP リンクの編集"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"SMB link (Windows share)" = "SMB リンク (Windows 共有)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:60
-"Edit SMB link (Windows share)" = "SMB リンクの編集 (Windows 共有)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"rclone remote" = "rclone リモート"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:65
-"Edit rclone remote link" = "rclone リモートのリンクを編集"
 # navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO リンク"
 # navigator/widgets/drives/desktop_link.py:30
@@ -3799,16 +3759,6 @@ flag = "JP"
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "パネルの接続とリモートシェルの ssh で開くポート転送(-L、-R、-D)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "公開鍵をサーバーに置きます(ssh-copy-id)。以後パスワードは聞かれません"
-# navigator/widgets/drives/link_manager/link_manager.py:259
-"Sh~a~re/dir" = "共有/パス(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:279
-"Re~m~ote" = "リモート(~M~)"
-# navigator/widgets/drives/link_manager/link_manager.py:280
-"A remote's name, as rclone config set it up" = "rclone config で設定したリモートの名前"
-# navigator/widgets/drives/link_manager/link_manager.py:283
-"Empty: the remote's root" = "空欄: リモートのルート"
-# navigator/widgets/drives/link_manager/link_manager.py:285
-"Set up, change or remove remotes with rclone config, in a window" = "rclone config でリモートを追加・変更・削除 (ウィンドウで)"
 # navigator/widgets/drives/link_manager/link_manager.py:553
 "Type a host to connect to" = "接続するホストを入力してください"
 # navigator/widgets/drives/link_manager/link_manager.py:556
@@ -3825,16 +3775,10 @@ flag = "JP"
 "Save" = "保存"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "実行中"
-# navigator/widgets/drives/link_manager/link_manager.py:550
-"Type a remote's name, or choose one below" = "リモートの名前を入力するか、下から選択してください"
 # navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "コンテナ名を入力するか、下から選択してください"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id がインストールされていません(OpenSSH クライアントに含まれます)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (FTPS)" = "TLS で暗号化 (FTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:405
-"rclone has no remotes: Configure... sets one up" = "rclone にリモートがありません: 「設定...」で追加します"
 # navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "実行中のコンテナはありません"
 # navigator/widgets/drives/link_manager/link_manager.py:647
@@ -3853,8 +3797,6 @@ flag = "JP"
 "Changed — Save keeps it" = "変更あり — 「保存」で保存されます"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "接続中"
-# navigator/widgets/drives/link_manager/link_manager.py:375
-"Configured" = "設定済み"
 # navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "「{name}」という接続は既にあります"
 # navigator/widgets/drives/link_manager/link_manager.py:359
@@ -3875,10 +3817,6 @@ flag = "JP"
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "新規 GVfs/KIO リンク(~G~) (MTP、WebDAV...)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "新規 SSH リンク(~N~) (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
-"New ~F~TP link..." = "新規 FTP リンク(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~M~B link (Windows share)..." = "新規 SMB リンク(~M~) (Windows 共有)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "新規リンク"
 # navigator/widgets/drives/use_file.py:137
@@ -5452,8 +5390,6 @@ flag = "JP"
 "Term" = "端末"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:1013
-"rclone" = "rclone"
 # navigator/widgets/shell/commands.py:1022
 "Discon" = "切断"
 # navigator/widgets/shell/commands.py:1031
@@ -5462,12 +5398,8 @@ flag = "JP"
 "Root" = "root"
 # navigator/widgets/shell/commands.py:1055
 "Comms" = "通信"
-# navigator/widgets/shell/commands.py:1063
-"FTP" = "FTP"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1092
-"SMB" = "SMB"
 # navigator/widgets/shell/commands.py:1103
 "Backgr" = "裏処理"
 # navigator/widgets/shell/console/console.py:232
@@ -5646,10 +5578,6 @@ flag = "JP"
 "Remote drive {name} is not accessible: {reason}" = "リモートドライブ {name} にアクセスできません: {reason}"
 # navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "パスワードはキーリングに保存されませんでした: {reason}"
-# navigator/widgets/shell/shell/links.py:295
-"Wrong password for rclone's configuration. Try again:" = "rclone の設定のパスワードが違います。再入力:"
-# navigator/widgets/shell/shell/links.py:296
-"Password for rclone's configuration:" = "rclone の設定のパスワード:"
 # navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} のパスフレーズが違います。再入力:"
 # navigator/widgets/shell/shell/links.py:308

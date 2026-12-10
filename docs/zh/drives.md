@@ -13,9 +13,6 @@
 | 菜单项 | 可到达的位置 |
 |---|---|
 | *SSH (SFTP)*、`Alt+F11` | 通过 SSH 访问的服务器 |
-| *FTP* | FTP 或 FTPS 服务器 |
-| *SMB* | Windows 共享 |
-| *rclone 远程* | 在 `rclone` 中设置的任何远程，例如 Google Drive 或 Dropbox |
 | *GVfs/KIO 链接* | 桌面能访问的任何位置，例如通过 MTP 访问的手机或 WebDAV 服务器 |
 
 所需程序未安装时，菜单项显示为灰色；其工具提示会说明需要哪个程序。

@@ -16,9 +16,6 @@ qoşulmaların siyahısını saxlayır; onun pəncərəsi [Bağlantılar](connec
 | Bənd | Nəyə çatır |
 |---|---|
 | *SSH (SFTP)*, `Alt+F11` | SSH vasitəsilə server |
-| *FTP* | FTP və ya FTPS serveri |
-| *SMB* | Windows şəbəkə qovluğu |
-| *rclone uzaq yeri* | `rclone`-da qurulmuş istənilən uzaq yer, məsələn Google Drive və ya Dropbox |
 | *GVfs/KIO bağlantısı* | İş masasının çata bildiyi hər şey, məsələn MTP ilə telefon və ya WebDAV serveri |
 
 Bəndin ehtiyac duyduğu proqram quraşdırılmayıbsa, o boz olur; alət məsləhəti proqramın adını göstərir.
