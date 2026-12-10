@@ -339,7 +339,7 @@ class _Helper:
         """*verb* done to *unit* by *manager*'s backend (``systemctl``,
         ``rc-service``/``rc-update``), for a service the user could not start,
         stop, enable... alone."""
-        from navigator.lib.system import services
+        from navigator.lib.system import rootservices as services
 
         backend = self._backend(manager)
         if verb not in backend.verbs:
@@ -366,7 +366,7 @@ class _Helper:
         """Services' F3 *As root*: ``journalctl --follow`` on *unit*, written
         into *path* -- an existing file of the asking user's, never a link,
         never created -- until :meth:`journal_stop` or this helper's end."""
-        from navigator.lib.system.services import systemd
+        from navigator.lib.system.rootservices import systemd
 
         name = self._name(systemd.BACKEND, unit)
         with self._pinned(path) as there:
@@ -389,7 +389,7 @@ class _Helper:
     def journal_stop(self, pid: int) -> None:
         """The journal :meth:`journal_follow` started as *pid* ended; any
         other number is no business of this op's."""
-        from navigator.lib.system import services
+        from navigator.lib.system import rootservices as services
 
         process = self.journals.pop(int(pid), None)
         if process is not None:
@@ -472,14 +472,14 @@ class _Helper:
             _end_console(*self.consoles.popitem())
 
     def _stop_journals(self) -> None:
-        from navigator.lib.system import services
+        from navigator.lib.system import rootservices as services
 
         while self.journals:
             services.stop_process(self.journals.popitem()[1])
 
     @staticmethod
     def _backend(manager: str) -> Any:
-        from navigator.lib.system import services
+        from navigator.lib.system import rootservices as services
 
         backend = services.BACKENDS.get(manager) if isinstance(manager, str) else None
         if backend is None:

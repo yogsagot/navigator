@@ -1,0 +1,54 @@
+from navml.widgets.dialog.choice_field import ChoiceField
+from navml.widgets.dialog.masked_field import MaskedField
+from navml.widgets.dialog.static_text import StaticText
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Services: ``[plugin_services]`` -- the service
+#: manager, how often the window reads again, and how much of a journal F3
+#: shows first.  Navigator's *Tools* page had these until Services became
+#: this plugin.  A page a plugin adds (``host.register_settings_page``).
+ServicesSettingsPage(SettingsPage):
+    class help_topic: "plugin_services/README.md#settings"
+    class section_name: "plugin_services"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Services"
+
+    ChoiceField:
+        id: services_manager
+        y: 1
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Service ~m~anager"
+        label_width: 30
+
+    MaskedField:
+        id: services_refresh
+        key: "refresh"
+        x: 2
+        y: 2
+        width: 34
+        label_text: "S~e~rvices read every"
+        label_width: 30
+        mask: "99"
+        page_keys: False
+
+    StaticText:
+        id: services_unit
+        y: 2
+        anchors:
+            left: 37
+            right: 2
+        text: "seconds (0: on Ctrl+R alone)"
+
+    MaskedField:
+        id: journal_lines
+        key: "journal_lines"
+        x: 2
+        y: 3
+        width: 36
+        label_text: "~J~ournal lines F3 shows first"
+        label_width: 30
+        mask: "9999"
+        page_keys: False

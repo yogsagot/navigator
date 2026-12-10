@@ -1,0 +1,52 @@
+from navml.widgets.dialog.masked_field import MaskedField
+from navml.widgets.dialog.static_text import StaticText
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Processes: ``[plugin_processes]`` -- how often the
+#: Process list and the System monitor read again.  Navigator's *Tools* page
+#: had these until both became this plugin.  A page a plugin adds
+#: (``host.register_settings_page``); each field says what it edits.
+ProcessesSettingsPage(SettingsPage):
+    class help_topic: "plugin_processes/README.md#settings"
+    class section_name: "plugin_processes"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Processes"
+
+    MaskedField:
+        id: processes_refresh
+        key: "refresh"
+        x: 2
+        y: 1
+        width: 34
+        label_text: "~P~rocess list reads every"
+        label_width: 30
+        mask: "99"
+        page_keys: False
+
+    StaticText:
+        id: processes_unit
+        y: 1
+        anchors:
+            left: 37
+            right: 2
+        text: "seconds (0: on Ctrl+R alone)"
+
+    MaskedField:
+        id: monitor_refresh
+        key: "monitor_refresh"
+        x: 2
+        y: 2
+        width: 34
+        label_text: "S~y~stem monitor reads every"
+        label_width: 30
+        mask: "99"
+        page_keys: False
+
+    StaticText:
+        id: monitor_unit
+        y: 2
+        anchors:
+            left: 37
+            right: 2
+        text: "seconds (0: on Ctrl+R alone)"
