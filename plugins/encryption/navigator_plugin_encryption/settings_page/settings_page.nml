@@ -1,0 +1,24 @@
+from navml.widgets.dialog.field import Field
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Encryption: ``[plugin_encryption] age_identities``,
+#: the key files Decrypt gives ``age``, by spaces.  Navigator's Tools page had
+#: it until encryption became this plugin.  A page a plugin adds
+#: (``host.register_settings_page``); the field says the setting it edits.
+EncryptionSettingsPage(SettingsPage):
+    class help_topic: "plugin_encryption/README.md"
+    class section_name: "plugin_encryption"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Encryption"
+
+    Field:
+        id: age_identities
+        key: "age_identities"
+        y: 1
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~A~ge identity files"
+        label_width: 30
+        history_id: "age_identities"

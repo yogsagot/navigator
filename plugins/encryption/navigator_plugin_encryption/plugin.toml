@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "encryption"
+name = "Encryption"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_encryption:EncryptionPlugin"
+description = "File > Encoding > Encryption: the tagged files encrypted and decrypted with GnuPG or age, each beside itself."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/encryption"
+license = "MIT"
+category = "files"
+tags = ["encryption", "gpg", "gnupg", "age", "pgp", "security"]
+
+# What "remove with its data" deletes: its settings ([plugin_encryption]: the last choices, the age identities).
+[data]
+settings = true
+tables = false
+keybindings = false
