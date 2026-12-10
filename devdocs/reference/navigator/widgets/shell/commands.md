@@ -1646,68 +1646,6 @@ title = 'Term'
 scheme = 'sftp'
 ```
 
-### `DockerShell`
-
-```python
-class DockerShell(Command)
-```
-
-Utilities > *Remote shell* > *Docker container*: a shell in a container
-chosen in Docker's link manager, `docker exec -it`.  Not DN's.
-
-#### `DockerShell.title`
-
-```python
-title = 'Docker shell'
-```
-
-#### `DockerShell.scheme`
-
-```python
-scheme = 'docker'
-```
-
-### `PodmanShell`
-
-```python
-class PodmanShell(Command)
-```
-
-Utilities > *Remote shell* > *Podman container*: `podman exec -it`.
-
-#### `PodmanShell.title`
-
-```python
-title = 'Podman shell'
-```
-
-#### `PodmanShell.scheme`
-
-```python
-scheme = 'podman'
-```
-
-### `AdbShell`
-
-```python
-class AdbShell(Command)
-```
-
-Utilities > *Remote shell* > *Android device*: `adb shell` on a
-device chosen in Android's link manager.
-
-#### `AdbShell.title`
-
-```python
-title = 'adb shell'
-```
-
-#### `AdbShell.scheme`
-
-```python
-scheme = 'adb'
-```
-
 ### `PluginLink`
 
 ```python
@@ -1738,70 +1676,6 @@ plugin's command run there in a command window.
 
 ```python
 scheme: str = ''
-```
-
-### `DockerLink`
-
-```python
-class DockerLink(Command)
-```
-
-Utilities > *Link* > *Docker container*: a running container's files,
-through `docker exec` ([`navigator.lib.drives.docker`](../../lib/drives/docker.md)), and the
-active panel sent there.  Not DN's.
-
-#### `DockerLink.title`
-
-```python
-title = 'Docker'
-```
-
-#### `DockerLink.scheme`
-
-```python
-scheme = 'docker'
-```
-
-### `PodmanLink`
-
-```python
-class PodmanLink(Command)
-```
-
-Utilities > *Link* > *Podman container*: the same through `podman exec`.
-
-#### `PodmanLink.title`
-
-```python
-title = 'Podman'
-```
-
-#### `PodmanLink.scheme`
-
-```python
-scheme = 'podman'
-```
-
-### `AdbLink`
-
-```python
-class AdbLink(Command)
-```
-
-Utilities > *Link* > *Android device (adb)*: a device's files through
-`adb shell` ([`navigator.lib.drives.adb`](../../lib/drives/adb.md)), and the active panel
-sent there.
-
-#### `AdbLink.title`
-
-```python
-title = 'Android'
-```
-
-#### `AdbLink.scheme`
-
-```python
-scheme = 'adb'
 ```
 
 ### `RcloneLink`

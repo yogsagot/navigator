@@ -1,0 +1,70 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Աշխատում է"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Ոչ մի կոնտեյներ չի աշխատում"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Մուտքագրեք կոնտեյների անունը, կամ ընտրեք ստորև"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android սարք (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Խմբագրել Android սարքի հղումը (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Միացված է"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Միացված սարք չկա (USB վրիպազերծումը միացված է՞)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Մուտքագրեք սարքի սերիական համարը, կամ ընտրեք ստորև"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "~D~ocker կոնտեյներ..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "~P~odman կոնտեյներ..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "~A~ndroid սարք (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Կոն~տ~եյներ"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Օ~գ~տատեր"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~Կ~ոնտեյներ"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~Տ~եր"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Դատարկ՝ կոնտեյների աշխատանքային թղթապանակը, կամ սարքի /sdcard-ը"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker կոնտեյներ"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Խմբագրել Docker կոնտեյների հղումը"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman կոնտեյներ"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Խմբագրել Podman կոնտեյների հղումը"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb. հրամանը չգտնվեց"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb-ն չպատասխանեց"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices-ը ձախողվեց"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "{name} սարքը միացված չէ"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Անվանեք կոնտեյները՝ docker://NAME/path"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Այդպիսի կոնտեյներ չկա՝ {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "{host} կոնտեյները չի աշխատում"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}. հրամանը չգտնվեց"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name}-ը չպատասխանեց"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect-ը ընթեռնելի ոչինչ չասաց"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps-ը ձախողվեց"

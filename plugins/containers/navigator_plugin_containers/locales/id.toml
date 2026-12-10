@@ -1,0 +1,70 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Berjalan"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Tidak ada kontainer yang berjalan"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Ketik nama kontainer, atau pilih di bawah"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Perangkat Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Edit tautan perangkat Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Tersambung"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Tidak ada perangkat terhubung (USB debugging menyala?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Ketik serial perangkat, atau pilih di bawah"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Kontainer ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Kontainer ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Perangkat ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Kont~a~iner"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Pengguna (~r~)"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~K~ontainer"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~P~engguna"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Kosong: direktori kerja kontainer, atau /sdcard perangkat"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Kontainer Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Edit tautan kontainer Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Kontainer Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Edit tautan kontainer Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: perintah tidak ditemukan"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb tidak menjawab"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices gagal"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Perangkat {name} tidak terhubung"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Sebutkan kontainer: docker://NAMA/jalur"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Tidak ada kontainer: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Kontainer {host} tidak berjalan"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: perintah tidak ditemukan"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} tidak menjawab"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect tidak memberi apa pun yang terbaca"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps gagal"

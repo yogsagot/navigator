@@ -1,0 +1,70 @@
+[meta]
+name = "Svenska"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Körs"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Ingen container körs"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Ange en containers namn, eller välj en nedan"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android-enhet (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Redigera Android-enhetslänk (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Ansluten"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Ingen enhet är ansluten (är USB-felsökning på?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Ange en enhets serienummer, eller välj en nedan"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "~D~ocker-container..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "~P~odman-container..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "~A~ndroid-enhet (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Cont~a~iner"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Anv~ä~ndare"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~C~ontainer"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~A~nvändare"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Tomt: containerns arbetskatalog, eller en enhets /sdcard"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ienummer"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erienummer"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker-container"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Redigera Docker-containerlänk"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman-container"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Redigera Podman-containerlänk"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: kommandot hittades inte"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb svarade inte"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices misslyckades"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Enheten {name} är inte ansluten"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Ange en container: docker://NAMN/sökväg"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Ingen sådan container: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Containern {host} körs inte"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: kommandot hittades inte"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} svarade inte"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect sa inget läsbart"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps misslyckades"

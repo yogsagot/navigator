@@ -58,9 +58,6 @@ def titles(scheme: str) -> tuple[str, str]:
         "sftp": (tr("SSH link (SFTP)"), tr("Edit SSH link (SFTP)")),
         "ftp": (tr("FTP link"), tr("Edit FTP link")),
         "smb": (tr("SMB link (Windows share)"), tr("Edit SMB link (Windows share)")),
-        "docker": (tr("Docker container"), tr("Edit Docker container link")),
-        "podman": (tr("Podman container"), tr("Edit Podman container link")),
-        "adb": (tr("Android device (adb)"), tr("Edit Android device link (adb)")),
         "rclone": (tr("rclone remote"), tr("Edit rclone remote link")),
     }.get(family) or _plugin_titles(scheme) or _desktop_titles(scheme)
 
@@ -76,6 +73,8 @@ def _plugin_titles(scheme: str) -> tuple[str, str] | None:
     entry = form_entry(scheme)
     if entry is not None:
         scheme = entry.scheme
+        if entry.form.title:
+            return entry.form.title, entry.form.edit_title or entry.form.title
     title = tr("{protocol} link").format(protocol=protocol_name(scheme))
     return title, title
 
@@ -139,15 +138,6 @@ class ConnectDialog(Dialog):
                 self.secure.value = 0 if scheme == form.plain else 1
             if request is None:
                 self.host.value = form.start
-        if scheme in ("docker", "podman"):
-            # A container's name and ``exec -u``'s user; no port.
-            self.host.label_text = tr("~C~ontainer")
-            self.user.label_text = tr("~U~ser")
-            self.port.visible = False
-        if scheme == "adb":
-            # The device's serial; a networked one's port.  No user.
-            self.host.label_text = tr("~S~erial")
-            self.user.visible = False
         if scheme == "rclone":
             # The remote's name, as rclone config set it up; no user or port.
             self.host.label_text = tr("~R~emote")

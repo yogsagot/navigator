@@ -1,0 +1,70 @@
+[meta]
+name = "हिन्दी"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "चल रहा"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "कोई कंटेनर नहीं चल रहा"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "कंटेनर का नाम लिखें, या नीचे से चुनें"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android डिवाइस (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Android डिवाइस लिंक संपादित करें (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "जुड़ा"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "कोई डिवाइस जुड़ा नहीं (USB डीबगिंग चालू है?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "डिवाइस का serial लिखें, या नीचे से चुनें"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Docker कंटेनर(~D~)..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Podman कंटेनर(~P~)..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Android डिवाइस (adb)(~A~)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "कंटेनर(~A~)"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "उपयोगकर्ता(~R~)"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "कंटेनर(~C~)"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "यूज़र(~U~)"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "खाली: कंटेनर की कार्य निर्देशिका, या डिवाइस का /sdcard"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker कंटेनर"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Docker कंटेनर लिंक संपादित करें"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman कंटेनर"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Podman कंटेनर लिंक संपादित करें"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: कमांड नहीं मिली"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb ने उत्तर नहीं दिया"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices विफल"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "डिवाइस {name} जुड़ा नहीं है"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "कंटेनर का नाम दें: docker://NAME/path"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "ऐसा कोई कंटेनर नहीं: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "कंटेनर {host} नहीं चल रहा"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: कमांड नहीं मिली"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} ने उत्तर नहीं दिया"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect ने कुछ पठनीय नहीं कहा"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps विफल"

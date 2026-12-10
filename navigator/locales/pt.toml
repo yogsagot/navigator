@@ -2487,18 +2487,6 @@ flag = "BR"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Um celular, um compartilhamento WebDAV, Google Drive: tudo o que o desktop consegue montar"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Contêiner ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Os arquivos de um contêiner em execução, via docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Contêiner ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Os arquivos de um contêiner em execução, via podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Dispositivo ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Os arquivos de um celular ou tablet, via depuração USB"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "Remoto do ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "BR"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Um shell de login num servidor, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Um shell num contêiner em execução, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Um shell num contêiner em execução, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Um shell num celular ou tablet, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~D~esconectar"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "BR"
 "Its output becomes the active panel's listing" = "A sua saída vira a listagem do painel ativo"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Roda numa janela própria"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: comando não encontrado"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb não respondeu"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices falhou"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "O dispositivo {name} não está conectado"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "Arquivos rar são gravados pelo rar: instale o rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "BR"
 "Remote drive {name} is not accessible" = "A unidade remota {name} não está acessível"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "É um diretório"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Indique um contêiner: docker://NOME/caminho"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Contêiner inexistente: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "O contêiner {host} não está em execução"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: comando não encontrado"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} não respondeu"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect não disse nada legível"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps falhou"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "o cliente SOCKS foi embora"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "BR"
 "{protocol} link" = "Conexão {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "Com~p~art./dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "Con~t~êiner"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "Nº de ~s~érie"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emoto"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "BR"
 "SMB link (Windows share)" = "Conexão SMB (compartilhamento Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Editar conexão SMB (compartilhamento Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Contêiner Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Editar conexão de contêiner Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Contêiner Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Editar conexão de contêiner Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Dispositivo Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Editar conexão de dispositivo Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Remoto do rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "BR"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Pôr a sua chave pública no servidor (ssh-copy-id), para não pedir senha"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Comp~a~rt./dir"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "Con~t~êiner"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Usuá~r~io"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Nº de sé~r~ie"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Vazio: o diretório de trabalho do contêiner, ou o /sdcard do dispositivo"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Re~m~oto"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "BR"
 "Save" = "Salvar"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Em execução"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Nenhum dispositivo conectado (a depuração USB está ligada?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Digite o número de série de um dispositivo, ou escolha abaixo"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Digite o nome de um remoto, ou escolha abaixo"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "BR"
 "New ~F~TP link..." = "Nova conexão ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Nova conexão S~M~B (compartilhamento Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Nova conexão de contêiner ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Nova conexão de contêiner ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Nova conexão de dispositivo ~A~ndroid (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Nova conexão"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "BR"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Shell Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

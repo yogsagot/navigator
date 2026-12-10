@@ -18,8 +18,6 @@ have made, to connect again; [Connections](connections.md) describes its box.
 | *SSH (SFTP)*, `Alt+F11` | A server over SSH |
 | *FTP* | An FTP or FTPS server |
 | *SMB* | A Windows share |
-| *Docker container*, *Podman container* | The files inside a running container |
-| *Android device* | A phone or tablet, over `adb` |
 | *rclone remote* | Any remote set up in `rclone`, such as Google Drive or Dropbox |
 | *GVfs/KIO link* | Whatever the desktop can reach, such as a phone over MTP or a WebDAV server |
 

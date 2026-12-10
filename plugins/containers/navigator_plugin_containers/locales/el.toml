@@ -1,0 +1,70 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Τρέχουν"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Κανένα container δεν τρέχει"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Πληκτρολογήστε το όνομα ενός container, ή επιλέξτε από κάτω"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Συσκευή Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Επεξεργασία σύνδεσης συσκευής Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Συνδεδεμένα"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Καμία συνδεδεμένη συσκευή (είναι ενεργή η αποσφαλμάτωση USB;)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Πληκτρολογήστε τον σειριακό μιας συσκευής, ή επιλέξτε από κάτω"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Container ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Container ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Συσκευή ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Cont~a~iner"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Χ~ρ~ήστης"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~C~ontainer"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~Χ~ρήστης"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Κενό: ο κατάλογος εργασίας του container, ή το /sdcard μιας συσκευής"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Σ~ε~ιριακός"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~Σ~ειριακός"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Container Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Επεξεργασία σύνδεσης container Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Container Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Επεξεργασία σύνδεσης container Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: η εντολή δεν βρέθηκε"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "Το adb δεν απάντησε"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "Το adb devices απέτυχε"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Η συσκευή {name} δεν είναι συνδεδεμένη"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Ονομάστε ένα container: docker://ΟΝΟΜΑ/διαδρομή"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Δεν υπάρχει container: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Το container {host} δεν τρέχει"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: η εντολή δεν βρέθηκε"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "Το {name} δεν απάντησε"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "Το {engine} inspect δεν είπε τίποτα αναγνώσιμο"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "Το {engine} ps απέτυχε"

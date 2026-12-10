@@ -17,8 +17,6 @@ sarakstu, lai pieslēgtos atkal; [Savienojumi](connections.md) apraksta tā lodz
 | *SSH (SFTP)*, `Alt+F11` | Serveri pār SSH |
 | *FTP* | FTP vai FTPS serveri |
 | *SMB* | Windows koplietojumu |
-| *Docker konteiners*, *Podman konteiners* | Failus darbojošā konteinerā |
-| *Android ierīce (adb)* | Tālruni vai planšetdatoru, izmantojot `adb` |
 | *rclone krātuve* | Jebkuru `rclone` iestatītu attālo krātuvi, piemēram, Google Drive vai Dropbox |
 | *GVfs/KIO savienojums* | Visu, ko var sasniegt darbvirsma, piemēram, tālruni pār MTP vai WebDAV serveri |
 

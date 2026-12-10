@@ -15,8 +15,6 @@
 | *SSH (SFTP)*、`Alt+F11` | 透過 SSH 連線的伺服器 |
 | *FTP* | FTP 或 FTPS 伺服器 |
 | *SMB* | Windows 共用資料夾 |
-| *Docker 容器*、*Podman 容器* | 執行中容器內的檔案 |
-| *Android 裝置* | 透過 `adb` 連線的手機或平板 |
 | *rclone 遠端* | 在 `rclone` 中設定的任何遠端，例如 Google Drive 或 Dropbox |
 | *GVfs/KIO 連結* | 桌面環境能連到的任何位置，例如透過 MTP 連線的手機或 WebDAV 伺服器 |
 

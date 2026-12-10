@@ -18,8 +18,6 @@ ktoré ste vytvorili, aby sa dalo pripojiť znova; jej okno opisuje časť [Prip
 | *SSH (SFTP)*, `Alt+F11` | Server cez SSH |
 | *FTP* | Server FTP alebo FTPS |
 | *SMB* | Zdieľanie Windows |
-| *Kontajner Docker*, *Kontajner Podman* | Súbory vnútri bežiaceho kontajnera |
-| *Zariadenie Android* | Telefón alebo tablet cez `adb` |
 | *Vzdialené úložisko rclone* | Ľubovoľné úložisko nastavené v `rclone`, napríklad Google Drive alebo Dropbox |
 | *Pripojenie GVfs/KIO* | Čokoľvek, čo dokáže sprístupniť pracovné prostredie, napríklad telefón cez MTP alebo server WebDAV |
 

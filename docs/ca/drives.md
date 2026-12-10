@@ -18,8 +18,6 @@ que heu fet, per tornar-hi a connectar; [Connexions](connections.md) en descriu 
 | *SSH (SFTP)*, `Alt+F11` | Un servidor per SSH |
 | *FTP* | Un servidor FTP o FTPS |
 | *SMB* | Un recurs compartit de Windows |
-| *Contenidor Docker*, *Contenidor Podman* | Els fitxers dins d'un contenidor en execució |
-| *Dispositiu Android* | Un telèfon o una tauleta, per `adb` |
 | *Remot rclone* | Qualsevol remot configurat a `rclone`, com Google Drive o Dropbox |
 | *Enllaç GVfs/KIO* | Tot allò que l'escriptori pot abastar, com un telèfon per MTP o un servidor WebDAV |
 

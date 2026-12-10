@@ -18,8 +18,6 @@ Anda buat, untuk tersambung lagi; [Koneksi](connections.md) menjelaskan kotaknya
 | *SSH (SFTP)*, `Alt+F11` | Server melalui SSH |
 | *FTP* | Server FTP atau FTPS |
 | *SMB* | Share Windows |
-| *Kontainer Docker*, *Kontainer Podman* | Berkas di dalam kontainer yang sedang berjalan |
-| *Perangkat Android* | Ponsel atau tablet, melalui `adb` |
 | *Remote rclone* | Remote apa pun yang diatur di `rclone`, seperti Google Drive atau Dropbox |
 | *Tautan GVfs/KIO* | Apa pun yang dapat dijangkau desktop, seperti ponsel melalui MTP atau server WebDAV |
 

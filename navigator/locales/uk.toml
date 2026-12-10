@@ -2487,18 +2487,6 @@ flag = "UA"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, ресурс WebDAV, Google Drive: усе, що може змонтувати робочий стіл"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Контейнер ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Файли запущеного контейнера, через docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Контейнер ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Файли запущеного контейнера, через podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Пристрій ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Файли телефона чи планшета, через налагодження USB"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "Сховище ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "UA"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Оболонка входу на сервері, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Оболонка в запущеному контейнері, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Оболонка в запущеному контейнері, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Оболонка на телефоні чи планшеті, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "Р~о~зірвати зв'язок"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "UA"
 "Its output becomes the active panel's listing" = "Її вивід стає списком активної панелі"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Виконується у власному вікні"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: команду не знайдено"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb не відповів"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices завершилася з помилкою"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Пристрій {name} не підключено"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "Архіви rar записує rar: установіть rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "UA"
 "Remote drive {name} is not accessible" = "Віддалений диск {name} недоступний"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Це каталог"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Укажіть контейнер: docker://ІМ'Я/шлях"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Немає такого контейнера: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Контейнер {host} не запущено"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: команду не знайдено"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} не відповів"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect не повідомив нічого зрозумілого"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps завершилася з помилкою"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "клієнт SOCKS від'єднався"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "UA"
 "{protocol} link" = "Зв'язок {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Р~есурс/каталог"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "Конт~е~йнер"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~С~ерійний номер"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~С~ховище"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "UA"
 "SMB link (Windows share)" = "Зв'язок через SMB (спільна тека Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Змінити зв'язок через SMB (спільна тека Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Контейнер Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Змінити зв'язок із контейнером Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Контейнер Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Змінити зв'язок із контейнером Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Пристрій Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Змінити зв'язок із пристроєм Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Сховище rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "UA"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Розмістити ваш відкритий ключ на сервері (ssh-copy-id), щоб пароль більше не питався"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "~Р~есурс/каталог"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "Конте~й~нер"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Кор~и~стувач"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Сер~і~йний номер"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Порожньо: робочий каталог контейнера чи /sdcard пристрою"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Схови~щ~е"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "UA"
 "Save" = "Зберегти"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Працюють"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Немає підключених пристроїв (чи ввімкнено налагодження USB?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Введіть серійний номер пристрою чи виберіть нижче"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Введіть ім'я сховища чи виберіть нижче"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "UA"
 "New ~F~TP link..." = "Новий зв'язок через ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Новий зв'язок через S~M~B (спільна тека Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Новий зв'язок із контейнером ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Новий зв'язок із контейнером ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Новий зв'язок із пристроєм ~A~ndroid (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Новий зв'язок"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "UA"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Терм"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Оболонка Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Оболонка Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

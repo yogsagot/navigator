@@ -18,8 +18,6 @@ uuesti ühendada; selle kasti kirjeldab [Ühendused](connections.md).
 | *SSH (SFTP)*, `Alt+F11` | Server SSH kaudu |
 | *FTP* | FTP- või FTPS-server |
 | *SMB* | Windowsi jagatud kaust |
-| *Dockeri konteiner*, *Podmani konteiner* | Töötava konteineri failid |
-| *Androidi seade* | Telefon või tahvelarvuti, `adb` kaudu |
 | *rclone kaug* | Mis tahes kaug, mis on `rclone`-is seadistatud, näiteks Google Drive või Dropbox |
 | *GVfs/KIO-ühendus* | Kõik, mida töölaud ulatab, näiteks telefon MTP kaudu või WebDAV-server |
 

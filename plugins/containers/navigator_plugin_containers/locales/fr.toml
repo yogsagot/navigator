@@ -1,0 +1,70 @@
+[meta]
+name = "Français"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "En cours"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Aucun conteneur en cours"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Tapez le nom d'un conteneur, ou choisissez-en un ci-dessous"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Appareil Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Modifier le lien de l'appareil Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Connecté"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Aucun appareil connecté (le débogage USB est-il activé ?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Tapez le numéro de série d'un appareil, ou choisissez-en un ci-dessous"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Conteneur ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Conteneur ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Appareil ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Cont~e~neur"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Ut~i~lisateur"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "Co~n~teneur"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~U~tilisateur"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Vide : le répertoire de travail du conteneur, ou /sdcard d'un appareil"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Numéro de sér~i~e"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "Numéro de ~s~érie"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Conteneur Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Modifier le lien du conteneur Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Conteneur Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Modifier le lien du conteneur Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb : commande introuvable"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb n'a pas répondu"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices a échoué"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "L'appareil {name} n'est pas connecté"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Indiquez un conteneur : docker://NOM/chemin"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Conteneur inexistant : {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Le conteneur {host} n'est pas en cours d'exécution"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name} : commande introuvable"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} n'a pas répondu"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect n'a rien renvoyé de lisible"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps a échoué"

@@ -18,8 +18,6 @@ połączeń, aby można było połączyć się ponownie; jej okno opisuje strona
 | *SSH (SFTP)*, `Alt+F11` | Serwer przez SSH |
 | *FTP* | Serwer FTP lub FTPS |
 | *SMB* | Udział Windows |
-| *Kontener Docker*, *Kontener Podman* | Pliki wewnątrz działającego kontenera |
-| *Urządzenie Android* | Telefon lub tablet, przez `adb` |
 | *Zdalny rclone* | Dowolne zdalne miejsce skonfigurowane w `rclone`, na przykład Google Drive lub Dropbox |
 | *Połączenie GVfs/KIO* | Wszystko, do czego sięga pulpit, na przykład telefon przez MTP lub serwer WebDAV |
 

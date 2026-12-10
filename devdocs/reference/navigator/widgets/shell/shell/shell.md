@@ -166,9 +166,6 @@ Markup: [`shell.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`on_ftp_link()`](links.md#linkson_ftp_link) | [`Links`](links.md#links) | Utilities > *FTP link*: an FTP server asked for, and the active panel sent there ([`navy_link()`](links.md#linksnavy_link)). |
 | [`on_smb_link()`](links.md#linkson_smb_link) | [`Links`](links.md#links) | Utilities > *SMB link*: a Windows or Samba share asked for, and the active panel sent there ([`navy_link()`](links.md#linksnavy_link)). |
 | [`on_gvfs_link()`](links.md#linkson_gvfs_link) | [`Links`](links.md#links) | Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active panel sent there ([`navy_link()`](links.md#linksnavy_link)). |
-| [`on_docker_link()`](links.md#linkson_docker_link) | [`Links`](links.md#links) | Utilities > *Link* > *Docker container*: a running container picked, and the active panel sent into it ([`navy_link()`](links.md#linksnavy_link)). |
-| [`on_podman_link()`](links.md#linkson_podman_link) | [`Links`](links.md#links) | Utilities > *Link* > *Podman container*: a running container picked, and the active panel sent into it ([`navy_link()`](links.md#linksnavy_link)). |
-| [`on_adb_link()`](links.md#linkson_adb_link) | [`Links`](links.md#links) | Utilities > *Link* > *Android device*: a device picked, and the active panel sent onto it ([`navy_link()`](links.md#linksnavy_link)). |
 | [`on_rclone_link()`](links.md#linkson_rclone_link) | [`Links`](links.md#links) | Utilities > *Link* > *rclone remote*: a remote `rclone config` has picked, and the active panel sent there ([`navy_link()`](links.md#linksnavy_link)). |
 | [`on_plugin_link()`](links.md#linkson_plugin_link) | [`Links`](links.md#links) | Utilities > *Link* > a plugin's protocol: its connect box or link manager, and the active panel sent there ([`navy_link()`](links.md#linksnavy_link)). |
 | [`on_plugin_shell()`](links.md#linkson_plugin_shell) | [`Links`](links.md#links) | Utilities > *Remote shell* > a plugin's protocol: a shell there ([`open_remote_shell()`](links.md#linksopen_remote_shell)). |
@@ -181,7 +178,7 @@ Markup: [`shell.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`on_edit_links()`](links.md#linkson_edit_links) | [`Links`](links.md#links) | Utilities > *Saved links*: the connection profiles in one box ([`edit_links()`](links.md#linksedit_links)), *Connect* sending the active panel there. |
 | [`edit_links()`](links.md#linksedit_links) | [`Links`](links.md#links) | Utilities > *Saved links*: the profiles read on a thread, edited in one box, written back on OK in one transaction -- and, for *Connect*, *panel* sent to the one chosen. |
 | [`_running_remote_shell()`](links.md#links_running_remote_shell) | [`Links`](links.md#links) | The command window still logged in to *site* by Remote shell, brought forward -- DN's `OpenTerminal` selecting its one terminal -- or None. |
-| [`open_remote_shell()`](links.md#linksopen_remote_shell) | [`Links`](links.md#links) | Utilities > *Remote shell* > *SSH*, *Docker container*, *Podman container*, *Android device*: `cmTerminal`'s `OpenTerminal`. |
+| [`open_remote_shell()`](links.md#linksopen_remote_shell) | [`Links`](links.md#links) | Utilities > *Remote shell* > *SSH* or a plugin's protocol: `cmTerminal`'s `OpenTerminal`. |
 | [`copy_ssh_key()`](links.md#linkscopy_ssh_key) | [`Links`](links.md#links) | The SSH link manager's *Copy key...*: `ssh-copy-id` putting *request*'s public key on its server, in a command window that stays to show how it went (`ssh` asks the password there, `ssh-keygen` a passphrase first when the key is being made). |
 | [`configure_rclone()`](links.md#linksconfigure_rclone) | [`Links`](links.md#links) | The rclone link manager's *Configure...*: `rclone config`, rclone's own interactive setup, in a command window that stays to show how it went. |
 | [`hang_up()`](links.md#linkshang_up) | [`Links`](links.md#links) | Utilities > *Disconnect*: `cmHangUp` -- the one connection closed once agreed to, or one chosen of several (or all); its panels go back to the disk ([`close_linked()`](links.md#linksclose_linked)). |
@@ -305,9 +302,6 @@ of sudo or pkexec asked once, not each time a menu is painted.
 | `InterfaceSetup` | `root.spawn(root.settings('interface'))` |
 | `SetupLink` | `root.spawn(root.settings('remote'))` |
 | `Terminal` | `root.spawn(root.open_remote_shell('sftp'))` |
-| `DockerShell` | `root.spawn(root.open_remote_shell('docker'))` |
-| `PodmanShell` | `root.spawn(root.open_remote_shell('podman'))` |
-| `AdbShell` | `root.spawn(root.open_remote_shell('adb'))` |
 | `HangUp` | `root.spawn(root.hang_up())` |
 | `CloseRootAccess` | `root.spawn(root.close_root_access())` |
 | `ToggleRootAccess` | `root.spawn(root.close_root_access() if root.root_mark.open else root.open_roo...` |

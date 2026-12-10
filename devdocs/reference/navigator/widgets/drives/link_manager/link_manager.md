@@ -25,9 +25,9 @@ the first name of SMB's directory, and GVfs/KIO's single URI line.  A
 plugin's protocol says the same through its `sessions.LinkForm` (S3's
 `s3`/`s3+http`, its endpoint to start from, the bucket).
 
-A *live* family -- Docker's, Podman's, Android's -- lists below its kept
-connections what is there now: the containers running, the devices
-attached (`docker ps`, `adb devices -l`), read on a thread when the box
+A *live* family -- rclone's, and a plugin's (the containers plugin's
+Docker, Podman and Android) -- lists below its kept connections what is
+there now: the remotes configured, the containers running, read on a thread when the box
 opens and again on Ctrl+R.  Choosing one of those fills the lines as a
 one-off, which *New* keeps and *Connect* goes to; nothing else touches them
 ([`LinkManagerDialog._live_at()`](#linkmanagerdialog_live_at)).

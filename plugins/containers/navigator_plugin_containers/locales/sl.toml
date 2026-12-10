@@ -1,0 +1,70 @@
+[meta]
+name = "Slovenščina"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Teče"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Noben vsebnik ne teče"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Vtipkajte ime vsebnika, ali izberite enega spodaj"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Naprava Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Uredi povezavo naprave Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Povezano"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Nobena naprava ni priključena (je razhroščevanje USB vklopljeno?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Vtipkajte serijsko številko naprave, ali izberite eno spodaj"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Vsebnik ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Vsebnik ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Naprava ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Cont~a~iner"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Upo~r~abnik"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~V~sebnik"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~U~porabnik"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Prazno: delovna mapa vsebnika, ali /sdcard naprave"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "~S~erijska št."
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erijska št."
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Vsebnik Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Uredi povezavo vsebnika Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Vsebnik Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Uredi povezavo vsebnika Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: ukaza ni mogoče najti"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb se ni odzval"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices ni uspel"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Naprava {name} ni priključena"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Navedite vsebnik: docker://IME/pot"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Takega vsebnika ni: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Vsebnik {host} ne teče"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: ukaza ni mogoče najti"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} se ni odzval"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect ni vrnil nič berljivega"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps ni uspel"

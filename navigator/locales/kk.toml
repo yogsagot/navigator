@@ -2487,18 +2487,6 @@ flag = "KZ"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, WebDAV бума, Google Drive: жұмыс үстелі тіркей алатын бәрі"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "~D~ocker контейнері..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Жұмыс істеп тұрған контейнер файлдары, docker exec арқылы"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "~P~odman контейнері..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Жұмыс істеп тұрған контейнер файлдары, podman exec арқылы"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "~A~ndroid құрылғысы (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Телефон немесе планшет файлдары, USB жөндеу арқылы"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "~r~clone қашықтағы орны..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "KZ"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Серверде login shell, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Жұмыс істеп тұрған контейнерде shell, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Жұмыс істеп тұрған контейнерде shell, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Телефонда немесе планшетте shell, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "А~ж~ырату"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "KZ"
 "Its output becomes the active panel's listing" = "Оның шығысы белсенді панель тізіміне айналады"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Өз терезесінде орындалады"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: пәрмен табылмады"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb жауап бермеді"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices орындалмады"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "{name} құрылғысы қосылмаған"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "rar мұрағаттарын rar жазады: rar орнатыңыз"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "KZ"
 "Remote drive {name} is not accessible" = "{name} қашықтағы дискісіне қатынау жоқ"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Бұл бума"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Контейнерді атаңыз: docker://NAME/path"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Мұндай контейнер жоқ: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "{host} контейнері жұмыс істемейді"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: пәрмен табылмады"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} жауап бермеді"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect оқылатын ештеңе айтпады"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps орындалмады"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "SOCKS клиенті кетіп қалды"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "KZ"
 "{protocol} link" = "{protocol} байланысы"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~О~ртақ бума"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~К~онтейнер"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erial"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "KZ"
 "SMB link (Windows share)" = "SMB байланысы (Windows ортақ бумасы)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB байланысын түзету (Windows ортақ бумасы)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Docker контейнері"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Docker контейнері байланысын түзету"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Podman контейнері"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Podman контейнері байланысын түзету"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Android құрылғысы (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Android құрылғысы байланысын түзету (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "rclone қашықтағы орны"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "KZ"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Ашық кілтіңізді серверге қойыңыз (ssh-copy-id), құпиясөз сұралмас үшін"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "О~р~тақ бума"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "Кон~т~ейнер"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Па~й~даланушы"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Se~r~ial"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Бос: контейнердің жұмыс бумасы немесе құрылғының /sdcard-ы"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Re~m~ote"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "KZ"
 "Save" = "Сақтау"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Жұмыс істеуде"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Қосылған құрылғы жоқ (USB жөндеу қосулы ма?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Құрылғының сериялық нөмірін жазыңыз немесе төменнен таңдаңыз"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Қашықтағы орын атын жазыңыз немесе төменнен таңдаңыз"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "KZ"
 "New ~F~TP link..." = "Жаңа ~F~TP байланысы..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Жаңа S~M~B байланысы (Windows ортақ бумасы)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Жаңа ~D~ocker контейнері байланысы..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Жаңа ~P~odman контейнері байланысы..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Жаңа ~A~ndroid құрылғысы байланысы (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Жаңа байланыс"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "KZ"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Podman shell"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

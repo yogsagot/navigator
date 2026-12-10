@@ -99,7 +99,7 @@ Every run-time dependency is pure Python. Four optional extras add more:
 | `navigator-fm[keyring]` | Saving passwords in the desktop keyring |
 | `navigator-fm[images]` | Every kind of picture in the viewer on kitty and sixel terminals (Pillow) |
 
-Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`, `docker`, `podman`, `adb`,
+Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`,
 `rclone`, `gpg`, `age`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
 and it names what to install.
 
@@ -151,10 +151,9 @@ show:
 
 - [archives](https://github.com/yogsagot/navigator/blob/master/docs/en/archives.md), entered with `Enter`: ZIP, TAR
   in every compression, 7Z, RAR, Debian and RPM packages, CPIO, SquashFS and AppImages
-- servers over SFTP, FTP/FTPS, SMB and S3, with a
+- servers over SFTP, FTP/FTPS and SMB, with a
   [link manager](https://github.com/yogsagot/navigator/blob/master/docs/en/connections.md), saved links, host-key
   checks and port forwards
-- the inside of running Docker or Podman containers, and Android devices over `adb`
 - any of rclone's seventy-odd remotes: Google Drive, OneDrive, Dropbox and more
 - whatever GVfs or KDE's KIO reach (MTP phones, WebDAV and others); volumes can be mounted and ejected, and disk
   images attached

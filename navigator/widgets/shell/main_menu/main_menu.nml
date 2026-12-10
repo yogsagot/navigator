@@ -1,6 +1,6 @@
 from navigator.commands import AsciiTable, NewView, OpenSmartpad, PrintFile, Quit, Refresh, ScreenGrab, ShowUserScreen, ToggleConsole
 from navigator.widgets.manager.commands import RestoreTrash, AlternateEdit, AlternateView, ArchiveFiles, Calculator, ChangeAttributes, ChangeLeft, ChangeRight, Copy, Delete, DeleteSingle, DiffFiles, Edit, EditNamed, ExtractArchive, ExtractTo, ArcTest, OpenArchive, MultiRename, Undo, FindFile, ReplaceInFiles, OpenWith, HideInactive, HideLeft, HideRight, MakeDirectory, MakeLink, EditLinkTarget, LinkAbsolute, LinkRelative, SelectBrokenLinks, SelectBadNames, ShowHardLinks, QuickRename, RenameMove, SwapPanels, ToggleMiller, UserMenu, UuDecode, UuEncode, SplitCombine, CalculateChecksums, VerifyChecksums, EncryptFiles, DecryptFiles, ConvertText, View, ViewAsDataBase, ViewAsHex, ViewAsSpreadsheet, ViewAsText, MountImage, UnmountImage
-from navigator.widgets.shell.commands import OpenEdit, OpenProject, OpenView, ProjectList, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, FtpLink, GvfsLink, DockerLink, PodmanLink, AdbLink, RcloneLink, DockerShell, PodmanShell, AdbShell, Game, HangUp, NavyLink, Terminal, SetupLink, SmbLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenUsageWindow, OpenVolumesWindow, OpenProcessWindow, OpenServiceWindow, OpenMonitorWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory
+from navigator.widgets.shell.commands import OpenEdit, OpenProject, OpenView, ProjectList, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, FtpLink, GvfsLink, RcloneLink, Game, HangUp, NavyLink, Terminal, SetupLink, SmbLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenUsageWindow, OpenVolumesWindow, OpenProcessWindow, OpenServiceWindow, OpenMonitorWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory
 from navml.commands import CascadeWindows, CloseAllWindows, CloseWindow, NextWindow, PreviousWindow, SizeMoveWindow, TileWindows, WindowManager, ZoomWindow
 from navml.widgets.menu.menu_bar import MenuBar
 from navml.widgets.menu.menu_item import MenuItem
@@ -404,14 +404,6 @@ MainMenu(MenuBar):
             MenuItem: text='~G~Vfs/KIO (MTP, WebDAV...)...', command=GvfsLink
                 tooltip: "A phone, a WebDAV share, Google Drive: anything the desktop can mount"
             MenuLine:
-            #: Not DN's: commands run there (``navigator/lib/drives/execdrive.py``).
-            MenuItem: text='~D~ocker container...', command=DockerLink
-                tooltip: "A running container's files, through docker exec"
-            MenuItem: text='~P~odman container...', command=PodmanLink
-                tooltip: "A running container's files, through podman exec"
-            MenuItem: text='~A~ndroid device (adb)...', command=AdbLink
-                tooltip: "A phone's or a tablet's files, over USB debugging"
-            MenuLine:
             #: Not DN's: any remote rclone's configuration has (``navigator/lib/drives/rclone.py``).
             MenuItem: text='~r~clone remote...', command=RcloneLink
                 tooltip: "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config"
@@ -422,12 +414,6 @@ MainMenu(MenuBar):
             tooltip: "A shell on a server, in a container or on a phone, in a window"
             MenuItem: text='~S~SH...', command=Terminal
                 tooltip: "A login shell on a server, ssh -t"
-            MenuItem: text='~D~ocker container...', command=DockerShell
-                tooltip: "A shell in a running container, docker exec -it"
-            MenuItem: text='~P~odman container...', command=PodmanShell
-                tooltip: "A shell in a running container, podman exec -it"
-            MenuItem: text='~A~ndroid device (adb)...', command=AdbShell
-                tooltip: "A shell on a phone or a tablet, adb shell"
         MenuItem: text='~D~isconnect', command=HangUp, key='Alt-H'
             help_topic: "drives.md#servers-containers-and-devices"
             tooltip: "Close a connection; its panels go back to the disk"

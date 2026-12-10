@@ -19,9 +19,9 @@ the first name of SMB's directory, and GVfs/KIO's single URI line.  A
 plugin's protocol says the same through its ``sessions.LinkForm`` (S3's
 ``s3``/``s3+http``, its endpoint to start from, the bucket).
 
-A *live* family -- Docker's, Podman's, Android's -- lists below its kept
-connections what is there now: the containers running, the devices
-attached (``docker ps``, ``adb devices -l``), read on a thread when the box
+A *live* family -- rclone's, and a plugin's (the containers plugin's
+Docker, Podman and Android) -- lists below its kept connections what is
+there now: the remotes configured, the containers running, read on a thread when the box
 opens and again on Ctrl+R.  Choosing one of those fills the lines as a
 one-off, which *New* keeps and *Connect* goes to; nothing else touches them
 (:meth:`LinkManagerDialog._live_at`).
@@ -75,9 +75,6 @@ FAMILIES: dict[str, Family] = {
     "ftp": Family("ftp", ("ftp", "ftps"), secure=("ftps", "ftp"), history="ftp"),
     "smb": Family("smb", ("smb",), rooted=True, history="smb"),
     "gvfs": Family("gvfs", history="gvfs"),
-    "docker": Family("docker", ("docker",), history="docker", live=True),
-    "podman": Family("podman", ("podman",), history="podman", live=True),
-    "adb": Family("adb", ("adb",), history="adb", live=True),
     "rclone": Family("rclone", ("rclone",), history="rclone", live=True),
 }
 
@@ -115,24 +112,6 @@ def live_targets(family: str) -> list[tuple[str, Entry]]:
     """What *family* can connect to now -- the containers running, the
     devices attached -- each as its row's caption and the lines it fills.
     On a thread: it asks the engine.  Raises ``OSError`` with its words."""
-    if family in ("docker", "podman"):
-        from navigator.lib.drives import docker
-
-        found = docker.list_containers(family)
-        width = max((len(each.name) for each in found), default=0)
-        return [(f"{each.name.ljust(width)}  {each.image}".rstrip(), Entry(each.name, family, each.name))
-                for each in found]
-    if family == "adb":
-        from navigator.lib.drives import adb
-
-        rows = []
-        for device in adb.list_devices():
-            site = device.site()
-            caption = f"{device.model} {device.serial}".strip()
-            if device.state != "device":
-                caption += f" ({device.state})"
-            rows.append((caption, Entry(device.model or device.serial, "adb", site.host, "", site.port)))
-        return rows
     if family == "rclone":
         from navigator.lib.drives import rclone
 
@@ -285,19 +264,11 @@ class LinkManagerDialog(Dialog):
                 lines[name].label_text = caption
             for name in form.hidden:
                 lines[name].visible = False
+            for name, tip in form.tooltips.items():
+                lines[name].entry.tooltip = tip
         if self.family.secure is not None:
             self.secure.visible = True
             self.secure.items = [form.tls if form is not None and form.tls else tr("Encr~y~pt with TLS (FTPS)")]
-        if key in ("docker", "podman"):
-            # Letters free in the box: ~C~onnect has C, ~D~irectory D.
-            self.host.label_text = tr("Cont~a~iner")
-            self.user.label_text = tr("Use~r~")
-            self.port.visible = False
-        if key == "adb":
-            self.host.label_text = tr("Se~r~ial")
-            self.user.visible = False
-        if self.family.live:
-            self.directory.entry.tooltip = tr("Empty: the container's working directory, or a device's /sdcard")
         if key == "rclone":
             # Letters free in the box: ~N~ame, ~S~aved, ~D~irectory, Ne~w~, Sav~e~, Dele~t~e, ~C~onnect.
             self.host.label_text = tr("Re~m~ote")
@@ -395,7 +366,9 @@ class LinkManagerDialog(Dialog):
         a heading and what is there now."""
         rows = [escape_caption(entry.name) for entry in self.entries]
         if self.family.live and self.live:
-            heading = {"adb": tr("Connected"), "rclone": tr("Configured")}.get(self.family.key, tr("Running"))
+            form = self.family.form
+            heading = (form.live_heading if form is not None and form.live_heading
+                       else tr("Configured") if self.family.key == "rclone" else tr("Running"))
             rows.append(f"── {heading} ──")
             rows.extend(escape_caption(caption) for caption, _ in self.live)
         return rows
@@ -425,7 +398,8 @@ class LinkManagerDialog(Dialog):
             live, error = [], str(failure.strerror or failure)
         self.live, self._live_error = live, error
         if not live and not error:
-            self._live_error = (tr("No device is attached (is USB debugging on?)") if self.family.key == "adb"
+            form = self.family.form
+            self._live_error = (form.live_empty if form is not None and form.live_empty
                                 else tr("rclone has no remotes: Configure... sets one up")
                                 if self.family.key == "rclone" else tr("No container is running"))
         self._list_rows()
@@ -568,8 +542,9 @@ class LinkManagerDialog(Dialog):
         if self.family.key != "gvfs":
             if self._entry().host:
                 return ""
-            if self.family.key == "adb":
-                return tr("Type a device's serial, or choose one below")
+            form = self.family.form
+            if form is not None and form.missing_host:
+                return form.missing_host
             if self.family.key == "rclone":
                 return tr("Type a remote's name, or choose one below")
             if self.family.live:

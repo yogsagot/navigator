@@ -2487,18 +2487,6 @@ flag = "TJ"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, ҷузвдони умумии WebDAV, Google Drive: ҳар чизе, ки мизи корӣ васл карда метавонад"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "~К~онтейнери Docker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Файлҳои контейнери фаъол, тавассути docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "К~о~нтейнери Podman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Файлҳои контейнери фаъол, тавассути podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "~Д~астгоҳи Android (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Файлҳои телефон ё планшет, тавассути ислоҳи USB"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "Анбори дурдасти ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "TJ"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Пӯсти воридшавӣ дар сервер, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Пӯст дар контейнери фаъол, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Пӯст дар контейнери фаъол, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Пӯст дар телефон ё планшет, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~Ҷ~удо кардан"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "TJ"
 "Its output becomes the active panel's listing" = "Баромади он рӯйхати панели фаъол мешавад"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Дар тирезаи худаш кор мекунад"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: фармон ёфт нашуд"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb ҷавоб надод"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices ноком шуд"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Дастгоҳи {name} пайваст нест"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "Бойгониҳои rar-ро rar менависад: rar насб кунед"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "TJ"
 "Remote drive {name} is not accessible" = "Диски дурдасти {name} дастрас нест"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Ин ҷузвдон аст"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Контейнерро номбар кунед: docker://НОМ/роҳ"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Чунин контейнер нест: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Контейнери {host} кор намекунад"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: фармон ёфт нашуд"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} ҷавоб надод"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect чизи хонданӣ нагуфт"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps ноком шуд"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "Мизоҷи SOCKS рафт"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "TJ"
 "{protocol} link" = "Пайвасти {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Ҷ~узвдони умумӣ/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~К~онтейнер"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~Р~ақами силсила"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~А~нбори дурдаст"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "TJ"
 "SMB link (Windows share)" = "Пайвасти SMB (ҷузвдони умумии Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Таҳрири пайвасти SMB (ҷузвдони умумии Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Контейнери Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Таҳрири пайвасти контейнери Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Контейнери Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Таҳрири пайвасти контейнери Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Дастгоҳи Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Таҳрири пайвасти дастгоҳи Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Анбори дурдасти rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "TJ"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Калиди кушодаи худро дар сервер гузоштан (ssh-copy-id), то парол пурсида нашавад"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Ҷузвдони ~у~мумӣ/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "К~о~нтейнер"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Кор~б~ар"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Рақами с~и~лсила"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Холӣ: ҷузвдони кории контейнер ё /sdcard-и дастгоҳ"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Анбори д~у~рдаст"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "TJ"
 "Save" = "Захира"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Фаъол"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Ягон дастгоҳ пайваст нест (оё ислоҳи USB фаъол аст?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Рақами силсилаи дастгоҳро нависед ё аз поён интихоб кунед"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Номи анборро нависед ё аз поён интихоб кунед"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "TJ"
 "New ~F~TP link..." = "Пайвасти нави ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Пайвасти нави S~M~B (ҷузвдони умумии Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Пайвасти нави контейнери ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Пайвасти нави контейнери ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Пайвасти нави дастгоҳи ~A~ndroid (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Пайванди нав"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "TJ"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Пӯсти Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Пӯсти Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

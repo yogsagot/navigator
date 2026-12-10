@@ -2487,18 +2487,6 @@ flag = "RO"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Un telefon, o partajare WebDAV, Google Drive: orice poate monta desktopul"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Container ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Fișierele unui container care rulează, prin docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Container ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Fișierele unui container care rulează, prin podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Dispozitiv ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Fișierele unui telefon sau tabletă, prin depanare USB"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "Distanță ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "RO"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Un shell de autentificare pe un server, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Un shell într-un container care rulează, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Un shell într-un container care rulează, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Un shell pe un telefon sau tabletă, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "Dec~o~nectare"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "RO"
 "Its output becomes the active panel's listing" = "Ieșirea lui devine listarea panoului activ"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Rulează într-o fereastră proprie"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: comandă negăsită"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb nu a răspuns"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices a eșuat"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Dispozitivul {name} nu este atașat"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "Arhivele rar sunt scrise de rar: instalați rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "RO"
 "Remote drive {name} is not accessible" = "Unitatea la distanță {name} nu este accesibilă"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Este un director"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Numiți un container: docker://NUME/cale"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Niciun container: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Containerul {host} nu rulează"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: comandă negăsită"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} nu a răspuns"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect nu a spus nimic lizibil"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps a eșuat"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "clientul SOCKS a plecat"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "RO"
 "{protocol} link" = "Legătură {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~artajare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erie"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~D~istanță"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "RO"
 "SMB link (Windows share)" = "Legătură SMB (partajare Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Editare legătură SMB (partajare Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Container Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Editare legătură container Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Container Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Editare legătură container Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Dispozitiv Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Editare legătură dispozitiv Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Distanță rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "RO"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Punerea cheii publice pe server (ssh-copy-id), ca să nu se ceară parolă"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "P~a~rtajare/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "Cont~a~iner"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Utiliz~a~tor"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Se~r~ie"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Gol: directorul de lucru al containerului, sau /sdcard al unui dispozitiv"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Dis~t~anță"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "RO"
 "Save" = "Salvare"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Rulează"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Niciun dispozitiv atașat (e pornită depanarea USB?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Tastați seria unui dispozitiv, sau alegeți unul mai jos"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Tastați numele unei distanțe, sau alegeți una mai jos"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "RO"
 "New ~F~TP link..." = "Legătură ~F~TP nouă..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Legătură S~M~B nouă (partajare Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Legătură container ~D~ocker nouă..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Legătură container ~P~odman nouă..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Legătură dispozitiv ~A~ndroid nouă (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Legătură nouă"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "RO"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Shell Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

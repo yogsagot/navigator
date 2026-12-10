@@ -1,0 +1,70 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "运行中"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "没有正在运行的容器"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "输入容器名称, 或在下方选择一个"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android 设备 (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "编辑 Android 设备链接 (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "已连接"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "没有连接设备 (USB 调试是否已打开?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "输入设备序列号, 或在下方选择一个"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Docker 容器(~D~)..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Podman 容器(~P~)..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Android 设备 (adb)(~A~)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "容器(~A~)"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "用户(~R~)"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "容器(~C~)"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "用户(~U~)"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "留空: 容器的工作目录, 或设备的 /sdcard"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "序列号(~R~)"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "序列号(~S~)"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker 容器"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "编辑 Docker 容器链接"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman 容器"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "编辑 Podman 容器链接"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: 找不到命令"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb 没有响应"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices 失败"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "设备 {name} 未连接"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "请指定容器: docker://名称/路径"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "没有这样的容器: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "容器 {host} 未在运行"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: 找不到命令"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} 没有响应"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect 没有给出可读的内容"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps 失败"

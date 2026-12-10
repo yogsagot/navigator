@@ -18,8 +18,6 @@ verbindingen die u hebt gemaakt, om opnieuw te verbinden; [Verbindingen](connect
 | *SSH (SFTP)*, `Alt+F11` | Een server via SSH |
 | *FTP* | Een FTP- of FTPS-server |
 | *SMB* | Een Windows-share |
-| *Docker-container*, *Podman-container* | De bestanden in een draaiende container |
-| *Android-apparaat* | Een telefoon of tablet, via `adb` |
 | *rclone-remote* | Elke remote die in `rclone` is ingesteld, zoals Google Drive of Dropbox |
 | *GVfs/KIO-link* | Alles wat het bureaublad kan bereiken, zoals een telefoon via MTP of een WebDAV-server |
 

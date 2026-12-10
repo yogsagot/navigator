@@ -55,33 +55,6 @@ async def on_gvfs_link(event: GvfsLink) -> bool
 Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active
 panel sent there ([`navy_link()`](#linksnavy_link)).
 
-#### `Links.on_docker_link()`
-
-```python
-async def on_docker_link(event: DockerLink) -> bool
-```
-
-Utilities > *Link* > *Docker container*: a running container picked, and the active panel sent into
-it ([`navy_link()`](#linksnavy_link)).
-
-#### `Links.on_podman_link()`
-
-```python
-async def on_podman_link(event: PodmanLink) -> bool
-```
-
-Utilities > *Link* > *Podman container*: a running container picked, and the active panel sent into
-it ([`navy_link()`](#linksnavy_link)).
-
-#### `Links.on_adb_link()`
-
-```python
-async def on_adb_link(event: AdbLink) -> bool
-```
-
-Utilities > *Link* > *Android device*: a device picked, and the active panel sent onto it
-([`navy_link()`](#linksnavy_link)).
-
 #### `Links.on_rclone_link()`
 
 ```python
@@ -208,10 +181,10 @@ forward -- DN's `OpenTerminal` selecting its one terminal -- or None.
 async def open_remote_shell(family: str='sftp') -> Any
 ```
 
-Utilities > *Remote shell* > *SSH*, *Docker container*, *Podman
-container*, *Android device*: `cmTerminal`'s `OpenTerminal`.
+Utilities > *Remote shell* > *SSH* or a plugin's protocol:
+`cmTerminal`'s `OpenTerminal`.
 *family*'s link manager (`LinkManagerDialog`) in its shell mode, and
-*Connect* runs `ssh -t`, `docker exec -it` or `adb shell` there
+*Connect* runs `ssh -t` (or the plugin's command, `docker exec -it`) there
 in a command window ([`navigator.lib.drives.remote_shell`](../../../lib/drives/remote_shell.md)) -- or
 brings forward the one still running for that place.  Nothing is
 taken from the panel: where is chosen in the box.  Returns the

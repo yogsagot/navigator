@@ -2487,18 +2487,6 @@ flag = "NL"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Een telefoon, een WebDAV-share, Google Drive: alles wat het bureaublad kan koppelen"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "~D~ocker-container..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "De bestanden van een lopende container, via docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "~P~odman-container..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "De bestanden van een lopende container, via podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "~A~ndroid-apparaat (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "De bestanden van een telefoon of tablet, via USB-debugging"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "~r~clone-remote..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "NL"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Een login-shell op een server, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Een shell in een lopende container, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Een shell in een lopende container, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Een shell op een telefoon of tablet, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "Verbinding ~v~erbreken"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "NL"
 "Its output becomes the active panel's listing" = "De uitvoer wordt de lijst van het actieve paneel"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Draait in een eigen venster"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: opdracht niet gevonden"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb antwoordde niet"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices mislukte"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Apparaat {name} is niet aangesloten"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "rar-archieven worden geschreven door rar: installeer rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "NL"
 "Remote drive {name} is not accessible" = "Extern station {name} is niet toegankelijk"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Is een map"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Noem een container: docker://NAAM/pad"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Container bestaat niet: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Container {host} draait niet"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: opdracht niet gevonden"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} antwoordde niet"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect gaf niets leesbaars"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps mislukte"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "de SOCKS-client is weggegaan"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "NL"
 "{protocol} link" = "{protocol}-link"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/map"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erienummer"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "NL"
 "SMB link (Windows share)" = "SMB-verbinding (Windows-share)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB-verbinding bewerken (Windows-share)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Docker-container"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Docker-containerlink bewerken"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Podman-container"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Podman-containerlink bewerken"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Android-apparaat (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Android-apparaatlink bewerken (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "rclone-remote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "NL"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Uw publieke sleutel op de server zetten (ssh-copy-id), zodat er geen wachtwoord wordt gevraagd"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Sh~a~re/map"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "Cont~a~iner"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Gebrui~k~er"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Se~r~ienummer"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Leeg: de werkmap van de container, of /sdcard van een apparaat"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Re~m~ote"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "NL"
 "Save" = "Opslaan"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Actief"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Er is geen apparaat aangesloten (staat USB-debugging aan?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Typ het serienummer van een apparaat, of kies er een hieronder"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Typ de naam van een remote, of kies er een hieronder"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "NL"
 "New ~F~TP link..." = "Nieuwe ~F~TP-verbinding..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Nieuwe S~M~B-verbinding (Windows-share)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Nieuwe ~D~ocker-containerlink..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Nieuwe ~P~odman-containerlink..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Nieuwe ~A~ndroid-apparaatlink (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Nieuwe link"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "NL"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Docker-shell"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Podman-shell"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

@@ -1,0 +1,70 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "실행 중"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "실행 중인 컨테이너가 없습니다"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "컨테이너 이름을 입력하거나 아래에서 고르십시오"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android 기기 (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Android 기기 링크 편집 (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "연결됨"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "연결된 기기가 없습니다 (USB 디버깅이 켜져 있습니까?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "기기 시리얼을 입력하거나 아래에서 고르십시오"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Docker 컨테이너(~D~)..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Podman 컨테이너(~P~)..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Android 기기 (adb)(~A~)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "컨테이너(~A~)"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "사용자(~R~)"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "컨테이너(~C~)"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "사용자(~U~)"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "비우면: 컨테이너의 작업 디렉터리, 또는 기기의 /sdcard"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "시리얼(~R~)"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "시리얼(~S~)"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker 컨테이너"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Docker 컨테이너 링크 편집"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman 컨테이너"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Podman 컨테이너 링크 편집"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: 명령을 찾을 수 없습니다"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb가 응답하지 않았습니다"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices 실패"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "{name} 기기가 연결되어 있지 않습니다"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "컨테이너를 지정하십시오: docker://이름/경로"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "그런 컨테이너가 없습니다: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "컨테이너 {host}가 실행 중이 아닙니다"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: 명령을 찾을 수 없습니다"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name}이(가) 응답하지 않았습니다"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect가 읽을 수 있는 응답을 주지 않았습니다"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps 실패"

@@ -15,8 +15,6 @@
 | *SSH (SFTP)*、`Alt+F11` | 通过 SSH 访问的服务器 |
 | *FTP* | FTP 或 FTPS 服务器 |
 | *SMB* | Windows 共享 |
-| *Docker 容器*、*Podman 容器* | 正在运行的容器内的文件 |
-| *Android 设备* | 通过 `adb` 访问的手机或平板电脑 |
 | *rclone 远程* | 在 `rclone` 中设置的任何远程，例如 Google Drive 或 Dropbox |
 | *GVfs/KIO 链接* | 桌面能访问的任何位置，例如通过 MTP 访问的手机或 WebDAV 服务器 |
 

@@ -18,8 +18,6 @@ miunganisho uliyofanya, ili uunganishe tena; [Miunganisho](connections.md) inael
 | *SSH (SFTP)*, `Alt+F11` | Seva kupitia SSH |
 | *FTP* | Seva ya FTP au FTPS |
 | *SMB* | Sehemu inayoshirikiwa ya Windows |
-| *Kontena la Docker*, *Kontena la Podman* | Faili zilizo ndani ya kontena linaloendeshwa |
-| *Kifaa cha Android* | Simu au kompyuta kibao, kupitia `adb` |
 | *Rimoti ya rclone* | Rimoti yoyote iliyowekwa katika `rclone`, kama Google Drive au Dropbox |
 | *Kiungo cha GVfs/KIO* | Chochote ambacho eneo-kazi linaweza kufikia, kama simu kupitia MTP au seva ya WebDAV |
 

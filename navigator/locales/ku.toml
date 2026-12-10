@@ -2486,18 +2486,6 @@ name = "Kurmancî"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, parvekirina WebDAV, Google Drive: her tiştê ku sermase dikare girê bide"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Konteynera ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Pelên konteynereke dixebite, bi docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Konteynera ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Pelên konteynereke dixebite, bi podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Amûra ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Pelên telefon an tabletê, bi USB debugging"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "Depoya dûr a ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2510,12 +2498,6 @@ name = "Kurmancî"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Şêla têketinê li ser pêşkêşkar, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Şêlek di konteynereke dixebite de, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Şêlek di konteynereke dixebite de, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Şêlek li ser telefon an tabletê, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~Q~et bike"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3160,14 +3142,6 @@ name = "Kurmancî"
 "Its output becomes the active panel's listing" = "Derketina wê dibe lîsteya panela çalak"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Di paceya xwe de dixebite"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: ferman nehat dîtin"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb bersiv neda"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices bi ser neket"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Amûra {name} ne girêdayî ye"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "Arşîvên rar ji aliyê rar ve tên nivîsandin: rar saz bike"
 # navigator/lib/drives/arctool.py:453
@@ -3180,20 +3154,10 @@ name = "Kurmancî"
 "Remote drive {name} is not accessible" = "Dîska dûr {name} nayê gihîştin"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Peldank e"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Konteynerekê bi nav bike: docker://NAV/rêç"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Konteynereke wiha tune: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Konteynera {host} naxebite"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: ferman nehat dîtin"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} bersiv neda"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect tiştekî xwendinbar negot"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps bi ser neket"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "Klîentê SOCKS çû"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3832,10 +3796,6 @@ name = "Kurmancî"
 "{protocol} link" = "Girêdana {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~arvekirin/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~K~onteyner"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~H~ejmara rêzê"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~D~epoya dûr"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3852,18 +3812,6 @@ name = "Kurmancî"
 "SMB link (Windows share)" = "Girêdana SMB (parvekirina Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Girêdana SMB biguherîne (parvekirina Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Konteynera Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Girêdana konteynera Docker biguherîne"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Konteynera Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Girêdana konteynera Podman biguherîne"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Amûra Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Girêdana amûra Android biguherîne (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Depoya dûr a rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3924,14 +3872,6 @@ name = "Kurmancî"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Kilîta xwe ya giştî li ser pêşkêşkar deyne (ssh-copy-id), da ku şîfre neyê pirsîn"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Pa~r~vekirin/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "K~o~nteyner"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Bi~k~arhêner"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Hejmara r~ê~zê"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Vala: peldanka xebatê ya konteynerê an /sdcard a amûrê"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Depoya d~û~r"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3956,10 +3896,6 @@ name = "Kurmancî"
 "Save" = "Tomar"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Dixebite"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Tu amûr ne girêdayî ye (USB debugging vekirî ye?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Hejmara rêzê ya amûrê binivîse, an ji jêr hilbijêre"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Navê depoyê binivîse, an ji jêr hilbijêre"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4014,12 +3950,6 @@ name = "Kurmancî"
 "New ~F~TP link..." = "Girêdana nû ya ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Girêdana nû ya S~M~B (parvekirina Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Girêdana nû ya konteynera ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Girêdana nû ya konteynera ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Girêdana nû ya amûra ~A~ndroid (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Girêdana nû"
 # navigator/widgets/drives/use_file.py:137
@@ -5639,16 +5569,6 @@ name = "Kurmancî"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Şêla Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Şêla Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

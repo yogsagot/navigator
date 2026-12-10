@@ -2487,18 +2487,6 @@ flag = "AM"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Հեռախոս, WebDAV համօգտագործում, Google Drive՝ այն, ինչ աշխատասեղանը կարող է միացնել"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "~D~ocker կոնտեյներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Ընթացող կոնտեյների ֆայլերը՝ docker exec-ով"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "~P~odman կոնտեյներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Ընթացող կոնտեյների ֆայլերը՝ podman exec-ով"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "~A~ndroid սարք (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Հեռախոսի կամ պլանշետի ֆայլերը՝ USB վրիպազերծմամբ"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "~r~clone հեռավոր..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "AM"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Login shell սերվերում, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Shell ընթացող կոնտեյներում, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Shell ընթացող կոնտեյներում, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Shell հեռախոսում կամ պլանշետում, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~Ա~նջատել"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "AM"
 "Its output becomes the active panel's listing" = "Նրա ելքը դառնում է ակտիվ վահանակի ցանկը"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Աշխատում է իր պատուհանում"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb. հրամանը չգտնվեց"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb-ն չպատասխանեց"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices-ը ձախողվեց"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "{name} սարքը միացված չէ"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "rar արխիվները գրում է rar-ը՝ տեղադրեք rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "AM"
 "Remote drive {name} is not accessible" = "{name} հեռավոր սկավառակը հասանելի չէ"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Թղթապանակ է"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Անվանեք կոնտեյները՝ docker://NAME/path"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Այդպիսի կոնտեյներ չկա՝ {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "{host} կոնտեյները չի աշխատում"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}. հրամանը չգտնվեց"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name}-ը չպատասխանեց"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect-ը ընթեռնելի ոչինչ չասաց"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps-ը ձախողվեց"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "SOCKS հաճախորդը հեռացավ"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "AM"
 "{protocol} link" = "{protocol} հղում"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Հ~ամօգտ./թղթ."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~Կ~ոնտեյներ"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erial"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "AM"
 "SMB link (Windows share)" = "SMB հղում (Windows համօգտագործում)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Խմբագրել SMB հղումը (Windows համօգտագործում)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Docker կոնտեյներ"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Խմբագրել Docker կոնտեյների հղումը"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Podman կոնտեյներ"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Խմբագրել Podman կոնտեյների հղումը"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Android սարք (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Խմբագրել Android սարքի հղումը (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "rclone հեռավոր"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "AM"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Դրեք ձեր հանրային բանալին սերվերում (ssh-copy-id), որ գաղտնաբառ չհարցնի"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Հ~ա~մօգտ./թղթ."
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "Կոն~տ~եյներ"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "Օ~գ~տատեր"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Se~r~ial"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Դատարկ՝ կոնտեյների աշխատանքային թղթապանակը, կամ սարքի /sdcard-ը"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Re~m~ote"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "AM"
 "Save" = "Պահել"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Աշխատում է"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Միացված սարք չկա (USB վրիպազերծումը միացված է՞)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Մուտքագրեք սարքի սերիական համարը, կամ ընտրեք ստորև"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Մուտքագրեք հեռավորի անունը, կամ ընտրեք ստորև"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "AM"
 "New ~F~TP link..." = "Նոր ~F~TP հղում..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Նոր S~M~B հղում (Windows համօգտագործում)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Նոր ~D~ocker կոնտեյների հղում..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Նոր ~P~odman կոնտեյների հղում..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Նոր ~A~ndroid սարքի հղում (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Նոր հղում"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "AM"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Podman shell"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

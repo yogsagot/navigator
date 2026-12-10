@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """A stand-in ``docker``, ``podman`` and ``adb`` for the container and device
-drives' tests (``tests/test_container_drives.py``): which one by the name it
+drives' tests (the containers plugin's ``tests/``): which one by the name it
 is run as.
 
 The "container" and the "device" are this machine: a command run in one runs

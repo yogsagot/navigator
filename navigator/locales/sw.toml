@@ -2487,18 +2487,6 @@ flag = "KE"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Simu, kushiriki kwa WebDAV, Google Drive: chochote eneo-kazi linaweza kuweka"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Kontena la ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Faili za kontena linaloendeshwa, kupitia docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Kontena la ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Faili za kontena linaloendeshwa, kupitia podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Kifaa cha ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Faili za simu au kompyuta kibao, kupitia utatuzi wa USB"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "Mbali ya ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "KE"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Ganda la kuingia kwenye seva, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Ganda katika kontena linaloendeshwa, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Ganda katika kontena linaloendeshwa, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Ganda kwenye simu au kompyuta kibao, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "T~e~nganisha"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "KE"
 "Its output becomes the active panel's listing" = "Matokeo yake huwa orodha ya paneli amilifu"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Huendeshwa katika dirisha lake lenyewe"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: amri haipatikani"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb haikujibu"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices imeshindwa"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Kifaa {name} hakijaunganishwa"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "Majalada ya rar huandikwa na rar: sakinisha rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "KE"
 "Remote drive {name} is not accessible" = "Hifadhi ya mbali {name} haifikiki"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Ni folda"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Taja kontena: docker://JINA/njia"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Hakuna kontena kama hilo: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Kontena {host} haliendeshwi"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: amri haipatikani"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} haikujibu"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect haikusema chochote kinachosomeka"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps imeshindwa"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "mteja wa SOCKS ameondoka"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "KE"
 "{protocol} link" = "Kiungo cha {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hiriki/folda"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~K~ontena"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~N~ambari tambulishi"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~imoti"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "KE"
 "SMB link (Windows share)" = "Kiungo cha SMB (kushiriki kwa Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Hariri kiungo cha SMB (kushiriki kwa Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Kontena la Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Hariri kiungo cha kontena la Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Kontena la Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Hariri kiungo cha kontena la Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Kifaa cha Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Hariri kiungo cha kifaa cha Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Rimoti ya rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "KE"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Weka ufunguo wako wa umma kwenye seva (ssh-copy-id), ili nenosiri lisiulizwe"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "~S~hiriki/folda"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "~K~ontena"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "~M~tumiaji"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "~N~ambari tambulishi"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Tupu: folda ya kazi ya kontena, au /sdcard ya kifaa"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "~R~imoti"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "KE"
 "Save" = "Hifadhi"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Inaendeshwa"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Hakuna kifaa kilichounganishwa (je, utatuzi wa USB umewashwa?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Andika nambari tambulishi ya kifaa, au chagua moja hapa chini"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Andika jina la rimoti, au chagua moja hapa chini"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "KE"
 "New ~F~TP link..." = "Kiungo kipya cha ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Kiungo kipya cha S~M~B (kushiriki kwa Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "Kiungo kipya cha kontena la ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "Kiungo kipya cha kontena la ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "Kiungo kipya cha kifaa cha ~A~ndroid (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Kiungo kipya"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "KE"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Kituo"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Ganda la Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Ganda la Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "Ganda la adb"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

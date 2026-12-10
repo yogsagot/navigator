@@ -21,9 +21,6 @@ from navigator.widgets.shell.commands import (
     PluginShell,
     EditLinks,
     GvfsLink,
-    DockerLink,
-    PodmanLink,
-    AdbLink,
     RcloneLink,
     FtpLink,
     NavyLink,
@@ -61,21 +58,6 @@ class Links(_Base):
         """Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active
         panel sent there (:meth:`navy_link`)."""
         return self._link_command("gvfs")
-
-    async def on_docker_link(self, event: DockerLink) -> bool:
-        """Utilities > *Link* > *Docker container*: a running container picked, and the active panel sent into
-        it (:meth:`navy_link`)."""
-        return self._link_command("docker")
-
-    async def on_podman_link(self, event: PodmanLink) -> bool:
-        """Utilities > *Link* > *Podman container*: a running container picked, and the active panel sent into
-        it (:meth:`navy_link`)."""
-        return self._link_command("podman")
-
-    async def on_adb_link(self, event: AdbLink) -> bool:
-        """Utilities > *Link* > *Android device*: a device picked, and the active panel sent onto it
-        (:meth:`navy_link`)."""
-        return self._link_command("adb")
 
     async def on_rclone_link(self, event: RcloneLink) -> bool:
         """Utilities > *Link* > *rclone remote*: a remote ``rclone config`` has picked, and the active panel
@@ -415,10 +397,10 @@ class Links(_Base):
         return None
 
     async def open_remote_shell(self, family: str = "sftp") -> Any:
-        """Utilities > *Remote shell* > *SSH*, *Docker container*, *Podman
-        container*, *Android device*: ``cmTerminal``'s ``OpenTerminal``.
+        """Utilities > *Remote shell* > *SSH* or a plugin's protocol:
+        ``cmTerminal``'s ``OpenTerminal``.
         *family*'s link manager (``LinkManagerDialog``) in its shell mode, and
-        *Connect* runs ``ssh -t``, ``docker exec -it`` or ``adb shell`` there
+        *Connect* runs ``ssh -t`` (or the plugin's command, ``docker exec -it``) there
         in a command window (:mod:`navigator.lib.drives.remote_shell`) -- or
         brings forward the one still running for that place.  Nothing is
         taken from the panel: where is chosen in the box.  Returns the

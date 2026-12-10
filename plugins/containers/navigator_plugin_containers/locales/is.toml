@@ -1,0 +1,70 @@
+[meta]
+name = "Íslenska"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Keyrandi"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Enginn gámur keyrir"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Sláðu inn heiti gáms, eða veldu einn hér fyrir neðan"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android-tæki (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Breyta tengingu Android-tækis (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Tengt"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Ekkert tæki tengt (er kveikt á USB-villuleit?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Sláðu inn raðnúmer tækis, eða veldu eitt hér fyrir neðan"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "~D~ocker-gámur..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "~P~odman-gámur..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "~A~ndroid-tæki (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "~G~ámur"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "~N~otandi"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~G~ámur"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~N~otandi"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Tómt: vinnumappa gámsins, eða /sdcard tækis"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker-gámur"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Breyta tengingu Docker-gáms"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman-gámur"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Breyta tengingu Podman-gáms"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: skipun fannst ekki"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb svaraði ekki"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices mistókst"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Tækið {name} er ekki tengt"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Nefndu gám: docker://NAFN/slóð"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Enginn slíkur gámur: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Gámurinn {host} er ekki keyrandi"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: skipun fannst ekki"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} svaraði ekki"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect sagði ekkert læsilegt"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps mistókst"

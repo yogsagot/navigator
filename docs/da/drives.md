@@ -18,8 +18,6 @@ forbindelser, du har oprettet, så du kan forbinde igen; [Forbindelser](connecti
 | *SSH (SFTP)*, `Alt+F11` | En server over SSH |
 | *FTP* | En FTP- eller FTPS-server |
 | *SMB* | En Windows-deling |
-| *Docker-container*, *Podman-container* | Filerne inde i en kørende container |
-| *Android-enhed* | En telefon eller tablet, over `adb` |
 | *rclone-fjern* | Ethvert fjernlager, der er sat op i `rclone`, fx Google Drive eller Dropbox |
 | *GVfs/KIO-link* | Alt, skrivebordet kan nå, fx en telefon over MTP eller en WebDAV-server |
 

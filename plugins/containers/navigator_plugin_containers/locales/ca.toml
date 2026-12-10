@@ -1,0 +1,70 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "En execució"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "No s'està executant cap contenidor"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Escriviu el nom d'un contenidor, o trieu-ne un de sota"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Dispositiu Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Edita l'enllaç al dispositiu Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Connectat"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "No hi ha cap dispositiu connectat (teniu activada la depuració USB?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Escriviu el número de sèrie d'un dispositiu, o trieu-ne un de sota"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Contenidor ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Contenidor ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Dispositiu ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Conte~n~idor"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Usua~r~i"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~C~ontenidor"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~U~suari"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Buit: el directori de treball del contenidor, o el /sdcard d'un dispositiu"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Contenidor Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Edita l'enllaç al contenidor Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Contenidor Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Edita l'enllaç al contenidor Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: no s'ha trobat l'ordre"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb no ha respost"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices ha fallat"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "El dispositiu {name} no està connectat"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Indiqueu un contenidor: docker://NOM/camí"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "No existeix el contenidor: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "El contenidor {host} no s'està executant"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: no s'ha trobat l'ordre"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} no ha respost"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect no ha dit res llegible"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps ha fallat"

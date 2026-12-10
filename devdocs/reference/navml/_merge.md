@@ -83,7 +83,7 @@ The real source loader, plus `cls.__bases__ = (generated,)`.
 Delegating rather than executing two sources into one namespace is the
 whole point: the module has exactly one source file, so `__file__`,
 `__spec__.origin`, `get_source` and `get_code` are each about one
-file and each true, and [`inspect`](../navigator/lib/drives/docker.md#inspect), `runpy`, `pydoc`,
+file and each true, and `inspect`, `runpy`, `pydoc`,
 `linecache`, `pdb` and coverage all keep working.
 
 #### `RebaseLoader.__init__()`

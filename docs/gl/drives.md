@@ -15,8 +15,6 @@ Un panel pode mostrar algo máis que os directorios do seu disco. Estea onde est
 | *SSH (SFTP)*, `Alt+F11` | Un servidor por SSH |
 | *FTP* | Un servidor FTP ou FTPS |
 | *SMB* | Unha compartición de Windows |
-| *Contedor Docker*, *Contedor Podman* | Os ficheiros dentro dun contedor en execución |
-| *Dispositivo Android (adb)* | Un teléfono ou unha tableta, por `adb` |
 | *Remoto rclone* | Calquera remoto configurado en `rclone`, como Google Drive ou Dropbox |
 | *Ligazón GVfs/KIO* | O que o escritorio poida alcanzar, como un teléfono por MTP ou un servidor WebDAV |
 

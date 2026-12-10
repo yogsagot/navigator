@@ -244,7 +244,7 @@ The local disk's site.
 ### `AS_WRITTEN`
 
 ```python
-AS_WRITTEN: set[str] = {'docker', 'podman', 'adb', 'rclone'}
+AS_WRITTEN: set[str] = {'rclone'}
 ```
 
 Navigator's own schemes whose "host" is a name, not DNS's: a container's

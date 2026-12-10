@@ -13,14 +13,14 @@ from navigator.settings import SETTINGS
 from navml.widgets.desktop import Desktop
 from navml.widgets.layout.dock_layout import DockLayout
 from navml.widgets.window_strip import WindowStrip
-from navigator.widgets.shell.commands import AdbShell, ChangeColors, CloseRootAccess, ColumnDefaults, CommandLineEnd
-from navigator.widgets.shell.commands import CommandLineHome, CompleteCommandLine, CountrySetup, DockerShell
+from navigator.widgets.shell.commands import ChangeColors, CloseRootAccess, ColumnDefaults, CommandLineEnd
+from navigator.widgets.shell.commands import CommandLineHome, CompleteCommandLine, CountrySetup
 from navigator.widgets.shell.commands import DriveInfoSetup, EditHistory, EditQuickRun, EditorDefaults, EnvEdit
 from navigator.widgets.shell.commands import ExecuteCommandLine, ExecuteOsCommand, ExtFileEdit, ExternalEditors
 from navigator.widgets.shell.commands import ExternalViewers, FileManagerDefaults, FileManagerSetup, FuzzyHistory
 from navigator.widgets.shell.commands import HangUp, HighlightGroups, HistoryList, InsertName, InsertPath
 from navigator.widgets.shell.commands import InterfaceSetup, KeyBindingsSetup, LoadColors, LoadDesktop, PluginManager
-from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenProject, OpenView, ProjectList, PodmanShell, SaversSetup
+from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenProject, OpenView, ProjectList, SaversSetup
 from navigator.widgets.shell.commands import ScreenRest, Settings, SetupConfirmation, SetupLink, StartupSetup
 from navigator.widgets.shell.commands import StoreColors, SystemInfo, SystemSetup, Terminal, ToggleMarkBySpace
 from navigator.widgets.shell.commands import ToggleRootAccess, ToggleTrashCan, ViewHistory
@@ -105,9 +105,6 @@ Shell(DockLayout):
         InterfaceSetup: root.spawn(root.settings('interface'))
         SetupLink: root.spawn(root.settings('remote'))
         Terminal: root.spawn(root.open_remote_shell('sftp'))
-        DockerShell: root.spawn(root.open_remote_shell('docker'))
-        PodmanShell: root.spawn(root.open_remote_shell('podman'))
-        AdbShell: root.spawn(root.open_remote_shell('adb'))
         HangUp: root.spawn(root.hang_up())
         CloseRootAccess: root.spawn(root.close_root_access())
         ToggleRootAccess: root.spawn(root.close_root_access() if root.root_mark.open else root.open_root_access())

@@ -1,13 +1,13 @@
 """A running Podman container as a drive: ``podman://[user@]container/path``.
 
-:mod:`navigator.lib.drives.docker` with ``podman`` spoken through: the two
+:mod:`navigator_plugin_containers.docker` with ``podman`` spoken through: the two
 command lines take the same words.  A module of its own because
 :func:`available` is asked per scheme's module (``sessions.available``).
 """
 
 from __future__ import annotations
 
-from navigator.lib.drives import docker
+from navigator_plugin_containers import docker
 from navigator.lib.drives.location import Site
 from navigator.lib.drives.sessions import Answers
 
@@ -28,7 +28,7 @@ def available() -> str | None:
 
 
 def connect(site: Site, answers: Answers) -> docker.DockerDrive:
-    """*site*'s container on Podman, through :func:`navigator.lib.drives.docker.connect_engine`: blocks."""
+    """*site*'s container on Podman, through :func:`navigator_plugin_containers.docker.connect_engine`: blocks."""
     return docker.connect_engine(ENGINE, site, answers)
 
 

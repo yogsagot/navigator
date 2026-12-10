@@ -1,0 +1,70 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "กำลังทำงาน"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "ไม่มีคอนเทนเนอร์ที่ทำงานอยู่"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "พิมพ์ชื่อคอนเทนเนอร์ หรือเลือกด้านล่าง"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "อุปกรณ์ Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "แก้ไขลิงก์อุปกรณ์ Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "เชื่อมต่อแล้ว"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "ไม่มีอุปกรณ์เชื่อมต่อ (เปิด USB debugging หรือยัง)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "พิมพ์ serial ของอุปกรณ์ หรือเลือกด้านล่าง"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "คอนเทนเนอร์ Docker(~D~)..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "คอนเทนเนอร์ Podman(~P~)..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "อุปกรณ์ Android (adb)(~A~)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "คอนเทนเนอร์(~A~)"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "ผู้ใช้(~R~)"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "คอนเทนเนอร์(~C~)"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "ผู้ใช้(~U~)"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "ว่าง: ไดเรกทอรีทำงานของคอนเทนเนอร์ หรือ /sdcard ของอุปกรณ์"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "คอนเทนเนอร์ Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "แก้ไขลิงก์คอนเทนเนอร์ Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "คอนเทนเนอร์ Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "แก้ไขลิงก์คอนเทนเนอร์ Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: ไม่พบคำสั่ง"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb ไม่ตอบ"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices ล้มเหลว"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "อุปกรณ์ {name} ไม่ได้เชื่อมต่อ"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "ระบุชื่อคอนเทนเนอร์: docker://ชื่อ/พาธ"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "ไม่มีคอนเทนเนอร์: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "คอนเทนเนอร์ {host} ไม่ได้ทำงาน"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: ไม่พบคำสั่ง"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} ไม่ตอบ"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect ไม่ได้ให้อะไรที่อ่านได้"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps ล้มเหลว"

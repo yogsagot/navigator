@@ -8,8 +8,8 @@ Utilities > *Remote shell*: what DOS Navigator's `cmTerminal` became.
 
 DN's *Terminal* talked to a modem.  Here it is a shell at the other end of a
 link, in a command window (`TerminalWindow`), one menu entry a protocol:
-*SSH* -- a login shell on a server, `ssh -t` -- and, for the container and
-device drives, `docker exec -it` / `podman exec -it` and `adb shell`.
+*SSH* -- a login shell on a server, `ssh -t` -- and a plugin's protocol's
+(`LinkEntry.shell`: the containers plugin's `docker exec -it`, `adb shell`).
 Which one, and where, is chosen in that protocol's link manager; nothing is
 taken from the panel (asked for: a command whose behaviour follows what the
 panel shows is an implicit one).
@@ -30,9 +30,9 @@ def ended_well(status: int, scheme: str='sftp') -> bool
 
 Whether a Remote shell that ended with wait *status* closes its window:
 the program exited -- Ctrl+D or `exit` there, with whatever status the
-shell's last command left -- and not with its own failure (`ssh`'s and
-`adb`'s 255, the engines' 125-127), nor by a signal, either of which
-the window stays to show.
+shell's last command left -- and not with its own failure (`ssh`'s
+255, or what a plugin's `closes` says), nor by a signal, either of
+which the window stays to show.
 
 ### `program()`
 
@@ -40,9 +40,8 @@ the window stays to show.
 def program(scheme: str='sftp') -> str | None
 ```
 
-Where *scheme*'s shell command is (`ssh`, `docker`, `podman`,
-`adb`, which an Android SDK may hold off `PATH`), or None when it is
-not installed.
+Where *scheme*'s shell command is (`ssh`), or None when it is not
+installed.
 
 ### `closes()`
 
@@ -58,7 +57,8 @@ def closes(scheme: str)
 def title(site: Site) -> str
 ```
 
-The shell window's title: `ssh bob@host`, `docker exec web`, `adb shell R58M...`.
+The shell window's title: `ssh bob@host`, or a plugin's protocol's
+(its `LinkForm.shell_title`: `docker exec web`).
 
 ### `login()`
 
@@ -136,26 +136,16 @@ asks a passphrase there too) and copied only once it is.  Of
 Communications' and the connection's *options* only what
 `ssh-copy-id` takes is passed ([`_copy_id_options()`](#_copy_id_options)).
 
-### `_exec_command()`
-
-```python
-def _exec_command(location: Location) -> str
-```
-
-The command line for a shell in a container (`ENGINE exec -it`) or
-on a device (`adb shell`), in *location*'s directory -- the working
-directory or the device's own start, with none (`.`).
-
 ## Data
 
 ### `PROGRAMS`
 
 ```python
-PROGRAMS = {'sftp': 'ssh', 'docker': 'docker', 'podman': 'podman', 'adb': 'adb'}
+PROGRAMS = {'sftp': 'ssh'}
 ```
 
-The command each scheme's shell is run by -- SSH's, the containers', a
-device's; a plugin's protocol gives its own (`LinkEntry.shell`).
+The command each scheme's shell is run by -- SSH's; a plugin's protocol
+gives its own (`LinkEntry.shell`).
 
 ### `SSH_FAILED`
 
@@ -165,15 +155,6 @@ SSH_FAILED = 255
 
 The status `ssh` exits with when it fails itself -- refused, unreachable,
 authentication failed -- rather than passing on the remote shell's.
-
-### `EXEC_FAILED`
-
-```python
-EXEC_FAILED = frozenset({125, 126, 127})
-```
-
-The statuses `docker exec` (and `podman exec`) exit with when they fail
-themselves: the daemon refused (125), nothing to run (126, 127).
 
 ### `COPY_ID`
 

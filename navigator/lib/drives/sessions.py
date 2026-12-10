@@ -45,9 +45,6 @@ SCHEMES: dict[str, str] = {
     "ftp": "navigator.lib.drives.ftp",
     "ftps": "navigator.lib.drives.ftp",
     "smb": "navigator.lib.drives.smb",
-    "docker": "navigator.lib.drives.docker",
-    "podman": "navigator.lib.drives.podman",
-    "adb": "navigator.lib.drives.adb",
     "rclone": "navigator.lib.drives.rclone",
 }
 
@@ -63,10 +60,7 @@ KIO = "navigator.lib.drives.kio"
 EXTRA_HINT: dict[str, str] = {
     "sftp": "navigator-fm[sftp]",
     "smb": "navigator-fm[smb]",
-    # Not extras but programs: the menu names the command to install.
-    "docker": "docker",
-    "podman": "podman",
-    "adb": "adb",
+    # Not an extra but a program: the menu names the command to install.
     "rclone": "rclone",
 }
 
@@ -80,10 +74,6 @@ PROTOCOLS: dict[str, tuple[str, str]] = {
     "ftp": ("FTP", "FTP"),
     "ftps": ("FTPS", "FTPS (FTP over TLS)"),
     "smb": ("SMB", "SMB (Windows share)"),
-    # Commands run in a container or on a device (navigator.lib.drives.execdrive).
-    "docker": ("DOCKER", "Docker container"),
-    "podman": ("PODMAN", "Podman container"),
-    "adb": ("ADB", "Android device (adb)"),
     # Any remote rclone's configuration has (navigator.lib.drives.rclone).
     "rclone": ("RCLONE", "rclone remote"),
     # GVfs's (navigator.lib.drives.gvfs).
@@ -120,10 +110,18 @@ class LinkForm:
     (``"host"``, ``"user"``, ``"port"``, ``"directory"``); *box_labels* and
     *box_tls* the connect box's (F2 on a saved link), where other captions
     hold other hotkeys -- the manager's when not given.  *hidden* names the
-    lines the protocol has no use for.  *start* is the host a new
-    connection starts from (S3's AWS endpoint).
-    *password* -- ``password(who, wrong) -> str`` -- words the question when
-    the connection asks for its password (S3's: the secret key)."""
+    lines the protocol has no use for, and *tooltips* say what a line
+    (``"directory"``...) takes.  *start* is the host a new connection starts
+    from (S3's AWS endpoint).  *password* -- ``password(who, wrong) -> str``
+    -- words the question when the connection asks for its password (S3's:
+    the secret key).
+
+    *title* and *edit_title* are the boxes' titles (else ``"{protocol}
+    link"``).  A live protocol's (``register_scheme(live=)``) list says
+    *live_heading* above what is there now (else *Running*) and
+    *live_empty* when nothing is; *missing_host* is what an empty host line
+    is told.  *shell_title* -- ``shell_title(site) -> str`` -- titles its
+    Remote shell's window (``docker exec web``)."""
 
     plain: str = ""
     tls: str = ""
@@ -134,6 +132,13 @@ class LinkForm:
     hidden: tuple[str, ...] = ()
     start: str = ""
     password: Callable[[str, bool], str] | None = None
+    tooltips: dict[str, str] = field(default_factory=dict)
+    title: str = ""
+    edit_title: str = ""
+    live_heading: str = ""
+    live_empty: str = ""
+    missing_host: str = ""
+    shell_title: Callable[[Site], str] | None = None
 
 
 @dataclass(frozen=True)

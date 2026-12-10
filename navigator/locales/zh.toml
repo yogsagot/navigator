@@ -2487,18 +2487,6 @@ flag = "CN"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "手机、WebDAV 共享、Google Drive：桌面能挂载的任何东西"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Docker 容器(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "运行中容器的文件, 通过 docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Podman 容器(~P~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "运行中容器的文件, 通过 podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Android 设备 (adb)(~A~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "手机或平板的文件, 通过 USB 调试"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "rclone 远程(~R~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "CN"
 "~S~SH..." = "SSH(~S~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "服务器上的登录 Shell, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "运行中容器里的 Shell, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "运行中容器里的 Shell, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "手机或平板上的 Shell, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "断开(~D~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "CN"
 "Its output becomes the active panel's listing" = "其输出成为活动面板的列表"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "在独立窗口中运行"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: 找不到命令"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb 没有响应"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices 失败"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "设备 {name} 未连接"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "rar 归档由 rar 写入: 请安装 rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "CN"
 "Remote drive {name} is not accessible" = "远程驱动器 {name} 无法访问"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "是一个目录"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "请指定容器: docker://名称/路径"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "没有这样的容器: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "容器 {host} 未在运行"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: 找不到命令"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} 没有响应"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect 没有给出可读的内容"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps 失败"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "SOCKS 客户端已断开"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "CN"
 "{protocol} link" = "{protocol} 链接"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "共享/目录(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "容器(~C~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "序列号(~S~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "远程(~R~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "CN"
 "SMB link (Windows share)" = "SMB 链接 (Windows 共享)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "编辑 SMB 链接 (Windows 共享)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Docker 容器"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "编辑 Docker 容器链接"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Podman 容器"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "编辑 Podman 容器链接"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Android 设备 (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "编辑 Android 设备链接 (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "rclone 远程"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "CN"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "把你的公钥放到服务器上(ssh-copy-id),以后不再询问密码"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "共享/目录(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "容器(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "用户(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "序列号(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "留空: 容器的工作目录, 或设备的 /sdcard"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "远程(~M~)"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "CN"
 "Save" = "保存"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "运行中"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "没有连接设备 (USB 调试是否已打开?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "输入设备序列号, 或在下方选择一个"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "输入远程名称, 或在下方选择一个"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "CN"
 "New ~F~TP link..." = "新建 FTP 链接(~F~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "新建 SMB 链接(~M~) (Windows 共享)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "新建 Docker 容器链接(~D~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "新建 Podman 容器链接(~P~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "新建 Android 设备链接(~A~) (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "新建链接"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "CN"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "终端"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Docker Shell"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Podman Shell"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

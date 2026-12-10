@@ -1,0 +1,70 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Ажиллаж буй"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Ажиллаж буй контейнер алга"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Контейнерийн нэрийг бичих эсвэл доороос сонгоно уу"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android төхөөрөмж (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Android төхөөрөмжийн холболт засах (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Холбогдсон"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Төхөөрөмж холбогдоогүй (USB дебаг асаалттай юу?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Төхөөрөмжийн серийн дугаарыг бичих эсвэл доороос сонгоно уу"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Docker ~к~онтейнер..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Podman к~о~нтейнер..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Android ~т~өхөөрөмж (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "К~о~нтейнер"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Хэ~р~эглэгч"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~К~онтейнер"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~Х~эрэглэгч"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Хоосон: контейнерийн ажлын хавтас эсвэл төхөөрөмжийн /sdcard"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Серийн ~д~угаар"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~С~ерийн дугаар"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker контейнер"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Docker контейнерийн холболт засах"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman контейнер"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Podman контейнерийн холболт засах"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: тушаал олдсонгүй"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb хариу өгсөнгүй"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices амжилтгүй"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "{name} төхөөрөмж холбогдоогүй"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Контейнерийг нэрлэнэ үү: docker://НЭР/зам"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Ийм контейнер алга: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "{host} контейнер ажиллахгүй байна"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: тушаал олдсонгүй"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} хариу өгсөнгүй"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect уншигдах юм хэлсэнгүй"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps амжилтгүй"

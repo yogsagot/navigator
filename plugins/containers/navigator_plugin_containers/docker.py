@@ -8,7 +8,7 @@ No connection is held: "connecting" is asking ``docker inspect`` that the
 container is there and running, and a container stopped meanwhile is the
 drive lost (*Disconnect* then sends its panels home).
 
-:mod:`navigator.lib.drives.podman` is this module with ``podman`` for
+:mod:`navigator_plugin_containers.podman` is this module with ``podman`` for
 :data:`ENGINE`: the two command lines take the same words.  What is running
 is :func:`list_containers`, for the link manager's live part.
 """

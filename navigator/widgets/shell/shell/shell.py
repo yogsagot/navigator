@@ -36,13 +36,7 @@ from navigator.widgets.shell.commands import (
     PluginLink,
     PluginShell,
     GvfsLink,
-    DockerLink,
-    PodmanLink,
-    AdbLink,
     RcloneLink,
-    DockerShell,
-    PodmanShell,
-    AdbShell,
     FtpLink,
     HangUp,
     Terminal,
@@ -363,7 +357,7 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
                 return no_manager
             # Its plugin gone, ``available`` says the scheme is not supported.
             return sessions.available(command.scheme) or ""
-        if isinstance(command, (Terminal, DockerShell, PodmanShell, AdbShell)):
+        if isinstance(command, Terminal):
             from navigator.lib.drives import remote_shell
 
             if remote_shell.program(command.scheme) is not None:
@@ -384,7 +378,7 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
             return "" if BACKGROUND.jobs else tr("Nothing is running in the background")
         if isinstance(command, (NavyLink, FtpLink, SmbLink, OpenTrash, EmptyTrash)):
             return "" if self.active_manager is not None else no_manager
-        if isinstance(command, (DockerLink, PodmanLink, AdbLink, RcloneLink)):
+        if isinstance(command, RcloneLink):
             from navigator.lib.drives import sessions
 
             if self.active_manager is None:

@@ -18,8 +18,6 @@ t'u lidhur sërish; [Lidhjet](connections.md) përshkruan kutinë e tij.
 | *SSH (SFTP)*, `Alt+F11` | Një server nëpërmjet SSH |
 | *FTP* | Një server FTP ose FTPS |
 | *SMB* | Një ndarje Windows |
-| *Kontejner Docker*, *Kontejner Podman* | Skedarët brenda një kontejneri që po ekzekutohet |
-| *Pajisje Android* | Një telefon ose tablet, nëpërmjet `adb` |
 | *E largët rclone* | Çdo e largët e caktuar në `rclone`, si Google Drive ose Dropbox |
 | *Lidhje GVfs/KIO* | Çfarë arrin desktopi, si një telefon nëpërmjet MTP ose një server WebDAV |
 

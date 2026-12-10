@@ -18,8 +18,6 @@
 | *SSH (SFTP)*, `Alt+F11` | שרת דרך SSH |
 | *FTP* | שרת FTP או FTPS |
 | *SMB* | שיתוף Windows |
-| *מכולת Docker*, *מכולת Podman* | הקבצים שבתוך מכולה שרצה |
-| *מכשיר Android (adb)* | טלפון או טאבלט, דרך `adb` |
 | *מאגר rclone* | כל מאגר מרוחק שהוגדר ב-`rclone`, כמו Google Drive או Dropbox |
 | *קישור GVfs/KIO* | כל מה ששולחן העבודה יכול להגיע אליו, כמו טלפון דרך MTP או שרת WebDAV |
 

@@ -1,0 +1,70 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Futnak"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Egy konténer sem fut"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Írja be egy konténer nevét, vagy válasszon lent"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android-eszköz (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Android-eszköz kapcsolatának szerkesztése (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Csatlakozva"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Nincs csatlakoztatott eszköz (be van kapcsolva az USB-hibakeresés?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Írja be egy eszköz sorozatszámát, vagy válasszon lent"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "~D~ocker-konténer..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "~P~odman-konténer..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "~A~ndroid-eszköz (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Kon~t~éner"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Fe~l~használó"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~K~onténer"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~F~elhasználó"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Üres: a konténer munkakönyvtára, vagy egy eszköz /sdcard-ja"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Sorozat~s~zám"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~orozatszám"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker-konténer"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Docker-konténer kapcsolatának szerkesztése"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman-konténer"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Podman-konténer kapcsolatának szerkesztése"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: a parancs nem található"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "Az adb nem válaszolt"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "Az adb devices sikertelen"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "A(z) {name} eszköz nincs csatlakoztatva"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Adjon meg egy konténert: docker://NÉV/útvonal"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Nincs ilyen konténer: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "A(z) {host} konténer nem fut"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: a parancs nem található"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "A(z) {name} nem válaszolt"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "A(z) {engine} inspect semmi olvashatót nem mondott"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "A(z) {engine} ps sikertelen"

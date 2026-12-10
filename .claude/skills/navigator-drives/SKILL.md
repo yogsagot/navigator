@@ -1,6 +1,6 @@
 ---
 name: navigator-drives
-description: Remote and virtual drives -- navigator/lib/drives/ (Location and Site, Drive/LocalDrive/MemoryDrive/SftpDrive/FtpDrive/SmbDrive/ArchiveDrive/TrashDrive (trash:///), ExecDrive with DockerDrive (docker://, podman://) and AdbDrive (adb://) -- every step a docker exec / adb shell -T process, the live lists of containers and devices, capabilities, zip and tar archives (and 7z/rar through 7-Zip's, unrar's and rar's command lines) entered with Enter (DN's TArcDrive), Extract to / Test / Shift+F2, archive columns, drive_of/mount/unmount, listing.py with DirEntry and the local scan), SESSIONS (connect and its NeedPassword/NeedPassphrase/UnknownHostKey questions, the SFTP channel pool, the transport watcher and one silent reconnect, idle reaping, closing → panels fall back like DN's cmCloseLinked), credentials (ssh config/agent/keys, known_hosts, optional keyring), RemoteProfile, UseFile temp copies and upload-back, copy/erase across drives through the one copier, Panel.location vs Panel.path, Manager's _LOCAL_ONLY gate, Utilities > Link > SSH/FTP/SMB/GVfs/Docker/Podman/Android link managers (Alt+F11 for SSH) / Remote shell > SSH/Docker/Podman/Android (ssh -t, docker exec -it, adb shell; DN's cmTerminal) / Disconnect (Alt+H), the Link part of the Alt+F1/F2 box, Options > Configuration > Communications, and how to add a protocol. Use when touching anything that may not be a local path.
+description: Remote and virtual drives -- navigator/lib/drives/ (Location and Site, Drive/LocalDrive/MemoryDrive/SftpDrive/FtpDrive/SmbDrive/ArchiveDrive/TrashDrive (trash:///), ExecDrive (every step a process run elsewhere; the containers plugin's Docker/Podman/adb drives and k8s's build on it), capabilities, zip and tar archives (and 7z/rar through 7-Zip's, unrar's and rar's command lines) entered with Enter (DN's TArcDrive), Extract to / Test / Shift+F2, archive columns, drive_of/mount/unmount, listing.py with DirEntry and the local scan), SESSIONS (connect and its NeedPassword/NeedPassphrase/UnknownHostKey questions, the SFTP channel pool, the transport watcher and one silent reconnect, idle reaping, closing → panels fall back like DN's cmCloseLinked), credentials (ssh config/agent/keys, known_hosts, optional keyring), RemoteProfile, UseFile temp copies and upload-back, copy/erase across drives through the one copier, Panel.location vs Panel.path, Manager's _LOCAL_ONLY gate, Utilities > Link > SSH/FTP/SMB/GVfs/rclone and plugins' link managers (Alt+F11 for SSH; a plugin's read through sessions.LinkForm) / Remote shell > SSH and plugins' (ssh -t; DN's cmTerminal) / Disconnect (Alt+H), the Link part of the Alt+F1/F2 box, Options > Configuration > Communications, and how to add a protocol. Use when touching anything that may not be a local path.
 ---
 
 # Drives
@@ -8,7 +8,7 @@ description: Remote and virtual drives -- navigator/lib/drives/ (Location and Si
 DOS Navigator's panel held a **`TDrive`** (`DRIVES.PAS`): the disk, an archive (`TArcDrive`), a *Find:* listing
 (`TFindDrive`), `TEMP:` (`TTempDrive`), or the PC at the other end of a cable (`TLinkDrive`, `NAVYLINK.PAS`, *Navigator
 Link*, Alt+F11). `navigator/lib/drives/` is that object for a modern system. There are the disk, an in-memory drive
-(the tests', later `TEMP:`), SFTP, FTP/FTPS, SMB, a Docker or Podman container, an Android device over adb,
+(the tests', later `TEMP:`), SFTP, FTP/FTPS, SMB,
 any remote `rclone config` has (`rclone://`), archives (`ARCVIEW.PAS`) and the Trash (`trash:///`). NFS is only
 ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` has the plan and the phases.
 
@@ -182,8 +182,11 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   (the host a new link opens on) and `password(who, wrong)` (`reach()`'s question; S3's *Secret key for ...*).
   `sessions.form_entry(scheme)` finds the entry for either scheme. Saved S3 links stay in the database without the
   plugin; their scheme is then spoken by nothing.
-- **Containers and devices** (`execdrive.py`, `docker.py`, `podman.py`, `adb.py`; `docker://[user@]name/path`,
-  `podman://...`, `adb://serial/path`). No file protocol at the other end, only `sh` and its tools (GNU, busybox,
+- **Containers and devices** (`execdrive.py` in the base; `docker.py`, `podman.py`, `adb.py` are the **`containers`
+  plugin's** since 2026-12-10, `plugins/containers/navigator_plugin_containers/`, registered through `register_scheme`
+  with `live=`, `shell=`, `closes=` and a `LinkForm` -- captions, hidden lines, live heading and empty message,
+  `missing_host`, `shell_title`; `docker://[user@]name/path`, `podman://...`, `adb://serial/path`; the k8s plugin
+  builds on `ExecDrive` too). What follows about the engines and adb describes the plugin's modules. No file protocol at the other end, only `sh` and its tools (GNU, busybox,
   toybox): **every step is one process** through `ExecDrive._run` (the one seam -- a persistent shell can stand in
   later), a fixed `sh -c SCRIPT sh "$1" "$2"` script, **the paths always arguments, never written into the
   script**. `docker exec [-i] [-u USER] NAME words...` takes the words as they are; **adb joins its words into one
@@ -216,7 +219,7 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
     **adb off `PATH`**: Android Studio installs it in `~/Android/Sdk/platform-tools` (macOS `~/Library/Android/sdk`)
     and leaves `PATH` alone, so `adb.program()` tries `PATH`, then `$ANDROID_HOME`, `$ANDROID_SDK_ROOT` and those
     (`sdk_dirs`); every argv starts with `adb.command()` -- bare `adb` when `PATH` has it, else the full path (also
-    `remote_shell.program("adb")` and its `adb shell -t`). conftest's `_no_android_sdk` empties `sdk_dirs` so no
+    the plugin's `adb_shell`). The plugin's conftest `_no_android_sdk` empties `sdk_dirs` so no
     test finds the developer's SDK; the lookup's own tests put back `adb.SDK_DIRS`.
   - What is there now: `docker.list_containers(engine)` (`ps --format '{{json .}}'`, Docker's lines and
     Podman's array with `Names` a list -- `parse_ps`) and `adb.list_devices()` (`devices -l`, `parse_devices`).
@@ -256,8 +259,8 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
 - **Each protocol is named and has its own entry**, all in Utilities > **Lin~k~ ▸** (`utilities_link`; a
   departure, asked for: one entry a protocol, grouped, no box first asking which): *SSH (SFTP)...* (Alt+F11,
   `NavyLink`), *FTP...* (`FtpLink`), *SMB (Windows share)...* (`SmbLink`),
-  *GVfs/KIO...* (`GvfsLink`), *Docker container...* (`DockerLink`), *Podman container...* (`PodmanLink`),
-  *Android device (adb)...* (`AdbLink`), each `Shell.navy_link(panel, scheme=)`; the
+  *GVfs/KIO...* (`GvfsLink`), *rclone remote...* (`RcloneLink`), each `Shell.navy_link(panel, scheme=)`, then
+  the plugins' entries under a line (`PluginLink(scheme)`, `fill_link_menu`); the
   `ConnectDialog(scheme=)` is that protocol's (`titles(scheme)`), FTP's with *Encrypt with TLS (FTPS)* (`secure`,
   the scheme then `ftps`), SMB's *Directory* captioned *Share/dir* (a share typed without `/` is made `/share`);
   a plugin's protocol as its `LinkForm` says (S3's, above). Plugins' entries follow Navigator's, under a line.
@@ -516,7 +519,7 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
     (`schemes_of`): *Name* and a `uri` line alone (`uri_of`/`Location.parse` both ways; status line moved up);
     `problem()` refuses a URI nothing reaches with the old *is no place GVfs/KIO reaches* strings; *New* cannot
     keep an empty place (no scheme, so in no list): from a chosen one it starts a one-off to type the URI into.
-    `docker`/`podman` -- *Cont~a~iner*, *Use~r~* (`exec -u`), no port. `adb` -- *Se~r~ial*, no user, the port a
+    (The containers plugin's forms:) `docker`/`podman` -- *Cont~a~iner*, *Use~r~* (`exec -u`), no port. `adb` -- *Se~r~ial*, no user, the port a
     networked serial's. These three are **live** (`Family.live`): below the kept rows a heading (*── Running ──*,
     *── Connected ──*) and what is there now (`live_targets(family)`, read on a thread when the box mounts and on
     Ctrl+R, `ReadLiveLinks`; a failure or nothing there goes on the status line). Rows past `len(entries)` are
@@ -556,20 +559,22 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   - A `user@host:port` typed in Host wins over Login/Port. *Connect* (default) answers a `ConnectRequest`;
     `missing` (no paramiko) blocks it only in `mode="panel"`. **Nothing is taken from the panel** (asked for: a
     box whose contents follow what the panel shows is implicit behaviour): it always opens on a one-off.
-    FTP/SMB/GVfs and plugins', the Link box's F2 and *Saved links* keep `ConnectDialog` (which has *~C~ontainer*/*~U~ser*
-    and *~S~erial* for the new three).
+    FTP/SMB/GVfs and plugins', the Link box's F2 and *Saved links* keep `ConnectDialog` (a plugin's `LinkForm.box_labels`
+    caption it: the containers plugin's *~C~ontainer*/*~U~ser* and *~S~erial*).
 - **Remote shell** (Utilities > **Rem~o~te shell ▸**, `utilities_shell`: *SSH...* `Terminal` -- DN's `cmTerminal`,
-  the modem terminal, which stood before *Hang up* -- *Docker container...* `DockerShell`, *Podman container...*
-  `PodmanShell`, *Android device (adb)...* `AdbShell`; no keys): `navigator/lib/drives/remote_shell.py`.
+  the modem terminal, which stood before *Hang up* -- then the plugins' protocols with a `shell` (`PluginShell`,
+  `fill_shell_menu`: the containers plugin's Docker, Podman, Android, k8s's pods); no keys):
+  `navigator/lib/drives/remote_shell.py`.
   `Shell.open_remote_shell(family)` opens that family's manager in `mode="shell"`, never prefilled from the
   panel; *Connect* brings forward a still-running `TerminalWindow` whose `remote_site` is the site chosen (DN's
   `OpenTerminal`, `Term^.Select`), else runs `command()` through `run_in_window(closes=remote_shell.closes(scheme),
   title=remote_shell.title(site))` and remembers it in `recent`. SSH's is `ssh -t [-p PORT] [-l USER] -- HOST
   'cd DIR 2>/dev/null; exec "${SHELL:-/bin/sh}" -l'` (no `cd` for the home directory, `.`), `shlex`-quoted twice;
-  a container's `ENGINE exec -it [-u USER] [-w DIR] NAME sh -c 'exec "${SHELL:-/bin/sh}" -l'`; a device's
-  `adb [-s SERIAL] shell -t ['cd DIR 2>/dev/null; exec sh']`. The window goes when the shell ends (Ctrl+D,
-  `exit`, any status of its own) but stays for the program's own failure (`ssh`'s and `adb`'s 255, the engines'
-  125-127) or a signal, to show it. Of an SSH place only host/user/port are passed: `ssh` reads `~/.ssh/config`
+  a plugin's is its `LinkEntry.shell(location)` argv (the containers plugin's `ENGINE exec -it [-u USER] [-w DIR]
+  NAME sh -c 'exec "${SHELL:-/bin/sh}" -l'`, `adb [-s SERIAL] shell -t ['cd DIR 2>/dev/null; exec sh']`), titled by
+  its `LinkForm.shell_title`. The window goes when the shell ends (Ctrl+D, `exit`, any status of its own) but stays
+  for the program's own failure (`ssh`'s 255, a plugin's `closes`: the engines' 125-127, adb's 255) or a signal,
+  to show it. Of an SSH place only host/user/port are passed: `ssh` reads `~/.ssh/config`
   as `credentials.host_config` does for paramiko; ssh asks any password in the window. Needs no panel and no
   paramiko; each entry greyed only with its command missing (`remote_shell.program(scheme)`). While a command
   window has the keys every command is refused (*A program in the console has the keys*).
@@ -636,7 +641,8 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   (pyftpdlib's timers are per process: two servers in one trip over each other), with an MLSD and a LIST-only
   server (`[mlsd]`/`[list]`); `drop()` kills and restarts it on its port. `tests/test_smb.py` puts a stand-in
   `smbclient` over a local directory into `smb.CLIENT` -- no SMB server is written in Python.
-- `tests/test_container_drives.py` against `tests/fake_engine.py`, a stand-in `docker`/`podman`/`adb` (which by
+- `tests/test_execdrive.py`: `ExecDrive`'s parsers. The containers plugin's `tests/test_drives.py` against its
+  `fake_engine.py` (fixture `fake_engines`; `schemes` registers the three without the plugin), a stand-in `docker`/`podman`/`adb` (which by
   `FAKE_ENGINE_NAME`, set by the fixture's wrapper scripts on `PATH`) that runs what it is given on this machine,
   so the "container" is the test's `tmp_path`; `$FAKE_ENGINE_STATE`'s `containers.json`/`devices.json` say what
   exists and runs (flip `running` to lose one). Parsers on captured GNU/busybox/toybox output; the drives through

@@ -1,0 +1,70 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "قيد التشغيل"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "لا توجد حاوية قيد التشغيل"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "اكتب اسم حاوية، أو اختر واحدة أدناه"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "جهاز Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "تعديل رابط جهاز Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "متصل"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "لا يوجد جهاز متصل (هل تصحيح USB مفعّل؟)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "اكتب الرقم التسلسلي لجهاز، أو اختر واحدًا أدناه"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "حاوية ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "حاوية ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "جهاز ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "حا~و~ية"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "م~س~تخدم"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "حا~و~ية"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "م~س~تخدم"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "فارغ: مجلد عمل الحاوية، أو ‎/sdcard للجهاز"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "~ر~قم تسلسلي"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~ر~قم تسلسلي"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "حاوية Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "تعديل رابط حاوية Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "حاوية Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "تعديل رابط حاوية Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: الأمر غير موجود"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "لم يستجب adb"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "فشل adb devices"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "الجهاز {name} غير متصل"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "سمِّ حاوية: docker://NAME/path"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "لا توجد حاوية بهذا الاسم: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "الحاوية {host} لا تعمل"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: الأمر غير موجود"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "لم يستجب {name}"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "لم يُرجع {engine} inspect شيئًا مقروءًا"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "فشل {engine} ps"

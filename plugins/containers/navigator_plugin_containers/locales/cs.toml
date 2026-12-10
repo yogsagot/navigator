@@ -1,0 +1,70 @@
+[meta]
+name = "Čeština"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Běžící"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Neběží žádný kontejner"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Zadejte název kontejneru, nebo jeden vyberte níže"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Zařízení Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Upravit spojení se zařízením Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Připojeno"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Není připojeno žádné zařízení (je zapnuté ladění USB?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Zadejte sériové číslo zařízení, nebo jedno vyberte níže"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "~D~ocker kontejner..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "~P~odman kontejner..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "~A~ndroid zařízení (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Kon~t~ejner"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Uživ~a~tel"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~K~ontejner"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~U~živatel"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Pusté: pracovní adresář kontejneru nebo /sdcard zařízení"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Sériové čí~s~lo"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~ériové číslo"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Kontejner Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Upravit spojení s kontejnerem Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Kontejner Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Upravit spojení s kontejnerem Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: příkaz nenalezen"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb neodpověděl"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices selhal"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Zařízení {name} není připojeno"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Zadejte kontejner: docker://NÁZEV/cesta"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Kontejner neexistuje: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Kontejner {host} neběží"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: příkaz nenalezen"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} neodpověděl"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect neřekl nic čitelného"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps selhal"

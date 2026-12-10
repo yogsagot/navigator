@@ -2487,18 +2487,6 @@ flag = "MY"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, share WebDAV, Google Drive: apa sahaja yang boleh dilekapkan desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "~B~ekas Docker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "Fail bekas yang berjalan, melalui docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "B~e~kas Podman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "Fail bekas yang berjalan, melalui podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "~P~eranti Android (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "Fail telefon atau tablet, melalui USB debugging"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "~R~emote rclone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "MY"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Shell login di pelayan, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "Shell di bekas yang berjalan, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "Shell di bekas yang berjalan, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "Shell di telefon atau tablet, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "P~u~tuskan"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "MY"
 "Its output becomes the active panel's listing" = "Outputnya menjadi senarai panel aktif"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Berjalan di tetingkapnya sendiri"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: arahan tidak ditemui"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb tidak menjawab"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices gagal"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "Peranti {name} tidak disambungkan"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "arkib rar ditulis oleh rar: pasang rar"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "MY"
 "Remote drive {name} is not accessible" = "Pemacu jauh {name} tidak dapat diakses"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Ialah direktori"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "Namakan bekas: docker://NAMA/laluan"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "Tiada bekas: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "Bekas {host} tidak berjalan"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: arahan tidak ditemui"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} tidak menjawab"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect tidak memberi apa-apa yang terbaca"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps gagal"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "klien SOCKS pergi"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "MY"
 "{protocol} link" = "Pautan {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~B~ekas"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erial"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "MY"
 "SMB link (Windows share)" = "Pautan SMB (share Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Sunting pautan SMB (share Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Bekas Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Sunting pautan bekas Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Bekas Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Sunting pautan bekas Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Peranti Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Sunting pautan peranti Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "Remote rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "MY"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Letak kunci awam anda di pelayan (ssh-copy-id), supaya kata laluan tidak ditanyakan"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "~S~hare/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "~B~ekas"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "~P~engguna"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "~S~erial"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "Kosong: direktori kerja bekas, atau /sdcard peranti"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "~R~emote"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "MY"
 "Save" = "Simpan"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Berjalan"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "Tiada peranti disambungkan (USB debugging hidup?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "Taip serial peranti, atau pilih di bawah"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Taip nama remote, atau pilih di bawah"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "MY"
 "New ~F~TP link..." = "~P~autan FTP baharu..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "~P~autan SMB baharu (share Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "~P~autan bekas Docker baharu..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "~P~autan bekas Podman baharu..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "~P~autan peranti Android baharu (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Pautan baharu"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "MY"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "Term"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Shell Podman"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "Shell adb"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

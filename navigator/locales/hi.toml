@@ -2487,18 +2487,6 @@ flag = "IN"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "फ़ोन, WebDAV शेयर, Google Drive: जो भी डेस्कटॉप माउंट कर सके"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "Docker कंटेनर(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "चल रहे कंटेनर की फ़ाइलें, docker exec के ज़रिए"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "Podman कंटेनर(~P~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "चल रहे कंटेनर की फ़ाइलें, podman exec के ज़रिए"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "Android डिवाइस (adb)(~A~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "फ़ोन या टैबलेट की फ़ाइलें, USB डीबगिंग के ज़रिए"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "rclone रिमोट(~R~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2511,12 +2499,6 @@ flag = "IN"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "सर्वर पर लॉगिन शेल, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "चल रहे कंटेनर में शेल, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "चल रहे कंटेनर में शेल, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "फ़ोन या टैबलेट पर शेल, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "डिस्कनेक्ट(~D~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3161,14 +3143,6 @@ flag = "IN"
 "Its output becomes the active panel's listing" = "इसका आउटपुट सक्रिय पैनल की सूची बनता है"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "अपनी विंडो में चलता है"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: कमांड नहीं मिली"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb ने उत्तर नहीं दिया"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices विफल"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "डिवाइस {name} जुड़ा नहीं है"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "rar आर्काइव rar लिखता है: rar इंस्टॉल करें"
 # navigator/lib/drives/arctool.py:453
@@ -3181,20 +3155,10 @@ flag = "IN"
 "Remote drive {name} is not accessible" = "दूरस्थ ड्राइव {name} अभिगम योग्य नहीं"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "यह एक निर्देशिका है"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "कंटेनर का नाम दें: docker://NAME/path"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "ऐसा कोई कंटेनर नहीं: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "कंटेनर {host} नहीं चल रहा"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: कमांड नहीं मिली"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} ने उत्तर नहीं दिया"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect ने कुछ पठनीय नहीं कहा"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps विफल"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "SOCKS क्लाइंट चला गया"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3833,10 +3797,6 @@ flag = "IN"
 "{protocol} link" = "{protocol} लिंक"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "कंटेनर(~C~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erial"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3853,18 +3813,6 @@ flag = "IN"
 "SMB link (Windows share)" = "SMB लिंक (Windows शेयर)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB लिंक संपादित करें (Windows शेयर)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "Docker कंटेनर"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "Docker कंटेनर लिंक संपादित करें"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "Podman कंटेनर"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "Podman कंटेनर लिंक संपादित करें"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "Android डिवाइस (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "Android डिवाइस लिंक संपादित करें (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "rclone रिमोट"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3925,14 +3873,6 @@ flag = "IN"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "अपनी सार्वजनिक कुंजी सर्वर पर रखें (ssh-copy-id), ताकि पासवर्ड न पूछा जाए"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Sh~a~re/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "कंटेनर(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "उपयोगकर्ता(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Se~r~ial"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "खाली: कंटेनर की कार्य निर्देशिका, या डिवाइस का /sdcard"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Re~m~ote"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3957,10 +3897,6 @@ flag = "IN"
 "Save" = "सहेजें"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "चल रहा"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "कोई डिवाइस जुड़ा नहीं (USB डीबगिंग चालू है?)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "डिवाइस का serial लिखें, या नीचे से चुनें"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "रिमोट का नाम लिखें, या नीचे से चुनें"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4015,12 +3951,6 @@ flag = "IN"
 "New ~F~TP link..." = "नया FTP लिंक(~F~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "नया SMB लिंक (Windows शेयर)(~M~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "नया Docker कंटेनर लिंक(~D~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "नया Podman कंटेनर लिंक(~P~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "नया Android डिवाइस लिंक (adb)(~A~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "नया लिंक"
 # navigator/widgets/drives/use_file.py:137
@@ -5640,16 +5570,6 @@ flag = "IN"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "टर्म"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Podman shell"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

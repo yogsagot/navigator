@@ -44,10 +44,18 @@ its leading `/`.  *labels* caption the link manager's lines
 (`"host"`, `"user"`, `"port"`, `"directory"`); *box_labels* and
 *box_tls* the connect box's (F2 on a saved link), where other captions
 hold other hotkeys -- the manager's when not given.  *hidden* names the
-lines the protocol has no use for.  *start* is the host a new
-connection starts from (S3's AWS endpoint).
-*password* -- `password(who, wrong) -> str` -- words the question when
-the connection asks for its password (S3's: the secret key).
+lines the protocol has no use for, and *tooltips* say what a line
+(`"directory"`...) takes.  *start* is the host a new connection starts
+from (S3's AWS endpoint).  *password* -- `password(who, wrong) -> str`
+-- words the question when the connection asks for its password (S3's:
+the secret key).
+
+*title* and *edit_title* are the boxes' titles (else ``"{protocol}
+link"`).  A live protocol's (`register_scheme(live=)``) list says
+*live_heading* above what is there now (else *Running*) and
+*live_empty* when nothing is; *missing_host* is what an empty host line
+is told.  *shell_title* -- `shell_title(site) -> str` -- titles its
+Remote shell's window (`docker exec web`).
 
 #### `LinkForm.plain`
 
@@ -101,6 +109,48 @@ start: str = ''
 
 ```python
 password: Callable[[str, bool], str] | None = None
+```
+
+#### `LinkForm.tooltips`
+
+```python
+tooltips: dict[str, str] = field(default_factory=dict)
+```
+
+#### `LinkForm.title`
+
+```python
+title: str = ''
+```
+
+#### `LinkForm.edit_title`
+
+```python
+edit_title: str = ''
+```
+
+#### `LinkForm.live_heading`
+
+```python
+live_heading: str = ''
+```
+
+#### `LinkForm.live_empty`
+
+```python
+live_empty: str = ''
+```
+
+#### `LinkForm.missing_host`
+
+```python
+missing_host: str = ''
+```
+
+#### `LinkForm.shell_title`
+
+```python
+shell_title: Callable[[Site], str] | None = None
 ```
 
 ### `LinkEntry`
@@ -567,7 +617,7 @@ where the desktop's plumbing is KDE's.
 ### `EXTRA_HINT`
 
 ```python
-EXTRA_HINT: dict[str, str] = {'sftp': 'navigator-fm[sftp]', 'smb': 'navigator-fm[smb]', 'docker': 'docker'...
+EXTRA_HINT: dict[str, str] = {'sftp': 'navigator-fm[sftp]', 'smb': 'navigator-fm[smb]', 'rclone': 'rclone'}
 ```
 
 What a menu says beside a scheme that is not there: the extra to install.

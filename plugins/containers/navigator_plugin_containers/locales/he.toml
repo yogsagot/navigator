@@ -1,0 +1,70 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "פועלות"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "אין מכולה פועלת"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "הקלד שם של מכולה, או בחר אחת למטה"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "מכשיר Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "ערוך קישור למכשיר Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "מחובר"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "אין מכשיר מחובר (האם ניפוי באגים ב-USB מופעל?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "הקלד מספר סידורי של מכשיר, או בחר אחד למטה"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "מכולת ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "מכולת ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "מכשיר ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "מכו~ל~ה"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "~מ~שתמש"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "מ~כ~ולה"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~מ~שתמש"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "ריק: תיקיית העבודה של המכולה, או ‎/sdcard של המכשיר"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "מספר ~ס~ידורי"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "מספר ~ס~ידורי"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "מכולת Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "ערוך קישור למכולת Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "מכולת Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "ערוך קישור למכולת Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: הפקודה לא נמצאה"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb לא ענה"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices נכשל"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "ההתקן {name} אינו מחובר"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "ציינו מכל: docker://NAME/path"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "אין מכל כזה: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "המכל {host} אינו פועל"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: הפקודה לא נמצאה"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} לא ענה"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect לא החזיר דבר קריא"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps נכשל"

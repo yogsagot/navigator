@@ -34,9 +34,8 @@ layered in three parts, each depending only on the one below:
 names has to be importable by its own name.
 
 Drives (`navigator/lib/drives/`, DN's `TDrive`) put a panel on the disk, on a server over SFTP, FTP/FTPS or SMB
-(Utilities > Link > SSH (SFTP), Alt+F11; FTP; SMB), inside a running Docker or Podman container or on an Android device over adb
-(`docker://`, `podman://`, `adb://`; Utilities > Link > Docker container, Podman container, Android device -- every step a `docker
-exec`/`adb shell` process, `navigator/lib/drives/execdrive.py`; Utilities > Remote shell > ... opens a shell there), on any remote `rclone config` has set up (`rclone://REMOTE/path`,
+(Utilities > Link > SSH (SFTP), Alt+F11; FTP; SMB), through commands run somewhere else (`navigator/lib/drives/execdrive.py`,
+the base the `containers` and `k8s` plugins' drives build on), on any remote `rclone config` has set up (`rclone://REMOTE/path`,
 Utilities > Link > rclone remote: Google Drive, OneDrive, Dropbox and some seventy more, through one `rclone rcd` a
 connection, `navigator/lib/drives/rclone.py`), anywhere the desktop's GVfs or KDE's KIO reaches (GVfs/KIO link:
 `mtp://`, `dav://`, `webdav://`, `google-drive://`..., through the `gio` command or KDE's `kioclient`/kio-fuse, one of them
@@ -59,9 +58,7 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   tags (`navigator/lib/system/mediainfo.py`); without it those lines are left out
 - squashfs-tools' `unsquashfs`, when installed, reads a `.squashfs`/`.sqfs` image and an AppImage's (Ctrl+PgDn) as an
   archive; deb, rpm, cpio and single `.gz/.bz2/.xz/.zst` files need nothing (`navigator-drives`)
-- The `docker`, `podman` and `adb` commands, when installed, are the container and device drives' (`navigator-drives`);
-  a missing one greys its Utilities > Link and Remote shell entries with the command to install. `rclone`, when
-  installed, is the rclone drive's; without it Utilities > Link > rclone remote is greyed
+- `rclone`, when installed, is the rclone drive's; without it Utilities > Link > rclone remote is greyed
 - A language server (`pylsp`, `clangd`, `rust-analyzer`...), when installed and named in `lsp.ini`, is what the
   editor's Editor > Options > *Language server* talks to over stdio (`navigator/lib/editor/lsp/`, off by default;
   `navigator-editor`, *Language servers*)
@@ -90,7 +87,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   rename by date taken, transform pictures; Pillow), `k8s` (Kubernetes pods as `k8s://`, `kubectl exec`),
   `assistant` (Claude explains files, writes commands and commit messages; the `anthropic` SDK),
   `s3` (Amazon S3 and compatible endpoints as `s3://`/`s3+http://`; boto3 -- Navigator's own drive until
-  2026-12-10, its link manager the generic one read through a `sessions.LinkForm`),
+  2026-12-10, its link manager the generic one read through a `sessions.LinkForm`), `containers` (Docker and
+  Podman containers and Android devices over adb as `docker://`/`podman://`/`adb://`, each with a live link manager
+  and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`),
   `mail` (`.eml`/`.mbox` as archives), `snapshots` (previous versions from snapper/Timeshift/ZFS/NetApp),
   `vcs` (hg/svn/jj status letters), `packages` (owning package column, `pkg://` drive),
   `pdftools` (merge, split, extract, rotate, encrypt PDFs), `music` (song tag columns, rename by and edit tags;

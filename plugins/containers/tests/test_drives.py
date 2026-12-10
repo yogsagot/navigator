@@ -1,8 +1,8 @@
-"""Container and device drives: ``docker://``, ``podman://`` and ``adb://``
-(``navigator/lib/drives/execdrive.py``, ``docker.py``, ``podman.py``,
-``adb.py``), against ``tests/fake_engine.py`` -- a stand-in for the three
-commands that runs what it is given on this machine, so the "container" is
-the test's own ``tmp_path``.
+"""The plugin's drives: ``docker://``, ``podman://`` and ``adb://``
+(``navigator_plugin_containers/docker.py``, ``podman.py``, ``adb.py``, on
+Navigator's ``ExecDrive``), against ``fake_engine.py`` -- a stand-in for the
+three commands that runs what it is given on this machine, so the
+"container" is the test's own ``tmp_path``.
 
 A real engine is tried only when asked: ``NAVIGATOR_CONTAINER_TESTS=1``
 with ``docker`` (or ``podman``) working, on an ``alpine`` container --
@@ -23,73 +23,14 @@ from pathlib import Path, PurePosixPath
 import pytest
 
 from navigator.lib.drives import DriveGone, Location, Site, drive_of, mounted
-from navigator.lib.drives import adb, docker, execdrive, podman
+from navigator_plugin_containers import adb, docker, podman
 from navigator.lib.drives.sessions import SESSIONS, Answers
 from navigator.lib.file_ops.filecopy import MOVE, OVERWRITE, PRESERVE, CopyJob, CopyRequest, run as copy_run
 from navigator.lib.file_ops.fileerase import ALL, EraseJob, EraseRequest, run as erase_run
 
-FAKE = Path(__file__).with_name("fake_engine.py")
 
 
-# -- parsing ----------------------------------------------------------------------------------------
-
-
-GNU = (
-    "41ed 4096 1700000000 1700000001 1000 1000 2 11 me me sub\n"
-    "81a4 5 1700000100 1700000101 1000 1000 1 12 me me a b.txt\n"
-    "a1ff 5 1700000200 1700000201 1000 1000 1 13 me me link\n"
-    "81a4 0 1700000300 1700000301 0 0 1 14 root root two\nlines\n"
-)
-
-
-def test_stat_lines_are_read_with_spaces_and_newlines_in_names():
-    found = execdrive.parse_stat(GNU.rstrip("\n"))
-    assert [each.name for each in found] == ["sub", "a b.txt", "link", "two\nlines"]
-    assert stat.S_ISDIR(found[0].st_mode) and found[1].st_size == 5
-    assert stat.S_ISLNK(found[2].st_mode)
-    assert found[1].st_mtime == 1700000100 and found[1].owner == "me:me"
-    assert found[3].st_uid == 0 and found[3].st_ino == 14
-
-
-def test_busybox_names_unknown_owners_by_number():
-    found = execdrive.parse_stat("81a4 3 1 2 1234 1234 1 7 1234 1234 x")
-    assert found[0].owner == "1234:1234"
-
-
-def test_a_listing_follows_its_links_and_says_the_free_space():
-    text = (GNU.replace("two\nlines\n", "two\n") + execdrive.LINKS_MARK + "\n" + "41ed 4096 1700000500\n"
-            "sub\n" + execdrive.FREE_MARK + "\n" + "overlay 1000 10 990 1% /\n")
-    stats, space = execdrive.parse_listing(text)
-    link = stats[2]
-    assert link.target == (0o40755, 4096, 1700000500.0) and link.link_text == "sub"
-    assert space == (990 * 1024, "/")
-
-
-def test_a_dangling_link_has_no_target():
-    text = "a1ff 3 1 1 0 0 1 1 root root gone\n" + execdrive.LINKS_MARK + "\n-\nnowhere\n"
-    stats, space = execdrive.parse_listing(text)
-    assert stats[0].target is None and stats[0].link_text == "nowhere" and space is None
-
-
-@pytest.mark.parametrize("words, code", [
-    ("stat: cannot stat '/x': No such file or directory", errno.ENOENT),
-    ("rmdir: '/d': Directory not empty", errno.ENOTEMPTY),
-    ("mkdir: can't create directory 'x': File exists", errno.EEXIST),
-    ("/x: Permission denied", errno.EACCES),
-    ("rm: can't remove 'x': Read-only file system", errno.EROFS),
-    ("ln: x: Symbolic link loop", errno.ELOOP),
-    ("something odd", errno.EIO),
-])
-def test_a_tool_s_words_are_an_errno(words, code):
-    error = execdrive.os_error(words, "/x")
-    assert error.errno == code and error.filename == "/x"
-    if code == errno.ENOENT:
-        assert isinstance(error, FileNotFoundError)
-
-
-def test_stamps_are_touch_s_in_utc():
-    assert execdrive.stamp(0) == "197001010000.00"
-    assert execdrive.stamp(1700000000.7) == "202311142213.20"
+# -- the engines' own words ---------------------------------------------------------------------
 
 
 def test_docker_and_podman_ps_are_read():
@@ -113,7 +54,7 @@ def test_adb_devices_are_read():
     assert devices[1].site() == Site("adb", "", "192.168.1.5", 5555)
 
 
-def test_names_keep_their_case_and_a_networked_serial_its_port():
+def test_names_keep_their_case_and_a_networked_serial_its_port(schemes):
     place = Location.parse("docker://WebApp/srv/x")
     assert place.site == Site("docker", "", "WebApp") and place.path == PurePosixPath("/srv/x")
     phone = Location.parse("adb://192.168.1.5:5555/sdcard")
@@ -136,29 +77,9 @@ def test_docker_s_failures_that_mean_the_container_is_gone():
 
 
 @pytest.fixture
-def engines(tmp_path, monkeypatch):
-    """``docker``, ``podman`` and ``adb`` on ``PATH``, all the fake; its
-    state directory, where ``containers.json`` and ``devices.json`` say
-    what exists."""
-    bin_dir = tmp_path / "fake-bin"
-    bin_dir.mkdir()
-    state = tmp_path / "fake-state"
-    state.mkdir()
-    for name in ("docker", "podman", "adb"):
-        script = bin_dir / name
-        script.write_text(f'#!/bin/sh\nFAKE_ENGINE_NAME={name} exec "{sys.executable}" "{FAKE}" "$@"\n')
-        script.chmod(0o755)
-    monkeypatch.setenv("PATH", f"{bin_dir}:{os.environ['PATH']}")
-    monkeypatch.setenv("FAKE_ENGINE_STATE", str(state))
-    (state / "containers.json").write_text(json.dumps([
-        {"name": "Box", "image": "alpine:3", "running": True, "workdir": str(tmp_path)},
-        {"name": "stopped", "image": "alpine:3", "running": False},
-    ]))
-    (state / "devices.json").write_text(json.dumps([
-        {"serial": "R58M123ABC", "state": "device", "model": "Pixel_7"},
-        {"serial": "LOCKED1", "state": "unauthorized", "model": ""},
-    ]))
-    yield state
+def engines(fake_engines, schemes):
+    """The fake engines on ``PATH``, and the three schemes spoken as the plugin speaks them."""
+    yield fake_engines
     SESSIONS.close_all()
 
 
@@ -217,7 +138,7 @@ def test_adb_is_found_in_an_android_sdk_off_path(engines, tmp_path, monkeypatch,
     if where != "studio":
         monkeypatch.setenv(where, str(sdk))
     assert adb.available() is None
-    assert adb.program() == str(tool) == remote_shell.program("adb")
+    assert adb.program() == str(tool)
     assert adb.AdbDrive(Site("adb", "", "R5")).argv(["ls"])[0] == str(tool)
     assert [each.serial for each in adb.list_devices()] == ["R58M123ABC", "LOCKED1"]
     assert remote_shell.command(Location(Site("adb", "", "R5"), PurePosixPath("."))).startswith(str(tool))
@@ -421,131 +342,3 @@ def test_an_alpine_container(tmp_path):
     finally:
         SESSIONS.close_all()
         subprocess.run([engine, "rm", "-f", name], capture_output=True)
-
-
-# -- the file manager -------------------------------------------------------------------------------
-
-
-def make_app(tmp_path, monkeypatch):
-    from conftest import FakeTerminal
-    from navigator.__main__ import Navigator
-
-    monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
-    monkeypatch.setattr("navigator.lib.system.tempdir.private_dir", lambda: tmp_path / "private")
-    (tmp_path / "private").mkdir(exist_ok=True)
-    return Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
-
-
-def _manager_with_live(a):
-    from navigator.widgets.drives.link_manager import LinkManagerDialog
-
-    return isinstance(a.modal, LinkManagerDialog) and bool(a.modal.live)
-
-
-def test_docker_s_link_lists_what_runs_and_sends_the_panel_there(engines, tmp_path, monkeypatch):
-    from conftest import Until, run_app
-    from navkit.events import KeyEvent
-    from navigator.lib.drives import profiles
-    from navigator.widgets.shell.commands import DockerLink
-
-    profiles.save("kept", "docker", "Box", "", 0, "/etc")
-    app = make_app(tmp_path, monkeypatch)
-    seen = {}
-
-    def look(a):
-        seen.update(rows=list(a.modal.links.items), title=a.modal.title, container=a.modal.host.label_text,
-                    port=a.modal.port.visible)
-        a.modal.links.focus()
-        a.modal.links.cursor = 2  # the running Box, under the heading
-
-    def lines(a):
-        seen.update(host=a.modal.host.value, chosen=a.modal.chosen, state=a.modal.missing.text)
-
-    def there(a):
-        panel = a.manager.active_panel
-        return panel.location.site.scheme == "docker"
-
-    run_app(app, [lambda a: a.spawn(a.run_command(DockerLink)), Until(_manager_with_live), look, lines,
-                  KeyEvent("enter"), Until(there, timeout=10),
-                  lambda a: seen.update(where=a.manager.active_panel.title_location)])
-    assert seen["rows"] == ["kept", "── Running ──", "Box  alpine:3"]
-    assert seen["title"] == "Docker container" and seen["container"] == "Cont~a~iner" and not seen["port"]
-    # A running one fills the lines as a one-off: New would keep it.
-    assert seen["host"] == "Box" and seen["chosen"] is None and seen["state"] == "Not saved — New keeps it"
-    # No directory: the container's working directory, the fake's tmp_path.
-    assert seen["where"] == f"DOCKER:Box:{tmp_path}"
-
-
-def test_new_keeps_a_running_container_and_ctrl_r_reads_again(engines, tmp_path, monkeypatch):
-    from conftest import Until, run_app
-    from navkit.events import KeyEvent
-    from navigator.lib.drives import profiles
-    from navigator.widgets.shell.commands import PodmanLink
-
-    app = make_app(tmp_path, monkeypatch)
-    seen = {}
-
-    def choose(a):
-        a.modal.links.focus()
-        a.modal.links.cursor = 1
-
-    def started(a):
-        records = json.loads((engines / "containers.json").read_text())
-        records.append({"name": "late", "image": "busybox", "running": True})
-        (engines / "containers.json").write_text(json.dumps(records))
-
-    run_app(app, [lambda a: a.spawn(a.run_command(PodmanLink)), Until(_manager_with_live), choose,
-                  KeyEvent("insert"), Until(lambda a: a.modal.entries != []),
-                  lambda a: seen.update(rows=list(a.modal.links.items), chosen=a.modal.chosen),
-                  started, KeyEvent("r", ctrl=True), Until(lambda a: len(a.modal.live) == 2),
-                  lambda a: seen.update(after=list(a.modal.links.items)), KeyEvent("escape")])
-    assert [(row.name, row.scheme, row.host) for row in profiles.profiles()] == [("Box", "podman", "Box")]
-    assert seen["rows"] == ["Box", "── Running ──", "Box  alpine:3"] and seen["chosen"] == 0
-    assert seen["after"][-1] == "late  busybox"
-
-
-def test_android_s_link_names_the_device_and_greys_without_adb(engines, tmp_path, monkeypatch):
-    from conftest import Until, run_app
-    from navigator.widgets.shell.commands import AdbLink, DockerLink
-
-    app = make_app(tmp_path, monkeypatch)
-    seen = {}
-
-    def look(a):
-        seen.update(rows=list(a.modal.links.items), serial=a.modal.host.label_text, user=a.modal.user.visible)
-
-    def without(a):
-        monkeypatch.setenv("PATH", "/nonexistent")
-        seen.update(docker=a.shell.refusal(DockerLink()), adb=a.shell.refusal(AdbLink()))
-
-    run_app(app, [lambda a: a.spawn(a.run_command(AdbLink)), Until(_manager_with_live), look,
-                  lambda a: a.modal.close(None), without])
-    assert seen["rows"] == ["── Connected ──", "Pixel 7 R58M123ABC", "LOCKED1 (unauthorized)"]
-    assert seen["serial"] == "Se~r~ial" and not seen["user"]
-    assert seen["docker"] == "Docker needs the docker command"
-    assert seen["adb"].startswith("Android devices need the adb command")
-
-
-def test_utilities_has_a_link_and_a_remote_shell_submenu(engines, tmp_path, monkeypatch):
-    from conftest import run_app
-    from navigator.widgets.shell.commands import (
-        AdbLink, AdbShell, DockerLink, DockerShell, FtpLink, GvfsLink, NavyLink, PodmanLink, PodmanShell,
-        RcloneLink, SmbLink, Terminal,
-    )
-
-    app = make_app(tmp_path, monkeypatch)
-    seen = {}
-
-    def commands(menu):
-        return [getattr(item, "command", None) for item in menu.children if getattr(item, "command", None)]
-
-    def look(a):
-        menu = a.shell.menu
-        seen.update(link=commands(menu.utilities_link), shell=commands(menu.utilities_shell),
-                    top=commands(menu.utilities))
-
-    run_app(app, [look])
-    assert seen["link"] == [NavyLink, FtpLink, SmbLink, GvfsLink, DockerLink, PodmanLink, AdbLink,
-                            RcloneLink]
-    assert seen["shell"] == [Terminal, DockerShell, PodmanShell, AdbShell]
-    assert not {NavyLink, Terminal} & set(seen["top"])

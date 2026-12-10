@@ -17,7 +17,6 @@ The `navigator-drives` skill has the rules.
 
 ## Modules
 
-- [`adb`](adb.md) -- An Android device as a drive, over the Android Debug Bridge: `adb://serial/path`.
 - [`archive`](archive.md) -- An archive as a drive: DOS Navigator's `TArcDrive` (`ARCVIEW.PAS`).
 - [`arctool`](arctool.md) -- Archives Python cannot read -- 7z and rar -- through an archiver's own command line, as DOS Navigator ran one for every step (`TArchiver`'s *Packer*/*UnPacker*, `ARCHIVER.PAS`).
 - [`base`](base.md) -- The drive: what a panel, a copy or an erase asks of wherever files are.
@@ -25,7 +24,6 @@ The `navigator-drives` skill has the rules.
 - [`credentials`](credentials.md) -- Who a connection is, and what proves it: `~/.ssh/config`, the host keys `ssh` knows, and the passwords a desktop's keyring keeps.
 - [`dcerpc`](dcerpc.md) -- Just enough DCE/RPC to ask an SMB server for its shares: `srvsvc`'s `NetrShareEnum` (MS-SRVS 3.1.4.8) at level 1, over the `\PIPE\srvsvc` named pipe of the server's `IPC$`.
 - [`debpkg`](debpkg.md) -- Debian packages, and the `ar` archives they are made of.
-- [`docker`](docker.md) -- A running container as a drive: `docker://[user@]container/path`.
 - [`execdrive`](execdrive.md) -- A drive made of commands run somewhere else: a container, a phone.
 - [`forwards`](forwards.md) -- SSH port forwards kept with a connection: `ssh -L`, `-R` and `-D`.
 - [`ftp`](ftp.md) -- A server's files over FTP: `ftp://user@host:port/path`, and `ftps://` for FTP over TLS.
@@ -36,7 +34,6 @@ The `navigator-drives` skill has the rules.
 - [`location`](location.md) -- Where a panel is: a directory on a drive, local or not.
 - [`members`](members.md) -- The shape every read-only archive back-end has -- deb, rpm, cpio, squashfs, a single compressed file -- the one [`ToolArchive`](arctool.md#toolarchive) already has, so [`ArchiveDrive`](archive.md#archivedrive) indexes and reads them all the same way: [`ListedArchive.infolist()`](members.md#listedarchiveinfolist) of [`ToolInfo`](arctool.md#toolinfo), [`ListedArchive.open()`](members.md#listedarchiveopen) a member to read, [`ListedArchive.close()`](members.md#listedarchiveclose).
 - [`memory`](memory.md) -- A drive held in memory: files that are nowhere but this process.
-- [`podman`](podman.md) -- A running Podman container as a drive: `podman://[user@]container/path`.
 - [`pool`](pool.md) -- A small pool of connections or channels a drive's threads share.
 - [`profiles`](profiles.md) -- Connection profiles: places on other drives kept by name ([`RemoteProfile`](../../models/remote_profile/remote_profile.md#remoteprofile)), for the *Link* part of the Alt+F1/Alt+F2 box and Utilities > Navigator Link.
 - [`rclone`](rclone.md) -- rclone's remotes as a drive: `rclone://REMOTE/path`.

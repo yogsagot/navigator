@@ -1,0 +1,70 @@
+[meta]
+name = "Shqip"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Po punon"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Nuk po punon asnjë kontejner"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Shkruani emrin e një kontejneri, ose zgjidhni një më poshtë"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Pajisje Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Redakto lidhjen e pajisjes Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "E lidhur"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Nuk ka pajisje të lidhur (a është aktiv korrigjimi USB?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Shkruani numrin serial të një pajisjeje, ose zgjidhni një më poshtë"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Kontejner ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Kontejner ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Pajisje ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "~K~ontejneri"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "~P~ërdoruesi"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "~K~ontejneri"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~P~ërdoruesi"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Bosh: dosja e punës e kontejnerit, ose /sdcard i pajisjes"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Se~r~ial"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~erial"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Kontejner Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Redakto lidhjen e kontejnerit Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Kontejner Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Redakto lidhjen e kontejnerit Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: komanda nuk u gjet"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb nuk u përgjigj"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices dështoi"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Pajisja {name} nuk është e lidhur"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Emërtoni një kontejner: docker://EMRI/shtegu"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Nuk ka kontejner të tillë: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Kontejneri {host} nuk po punon"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: komanda nuk u gjet"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} nuk u përgjigj"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect nuk tha asgjë të lexueshme"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps dështoi"

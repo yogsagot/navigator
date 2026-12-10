@@ -1,0 +1,70 @@
+[meta]
+name = "Українська"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Працюють"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Немає запущених контейнерів"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Введіть ім'я контейнера чи виберіть нижче"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Пристрій Android (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Змінити зв'язок із пристроєм Android (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Підключено"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Немає підключених пристроїв (чи ввімкнено налагодження USB?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Введіть серійний номер пристрою чи виберіть нижче"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "Контейнер ~D~ocker..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "Контейнер ~P~odman..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "Пристрій ~A~ndroid (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Конте~й~нер"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Кор~и~стувач"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "Конт~е~йнер"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~Х~азяїн"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Порожньо: робочий каталог контейнера чи /sdcard пристрою"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Сер~і~йний номер"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~С~ерійний номер"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Контейнер Docker"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Змінити зв'язок із контейнером Docker"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Контейнер Podman"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Змінити зв'язок із контейнером Podman"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: команду не знайдено"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb не відповів"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices завершилася з помилкою"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "Пристрій {name} не підключено"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Укажіть контейнер: docker://ІМ'Я/шлях"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Немає такого контейнера: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "Контейнер {host} не запущено"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: команду не знайдено"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} не відповів"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect не повідомив нічого зрозумілого"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps завершилася з помилкою"

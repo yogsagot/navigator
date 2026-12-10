@@ -90,7 +90,7 @@ def _is_archive_name(text: str) -> bool:
 #: (``docker://WebApp/``), an Android device's serial (``adb://R58M123ABC/``)
 #: or an rclone remote's (``rclone://My Drive/``), all case-sensitive -- and
 #: percent-encoded in the URL, since a remote's name may hold a space or ``@``.
-AS_WRITTEN: set[str] = {"docker", "podman", "adb", "rclone"}
+AS_WRITTEN: set[str] = {"rclone"}
 
 
 def _host(parts: SplitResult, scheme: str) -> str:

@@ -6,8 +6,8 @@ Source: [`navigator/lib/drives/execdrive.py`](https://github.com/yogsagot/naviga
 
 A drive made of commands run somewhere else: a container, a phone.
 
-What [`docker`](docker.md) (`docker exec`, `podman exec`)
-and [`adb`](adb.md) (`adb shell -T`) have in common.  There
+What a container's drive (`docker exec`, `podman exec`: the containers plugin's)
+and a device's (`adb shell -T`), and k8s's, have in common.  There
 is no file protocol at the other end, only a POSIX shell and its tools --
 GNU coreutils, busybox or Android's toybox -- so every step of a copy, an
 erase or a listing is **one process**: a short `sh` script given the paths

@@ -111,9 +111,7 @@ class LinksDialog(Dialog):
         # The protocols, as the *Link* list's *New* items name them.
         schemes = {id(menu.add_item(caption)): scheme for caption, scheme in (
             (tr("~N~ew SSH link (SFTP)..."), "sftp"), (tr("New ~F~TP link..."), "ftp"),
-            (tr("New S~M~B link (Windows share)..."), "smb"),
-            (tr("New ~D~ocker container link..."), "docker"), (tr("New ~P~odman container link..."), "podman"),
-            (tr("New ~A~ndroid device link (adb)..."), "adb"))}
+            (tr("New S~M~B link (Windows share)..."), "smb"))}
         # The plugins' protocols (``sessions.register_scheme``), before GVfs/KIO's, which stays last.
         from navigator.lib.drives import sessions
 

@@ -679,13 +679,7 @@ __all__ = [
     "CopyCommandLine",
     "EditLinks",
     "GvfsLink",
-    "DockerLink",
-    "PodmanLink",
-    "AdbLink",
     "RcloneLink",
-    "DockerShell",
-    "PodmanShell",
-    "AdbShell",
     "SaversSetup",
     "CountrySetup",
     "ToggleTrashCan",
@@ -937,29 +931,6 @@ class Terminal(Command):
     scheme = "sftp"
 
 
-class DockerShell(Command):
-    """Utilities > *Remote shell* > *Docker container*: a shell in a container
-    chosen in Docker's link manager, ``docker exec -it``.  Not DN's."""
-
-    title = "Docker shell"
-    scheme = "docker"
-
-
-class PodmanShell(Command):
-    """Utilities > *Remote shell* > *Podman container*: ``podman exec -it``."""
-
-    title = "Podman shell"
-    scheme = "podman"
-
-
-class AdbShell(Command):
-    """Utilities > *Remote shell* > *Android device*: ``adb shell`` on a
-    device chosen in Android's link manager."""
-
-    title = "adb shell"
-    scheme = "adb"
-
-
 @dataclass(frozen=True, slots=True)
 class PluginLink(Command):
     """Utilities > *Link* > a plugin's protocol (``sessions.register_scheme``
@@ -976,31 +947,6 @@ class PluginShell(Command):
     plugin's command run there in a command window."""
 
     scheme: str = ""
-
-
-class DockerLink(Command):
-    """Utilities > *Link* > *Docker container*: a running container's files,
-    through ``docker exec`` (:mod:`navigator.lib.drives.docker`), and the
-    active panel sent there.  Not DN's."""
-
-    title = "Docker"
-    scheme = "docker"
-
-
-class PodmanLink(Command):
-    """Utilities > *Link* > *Podman container*: the same through ``podman exec``."""
-
-    title = "Podman"
-    scheme = "podman"
-
-
-class AdbLink(Command):
-    """Utilities > *Link* > *Android device (adb)*: a device's files through
-    ``adb shell`` (:mod:`navigator.lib.drives.adb`), and the active panel
-    sent there."""
-
-    title = "Android"
-    scheme = "adb"
 
 
 class RcloneLink(Command):

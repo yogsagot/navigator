@@ -1,0 +1,70 @@
+[meta]
+name = "Türkçe"
+
+[strings]
+# navigator_plugin_containers/__init__.py:128
+"Running" = "Çalışan"
+# navigator_plugin_containers/__init__.py:128
+"No container is running" = "Çalışan kapsayıcı yok"
+# navigator_plugin_containers/__init__.py:129
+"Type a container's name, or choose one below" = "Kapsayıcı adını yazın ya da aşağıdan seçin"
+# navigator_plugin_containers/__init__.py:137
+"Android device (adb)" = "Android aygıtı (adb)"
+# navigator_plugin_containers/__init__.py:137
+"Edit Android device link (adb)" = "Android aygıt bağlantısını düzenle (adb)"
+# navigator_plugin_containers/__init__.py:140
+"Connected" = "Bağlı"
+# navigator_plugin_containers/__init__.py:140
+"No device is attached (is USB debugging on?)" = "Bağlı aygıt yok (USB hata ayıklama açık mı?)"
+# navigator_plugin_containers/__init__.py:141
+"Type a device's serial, or choose one below" = "Aygıtın seri numarasını yazın ya da aşağıdan seçin"
+# navigator_plugin_containers/__init__.py:148
+"~D~ocker container..." = "~D~ocker kapsayıcısı..."
+# navigator_plugin_containers/__init__.py:152
+"~P~odman container..." = "~P~odman kapsayıcısı..."
+# navigator_plugin_containers/__init__.py:156
+"~A~ndroid device (adb)..." = "~A~ndroid aygıtı (adb)..."
+# navigator_plugin_containers/__init__.py:125
+"Cont~a~iner" = "Ka~p~sayıcı"
+# navigator_plugin_containers/__init__.py:125
+"Use~r~" = "Kullanı~c~ı"
+# navigator_plugin_containers/__init__.py:126
+"~C~ontainer" = "Kap~s~ayıcı"
+# navigator_plugin_containers/__init__.py:126
+"~U~ser" = "~K~ullanıcı"
+# navigator_plugin_containers/__init__.py:127, navigator_plugin_containers/__init__.py:139
+"Empty: the container's working directory, or a device's /sdcard" = "Boş: kapsayıcının çalışma dizini ya da aygıtın /sdcard'ı"
+# navigator_plugin_containers/__init__.py:138
+"Se~r~ial" = "Seri nu~m~arası"
+# navigator_plugin_containers/__init__.py:138
+"~S~erial" = "~S~eri numarası"
+# navigator_plugin_containers/__init__.py:150
+"Docker container" = "Docker kapsayıcısı"
+# navigator_plugin_containers/__init__.py:150
+"Edit Docker container link" = "Docker kapsayıcı bağlantısını düzenle"
+# navigator_plugin_containers/__init__.py:154
+"Podman container" = "Podman kapsayıcısı"
+# navigator_plugin_containers/__init__.py:154
+"Edit Podman container link" = "Podman kapsayıcı bağlantısını düzenle"
+# navigator_plugin_containers/adb.py:150, navigator_plugin_containers/adb.py:207
+"adb: command not found" = "adb: komut bulunamadı"
+# navigator_plugin_containers/adb.py:152, navigator_plugin_containers/adb.py:209
+"adb did not answer" = "adb yanıt vermedi"
+# navigator_plugin_containers/adb.py:211
+"adb devices failed" = "adb devices başarısız oldu"
+# navigator_plugin_containers/adb.py:155
+"Device {name} is not attached" = "{name} aygıtı bağlı değil"
+# navigator_plugin_containers/docker.py:136
+"Name a container: docker://NAME/path" = "Bir kapsayıcı belirtin: docker://AD/yol"
+# navigator_plugin_containers/docker.py:120, navigator_plugin_containers/docker.py:114
+"No such container: {name}" = "Böyle bir kapsayıcı yok: {name}"
+# navigator_plugin_containers/docker.py:140
+"Container {host} is not running" = "{host} kapsayıcısı çalışmıyor"
+# navigator_plugin_containers/docker.py:109, navigator_plugin_containers/docker.py:209
+"{name}: command not found" = "{name}: komut bulunamadı"
+# navigator_plugin_containers/docker.py:111, navigator_plugin_containers/docker.py:211
+"{name} did not answer" = "{name} yanıt vermedi"
+# navigator_plugin_containers/docker.py:118
+"{engine} inspect said nothing readable" = "{engine} inspect okunabilir bir şey söylemedi"
+# navigator_plugin_containers/docker.py:213
+"{engine} ps failed" = "{engine} ps başarısız oldu"

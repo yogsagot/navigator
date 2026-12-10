@@ -18,8 +18,6 @@ zip이나 tar 파일 같은 압축 파일에서 `Enter`를 누르면 디렉터�
 | *SSH (SFTP)*, `Alt+F11` | SSH로 접속하는 서버 |
 | *FTP* | FTP 또는 FTPS 서버 |
 | *SMB* | Windows 공유 |
-| *Docker 컨테이너*, *Podman 컨테이너* | 실행 중인 컨테이너 안의 파일 |
-| *Android 기기* | `adb`로 연결하는 휴대폰이나 태블릿 |
 | *rclone 원격* | `rclone`에 설정한 모든 원격(Google Drive, Dropbox 등) |
 | *GVfs/KIO 링크* | 데스크톱이 닿을 수 있는 모든 곳(MTP로 연결한 휴대폰, WebDAV 서버 등) |
 

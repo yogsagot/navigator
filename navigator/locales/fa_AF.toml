@@ -2488,18 +2488,6 @@ direction = "rtl"
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "تیلفون، اشتراک WebDAV، Google Drive: هر چه میزکار بتواند سوار کند"
-# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
-"~D~ocker container..." = "کانتینر ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:405
-"A running container's files, through docker exec" = "فایل‌های یک کانتینر در حال اجرا، با docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
-"~P~odman container..." = "کانتینر ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A running container's files, through podman exec" = "فایل‌های یک کانتینر در حال اجرا، با podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
-"~A~ndroid device (adb)..." = "دستگاه ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A phone's or a tablet's files, over USB debugging" = "فایل‌های تیلفون یا تبلت، با اشکال‌زدایی USB"
 # navigator/widgets/shell/main_menu/main_menu.nml:412
 "~r~clone remote..." = "دوردست ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:413
@@ -2512,12 +2500,6 @@ direction = "rtl"
 "~S~SH..." = "~S~SH..."
 # navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "پوسته ورود روی سرور، ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:422
-"A shell in a running container, docker exec -it" = "پوسته‌ای در کانتینر در حال اجرا، docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:424
-"A shell in a running container, podman exec -it" = "پوسته‌ای در کانتینر در حال اجرا، podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:426
-"A shell on a phone or a tablet, adb shell" = "پوسته‌ای روی تیلفون یا تبلت، adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~ق~طع اتصال"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
@@ -3162,14 +3144,6 @@ direction = "rtl"
 "Its output becomes the active panel's listing" = "خروجی‌اش فهرست پنل فعال می‌شود"
 # navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "در پنجره خودش اجرا می‌شود"
-# navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
-"adb: command not found" = "adb: فرمان یافت نشد"
-# navigator/lib/drives/adb.py:150, navigator/lib/drives/adb.py:207
-"adb did not answer" = "adb پاسخ نداد"
-# navigator/lib/drives/adb.py:209
-"adb devices failed" = "adb devices شکست خورد"
-# navigator/lib/drives/adb.py:153
-"Device {name} is not attached" = "دستگاه {name} وصل نیست"
 # navigator/lib/drives/arctool.py:450
 "rar archives are written by rar: install rar" = "بایگانی‌های rar را rar می‌نویسد: rar را نصب کنید"
 # navigator/lib/drives/arctool.py:453
@@ -3182,20 +3156,10 @@ direction = "rtl"
 "Remote drive {name} is not accessible" = "درایو دوردست {name} در دسترس نیست"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "یک پوشه است"
-# navigator/lib/drives/docker.py:134
-"Name a container: docker://NAME/path" = "یک کانتینر نام ببرید: docker://NAME/path"
-# navigator/lib/drives/docker.py:118, navigator/lib/drives/docker.py:112
-"No such container: {name}" = "چنین کانتینری نیست: {name}"
-# navigator/lib/drives/docker.py:138
-"Container {host} is not running" = "کانتینر {host} در حال اجرا نیست"
 # navigator/lib/drives/docker.py:107, navigator/lib/drives/docker.py:206, navigator/lib/drives/execdrive.py:414 ...
 "{name}: command not found" = "{name}: فرمان یافت نشد"
 # navigator/lib/drives/docker.py:109, navigator/lib/drives/docker.py:208, navigator/lib/system/kio.py:120 ...
 "{name} did not answer" = "{name} پاسخ نداد"
-# navigator/lib/drives/docker.py:116
-"{engine} inspect said nothing readable" = "{engine} inspect چیز خواندنی نگفت"
-# navigator/lib/drives/docker.py:210
-"{engine} ps failed" = "{engine} ps شکست خورد"
 # navigator/lib/drives/forwards.py:193
 "the SOCKS client went away" = "کلاینت SOCKS رفت"
 # navigator/lib/drives/ftp.py:188, navigator/lib/drives/ftp.py:192, navigator/lib/drives/sftp.py:222 ...
@@ -3834,10 +3798,6 @@ direction = "rtl"
 "{protocol} link" = "پیوند {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~ا~شتراک/پوشه"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
-"~C~ontainer" = "~ک~انتینر"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
-"~S~erial" = "~S~erial"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:85
@@ -3854,18 +3814,6 @@ direction = "rtl"
 "SMB link (Windows share)" = "پیوند SMB (اشتراک Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "ویرایش پیوند SMB (اشتراک Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Docker container" = "کانتینر Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:62
-"Edit Docker container link" = "ویرایش پیوند کانتینر Docker"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Podman container" = "کانتینر Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:63
-"Edit Podman container link" = "ویرایش پیوند کانتینر Podman"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Android device (adb)" = "دستگاه Android (adb)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:64
-"Edit Android device link (adb)" = "ویرایش پیوند دستگاه Android (adb)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "rclone remote" = "دوردست rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
@@ -3926,14 +3874,6 @@ direction = "rtl"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "کلید عمومی خود را روی سرور بگذارید (ssh-copy-id) تا رمز پرسیده نشود"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "ا~ش~تراک/پوشه"
-# navigator/widgets/drives/link_manager/link_manager.py:269
-"Cont~a~iner" = "~ک~انتینر"
-# navigator/widgets/drives/link_manager/link_manager.py:270
-"Use~r~" = "~ک~اربر"
-# navigator/widgets/drives/link_manager/link_manager.py:273
-"Se~r~ial" = "Se~r~ial"
-# navigator/widgets/drives/link_manager/link_manager.py:276
-"Empty: the container's working directory, or a device's /sdcard" = "خالی: پوشه کاری کانتینر، یا /sdcard دستگاه"
 # navigator/widgets/drives/link_manager/link_manager.py:279
 "Re~m~ote" = "Re~m~ote"
 # navigator/widgets/drives/link_manager/link_manager.py:280
@@ -3958,10 +3898,6 @@ direction = "rtl"
 "Save" = "ذخیره"
 # navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "در حال اجرا"
-# navigator/widgets/drives/link_manager/link_manager.py:404
-"No device is attached (is USB debugging on?)" = "هیچ دستگاهی وصل نیست (اشکال‌زدایی USB روشن است؟)"
-# navigator/widgets/drives/link_manager/link_manager.py:548
-"Type a device's serial, or choose one below" = "شماره سریال دستگاه را تایپ کنید، یا از زیر برگزینید"
 # navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "نام دوردست را تایپ کنید، یا از زیر برگزینید"
 # navigator/widgets/drives/link_manager/link_manager.py:552
@@ -4016,12 +3952,6 @@ direction = "rtl"
 "New ~F~TP link..." = "پیوند ~F~TP تازه..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "پیوند S~M~B تازه (اشتراک Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
-"New ~D~ocker container link..." = "پیوند کانتینر ~D~ocker تازه..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
-"New ~P~odman container link..." = "پیوند کانتینر ~P~odman تازه..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
-"New ~A~ndroid device link (adb)..." = "پیوند دستگاه ~A~ndroid تازه (adb)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "پیوند تازه"
 # navigator/widgets/drives/use_file.py:137
@@ -5641,16 +5571,6 @@ direction = "rtl"
 "SSH" = "SSH"
 # navigator/widgets/shell/commands.py:937
 "Term" = "پایانه"
-# navigator/widgets/shell/commands.py:945
-"Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:952
-"Podman shell" = "Podman shell"
-# navigator/widgets/shell/commands.py:960
-"adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:987
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:994
-"Podman" = "Podman"
 # navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
 "Android" = "Android"
 # navigator/widgets/shell/commands.py:1013

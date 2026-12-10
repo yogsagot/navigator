@@ -2,8 +2,8 @@
 
 DN's *Terminal* talked to a modem.  Here it is a shell at the other end of a
 link, in a command window (``TerminalWindow``), one menu entry a protocol:
-*SSH* -- a login shell on a server, ``ssh -t`` -- and, for the container and
-device drives, ``docker exec -it`` / ``podman exec -it`` and ``adb shell``.
+*SSH* -- a login shell on a server, ``ssh -t`` -- and a plugin's protocol's
+(``LinkEntry.shell``: the containers plugin's ``docker exec -it``, ``adb shell``).
 Which one, and where, is chosen in that protocol's link manager; nothing is
 taken from the panel (asked for: a command whose behaviour follows what the
 panel shows is an implicit one).
@@ -24,9 +24,9 @@ import shutil
 from navigator.lib.drives.location import Location, Site
 from navigator.lib.system.which import which as _which
 
-#: The command each scheme's shell is run by -- SSH's, the containers', a
-#: device's; a plugin's protocol gives its own (``LinkEntry.shell``).
-PROGRAMS = {"sftp": "ssh", "docker": "docker", "podman": "podman", "adb": "adb"}
+#: The command each scheme's shell is run by -- SSH's; a plugin's protocol
+#: gives its own (``LinkEntry.shell``).
+PROGRAMS = {"sftp": "ssh"}
 
 
 #: The status ``ssh`` exits with when it fails itself -- refused, unreachable,
@@ -34,22 +34,15 @@ PROGRAMS = {"sftp": "ssh", "docker": "docker", "podman": "podman", "adb": "adb"}
 SSH_FAILED = 255
 
 
-#: The statuses ``docker exec`` (and ``podman exec``) exit with when they fail
-#: themselves: the daemon refused (125), nothing to run (126, 127).
-EXEC_FAILED = frozenset({125, 126, 127})
-
-
 def ended_well(status: int, scheme: str = "sftp") -> bool:
     """Whether a Remote shell that ended with wait *status* closes its window:
     the program exited -- Ctrl+D or ``exit`` there, with whatever status the
-    shell's last command left -- and not with its own failure (``ssh``'s and
-    ``adb``'s 255, the engines' 125-127), nor by a signal, either of which
-    the window stays to show."""
+    shell's last command left -- and not with its own failure (``ssh``'s
+    255, or what a plugin's ``closes`` says), nor by a signal, either of
+    which the window stays to show."""
     if not os.WIFEXITED(status):
         return False
     code = os.WEXITSTATUS(status)
-    if scheme in ("docker", "podman"):
-        return code not in EXEC_FAILED
     from navigator.lib.drives import sessions
 
     entry = sessions.link_entry(scheme)
@@ -63,13 +56,8 @@ def ended_well(status: int, scheme: str = "sftp") -> bool:
 
 
 def program(scheme: str = "sftp") -> str | None:
-    """Where *scheme*'s shell command is (``ssh``, ``docker``, ``podman``,
-    ``adb``, which an Android SDK may hold off ``PATH``), or None when it is
-    not installed."""
-    if scheme == "adb":
-        from navigator.lib.drives import adb
-
-        return adb.program()
+    """Where *scheme*'s shell command is (``ssh``), or None when it is not
+    installed."""
     return _which(PROGRAMS.get(scheme, scheme))
 
 
@@ -79,18 +67,15 @@ def closes(scheme: str):
 
 
 def title(site: Site) -> str:
-    """The shell window's title: ``ssh bob@host``, ``docker exec web``, ``adb shell R58M...``."""
-    if site.scheme in ("docker", "podman"):
-        user = f" -u {site.user}" if site.user else ""
-        return f"{site.scheme} exec{user} {site.host}"
-    if site.scheme == "adb":
-        from navigator.lib.drives.adb import serial_of
-
-        return f"adb shell {serial_of(site)}".rstrip()
+    """The shell window's title: ``ssh bob@host``, or a plugin's protocol's
+    (its ``LinkForm.shell_title``: ``docker exec web``)."""
     if site.scheme != "sftp":
-        # A plugin's protocol: its sign, as a panel's title shows it.
-        from navigator.lib.drives.sessions import protocol_sign
+        from navigator.lib.drives.sessions import form_entry, protocol_sign
 
+        added = form_entry(site.scheme)
+        if added is not None and added.form.shell_title is not None:
+            return added.form.shell_title(site)
+        # Else its sign, as a panel's title shows it.
         return f"{protocol_sign(site.scheme).lower()} {login(site)}"
     return f"ssh {login(site)}"
 
@@ -130,8 +115,6 @@ def command(location: Location, options: str = "", forwards: list = ()) -> str:
     from navigator.settings import SETTINGS
 
     site = location.site
-    if site.scheme in ("docker", "podman", "adb"):
-        return _exec_command(location)
     plugin = _plugin_shell(site.scheme)
     if plugin is not None:
         # A plugin's protocol: the words its ``LinkEntry.shell`` gives.
@@ -213,27 +196,3 @@ def copy_id_command(site: Site, key: str, options: str = "", *, generate: bool =
         private = key[:-4] if key.endswith(".pub") else key
         line = f"{shlex.join([KEYGEN, '-t', 'ed25519', '-f', private])} && {line}"
     return line
-
-
-def _exec_command(location: Location) -> str:
-    """The command line for a shell in a container (``ENGINE exec -it``) or
-    on a device (``adb shell``), in *location*'s directory -- the working
-    directory or the device's own start, with none (``.``)."""
-    site = location.site
-    directory = "" if str(location.path) in ("", ".") else str(location.path)
-    if site.scheme == "adb":
-        from navigator.lib.drives.adb import command, serial_of
-
-        serial = serial_of(site)
-        words = [command(), *(["-s", serial] if serial else []), "shell", "-t"]
-        if directory:
-            # One word here, which adb hands the device's shell as its line.
-            words.append(f"cd {shlex.quote(directory)} 2>/dev/null; exec sh")
-        return shlex.join(words)
-    words = [site.scheme, "exec", "-it"]
-    if site.user:
-        words += ["-u", site.user]
-    if directory:
-        words += ["-w", directory]
-    words += [site.host, "sh", "-c", 'exec "${SHELL:-/bin/sh}" -l']
-    return shlex.join(words)

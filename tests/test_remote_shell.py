@@ -1,6 +1,7 @@
 """Utilities > *Remote shell*: DN's ``cmTerminal`` as ``ssh -t`` to a server --
-or ``docker exec -it`` / ``adb shell`` -- chosen in that protocol's link
-manager, in a command window.  Nothing is taken from the panel.
+or a plugin's protocol's command (the containers plugin's ``docker exec -it``,
+tested there) -- chosen in that protocol's link manager, in a command window.
+Nothing is taken from the panel.
 
 The end-to-end tests put a fake ``ssh`` first on ``PATH`` -- a script that
 prints its arguments and waits -- and run it on a real pty, as
@@ -20,7 +21,7 @@ from navkit.events import KeyEvent
 from navigator.__main__ import Navigator
 from navigator.lib.drives import remote_shell
 from navigator.lib.drives.location import Location, Site
-from navigator.widgets.shell.commands import AdbShell, DockerShell, Terminal
+from navigator.widgets.shell.commands import Terminal
 
 SITE = Site("sftp", "bob", "example.org", 2222)
 
@@ -71,11 +72,8 @@ def test_refused_without_ssh(tmp_path, monkeypatch):
     app = make(tmp_path, monkeypatch)
     monkeypatch.setattr(remote_shell, "program", lambda scheme="sftp": None)
     seen = {}
-    run_app(app, [lambda a: seen.update(why=a.shell.refusal(Terminal()), docker=a.shell.refusal(DockerShell()),
-                                        adb=a.shell.refusal(AdbShell()))])
+    run_app(app, [lambda a: seen.update(why=a.shell.refusal(Terminal()))])
     assert seen["why"] == "The ssh command is not installed"
-    assert seen["docker"] == "The docker command is not installed"
-    assert seen["adb"] == "The adb command is not installed"
 
 
 def windows(app):
@@ -179,63 +177,28 @@ def test_ended_well_is_every_ssh_exit_but_its_own_failure():
     assert remote_shell.ended_well(1 << 8)  # the remote shell's last command failed
     assert not remote_shell.ended_well(255 << 8)  # ssh itself: refused, unreachable, not let in
     assert not remote_shell.ended_well(9)  # killed by a signal
-    # docker exec's own failures: the daemon's (125), nothing to run (126, 127).
-    assert remote_shell.ended_well(255 << 8, "docker") and not remote_shell.ended_well(125 << 8, "docker")
-    assert not remote_shell.ended_well(255 << 8, "adb")
 
 
-def test_a_container_s_shell_is_docker_exec_in_its_directory():
-    argv = words(remote_shell.command(Location(Site("docker", "www", "Web"), PurePosixPath("/srv/a b"))))
-    assert argv == ["docker", "exec", "-it", "-u", "www", "-w", "/srv/a b", "Web", "sh", "-c",
-                    'exec "${SHELL:-/bin/sh}" -l']
-    argv = words(remote_shell.command(Location(Site("podman", "", "box"), PurePosixPath("."))))
-    assert argv[:4] == ["podman", "exec", "-it", "box"]
-    assert remote_shell.title(Site("docker", "www", "Web")) == "docker exec -u www Web"
+def test_utilities_has_a_link_and_a_remote_shell_submenu(tmp_path, monkeypatch):
+    """Navigator's own protocols in Utilities > Link and Remote shell; the
+    containers, S3 and the rest are plugins', filled in as the menu opens."""
+    from navigator.widgets.shell.commands import FtpLink, GvfsLink, NavyLink, RcloneLink, SmbLink
 
-
-def test_a_device_s_shell_is_adb_shell():
-    argv = words(remote_shell.command(Location(Site("adb", "", "192.168.1.5", 5555), PurePosixPath("/sdcard/a b"))))
-    assert argv[:5] == ["adb", "-s", "192.168.1.5:5555", "shell", "-t"]
-    assert shlex.split(argv[5]) == ["cd", "/sdcard/a b", "2>/dev/null;", "exec", "sh"]
-    assert words(remote_shell.command(Location(Site("adb", "", "R5"), PurePosixPath(".")))) == [
-        "adb", "-s", "R5", "shell", "-t"]
-    assert remote_shell.title(Site("adb", "", "R5")) == "adb shell R5"
-
-
-def test_docker_s_shell_opens_from_its_own_manager(tmp_path, monkeypatch):
-    """Utilities > Remote shell > Docker container: Docker's manager in its
-    shell mode, and Connect runs ``docker exec -it`` in a window."""
-    from navigator.widgets.drives.link_manager import LinkManagerDialog
-
-    bin_dir = tmp_path / "bin"
-    bin_dir.mkdir()
-    script = bin_dir / "docker"
-    script.write_text('#!/bin/sh\nif [ "$1" = ps ]; then echo \'{"Names":"web","Image":"nginx"}\'; exit 0; fi\n'
-                      'for a in "$@"; do printf "<%s>\\n" "$a"; done\nexec sleep 30\n')
-    script.chmod(0o755)
-    monkeypatch.setenv("PATH", f"{bin_dir}:{__import__('os').environ['PATH']}")
     app = make(tmp_path, monkeypatch)
     seen = {}
 
-    def manager(a):
-        return isinstance(a.modal, LinkManagerDialog) and bool(a.modal.live)
+    def commands(menu):
+        return [getattr(item, "command", None) for item in menu.children if getattr(item, "command", None)]
 
-    def choose(a):
-        seen.update(title=a.modal.title, rows=list(a.modal.links.items))
-        a.modal.links.focus()
-        a.modal.links.cursor = 1
+    def look(a):
+        menu = a.shell.menu
+        seen.update(link=commands(menu.utilities_link), shell=commands(menu.utilities_shell),
+                    top=commands(menu.utilities))
 
-    def showing(a):
-        found = windows(a)
-        return bool(found) and "<web>" in text(found[0])
-
-    run_app(app, [lambda a: a.spawn(a.run_command(DockerShell)), Until(manager), choose, KeyEvent("enter"),
-                  Until(showing), lambda a: seen.update(text=text(windows(a)[0]).replace("\n", ""),
-                                                        window=windows(a)[0].title)])
-    assert seen["title"] == "Remote shell: Docker container"
-    assert seen["rows"] == ["── Running ──", "web  nginx"]
-    assert "<exec><-it><web><sh><-c>" in seen["text"]
-    assert seen["window"] == "docker exec web"
+    run_app(app, [look])
+    assert seen["link"] == [NavyLink, FtpLink, SmbLink, GvfsLink, RcloneLink]
+    assert seen["shell"] == [Terminal]
+    assert not {NavyLink, Terminal} & set(seen["top"])
 
 
 @pytest.mark.parametrize("code, closed", [(0, True), (1, True), (255, False)])
