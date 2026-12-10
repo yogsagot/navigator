@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 Ang `LEFT` at `RIGHT` ay ang mga direktoryong binubuksan ng dalawang panel. Kung isa lamang ang ibinigay, pareho silang magbubukas doon; kung wala,
 pareho silang magbubukas sa kasalukuyang direktoryo. Alinman sa dalawa ay maaaring address ng lugar na hindi disk, gaya ng
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` o `s3://s3.amazonaws.com/bucket`; tingnan ang
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` o `trash:///`; tingnan ang
 [Mga lugar na hindi disk](drives.md).
 
 Ang opsyong ibinigay sa command line ay may bisa para sa sesyong iyon lamang. Nangingibabaw ito sa mga

@@ -4,7 +4,7 @@
 
 Source: [`navigator/widgets/drives/link_manager/__init__.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/drives/link_manager/__init__.py)
 
-Utilities > SSH, FTP, SMB, S3 and GVfs/KIO link, and Remote shell: one
+Utilities > SSH, FTP, SMB and GVfs/KIO link, a plugin's protocol, and Remote shell: one
 protocol's connection manager each.
 
 ## Modules

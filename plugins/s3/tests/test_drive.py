@@ -1,8 +1,8 @@
-"""The S3 drive (``navigator/lib/drives/s3.py``) against moto's S3 server in a
+"""The S3 drive (``navigator_plugin_s3/drive.py``) against moto's S3 server in a
 thread, reached as an endpoint of its own over plain HTTP (``s3+http``,
 path-style, as MinIO is): the credentials, the buckets at the root,
 prefixes as directories, copying both ways -- past a part, so a multipart
-upload -- erasing, renaming, ranged reads, and Utilities > S3 link."""
+upload -- erasing, renaming and ranged reads."""
 
 from __future__ import annotations
 
@@ -13,9 +13,11 @@ import pytest
 
 moto_server = pytest.importorskip("moto.server")
 
-from conftest import FakeTerminal, Until, run_app  # noqa: E402
-from navkit.events import KeyEvent  # noqa: E402
-from navigator.lib.drives import Location, Site, drive_of, s3  # noqa: E402
+pytestmark = pytest.mark.usefixtures("schemes")
+
+from navigator.lib.drives import Location, Site, drive_of  # noqa: E402
+
+from navigator_plugin_s3 import drive as s3  # noqa: E402
 from navigator.lib.drives.sessions import SESSIONS, Answers, NeedPassword  # noqa: E402
 from navigator.lib.file_ops.fileerase import ALL, EraseJob, EraseRequest, run as erase_run  # noqa: E402
 from navigator.lib.file_ops.filecopy import MOVE, OVERWRITE, PRESERVE, CopyJob, CopyRequest, run as copy_run  # noqa: E402
@@ -168,36 +170,5 @@ def test_a_file_renames_on_the_server_and_a_directory_moves_by_copying(drive, tm
     assert busy.value.errno == errno.ENOTEMPTY
 
 
-def test_utilities_s3_link_sends_the_panel_into_a_bucket(endpoint, isolated, tmp_path, monkeypatch):
-    from navigator.__main__ import Navigator
-    from navigator.widgets.shell.commands import S3Link
-
-    host, port = endpoint
-    setup = SESSIONS.connect(Site("s3+http", "", host, port), Answers())
-    setup.mkdir(Location(setup.site, PurePosixPath("/panel-bucket")))
-    with setup.open_write(Location(setup.site, PurePosixPath("/panel-bucket/a.txt"))) as writer:
-        writer.write(b"a")
-    SESSIONS.close_all()
-    monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
-    here = tmp_path / "here"
-    here.mkdir()
-    app = Navigator(here, here, terminal=FakeTerminal(100, 30))
-    seen = {}
-
-    def fill(a):
-        seen.update(title=a.modal.title, endpoint=a.modal.host.value, tls=a.modal.secure.value)
-        a.modal.host.value = f"{host}:{port}"
-        a.modal.secure.value = 0
-        a.modal.directory.value = "panel-bucket"
-
-    try:
-        run_app(app, [
-            lambda a: a.spawn(a.run_command(S3Link)), Until(lambda a: type(a.modal).__name__ == "LinkManagerDialog"),
-            fill, KeyEvent("enter"),
-            Until(lambda a: [e.name for e in a.manager.left.items] == ["..", "a.txt"], timeout=10),
-            lambda a: seen.update(where=a.manager.left.title_location),
-        ], timeout=30)
-    finally:
-        SESSIONS.close_all()
-    assert seen["title"] == "S3 link (Amazon S3)" and seen["endpoint"] == "s3.amazonaws.com" and seen["tls"] == 1
-    assert seen["where"] == f"S3:{host}:/panel-bucket"
+def test_an_s3_drive_is_no_systems_root():
+    assert not s3.S3Drive.system_root

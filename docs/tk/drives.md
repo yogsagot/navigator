@@ -18,7 +18,6 @@ birikmeleriň sanawyny saklaýar; onuň gutusy [Birikmeler](connections.md) sahy
 | *SSH (SFTP)*, `Alt+F11` | SSH arkaly serwere |
 | *FTP* | FTP ýa-da FTPS serwerine |
 | *SMB* | Windows paýlaşylan bukjasyna |
-| *S3* | S3-däki ýa-da sazlaşykly hyzmatdaky bukete |
 | *Docker konteýneri*, *Podman konteýneri* | Işleýän konteýneriň içindäki faýllara |
 | *Android enjamy* | `adb` arkaly telefona ýa-da planşete |
 | *rclone uzak ammary* | `rclone`-da sazlanan islendik uzak ammara, mysal üçin Google Drive ýa-da Dropbox |

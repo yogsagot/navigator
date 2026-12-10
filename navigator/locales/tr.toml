@@ -2483,8 +2483,6 @@ flag = "TR"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows paylaşımı)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "TR"
 "rclone has no remote called {host}" = "rclone'da {host} adlı uzak birim yok"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone {method} çağrısına yanıt vermedi"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "AWS kimlik bilgisi yok: kullanıcı adı olarak bir erişim anahtarı verin ya da ~/.aws içinde ayarlayın"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host} sunucusuna ulaşılamıyor: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} AWS kimlik bilgilerini reddetti: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "{scheme}:// anlayan sürücü yok"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "TR"
 "{protocol} link" = "{protocol} bağlantısı"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~aylaşım/dizin"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~U~ç nokta"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~E~rişim anahtarı"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~K~ova/dizin"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "Kap~s~ayıcı"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "TR"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO bağlantısı ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO bağlantısını düzenle ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "~T~LS ile şifrele (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH bağlantısını düzenle (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "TR"
 "SMB link (Windows share)" = "SMB bağlantısı (Windows paylaşımı)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB bağlantısını düzenle (Windows paylaşımı)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3 bağlantısı (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3 bağlantısını düzenle (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker kapsayıcısı"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "TR"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Açık anahtarınızı sunucuya koyun (ssh-copy-id), parola sorulmasın"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Paylaşı~m~/dizin"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "U~ç~ nokta"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "~E~rişim anahtarı"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Ka~p~sayıcı"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "TR"
 "Type a container's name, or choose one below" = "Kapsayıcı adını yazın ya da aşağıdan seçin"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id kurulu değil (OpenSSH istemcisiyle gelir)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "TLS ile şif~r~ele (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS ile şif~r~ele (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "TR"
 "New ~F~TP link..." = "Yeni ~F~TP bağlantısı..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Yeni S~M~B bağlantısı (Windows paylaşımı)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Yeni S~3~ bağlantısı (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Yeni ~D~ocker kapsayıcı bağlantısı..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "TR"
 "Comms" = "İletşm"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "TR"
 "Wrong passphrase for {key}. Try again:" = "{key} için parola yanlış. Yeniden deneyin:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} için parola:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "{who} için gizli anahtar yanlış. Yeniden deneyin:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "{who} için gizli anahtar:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol} ile {host} sunucusuna bağlanılıyor"
 # navigator/widgets/shell/shell/links.py:298

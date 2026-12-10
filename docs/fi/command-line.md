@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` ja `RIGHT` ovat hakemistot, joissa kaksi paneelia avautuu. Jos annetaan vain yksi, molemmat paneelit avautuvat siihen; jos ei yhtään,
 molemmat avautuvat nykyiseen hakemistoon. Kumpi tahansa voi olla muun paikan kuin levyn osoite, kuten
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` tai `s3://s3.amazonaws.com/bucket`; katso
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` tai `trash:///`; katso
 [Muut paikat kuin levy](drives.md).
 
 Komentorivillä annettu valitsin pätee vain sille istunnolle. Se voittaa

@@ -18,7 +18,6 @@ qoşulmaların siyahısını saxlayır; onun pəncərəsi [Bağlantılar](connec
 | *SSH (SFTP)*, `Alt+F11` | SSH vasitəsilə server |
 | *FTP* | FTP və ya FTPS serveri |
 | *SMB* | Windows şəbəkə qovluğu |
-| *S3* | S3-də və ya uyğun xidmətdə bucket |
 | *Docker konteyneri*, *Podman konteyneri* | İşləyən konteynerin içindəki fayllar |
 | *Android cihazı* | Telefon və ya planşet, `adb` vasitəsilə |
 | *rclone uzaq yeri* | `rclone`-da qurulmuş istənilən uzaq yer, məsələn Google Drive və ya Dropbox |

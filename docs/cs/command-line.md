@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` a `RIGHT` jsou adresáře, ve kterých se otevřou oba panely. Je-li uveden jeden, otevřou se v něm oba panely;
 není-li uveden žádný, otevřou se oba v aktuálním adresáři. Kterýkoli z nich může být adresa jiného místa než disku,
-například `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` nebo `s3://s3.amazonaws.com/bucket`; viz
+například `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` nebo `trash:///`; viz
 [Jiná místa než disk](drives.md).
 
 Volba zadaná na příkazovém řádku platí jen pro dané sezení. Má přednost před [nastavením](settings.md) a nikdy se

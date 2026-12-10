@@ -5,7 +5,8 @@ pytest>=8.0
 paramiko>=3.4
 # The FTP drive's tests run against pyftpdlib's server (tests/ftp_server.py).
 pyftpdlib>=2.0
-# The S3 drive's tests run against moto's S3 server in a thread (tests/test_s3.py).
+# The s3 plugin's tests run against moto's S3 server in a thread (plugins/s3/tests);
+# moto brings boto3, the plugin's dependency.
 moto[server]>=5
 # The viewer's pictures (navigator.lib.viewer.image, tests/test_viewer_image.py):
 # the `images' extra.

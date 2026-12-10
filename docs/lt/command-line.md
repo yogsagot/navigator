@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` ir `RIGHT` yra katalogai, kuriuose atsidaro du skydeliai. Nurodžius vieną, abu skydeliai atsidaro jame;
 nenurodžius nė vieno, abu atsidaro dabartiniame kataloge. Bet kuris gali būti kitos vietos nei diskas adresas,
-pavyzdžiui, `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ar `s3://s3.amazonaws.com/bucket`; žr.
+pavyzdžiui, `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ar `trash:///`; žr.
 [Kitos vietos nei diskas](drives.md).
 
 Komandų eilutėje nurodyta parinktis galioja tik tai sesijai. Ji viršija [nustatymus](settings.md) ir niekada į

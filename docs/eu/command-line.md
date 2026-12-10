@@ -6,7 +6,7 @@ Komandoa `nav` da:
 nav [LEFT] [RIGHT] [options]
 ```
 
-`LEFT` eta `RIGHT` bi panelak irekitzen diren karpetak dira. Batekin, bi panelak hantxe irekitzen dira; bat ere gabe, biak uneko karpetan irekitzen dira. Bietako edozein disko ez den beste leku baten helbidea izan daiteke, adibidez `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` edo `s3://s3.amazonaws.com/bucket`; ikus [Diskoa ez diren lekuak](drives.md).
+`LEFT` eta `RIGHT` bi panelak irekitzen diren karpetak dira. Batekin, bi panelak hantxe irekitzen dira; bat ere gabe, biak uneko karpetan irekitzen dira. Bietako edozein disko ez den beste leku baten helbidea izan daiteke, adibidez `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` edo `trash:///`; ikus [Diskoa ez diren lekuak](drives.md).
 
 Komando-lerroan emandako aukera batek saio horretan soilik balio du. [Ezarpenen](settings.md) aldean nagusitzen da eta ez da inoiz haietan berridazten.
 

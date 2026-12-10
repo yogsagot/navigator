@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` və `RIGHT` iki panelin açıldığı qovluqlardır. Biri verilərsə, hər iki panel orada açılır; heç biri
 verilməzsə, hər ikisi cari qovluqda açılır. Hər biri diskdən başqa yerin ünvanı ola bilər, məsələn
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` və ya `s3://s3.amazonaws.com/bucket`; bax:
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` və ya `trash:///`; bax:
 [Diskdən başqa yerlər](drives.md).
 
 Əmr sətrində verilən seçim yalnız həmin sessiya üçün qüvvədədir. O, [parametrlərdən](settings.md) üstündür və

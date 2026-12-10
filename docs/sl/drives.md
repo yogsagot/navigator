@@ -18,7 +18,6 @@ naredili, da se lahko znova povežete; njegovo okno opisujejo [Povezave](connect
 | *SSH (SFTP)*, `Alt+F11` | Strežnik prek SSH |
 | *FTP* | Strežnik FTP ali FTPS |
 | *SMB* | Skupna raba Windows |
-| *S3* | Vedro v S3 ali združljivi storitvi |
 | *Vsebnik Docker*, *Vsebnik Podman* | Datoteke v delujočem vsebniku |
 | *Naprava Android* | Telefon ali tablični računalnik prek `adb` |
 | *Oddaljeno rclone* | Vsak oddaljeni vir, nastavljen v `rclone`, na primer Google Drive ali Dropbox |

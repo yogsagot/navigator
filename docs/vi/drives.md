@@ -18,7 +18,6 @@ tệp ra khỏi nó, hoặc vào nó, bằng `F5`. [Tệp nén](archives.md) tr�
 | *SSH (SFTP)*, `Alt+F11` | Một máy chủ qua SSH |
 | *FTP* | Một máy chủ FTP hoặc FTPS |
 | *SMB* | Một thư mục chia sẻ của Windows |
-| *S3* | Một bucket trong S3 hoặc một dịch vụ tương thích |
 | *Container Docker*, *Container Podman* | Các tệp bên trong một container đang chạy |
 | *Thiết bị Android* | Điện thoại hoặc máy tính bảng, qua `adb` |
 | *Remote rclone* | Bất kỳ remote nào được thiết lập trong `rclone`, chẳng hạn Google Drive hoặc Dropbox |

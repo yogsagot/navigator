@@ -15,7 +15,6 @@ Binubuksan ng *Mga Utility > Link* ang panel sa ibang makina o serbisyo. Pinapan
 | *SSH (SFTP)*, `Alt+F11` | Isang server sa pamamagitan ng SSH |
 | *FTP* | Isang FTP o FTPS server |
 | *SMB* | Isang Windows share |
-| *S3* | Isang bucket sa S3 o katugmang serbisyo |
 | *Docker container*, *Podman container* | Ang mga file sa loob ng tumatakbong container |
 | *Android device* | Isang telepono o tablet, sa pamamagitan ng `adb` |
 | *rclone remote* | Anumang remote na naitakda sa `rclone`, tulad ng Google Drive o Dropbox |

@@ -26,6 +26,83 @@ and says so through [`available()`](#available).
 
 ## Classes
 
+### `LinkForm`
+
+```python
+class LinkForm
+```
+
+How the generic link manager and connect box read a plugin's
+protocol's lines (`register_scheme(form=)`), where they differ from
+host, login, port and directory.
+
+*plain* is the scheme the *Encrypt with TLS* box gives unticked -- the
+registered scheme is the ticked one -- registered by the plugin too
+(`s3` and `s3+http`); *tls* that box's caption.  *rooted*: the first
+name of the directory is the share or the bucket, so a typed one gets
+its leading `/`.  *labels* caption the link manager's lines
+(`"host"`, `"user"`, `"port"`, `"directory"`); *box_labels* and
+*box_tls* the connect box's (F2 on a saved link), where other captions
+hold other hotkeys -- the manager's when not given.  *hidden* names the
+lines the protocol has no use for.  *start* is the host a new
+connection starts from (S3's AWS endpoint).
+*password* -- `password(who, wrong) -> str` -- words the question when
+the connection asks for its password (S3's: the secret key).
+
+#### `LinkForm.plain`
+
+```python
+plain: str = ''
+```
+
+#### `LinkForm.tls`
+
+```python
+tls: str = ''
+```
+
+#### `LinkForm.rooted`
+
+```python
+rooted: bool = False
+```
+
+#### `LinkForm.labels`
+
+```python
+labels: dict[str, str] = field(default_factory=dict)
+```
+
+#### `LinkForm.box_labels`
+
+```python
+box_labels: dict[str, str] | None = None
+```
+
+#### `LinkForm.box_tls`
+
+```python
+box_tls: str = ''
+```
+
+#### `LinkForm.hidden`
+
+```python
+hidden: tuple[str, ...] = ()
+```
+
+#### `LinkForm.start`
+
+```python
+start: str = ''
+```
+
+#### `LinkForm.password`
+
+```python
+password: Callable[[str, bool], str] | None = None
+```
+
 ### `LinkEntry`
 
 ```python
@@ -50,7 +127,8 @@ that shell's window closes when its program exits with *exit_code*
 (without it: unless 255, `ssh`'s own failure).  *live* -- ``live() ->
 [(caption, profiles.Entry)]``, on a thread -- lists under the link
 manager's saved links what is there to connect to now (Docker's running
-containers are listed so), again on Ctrl+R.
+containers are listed so), again on Ctrl+R.  *form* ([`LinkForm`](#linkform))
+is how the generic boxes read its lines.
 
 #### `LinkEntry.scheme`
 
@@ -104,6 +182,12 @@ closes: Callable[[int], bool] | None = None
 
 ```python
 live: Callable[[], list[Any]] | None = None
+```
+
+#### `LinkEntry.form`
+
+```python
+form: LinkForm | None = None
 ```
 
 ### `NeedPassword`
@@ -353,7 +437,7 @@ The connections nothing uses, idle for *idle* seconds, closed:
 ### `register_scheme()`
 
 ```python
-def register_scheme(scheme: str, module: str, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, owner: str='', edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False, closes: Callable[[int], bool] | None=None, live: Callable[[], list[Any]] | None=None) -> None
+def register_scheme(scheme: str, module: str, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, owner: str='', edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False, closes: Callable[[int], bool] | None=None, live: Callable[[], list[Any]] | None=None, form: LinkForm | None=None) -> None
 ```
 
 Make *scheme* a connection: `scheme://...` places go to *module*
@@ -367,7 +451,8 @@ With a *caption* it is listed where Navigator's protocols are
 ([`LinkEntry`](#linkentry)): it needs its own *connect* or *manager* -- a link
 manager of Navigator's, generic (host, login, port, directory), whose
 saved links are the scheme's -- and may give *edit* and, with *manager*,
-*shell*.  `ValueError` for a scheme that is not one, one that is spoken
+*shell*, and *form*, how the generic boxes read its lines ([`LinkForm`](#linkform)).
+`ValueError` for a scheme that is not one, one that is spoken
 already (Navigator's, GVfs's, KIO's, the Trash's), or a link entry
 missing what it needs.  Undone by [`unregister_scheme()`](#unregister_scheme).
 
@@ -386,6 +471,15 @@ def link_entry(scheme: str) -> LinkEntry | None
 ```
 
 The plugin's *New ... link* for *scheme*, if it has one.
+
+### `form_entry()`
+
+```python
+def form_entry(scheme: str) -> LinkEntry | None
+```
+
+The plugin's link entry with a [`LinkForm`](#linkform) whose scheme *scheme*
+is -- or whose unencrypted *plain* scheme it is (`s3+http`, S3's).
 
 ### `protocol_sign()`
 

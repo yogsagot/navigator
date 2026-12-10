@@ -18,7 +18,6 @@ gert, til að tengjast aftur; [Tengingar](connections.md) lýsir glugga hennar.
 | *SSH (SFTP)*, `Alt+F11` | Netþjóns yfir SSH |
 | *FTP* | FTP- eða FTPS-netþjóns |
 | *SMB* | Windows-deilingar |
-| *S3* | Fötu í S3 eða samhæfri þjónustu |
 | *Docker-gámur*, *Podman-gámur* | Skránna inni í gámi sem er í gangi |
 | *Android-tæki* | Síma eða spjaldtölvu, yfir `adb` |
 | *rclone-fjarstaður* | Hvaða fjarstað sem er settur upp í `rclone`, eins og Google Drive eða Dropbox |

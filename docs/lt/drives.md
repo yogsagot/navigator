@@ -18,7 +18,6 @@ sąrašą, kad galėtumėte prisijungti vėl; jo dėžę aprašo [Ryšiai](conne
 | *SSH (SFTP)*, `Alt+F11` | Serverį per SSH |
 | *FTP* | FTP ar FTPS serverį |
 | *SMB* | „Windows“ bendrinamą išteklių |
-| *S3* | S3 ar suderinamos paslaugos konteinerį (angl. bucket) |
 | *Docker konteineris*, *Podman konteineris* | Veikiančio konteinerio failus |
 | *Android įrenginys* | Telefoną ar planšetę per `adb` |
 | *rclone nuotolinis* | Bet kurį `rclone` nustatytą nuotolinį išteklių, pavyzdžiui, Google Drive ar Dropbox |

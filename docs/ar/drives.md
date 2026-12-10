@@ -17,7 +17,6 @@
 | *SSH (SFTP)*, `Alt+F11` | خادم عبر SSH |
 | *FTP* | خادم FTP أو FTPS |
 | *SMB* | مشاركة Windows |
-| *S3* | حاوية في S3 أو في خدمة متوافقة |
 | *حاوية Docker*, *حاوية Podman* | الملفات داخل حاوية قيد التشغيل |
 | *جهاز Android* | هاتف أو جهاز لوحي، عبر `adb` |
 | *مستودع rclone* | أي مستودع بعيد مُعد في `rclone`، مثل Google Drive أو Dropbox |

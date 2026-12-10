@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` na `RIGHT` ni folda ambazo paneli mbili hufunguka juu yake. Ukitoa moja, paneli zote mbili hufunguka hapo; bila yoyote,
 zote hufunguka kwenye folda ya sasa. Yoyote inaweza kuwa anwani ya mahali pengine zaidi ya diski, kama
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` au `s3://s3.amazonaws.com/bucket`; tazama
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` au `trash:///`; tazama
 [Mahali pengine zaidi ya diski](drives.md).
 
 Chaguo linalotolewa kwenye mstari wa amri hutumika kwa kikao hicho tu. Hushinda

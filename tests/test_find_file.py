@@ -563,11 +563,10 @@ def test_which_drives_are_a_systems_root():
     from navigator.lib.drives.archive import ArchiveDrive
     from navigator.lib.drives.execdrive import ExecDrive
     from navigator.lib.drives.ftp import FtpDrive
-    from navigator.lib.drives.s3 import S3Drive
     from navigator.lib.drives.sftp import SftpDrive
 
     assert SftpDrive.system_root and FtpDrive.system_root and ExecDrive.system_root
-    assert not ArchiveDrive.system_root and not S3Drive.system_root
+    assert not ArchiveDrive.system_root
 
 
 def test_a_regular_expression_still_matches_across_chunks(tmp_path, monkeypatch):

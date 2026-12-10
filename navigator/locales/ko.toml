@@ -2483,8 +2483,6 @@ flag = "KR"
 "~F~TP..." = "FTP(~F~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "SMB (Windows 공유)(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S3 (Amazon S3)(~3~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "KR"
 "rclone has no remote called {host}" = "rclone에 {host}라는 원격이 없습니다"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone이 {method}에 응답하지 않았습니다"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "AWS 자격 증명이 없습니다: 로그인에 액세스 키를 주거나 ~/.aws에 설정하십시오"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host}에 닿을 수 없습니다: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host}이(가) AWS 자격 증명을 거부했습니다: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "{scheme}://를 다루는 드라이브가 없습니다"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "KR"
 "{protocol} link" = "{protocol} 링크"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "공유/디렉터리(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "엔드포인트(~E~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "액세스 키(~A~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "버킷/디렉터리(~B~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "컨테이너(~C~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "KR"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO 링크 ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO 링크 편집 ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "TLS로 암호화 (HTTPS)(~T~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH 링크 편집 (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "KR"
 "SMB link (Windows share)" = "SMB 링크 (Windows 공유)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB 링크 편집 (Windows 공유)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3 링크 (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3 링크 편집 (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker 컨테이너"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "KR"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "공개 키를 서버에 둡니다 (ssh-copy-id). 그러면 암호를 묻지 않습니다"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "공유/디렉터리(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "엔드포인트(~P~)"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "액세스 키(~K~)"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "컨테이너(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "KR"
 "Type a container's name, or choose one below" = "컨테이너 이름을 입력하거나 아래에서 고르십시오"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id가 설치되어 있지 않습니다 (OpenSSH 클라이언트에 포함)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "TLS로 암호화 (HTTPS)(~Y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS로 암호화 (FTPS)(~Y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "KR"
 "New ~F~TP link..." = "새 FTP 링크(~F~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "새 SMB 링크 (Windows 공유)(~M~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "새 S3 링크 (Amazon S3)(~3~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "새 Docker 컨테이너 링크(~D~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "KR"
 "Comms" = "통신"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "KR"
 "Wrong passphrase for {key}. Try again:" = "{key}의 암호문이 틀렸습니다. 다시 입력:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key}의 암호문:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "{who}의 비밀 키가 틀렸습니다. 다시 입력:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "{who}의 비밀 키:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol}(으)로 {host}에 연결 중"
 # navigator/widgets/shell/shell/links.py:298

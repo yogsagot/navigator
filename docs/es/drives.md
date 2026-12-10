@@ -18,7 +18,6 @@ que ha establecido, para volver a conectarse; [Conexiones](connections.md) descr
 | *SSH (SFTP)*, `Alt+F11` | Un servidor mediante SSH |
 | *FTP* | Un servidor FTP o FTPS |
 | *SMB* | Un recurso compartido de Windows |
-| *S3* | Un bucket en S3 o en un servicio compatible |
 | *Contenedor Docker*, *Contenedor Podman* | Los archivos de un contenedor en ejecución |
 | *Dispositivo Android* | Un teléfono o tableta, mediante `adb` |
 | *Remoto rclone* | Cualquier remoto configurado en `rclone`, como Google Drive o Dropbox |

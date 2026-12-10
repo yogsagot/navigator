@@ -18,7 +18,6 @@ roʻyxatini yana ulanish uchun saqlaydi; uning qutisi [Ulanishlar](connections.m
 | *SSH (SFTP)*, `Alt+F11` | SSH orqali serverga |
 | *FTP* | FTP yoki FTPS serveriga |
 | *SMB* | Windows ulushiga |
-| *S3* | S3 yoki unga mos xizmatdagi bakketga |
 | *Docker konteyneri*, *Podman konteyneri* | Ishlayotgan konteyner ichidagi fayllarga |
 | *Android qurilmasi* | `adb` orqali telefon yoki planshetga |
 | *rclone masofaviy joyi* | `rclone` da sozlangan istalgan masofaviy joyga, masalan Google Drive yoki Dropbox |

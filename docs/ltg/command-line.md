@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` un `RIGHT` ir direktorejis, kuruos attaisās divi paneli. Ar vīnu abi attaisās tī; bez nivīnys abi
 attaisās tagadejā direktorejā. Kotra var byut cyta vītys, na diska, adrese, pīmāram
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` voi `s3://s3.amazonaws.com/bucket`; sk.
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` voi `trash:///`; sk.
 [Cytys vītys, na disks](drives.md).
 
 Komandrindys opceja ir spākā viņ tai sesijai. Tei vaira par [īstatejumim](settings.md) un nikod nateik īraksteita

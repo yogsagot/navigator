@@ -18,7 +18,6 @@ ponovnog spajanja; njezin okvir opisuje [Veze](connections.md).
 | *SSH (SFTP)*, `Alt+F11` | Poslužitelj preko SSH-a |
 | *FTP* | FTP ili FTPS poslužitelj |
 | *SMB* | Windows dijeljenje |
-| *S3* | Bucket u S3 ili kompatibilnoj usluzi |
 | *Docker kontejner*, *Podman kontejner* | Datoteke unutar pokrenutog kontejnera |
 | *Android uređaj* | Telefon ili tablet, preko `adb` |
 | *rclone udaljeno* | Bilo koji udaljeni izvor postavljen u `rclone`, na primjer Google Drive ili Dropbox |

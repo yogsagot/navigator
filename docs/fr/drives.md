@@ -18,7 +18,6 @@ des connexions que vous avez établies, pour vous reconnecter ; [Connexions](con
 | *SSH (SFTP)*, `Alt+F11` | Un serveur par SSH |
 | *FTP* | Un serveur FTP ou FTPS |
 | *SMB* | Un partage Windows |
-| *S3* | Un bucket dans S3 ou un service compatible |
 | *Conteneur Docker*, *Conteneur Podman* | Les fichiers d'un conteneur en cours d'exécution |
 | *Appareil Android* | Un téléphone ou une tablette, par `adb` |
 | *Distant rclone* | Tout distant configuré dans `rclone`, comme Google Drive ou Dropbox |

@@ -31,5 +31,7 @@ class ConnectDialog(Dialog, _Component):
     def accept(self) -> ConnectRequest | None: ...
     editing: _Any
     scheme: _Any
+    form: _Any
+    _ticked: _Any
     _recent: _Any
     _missing: _Any

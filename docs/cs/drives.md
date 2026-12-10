@@ -18,7 +18,6 @@ navázali, abyste se mohli připojit znovu; jeho dialogové okno popisuje strán
 | *SSH (SFTP)*, `Alt+F11` | Na server přes SSH |
 | *FTP* | Na server FTP nebo FTPS |
 | *SMB* | Ke sdílené složce Windows |
-| *S3* | K bucketu v S3 nebo v kompatibilní službě |
 | *Docker kontejner*, *Podman kontejner* | K souborům uvnitř běžícího kontejneru |
 | *Android zařízení* | K telefonu nebo tabletu, přes `adb` |
 | *rclone úložiště* | K libovolnému úložišti nastavenému v `rclone`, například Google Drive nebo Dropbox |

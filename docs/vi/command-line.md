@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` và `RIGHT` là các thư mục mà hai bảng mở ra. Nếu chỉ có một, cả hai bảng mở tại đó; nếu không có, cả hai
 mở tại thư mục hiện hành. Mỗi tham số có thể là địa chỉ của một nơi khác ngoài ổ đĩa, chẳng hạn
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` hoặc `s3://s3.amazonaws.com/bucket`; xem
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` hoặc `trash:///`; xem
 [Những nơi khác ngoài ổ đĩa](drives.md).
 
 Một tùy chọn đưa ra trên dòng lệnh chỉ có hiệu lực trong phiên đó. Nó được ưu tiên hơn

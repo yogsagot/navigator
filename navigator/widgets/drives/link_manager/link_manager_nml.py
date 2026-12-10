@@ -34,7 +34,7 @@ __all__ = ["LinkManagerDialog"]
 class LinkManagerDialog(Dialog, _Component):
     """Utilities > *SSH link (SFTP)* (Alt+F11, DN's ``cmNavyLink``), *FTP link*,
 
-    *SMB link*, *S3 link*, *GVfs/KIO link* and *Remote shell* (DN's
+    *SMB link*, *GVfs/KIO link*, a plugin's and *Remote shell* (DN's
     ``cmTerminal``): one protocol's kept connections down the left, and the one
     to connect to on the right -- a connection manager after FileZilla's Site
     Manager, asked for, one a protocol (``LinkManagerDialog.family``).  A

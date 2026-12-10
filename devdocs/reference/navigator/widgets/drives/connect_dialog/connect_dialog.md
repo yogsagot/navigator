@@ -135,9 +135,8 @@ line's list, each filling host, login, port and directory at once.
 under the name and nothing connected -- so *Keep* is not asked, and
 OK needs a name.  *scheme* is the protocol, a *request*'s if given:
 FTP's box has *Encrypt with TLS*, SMB's directory starts with the share,
-S3's host is its endpoint, its login an access key or a `~/.aws`
-profile (empty for the AWS chain), its directory starting with the
-bucket, and *Encrypt with TLS* is HTTPS (`s3`) or not (`s3+http`).
+and a plugin's protocol reads as its `sessions.LinkForm` says (S3's
+endpoint, access key, bucket and HTTPS).
 
 #### `ConnectDialog.accept()`
 
@@ -175,7 +174,8 @@ def _plugin_titles(scheme: str) -> tuple[str, str] | None
 ```
 
 A plugin's protocol's titles (`sessions.register_scheme`): its name,
-connecting and editing alike; None for any other scheme.
+connecting and editing alike -- the TLS box's scheme's for its *plain*
+one (`s3+http` is S3's); None for any other scheme.
 
 ### `_desktop_titles()`
 

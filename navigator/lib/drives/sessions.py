@@ -45,8 +45,6 @@ SCHEMES: dict[str, str] = {
     "ftp": "navigator.lib.drives.ftp",
     "ftps": "navigator.lib.drives.ftp",
     "smb": "navigator.lib.drives.smb",
-    "s3": "navigator.lib.drives.s3",
-    "s3+http": "navigator.lib.drives.s3",
     "docker": "navigator.lib.drives.docker",
     "podman": "navigator.lib.drives.podman",
     "adb": "navigator.lib.drives.adb",
@@ -82,8 +80,6 @@ PROTOCOLS: dict[str, tuple[str, str]] = {
     "ftp": ("FTP", "FTP"),
     "ftps": ("FTPS", "FTPS (FTP over TLS)"),
     "smb": ("SMB", "SMB (Windows share)"),
-    "s3": ("S3", "S3 (Amazon S3 and compatible)"),
-    "s3+http": ("S3", "S3 over plain HTTP"),
     # Commands run in a container or on a device (navigator.lib.drives.execdrive).
     "docker": ("DOCKER", "Docker container"),
     "podman": ("PODMAN", "Podman container"),
@@ -111,6 +107,36 @@ PROTOCOLS: dict[str, tuple[str, str]] = {
 
 
 @dataclass(frozen=True)
+class LinkForm:
+    """How the generic link manager and connect box read a plugin's
+    protocol's lines (``register_scheme(form=)``), where they differ from
+    host, login, port and directory.
+
+    *plain* is the scheme the *Encrypt with TLS* box gives unticked -- the
+    registered scheme is the ticked one -- registered by the plugin too
+    (``s3`` and ``s3+http``); *tls* that box's caption.  *rooted*: the first
+    name of the directory is the share or the bucket, so a typed one gets
+    its leading ``/``.  *labels* caption the link manager's lines
+    (``"host"``, ``"user"``, ``"port"``, ``"directory"``); *box_labels* and
+    *box_tls* the connect box's (F2 on a saved link), where other captions
+    hold other hotkeys -- the manager's when not given.  *hidden* names the
+    lines the protocol has no use for.  *start* is the host a new
+    connection starts from (S3's AWS endpoint).
+    *password* -- ``password(who, wrong) -> str`` -- words the question when
+    the connection asks for its password (S3's: the secret key)."""
+
+    plain: str = ""
+    tls: str = ""
+    rooted: bool = False
+    labels: dict[str, str] = field(default_factory=dict)
+    box_labels: dict[str, str] | None = None
+    box_tls: str = ""
+    hidden: tuple[str, ...] = ()
+    start: str = ""
+    password: Callable[[str, bool], str] | None = None
+
+
+@dataclass(frozen=True)
 class LinkEntry:
     """A plugin's protocol where Navigator lists its own (:func:`register_scheme`):
     a *New ... link* in the Alt+F1 box's *Link* and an item in Utilities >
@@ -130,7 +156,8 @@ class LinkEntry:
     (without it: unless 255, ``ssh``'s own failure).  *live* -- ``live() ->
     [(caption, profiles.Entry)]``, on a thread -- lists under the link
     manager's saved links what is there to connect to now (Docker's running
-    containers are listed so), again on Ctrl+R."""
+    containers are listed so), again on Ctrl+R.  *form* (:class:`LinkForm`)
+    is how the generic boxes read its lines."""
 
     scheme: str
     caption: str
@@ -141,6 +168,7 @@ class LinkEntry:
     manager: bool = False
     closes: Callable[[int], bool] | None = None
     live: Callable[[], list[Any]] | None = None
+    form: LinkForm | None = None
 
 
 #: The plugins' protocols where Navigator lists its own, in the order registered.
@@ -152,7 +180,7 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
                     connect: Callable[..., Any] | None = None, owner: str = "",
                     edit: Callable[..., Any] | None = None, shell: Callable[[Any], list[str]] | None = None,
                     manager: bool = False, closes: Callable[[int], bool] | None = None,
-                    live: Callable[[], list[Any]] | None = None) -> None:
+                    live: Callable[[], list[Any]] | None = None, form: LinkForm | None = None) -> None:
     """Make *scheme* a connection: ``scheme://...`` places go to *module*
     (a module name, importable: ``available() -> str | None`` and ``connect(site,
     answers) -> Drive``, as :data:`SCHEMES` says), named *name* in boxes and
@@ -164,7 +192,8 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
     (:class:`LinkEntry`): it needs its own *connect* or *manager* -- a link
     manager of Navigator's, generic (host, login, port, directory), whose
     saved links are the scheme's -- and may give *edit* and, with *manager*,
-    *shell*.  ``ValueError`` for a scheme that is not one, one that is spoken
+    *shell*, and *form*, how the generic boxes read its lines (:class:`LinkForm`).
+    ``ValueError`` for a scheme that is not one, one that is spoken
     already (Navigator's, GVfs's, KIO's, the Trash's), or a link entry
     missing what it needs.  Undone by :func:`unregister_scheme`."""
     from navigator.lib.drives import location
@@ -186,6 +215,8 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
         raise ValueError("closes is for a remote shell's window: give shell too")
     if live is not None and not manager:
         raise ValueError("a live list is the link manager's: give manager=True too")
+    if form is not None and not manager:
+        raise ValueError("a form is the link manager's: give manager=True too")
     for function, what in ((connect, "connect"), (edit, "edit")):
         if function is not None and not asyncio.iscoroutinefunction(function):
             raise TypeError(f"{what} for {scheme}:// must be `async def`")
@@ -196,11 +227,11 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
     if as_written:
         location.AS_WRITTEN.add(scheme)
     if caption:
-        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner, edit, shell, manager, closes, live))
+        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner, edit, shell, manager, closes, live, form))
     if manager:
         from navigator.widgets.drives.link_manager.link_manager import add_family
 
-        add_family(scheme, owner, live=live)
+        add_family(scheme, owner, live=live, form=form)
 
 
 def unregister_scheme(scheme: str) -> None:
@@ -225,6 +256,13 @@ def unregister_scheme(scheme: str) -> None:
 def link_entry(scheme: str) -> LinkEntry | None:
     """The plugin's *New ... link* for *scheme*, if it has one."""
     return next((entry for entry in LINK_ENTRIES if entry.scheme == scheme), None)
+
+
+def form_entry(scheme: str) -> LinkEntry | None:
+    """The plugin's link entry with a :class:`LinkForm` whose scheme *scheme*
+    is -- or whose unencrypted *plain* scheme it is (``s3+http``, S3's)."""
+    return next((entry for entry in LINK_ENTRIES
+                 if entry.form is not None and scheme in (entry.scheme, entry.form.plain)), None)
 
 
 def protocol_sign(scheme: str) -> str:

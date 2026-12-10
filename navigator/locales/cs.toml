@@ -2483,8 +2483,6 @@ flag = "CZ"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (sdílení Windows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "CZ"
 "rclone has no remote called {host}" = "rclone nemá úložiště s názvem {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone neodpověděl na {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Chybí přihlašovací údaje AWS: zadejte přístupový klíč jako uživatele, nebo je nastavte v ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Nelze se spojit s {host}: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} odmítl přihlašovací údaje AWS: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Žádná jednotka neumí {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "CZ"
 "{protocol} link" = "Spojení {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~dílení/adresář"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~K~oncový bod"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~P~řístupový klíč"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/adresář"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~ontejner"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "CZ"
 "GVfs/KIO link ({protocol})" = "Spojení GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Upravit spojení GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Šifrovat pomocí ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Upravit spojení SSH (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "CZ"
 "SMB link (Windows share)" = "Spojení SMB (sdílení Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Upravit spojení SMB (sdílení Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "Spojení S3 (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Upravit spojení S3 (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Kontejner Docker"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "CZ"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Umístit váš veřejný klíč na server (ssh-copy-id), aby se heslo nezadávalo"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "~S~dílení/adresář"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "Koncový ~b~od"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "~P~řístupový klíč"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Kon~t~ejner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "CZ"
 "Type a container's name, or choose one below" = "Zadejte název kontejneru, nebo jeden vyberte níže"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id není nainstalován (je součástí klienta OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Šif~r~ovat TLS (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Šif~r~ovat TLS (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "CZ"
 "New ~F~TP link..." = "Nové spojení ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Nové spojení S~M~B (sdílení Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Nové spojení S~3~ (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Nové spojení s kontejnerem ~D~ocker..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "CZ"
 "Comms" = "Komun."
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "CZ"
 "Wrong passphrase for {key}. Try again:" = "Chybné heslo ke klíči {key}. Zkuste znovu:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Heslo ke klíči {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Chybný tajný klíč pro {who}. Zkuste znovu:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Tajný klíč pro {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Připojování k {host} přes {protocol}"
 # navigator/widgets/shell/shell/links.py:298

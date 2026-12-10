@@ -678,7 +678,6 @@ __all__ = [
     "NextCommand",
     "CopyCommandLine",
     "EditLinks",
-    "S3Link",
     "GvfsLink",
     "DockerLink",
     "PodmanLink",
@@ -1062,15 +1061,6 @@ class FtpLink(Command):
 
     title = "FTP"
     scheme = "ftp"
-
-
-class S3Link(Command):
-    """Utilities > *S3 link (Amazon S3)*: a connection to Amazon S3 or an
-    endpoint that speaks its protocol (MinIO, Ceph, R2, ...), its buckets
-    listed, and the active panel sent there."""
-
-    title = "S3"
-    scheme = "s3"
 
 
 class GvfsLink(Command):

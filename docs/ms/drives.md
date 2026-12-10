@@ -18,7 +18,6 @@ buat, untuk bersambung semula; [Sambungan](connections.md) menerangkan kotaknya.
 | *SSH (SFTP)*, `Alt+F11` | Pelayan melalui SSH |
 | *FTP* | Pelayan FTP atau FTPS |
 | *SMB* | Kongsi Windows |
-| *S3* | Baldi dalam S3 atau perkhidmatan yang serasi |
 | *Bekas Docker*, *Bekas Podman* | Fail di dalam bekas yang sedang berjalan |
 | *Peranti Android* | Telefon atau tablet, melalui `adb` |
 | *Remote rclone* | Mana-mana remote yang disediakan dalam `rclone`, seperti Google Drive atau Dropbox |

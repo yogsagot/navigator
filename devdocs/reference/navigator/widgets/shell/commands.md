@@ -1925,28 +1925,6 @@ title = 'FTP'
 scheme = 'ftp'
 ```
 
-### `S3Link`
-
-```python
-class S3Link(Command)
-```
-
-Utilities > *S3 link (Amazon S3)*: a connection to Amazon S3 or an
-endpoint that speaks its protocol (MinIO, Ceph, R2, ...), its buckets
-listed, and the active panel sent there.
-
-#### `S3Link.title`
-
-```python
-title = 'S3'
-```
-
-#### `S3Link.scheme`
-
-```python
-scheme = 's3'
-```
-
 ### `GvfsLink`
 
 ```python

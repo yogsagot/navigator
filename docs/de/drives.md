@@ -19,7 +19,6 @@ seinen Dialog.
 | *SSH (SFTP)*, `Alt+F11` | Einen Server über SSH |
 | *FTP* | Einen FTP- oder FTPS-Server |
 | *SMB* | Eine Windows-Freigabe |
-| *S3* | Einen Bucket in S3 oder einem kompatiblen Dienst |
 | *Docker-Container*, *Podman-Container* | Die Dateien in einem laufenden Container |
 | *Android-Gerät (adb)* | Ein Telefon oder Tablet, über `adb` |
 | *rclone-Remote* | Jedes in `rclone` eingerichtete Remote, etwa Google Drive oder Dropbox |

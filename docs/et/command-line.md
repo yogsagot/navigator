@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` ja `RIGHT` on kataloogid, millel kaks paneeli avanevad. Ühe puhul avanevad mõlemad paneelid seal; ilma
 nendeta avanevad mõlemad praegusel kataloogil. Kumbki võib olla ka muu koha kui ketta aadress, näiteks
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` või `s3://s3.amazonaws.com/bucket`; vt
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` või `trash:///`; vt
 [Muud kohad peale ketta](drives.md).
 
 Käsureal antud valik kehtib ainult selle seansi jaoks. See on tähtsam kui [seaded](settings.md) ja seda ei

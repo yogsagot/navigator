@@ -19,7 +19,6 @@ konexioen zerrenda gordetzen du, berriro konektatzeko; [Konexioak](connections.m
 | *SSH (SFTP)*, `Alt+F11` | Zerbitzari bat SSH bidez |
 | *FTP* | FTP edo FTPS zerbitzari bat |
 | *SMB* | Windows partekatze bat |
-| *S3* | S3-ko edo antzeko zerbitzuko bucket bat |
 | *Docker edukiontzia*, *Podman edukiontzia* | Martxan dagoen edukiontzi baten barruko fitxategiak |
 | *Android gailua* | Telefono edo tableta bat, `adb` bidez |
 | *rclone urrunekoa* | `rclone`-n ezarritako edozein urruneko, adibidez Google Drive edo Dropbox |

@@ -20,9 +20,10 @@ Leaving a changed connection asks whether to save it.  *Connect* answers a
 [`ConnectRequest`](../connect_dialog/connect_dialog.md#connectrequest), Cancel None.
 
 What differs between protocols is [`FAMILIES`](#families)' and [`LinkManagerDialog._dress()`](#linkmanagerdialog_dress)'s:
-the schemes listed, the captions, the TLS box (FTP's `ftps`, S3's
-`s3`/`s3+http`), S3's endpoint to start from, the share or bucket as the
-first name of SMB's and S3's directory, and GVfs/KIO's single URI line.
+the schemes listed, the captions, the TLS box (FTP's `ftps`), the share as
+the first name of SMB's directory, and GVfs/KIO's single URI line.  A
+plugin's protocol says the same through its `sessions.LinkForm` (S3's
+`s3`/`s3+http`, its endpoint to start from, the bucket).
 
 A *live* family -- Docker's, Podman's, Android's -- lists below its kept
 connections what is there now: the containers running, the devices
@@ -48,7 +49,7 @@ key: str
 ```
 
 The family's name, its menu item's scheme: `sftp`, `ftp`, `smb`,
-`s3` or `gvfs`.
+`gvfs` or a plugin's.
 
 #### `Family.schemes`
 
@@ -90,14 +91,22 @@ live: bool = False
 
 What is there now is listed under the kept connections ([`live_targets()`](#live_targets)).
 
+#### `Family.form`
+
+```python
+form: Any = None
+```
+
+A plugin's protocol's `sessions.LinkForm`: its lines' captions, the host to start from.
+
 ### `LinkManagerDialog`
 
 ```python
 class LinkManagerDialog(Dialog)
 ```
 
-Utilities > *SSH link*, *FTP link*, *SMB link*, *S3 link*, *GVfs/KIO link*
-and *Remote shell*: one protocol's connection manager.
+Utilities > *SSH link*, *FTP link*, *SMB link*, *GVfs/KIO link*, a
+plugin's protocol and *Remote shell*: one protocol's connection manager.
 
 Markup: [`link_manager.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/drives/link_manager/link_manager.nml)
 
@@ -115,7 +124,7 @@ Markup: [`link_manager.nml`](https://github.com/yogsagot/navigator/blob/master/n
 - `forwards_button`: `Button` -- SSH's: the connection's port forwards (`-L`/`-R`/`-D`), edited in `ForwardsDialog`; opened with the panel's connection and passed to Remote shell's `ssh`. Its caption counts them.
 - `copy_key`: `Button` -- SSH's: `ssh-copy-id` -- a public key put on the server, so the next connection asks no password.
 - `configure`: `Button` -- rclone's: `rclone config` in a window, which sets remotes up.
-- `secure`: `CheckBoxes` -- FTP's and S3's: the connection under TLS -- `ftps://`, `s3://`.
+- `secure`: `CheckBoxes` -- FTP's and a plugin's `LinkForm`'s: the connection under TLS -- `ftps://`, `s3://`.
 - `missing`: `StaticText` -- Why a connection cannot be made, the state (one-off, changed), or what a button just did.
 - `create`: `Button`
 - `save`: `Button`
@@ -191,9 +200,9 @@ The protocol's title, captions, histories and TLS box.
 def _blank() -> Entry
 ```
 
-The lines of a connection not yet written: S3's endpoint, and the
-TLS box ticked where the protocol has one -- what `ConnectDialog`
-started from.
+The lines of a connection not yet written: a plugin's host to
+start from (S3's endpoint), and the TLS box ticked where a plugin's
+protocol has one -- what `ConnectDialog` started from.
 
 #### `LinkManagerDialog.key_hints()`
 
@@ -508,15 +517,16 @@ one-off, as the box opens.
 ### `add_family()`
 
 ```python
-def add_family(scheme: str, owner: str='', *, live: Any=None) -> Family
+def add_family(scheme: str, owner: str='', *, live: Any=None, form: Any=None) -> Family
 ```
 
 A plugin's protocol's manager (`sessions.register_scheme(manager=True)`):
 the generic one -- host, login, port, directory -- listing and writing the
 *scheme*'s saved links, its lines' histories its own.  With *live* --
 `live() -> [(caption, Entry)]` -- a live family, as Docker's is: what is
-there now listed under them ([`live_targets()`](#live_targets)).  Taken away by
-`remove_family()`.
+there now listed under them ([`live_targets()`](#live_targets)).  With *form* -- a
+`sessions.LinkForm` -- its TLS box, rooted directory and captions.
+Taken away by `remove_family()`.
 
 ### `live_targets()`
 

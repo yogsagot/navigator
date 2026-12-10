@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT`와 `RIGHT`는 두 패널이 열릴 디렉터리입니다. 하나만 주면 두 패널이 모두 그곳에서 열리고, 하나도 주지
 않으면 둘 다 현재 디렉터리에서 열립니다. 어느 쪽이든 `sftp://user@host/dir`, `ftp://host/`,
-`smb://host/share`, `s3://s3.amazonaws.com/bucket`처럼 디스크가 아닌 곳의 주소를 줄 수 있습니다.
+`smb://host/share`, `trash:///`처럼 디스크가 아닌 곳의 주소를 줄 수 있습니다.
 [디스크가 아닌 곳](drives.md)을 참조하십시오.
 
 명령줄에서 준 옵션은 그 세션에만 적용됩니다. 이 옵션은 [설정](settings.md)보다 우선하며, 설정에 다시 기록되지

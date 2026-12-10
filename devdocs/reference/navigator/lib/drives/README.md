@@ -44,7 +44,6 @@ The `navigator-drives` skill has the rules.
 - [`remote_shell`](remote_shell.md) -- Utilities > *Remote shell*: what DOS Navigator's `cmTerminal` became.
 - [`root`](root.md) -- The disk as root: [`LocalDrive`](local.md#localdrive)'s steps done by the root helper.
 - [`rpmpkg`](rpmpkg.md) -- RPM packages, read in Python: the lead, the signature header (padded to eight bytes), the header -- whose name, version, release and architecture the information panel shows -- and then the payload, a cpio archive compressed with gzip, bzip2, xz, the old lzma or zstd.
-- [`s3`](s3.md) -- Amazon S3 -- and any endpoint that speaks its protocol (MinIO, Ceph, R2, B2, Wasabi, Spaces) -- as a drive: `s3://[key@]endpoint[:port]/bucket/key`.
 - [`sessions`](sessions.md) -- Connections to other drives: opening one, and what happens when it ends.
 - [`sftp`](sftp.md) -- A server's files over SSH: the SFTP drive, `sftp://user@host:port/path`.
 - [`smb`](smb.md) -- A Windows share -- or Samba's -- as a drive: `smb://user@host/share/path`.

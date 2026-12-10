@@ -1,8 +1,8 @@
 """Amazon S3 -- and any endpoint that speaks its protocol (MinIO, Ceph, R2,
 B2, Wasabi, Spaces) -- as a drive: ``s3://[key@]endpoint[:port]/bucket/key``.
 
-Through `boto3 <https://boto3.amazonaws.com/>`_, one of Navigator's own
-dependencies.
+Through `boto3 <https://boto3.amazonaws.com/>`_, the plugin's one
+dependency.  Navigator's own until it became this plugin.
 
 **A link is the four things every other is** (``Site``'s scheme, user,
 host and port), so S3's own fit into them, as SMB's share fits into its path:
@@ -75,8 +75,12 @@ _BAD_KEYS = ("InvalidAccessKeyId", "SignatureDoesNotMatch", "InvalidClientTokenI
 
 
 def available() -> str | None:
-    """Always there: boto3 is one of Navigator's dependencies.  Every drive
+    """Why S3 cannot be reached -- boto3 missing -- or None.  Every drive
     module answers this (``sessions.available``)."""
+    try:
+        import boto3  # noqa: F401
+    except ImportError:
+        return tr("boto3 is not installed: pip install boto3")
     return None
 
 
@@ -635,4 +639,4 @@ def connect(site: Site, answers: Answers) -> S3Drive:
     return drive
 
 
-__all__ = ["AWS_HOST", "EXTRA", "PART_SIZE", "S3Drive", "available", "connect", "is_aws", "make_client"]
+__all__ = ["AWS_HOST", "PART_SIZE", "S3Drive", "available", "connect", "is_aws", "make_client"]

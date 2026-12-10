@@ -53,12 +53,11 @@ def split_host(text: str) -> tuple[str, str, int]:
 def titles(scheme: str) -> tuple[str, str]:
     """The box's title for *scheme*, connecting and editing: always the
     protocol, never in doubt."""
-    family = "ftp" if scheme in ("ftp", "ftps") else "s3" if scheme in ("s3", "s3+http") else scheme
+    family = "ftp" if scheme in ("ftp", "ftps") else scheme
     return {
         "sftp": (tr("SSH link (SFTP)"), tr("Edit SSH link (SFTP)")),
         "ftp": (tr("FTP link"), tr("Edit FTP link")),
         "smb": (tr("SMB link (Windows share)"), tr("Edit SMB link (Windows share)")),
-        "s3": (tr("S3 link (Amazon S3)"), tr("Edit S3 link (Amazon S3)")),
         "docker": (tr("Docker container"), tr("Edit Docker container link")),
         "podman": (tr("Podman container"), tr("Edit Podman container link")),
         "adb": (tr("Android device (adb)"), tr("Edit Android device link (adb)")),
@@ -68,11 +67,15 @@ def titles(scheme: str) -> tuple[str, str]:
 
 def _plugin_titles(scheme: str) -> tuple[str, str] | None:
     """A plugin's protocol's titles (``sessions.register_scheme``): its name,
-    connecting and editing alike; None for any other scheme."""
-    from navigator.lib.drives.sessions import SCHEMES, protocol_name
+    connecting and editing alike -- the TLS box's scheme's for its *plain*
+    one (``s3+http`` is S3's); None for any other scheme."""
+    from navigator.lib.drives.sessions import SCHEMES, form_entry, protocol_name
 
     if scheme not in SCHEMES:
         return None
+    entry = form_entry(scheme)
+    if entry is not None:
+        scheme = entry.scheme
     title = tr("{protocol} link").format(protocol=protocol_name(scheme))
     return title, title
 
@@ -101,9 +104,8 @@ class ConnectDialog(Dialog):
         under the name and nothing connected -- so *Keep* is not asked, and
         OK needs a name.  *scheme* is the protocol, a *request*'s if given:
         FTP's box has *Encrypt with TLS*, SMB's directory starts with the share,
-        S3's host is its endpoint, its login an access key or a ``~/.aws``
-        profile (empty for the AWS chain), its directory starting with the
-        bucket, and *Encrypt with TLS* is HTTPS (``s3``) or not (``s3+http``)."""
+        and a plugin's protocol reads as its ``sessions.LinkForm`` says (S3's
+        endpoint, access key, bucket and HTTPS)."""
         super().__init__(**kwargs)
         self.editing = editing
         if request is not None:
@@ -118,17 +120,25 @@ class ConnectDialog(Dialog):
             self.secure.value = 1 if scheme == "ftps" else 0
         if scheme == "smb":
             self.directory.label_text = tr("~S~hare/dir")
-        if scheme in ("s3", "s3+http"):
-            from navigator.lib.drives.s3 import AWS_HOST
+        from navigator.lib.drives.sessions import form_entry
 
-            self.host.label_text = tr("~E~ndpoint")
-            self.user.label_text = tr("~A~ccess key")
-            self.directory.label_text = tr("~B~ucket/dir")
-            self.secure.items = [tr("Encrypt with ~T~LS (HTTPS)")]
-            self.secure.visible = True
-            self.secure.value = 0 if scheme == "s3+http" else 1
+        added = form_entry(scheme)
+        #: A plugin's protocol's ``sessions.LinkForm``, or None; and its scheme with the TLS box ticked.
+        self.form = form = added.form if added is not None else None
+        self._ticked = added.scheme if added is not None else scheme
+        if form is not None:
+            lines = {"host": self.host, "user": self.user, "port": self.port, "directory": self.directory}
+            labels = form.labels if form.box_labels is None else form.box_labels
+            for name, caption in labels.items():
+                lines[name].label_text = caption
+            for name in form.hidden:
+                lines[name].visible = False
+            if form.plain:
+                self.secure.items = [form.box_tls or form.tls or tr("Encr~y~pt with TLS")]
+                self.secure.visible = True
+                self.secure.value = 0 if scheme == form.plain else 1
             if request is None:
-                self.host.value = AWS_HOST
+                self.host.value = form.start
         if scheme in ("docker", "podman"):
             # A container's name and ``exec -u``'s user; no port.
             self.host.label_text = tr("~C~ontainer")
@@ -167,7 +177,8 @@ class ConnectDialog(Dialog):
         self.port.value = str(link.port) if link.port else ""
         self.directory.value = link.path
         if self.secure.visible:
-            self.secure.value = 1 if link.scheme in ("ftps", "s3") else 0
+            plain = self.form.plain if self.form is not None else "ftp"
+            self.secure.value = 0 if link.scheme == plain else 1
         self.host.entry.select_all()
         self.host.entry.focus()
 
@@ -190,10 +201,12 @@ class ConnectDialog(Dialog):
         scheme = self.scheme
         if scheme in ("ftp", "ftps"):
             scheme = "ftps" if self.secure.value & 1 else "ftp"
-        if scheme in ("s3", "s3+http"):
-            scheme = "s3" if self.secure.value & 1 else "s3+http"
+        form = self.form
+        if form is not None and form.plain:
+            scheme = self._ticked if self.secure.value & 1 else form.plain
         directory = self.directory.value.strip()
-        if scheme in ("smb", "s3", "s3+http") and directory and not directory.startswith("/"):
+        rooted = scheme == "smb" or (form is not None and form.rooted)
+        if rooted and directory and not directory.startswith("/"):
             directory = "/" + directory  # the share, the bucket, is the first name
         return ConnectRequest(
             scheme, host, self.user.value.strip() or user, port, directory,

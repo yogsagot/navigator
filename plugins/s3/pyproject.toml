@@ -1,0 +1,28 @@
+# The s3 plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-s3"
+version = "0.1.0"
+description = "Amazon S3 for Navigator: buckets of S3 and compatible endpoints in a panel"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  boto3 speaks S3 (once a dependency of Navigator's own).
+dependencies = ["boto3>=1.34"]
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/s3"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+s3 = "navigator_plugin_s3:S3Plugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_s3*"]
+
+# What is not Python: the manifest, catalogues, help.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]

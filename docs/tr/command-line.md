@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` ve `RIGHT` iki panelin açılacağı dizinlerdir. Biri verilirse iki panel de orada açılır; hiçbiri verilmezse
 ikisi de geçerli dizinde açılır. Her biri diskten başka bir yerin adresi de olabilir; örneğin
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ya da `s3://s3.amazonaws.com/bucket`; bkz.
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ya da `trash:///`; bkz.
 [Disk dışındaki yerler](drives.md).
 
 Komut satırında verilen bir seçenek yalnızca o oturum için geçerlidir. [Ayarların](settings.md) önüne geçer ve

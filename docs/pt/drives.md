@@ -18,7 +18,6 @@ você fez, para conectar de novo; [Conexões](connections.md) descreve a sua cai
 | *SSH (SFTP)*, `Alt+F11` | Um servidor por SSH |
 | *FTP* | Um servidor FTP ou FTPS |
 | *SMB* | Um compartilhamento do Windows |
-| *S3* | Um bucket no S3 ou em um serviço compatível |
 | *Contêiner Docker*, *Contêiner Podman* | Os arquivos dentro de um contêiner em execução |
 | *Dispositivo Android* | Um telefone ou tablet, por `adb` |
 | *Remoto do rclone* | Qualquer remoto configurado no `rclone`, como Google Drive ou Dropbox |

@@ -18,7 +18,6 @@ bağlantıların bir listesini tutar; kutusunu [Bağlantılar](connections.md) a
 | *SSH (SFTP)*, `Alt+F11` | SSH üzerinden bir sunucu |
 | *FTP* | Bir FTP ya da FTPS sunucusu |
 | *SMB* | Bir Windows paylaşımı |
-| *S3* | S3'te ya da uyumlu bir hizmette bir bucket |
 | *Docker kapsayıcısı*, *Podman kapsayıcısı* | Çalışan bir kapsayıcının içindeki dosyalar |
 | *Android aygıtı* | `adb` üzerinden bir telefon ya da tablet |
 | *rclone uzak birimi* | `rclone`'da kurulmuş herhangi bir uzak birim, örneğin Google Drive ya da Dropbox |

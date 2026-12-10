@@ -2483,8 +2483,6 @@ flag = "NL"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows-share)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "NL"
 "rclone has no remote called {host}" = "rclone heeft geen remote met de naam {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone antwoordde niet op {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Geen AWS-gegevens: geef een access key als login, of stel ze in in ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Kan {host} niet bereiken: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} weigerde de AWS-gegevens: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Geen station spreekt {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "NL"
 "{protocol} link" = "{protocol}-link"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/map"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/map"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "NL"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-link ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO-link bewerken ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Versleutelen met ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH-verbinding bewerken (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "NL"
 "SMB link (Windows share)" = "SMB-verbinding (Windows-share)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB-verbinding bewerken (Windows-share)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3-verbinding (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3-verbinding bewerken (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker-container"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "NL"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Uw publieke sleutel op de server zetten (ssh-copy-id), zodat er geen wachtwoord wordt gevraagd"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Sh~a~re/map"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Access ~k~ey"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "NL"
 "Type a container's name, or choose one below" = "Typ de naam van een container, of kies er een hieronder"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id is niet geïnstalleerd (het hoort bij de OpenSSH-client)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Versleutelen met TLS (HTTP~S~)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Versleutelen met TLS (FTP~S~)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "NL"
 "New ~F~TP link..." = "Nieuwe ~F~TP-verbinding..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Nieuwe S~M~B-verbinding (Windows-share)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Nieuwe S~3~-verbinding (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Nieuwe ~D~ocker-containerlink..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "NL"
 "Comms" = "Comm."
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "NL"
 "Wrong passphrase for {key}. Try again:" = "Verkeerde wachtzin voor {key}. Probeer opnieuw:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Wachtzin voor {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Verkeerde geheime sleutel voor {who}. Probeer opnieuw:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Geheime sleutel voor {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Verbinden met {host} via {protocol}"
 # navigator/widgets/shell/shell/links.py:298

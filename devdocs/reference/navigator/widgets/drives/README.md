@@ -21,7 +21,7 @@ A **group**, not a component -- see *Components come in groups* in
 - [`disk_image`](disk_image.md) -- The loop's side of disk images ([`navigator.lib.system.udisks.attach_image()`](../../lib/system/udisks.md#attach_image)): Enter on an `.iso` or `.img` attaches it read-only, mounts what is on it and takes the panel there -- with several file systems, the one chosen from a box -- and *Unmount image* undoes it (`unmount_image()`).
 - [`forwards_dialog`](forwards_dialog/README.md) -- An SSH connection's port forwards: the list (`ForwardsDialog`) and one forward (`ForwardDialog`), from the SSH link manager's *Forwards...*.
 - [`host_key_query`](host_key_query/README.md) -- An unknown server's host key: accept it once, save it, or not connect.
-- [`link_manager`](link_manager/README.md) -- Utilities > SSH, FTP, SMB, S3 and GVfs/KIO link, and Remote shell: one protocol's connection manager each.
+- [`link_manager`](link_manager/README.md) -- Utilities > SSH, FTP, SMB and GVfs/KIO link, a plugin's protocol, and Remote shell: one protocol's connection manager each.
 - [`links_dialog`](links_dialog/README.md) -- Utilities > Saved links: the connection profiles, edited in one box.
 - [`password_dialog`](password_dialog/README.md) -- A server's password or a key's passphrase, masked.
 - [`use_file`](use_file.md) -- The loop's side of `UseFile` ([`navigator.lib.drives.usefile`](../../lib/drives/usefile.md)): fetching under *Reading file*, and offering back what a program changed.

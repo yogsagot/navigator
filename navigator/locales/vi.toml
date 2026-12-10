@@ -2483,8 +2483,6 @@ flag = "VN"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (chia sẻ Windows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "VN"
 "rclone has no remote called {host}" = "rclone không có remote nào tên {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone không trả lời {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Không có thông tin xác thực AWS: hãy nhập access key làm tên đăng nhập, hoặc thiết lập trong ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Không thể tới {host}: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} từ chối thông tin xác thực AWS: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Không có ổ nào hỗ trợ {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "VN"
 "{protocol} link" = "Liên kết {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/dir"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "VN"
 "GVfs/KIO link ({protocol})" = "Liên kết GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Sửa liên kết GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Mã hóa bằng ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Sửa liên kết SSH (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "VN"
 "SMB link (Windows share)" = "Liên kết SMB (chia sẻ Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Sửa liên kết SMB (chia sẻ Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "Liên kết S3 (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Sửa liên kết S3 (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Container Docker"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "VN"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Đặt khóa công khai của bạn lên máy chủ (ssh-copy-id), để không phải nhập mật khẩu"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Sh~a~re/thư mục"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Access ~k~ey"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "VN"
 "Type a container's name, or choose one below" = "Gõ tên một container, hoặc chọn bên dưới"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Chưa cài ssh-copy-id (nó đi kèm OpenSSH client)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Mã hóa bằng TLS (HTTPS) (~y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Mã hóa bằng TLS (FTPS) (~y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "VN"
 "New ~F~TP link..." = "Liên kết ~F~TP mới..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Liên kết S~M~B mới (chia sẻ Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Liên kết S~3~ mới (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Liên kết container ~D~ocker mới..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "VN"
 "Comms" = "KNối"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "VN"
 "Wrong passphrase for {key}. Try again:" = "Sai cụm mật khẩu cho {key}. Thử lại:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Cụm mật khẩu cho {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Sai khóa bí mật cho {who}. Thử lại:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Khóa bí mật cho {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Đang kết nối tới {host} qua {protocol}"
 # navigator/widgets/shell/shell/links.py:298

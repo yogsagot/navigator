@@ -2483,8 +2483,6 @@ flag = "DE"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows-Freigabe)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "DE"
 "rclone has no remote called {host}" = "rclone hat kein Remote namens {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone hat {method} nicht beantwortet"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Keine AWS-Zugangsdaten: geben Sie einen Zugriffsschlüssel als Benutzer an, oder richten Sie sie in ~/.aws ein"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host} nicht erreichbar: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} hat die AWS-Zugangsdaten abgelehnt: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Kein Laufwerk spricht {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "DE"
 "{protocol} link" = "{protocol}-Verbindung"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~F~reigabe/Verz."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~E~ndpunkt"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~Z~ugriffsschlüssel"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/Verz."
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "DE"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-Verbindung ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO-Verbindung bearbeiten ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Mit ~T~LS verschlüsseln (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH-Verbindung bearbeiten (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "DE"
 "SMB link (Windows share)" = "SMB-Verbindung (Windows-Freigabe)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB-Verbindung bearbeiten (Windows-Freigabe)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3-Verbindung (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3-Verbindung bearbeiten (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker-Container"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "DE"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Ihren öffentlichen Schlüssel auf den Server legen (ssh-copy-id), damit kein Passwort abgefragt wird"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Fr~e~igabe/Verz."
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "End~p~unkt"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Zugriffs~s~chlüssel"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "DE"
 "Type a container's name, or choose one below" = "Geben Sie den Namen eines Containers ein oder wählen Sie unten einen"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ist nicht installiert (es gehört zum OpenSSH-Client)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Mit ~T~LS verschlüsseln (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Mit ~T~LS verschlüsseln (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "DE"
 "New ~F~TP link..." = "Neue ~F~TP-Verbindung..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Neue S~M~B-Verbindung (Windows-Freigabe)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Neue S~3~-Verbindung (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Neue ~D~ocker-Container-Verbindung..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "DE"
 "Comms" = "Komm."
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "DE"
 "Wrong passphrase for {key}. Try again:" = "Falsche Passphrase für {key}. Erneut versuchen:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Passphrase für {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Falscher geheimer Schlüssel für {who}. Erneut versuchen:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Geheimer Schlüssel für {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Verbinden mit {host} über {protocol}"
 # navigator/widgets/shell/shell/links.py:298

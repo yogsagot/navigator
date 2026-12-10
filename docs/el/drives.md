@@ -20,7 +20,6 @@
 | *SSH (SFTP)*, `Alt+F11` | Έναν διακομιστή μέσω SSH |
 | *FTP* | Έναν διακομιστή FTP ή FTPS |
 | *SMB* | Ένα κοινόχρηστο στοιχείο των Windows |
-| *S3* | Έναν κάδο (bucket) στο S3 ή σε συμβατή υπηρεσία |
 | *Container Docker*, *Container Podman* | Τα αρχεία μέσα σε ένα container που εκτελείται |
 | *Συσκευή Android* | Ένα τηλέφωνο ή tablet, μέσω `adb` |
 | *Απομακρυσμένο rclone* | Οποιοδήποτε απομακρυσμένο σύστημα έχει ρυθμιστεί στο `rclone`, όπως το Google Drive ή το Dropbox |

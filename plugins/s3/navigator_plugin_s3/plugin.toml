@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "s3"
+name = "Amazon S3"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_s3:S3Plugin"
+description = "Amazon S3 and compatible endpoints (MinIO, Ceph, R2, B2, Wasabi) in a panel: s3:// and s3+http://, through boto3."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/s3"
+license = "MIT"
+category = "files"
+tags = ["s3", "aws", "minio", "cloud", "storage", "buckets"]
+
+# What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys (its saved links are Navigator's).
+[data]
+settings = false
+tables = false
+keybindings = false

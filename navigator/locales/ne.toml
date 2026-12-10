@@ -2483,8 +2483,6 @@ flag = "NP"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "SMB (Windows सेयर)(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "NP"
 "rclone has no remote called {host}" = "rclone मा {host} नामको रिमोट छैन"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone ले {method} को जवाफ दिएन"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "AWS प्रमाणपत्र छैन: पहुँच कुञ्जी लगइनको रूपमा दिनुहोस्, वा ~/.aws मा सेट गर्नुहोस्"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host} पुग्न सकिँदैन: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} ले AWS प्रमाणपत्र अस्वीकार गर्यो: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "कुनै ड्राइभले {scheme}:// बुझ्दैन"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "NP"
 "{protocol} link" = "{protocol} लिङ्क"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "सेयर/फोल्डर(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "इन्डपोइन्ट(~E~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "पहुँच कुञ्जी(~A~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "बकेट/फोल्डर(~B~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "कन्टेनर(~C~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "NP"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO लिङ्क ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO लिङ्क सम्पादन ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "TLS (HTTPS) ले इन्क्रिप्ट(~T~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH लिङ्क सम्पादन (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "NP"
 "SMB link (Windows share)" = "SMB लिङ्क (Windows सेयर)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB लिङ्क सम्पादन (Windows सेयर)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3 लिङ्क (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3 लिङ्क सम्पादन (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker कन्टेनर"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "NP"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "तपाईंको सार्वजनिक कुञ्जी सर्भरमा राख्नुहोस् (ssh-copy-id), ताकि पासवर्ड नसोधियोस्"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "सेयर/फोल्डर(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "इन्डपोइन्ट(~P~)"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "पहुँच कुञ्जी(~K~)"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "कन्टेनर(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "NP"
 "Type a container's name, or choose one below" = "कन्टेनरको नाम टाइप गर्नुहोस्, वा तलबाट छान्नुहोस्"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id स्थापना गरिएको छैन (OpenSSH क्लाइन्टसँग आउँछ)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "TLS (HTTPS) ले इन्क्रिप्ट(~Y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS (FTPS) ले इन्क्रिप्ट(~Y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "NP"
 "New ~F~TP link..." = "नयाँ FTP लिङ्क(~F~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "नयाँ SMB लिङ्क (Windows सेयर)(~M~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "नयाँ S3 लिङ्क (Amazon S3)(~3~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "नयाँ Docker कन्टेनर लिङ्क(~D~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "NP"
 "Comms" = "सञ्चार"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "NP"
 "Wrong passphrase for {key}. Try again:" = "{key} को पासफ्रेज गलत। फेरि प्रयास गर्नुहोस्:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} को पासफ्रेज:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "{who} को गोप्य कुञ्जी गलत। फेरि प्रयास गर्नुहोस्:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "{who} को गोप्य कुञ्जी:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol} मार्फत {host} मा जोडिँदै"
 # navigator/widgets/shell/shell/links.py:298

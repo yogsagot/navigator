@@ -2483,8 +2483,6 @@ flag = "ES"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows partekatzea)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "ES"
 "rclone has no remote called {host}" = "rclone-k ez du {host} izeneko urrunekorik"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone-k ez dio {method}-ri erantzun"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Ez dago AWS kredentzialik: eman sarbide-gako bat saio-izen gisa, edo ezarri ~/.aws-en"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Ezin da {host} atzitu: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host}(e)k AWS kredentzialak baztertu ditu: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ez dago {scheme}:// erabiltzen duen unitaterik"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "ES"
 "{protocol} link" = "{protocol} esteka"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~artekatzea/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~S~arbide-gakoa"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/dir"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~E~dukiontzia"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "ES"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO esteka ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Editatu GVfs/KIO esteka ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Zifratu ~T~LS bidez (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Editatu SSH esteka (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "ES"
 "SMB link (Windows share)" = "SMB esteka (Windows partekatzea)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Editatu SMB esteka (Windows partekatzea)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3 esteka (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Editatu S3 esteka (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker edukiontzia"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "ES"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Jarri zure gako publikoa zerbitzarian (ssh-copy-id), pasahitzik eska ez dezan"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "P~a~rtekatzea/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Sarbide-~g~akoa"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "~E~dukiontzia"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "ES"
 "Type a container's name, or choose one below" = "Idatzi edukiontzi baten izena, edo aukeratu bat behean"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ez dago instalatuta (OpenSSH bezeroarekin dator)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Zifratu TLS ~b~idez (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Zifratu TLS ~b~idez (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "ES"
 "New ~F~TP link..." = "~F~TP esteka berria..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "S~M~B esteka berria (Windows partekatzea)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "S~3~ esteka berria (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "~D~ocker edukiontzi-esteka berria..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "ES"
 "Comms" = "Komun"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "ES"
 "Wrong passphrase for {key}. Try again:" = "{key}(r)en pasaesaldi okerra. Saiatu berriro:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key}(r)en pasaesaldia:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "{who}(r)en gako sekretu okerra. Saiatu berriro:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "{who}(r)en gako sekretua:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{host}(e)ra konektatzen {protocol} bidez"
 # navigator/widgets/shell/shell/links.py:298

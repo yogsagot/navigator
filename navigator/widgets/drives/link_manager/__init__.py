@@ -1,4 +1,4 @@
-"""Utilities > SSH, FTP, SMB, S3 and GVfs/KIO link, and Remote shell: one
+"""Utilities > SSH, FTP, SMB and GVfs/KIO link, a plugin's protocol, and Remote shell: one
 protocol's connection manager each."""
 
 from navigator.widgets.drives.link_manager.link_manager import (

@@ -2483,8 +2483,6 @@ flag = "IS"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows-deild)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "IS"
 "rclone has no remote called {host}" = "rclone hefur engan fjarstað sem heitir {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone svaraði ekki {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Engin AWS-auðkenni: gefðu aðgangslykil sem notanda, eða settu þau upp í ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Næst ekki í {host}: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} hafnaði AWS-auðkennunum: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ekkert drif talar {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "IS"
 "{protocol} link" = "{protocol}-tenging"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~D~eild/mappa"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/mappa"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~G~ámur"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "IS"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-tenging ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Breyta GVfs/KIO-tengingu ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Dulkóða með ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Breyta SSH-tengingu (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "IS"
 "SMB link (Windows share)" = "SMB-tenging (Windows-deild)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Breyta SMB-tengingu (Windows-deild)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3-tenging (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Breyta S3-tengingu (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker-gámur"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "IS"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Settu dreifilykilinn þinn á þjóninn (ssh-copy-id), svo ekki sé spurt um lykilorð"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "~D~eild/mappa"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Access ~k~ey"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "~G~ámur"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "IS"
 "Type a container's name, or choose one below" = "Sláðu inn heiti gáms, eða veldu einn hér fyrir neðan"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id er ekki uppsett (það fylgir OpenSSH-biðlaranum)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "~D~ulkóða með TLS (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "~D~ulkóða með TLS (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "IS"
 "New ~F~TP link..." = "Ný ~F~TP-tenging..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Ný S~M~B-tenging (Windows-deild)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Ný S~3~-tenging (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Ný tenging ~D~ocker-gáms..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "IS"
 "Comms" = "Samsk."
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "IS"
 "Wrong passphrase for {key}. Try again:" = "Rangur lykilfrasi fyrir {key}. Reyndu aftur:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Lykilfrasi fyrir {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Rangur leynilykill fyrir {who}. Reyndu aftur:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Leynilykill fyrir {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Tengist {host} um {protocol}"
 # navigator/widgets/shell/shell/links.py:298

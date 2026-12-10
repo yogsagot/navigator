@@ -19,7 +19,6 @@ kapcsolatokról, hogy újra csatlakozhasson; a párbeszédablakát a [Kapcsolato
 | *SSH (SFTP)*, `Alt+F11` | Egy kiszolgálót SSH-n át |
 | *FTP* | Egy FTP- vagy FTPS-kiszolgálót |
 | *SMB* | Egy Windows-megosztást |
-| *S3* | Egy tárolót (bucket) az S3-ban vagy egy kompatibilis szolgáltatásban |
 | *Docker-konténer*, *Podman-konténer* | Egy futó konténer fájljait |
 | *Android-eszköz (adb)* | Egy telefont vagy táblagépet `adb`-n át |
 | *rclone távoli* | Bármely `rclone`-ban beállított távoli tárolót, például a Google Drive-ot vagy a Dropboxot |

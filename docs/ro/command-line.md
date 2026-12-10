@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` și `RIGHT` sunt directoarele pe care se deschid cele două panouri. Cu unul singur, ambele panouri se deschid
 acolo; fără niciunul, ambele se deschid în directorul curent. Oricare dintre ele poate fi adresa unui loc din afara
-discului, de exemplu `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` sau `s3://s3.amazonaws.com/bucket`;
+discului, de exemplu `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` sau `trash:///`;
 vedeți [Locuri din afara discului](drives.md).
 
 O opțiune dată în linia de comandă este valabilă doar pentru acea sesiune. Ea are prioritate față de

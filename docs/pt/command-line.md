@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` e `RIGHT` são os diretórios em que os dois painéis abrem. Com um só, os dois painéis abrem nele; sem nenhum,
 os dois abrem no diretório atual. Qualquer um deles pode ser o endereço de um lugar que não seja o disco, como
-`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ou `s3://s3.amazonaws.com/bucket`; veja
+`sftp://user@host/dir`, `ftp://host/`, `smb://host/share` ou `trash:///`; veja
 [Lugares além do disco](drives.md).
 
 Uma opção dada na linha de comando vale só para aquela sessão. Ela prevalece sobre as

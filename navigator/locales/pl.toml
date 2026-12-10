@@ -2483,8 +2483,6 @@ flag = "PL"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (udział Windows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "PL"
 "rclone has no remote called {host}" = "rclone nie ma zdalnego o nazwie {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone nie odpowiedział na {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Brak poświadczeń AWS: podaj klucz dostępu jako login lub skonfiguruj je w ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Brak połączenia z {host}: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} odrzucił poświadczenia AWS: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Żaden dysk nie obsługuje {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "PL"
 "{protocol} link" = "Połączenie {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~U~dział/katalog"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "Klucz ~d~ostępu"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/katalog"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "Kontene~r~"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "PL"
 "GVfs/KIO link ({protocol})" = "Połączenie GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Edytuj połączenie GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Szyfruj ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Edytuj połączenie SSH (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "PL"
 "SMB link (Windows share)" = "Połączenie SMB (udział Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Edytuj połączenie SMB (udział Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "Połączenie S3 (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Edytuj połączenie S3 (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Kontener Docker"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "PL"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Umieść swój klucz publiczny na serwerze (ssh-copy-id), aby nie pytać o hasło"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Udzi~a~ł/katalog"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "~E~ndpoint"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Klucz ~d~ostępu"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Kontene~r~"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "PL"
 "Type a container's name, or choose one below" = "Podaj nazwę kontenera lub wybierz poniżej"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id nie jest zainstalowany (jest częścią klienta OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Szy~f~ruj TLS (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Szy~f~ruj TLS (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "PL"
 "New ~F~TP link..." = "Nowe połączenie ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Nowe połączenie S~M~B (udział Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Nowe połączenie S~3~ (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Nowe połączenie z kontenerem ~D~ocker..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "PL"
 "Comms" = "Komun."
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "PL"
 "Wrong passphrase for {key}. Try again:" = "Błędne hasło dla {key}. Spróbuj ponownie:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Hasło dla {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Błędny klucz tajny dla {who}. Spróbuj ponownie:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Klucz tajny dla {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Łączenie z {host} przez {protocol}"
 # navigator/widgets/shell/shell/links.py:298

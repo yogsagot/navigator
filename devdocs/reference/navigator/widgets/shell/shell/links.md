@@ -46,14 +46,6 @@ async def on_smb_link(event: SmbLink) -> bool
 Utilities > *SMB link*: a Windows or Samba share asked for, and the active panel sent there
 ([`navy_link()`](#linksnavy_link)).
 
-#### `Links.on_s3_link()`
-
-```python
-async def on_s3_link(event: S3Link) -> bool
-```
-
-Utilities > *S3 link*: an S3 endpoint asked for, and the active panel sent there ([`navy_link()`](#linksnavy_link)).
-
 #### `Links.on_gvfs_link()`
 
 ```python
@@ -132,8 +124,8 @@ if *Keep* was ticked.  True once the panel is there.
 async def link_manager(panel: Any, family: str) -> bool
 ```
 
-Utilities > *SSH link*, *FTP link*, *SMB link*, *S3 link* and
-*GVfs/KIO link*: *family*'s connection manager (`LinkManagerDialog`),
+Utilities > *SSH link*, *FTP link*, *SMB link*, *GVfs/KIO link* and a
+plugin's protocol: *family*'s connection manager (`LinkManagerDialog`),
 and *panel* sent where *Connect* says.  True once the panel is there.
 
 #### `Links.gvfs_link()`

@@ -17,7 +17,6 @@ zip や tar ファイルなどのアーカイブ上で `Enter` を押すと、�
 | *SSH (SFTP)*, `Alt+F11` | SSH 経由のサーバー |
 | *FTP* | FTP または FTPS サーバー |
 | *SMB* | Windows の共有 |
-| *S3* | S3 または互換サービスのバケット |
 | *Docker コンテナ*, *Podman コンテナ* | 実行中のコンテナ内のファイル |
 | *Android デバイス* | `adb` 経由のスマートフォンやタブレット |
 | *rclone リモート* | Google Drive や Dropbox など、`rclone` で設定した任意のリモート |

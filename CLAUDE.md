@@ -33,8 +33,8 @@ layered in three parts, each depending only on the one below:
 `from navigator.__main__ import Panel` would import a second copy with a second `Panel` class. A widget a document
 names has to be importable by its own name.
 
-Drives (`navigator/lib/drives/`, DN's `TDrive`) put a panel on the disk, on a server over SFTP, FTP/FTPS, SMB or S3
-(Utilities > Link > SSH (SFTP), Alt+F11; FTP; SMB; S3), inside a running Docker or Podman container or on an Android device over adb
+Drives (`navigator/lib/drives/`, DN's `TDrive`) put a panel on the disk, on a server over SFTP, FTP/FTPS or SMB
+(Utilities > Link > SSH (SFTP), Alt+F11; FTP; SMB), inside a running Docker or Podman container or on an Android device over adb
 (`docker://`, `podman://`, `adb://`; Utilities > Link > Docker container, Podman container, Android device -- every step a `docker
 exec`/`adb shell` process, `navigator/lib/drives/execdrive.py`; Utilities > Remote shell > ... opens a shell there), on any remote `rclone config` has set up (`rclone://REMOTE/path`,
 Utilities > Link > rclone remote: Google Drive, OneDrive, Dropbox and some seventy more, through one `rclone rcd` a
@@ -47,11 +47,11 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 ## Environment and commands
 
 - Python 3.12, virtualenv at `venv/` (not tracked): `source venv/bin/activate`
-- Ten run-time dependencies, all pure Python: `pyte`, the VT emulator behind `navkit/console.py`, which is what
+- Nine run-time dependencies, all pure Python: `pyte`, the VT emulator behind `navkit/console.py`, which is what
   makes Ctrl+O possible at all, `pygments`, the lexers behind syntax highlighting (`navigator/lib/highlight/__init__.py`),
   `watchdog`, which tells a panel its directory changed on disk (`navigator/lib/system/dirwatch.py`), `markdown-it-py`
   and `docutils`, which read Markdown and reStructuredText for F3's View > *Markup view* (HTML is the stdlib's
-  `html.parser`), `pypdf`, which reads a PDF's text for the same view, `boto3`, the S3 drive, and `python-bidi` (held
+  `html.parser`), `pypdf`, which reads a PDF's text for the same view, and `python-bidi` (held
   below 0.5, the last pure-Python release) with `arabic-reshaper`, which lay out Hebrew and Arabic (`navkit/bidi.py`), and
   `PyYAML`, which reads YAML for F3's structured view (`navigator/lib/viewer/structured.py`) —
   install them with `./venv/bin/pip install -r requirements.txt`. Everything else is stdlib. Test tooling lives in `requirements-dev.txt`: `./venv/bin/pip install -r requirements-dev.txt`
@@ -72,8 +72,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   keyring*) and `navigator-fm[images]` (Pillow, compiled: F3 and Ctrl+Q show pictures on a kitty or sixel terminal;
   without it only a PNG on kitty -- `navigator-viewer` skill); FTP is the standard library's. `requirements-dev.txt`
   adds paramiko, pyftpdlib, moto and Pillow, so
-  `tests/test_sftp.py`, `tests/test_ftp.py` and `tests/test_s3.py` run (else they are skipped). `nav
-  sftp://user@host/dir` (or `ftp://`, `smb://host/share`, `s3://s3.amazonaws.com/bucket`) opens a side there
+  `tests/test_sftp.py`, `tests/test_ftp.py` and `plugins/s3/tests` run (else they are skipped). `nav
+  sftp://user@host/dir` (or `ftp://`, `smb://host/share`) opens a side there
   (`navigator-drives` skill)
 - Plugins from the command line: `./venv/bin/python -m navigator plugin {list,info,search,install,update,remove,enable,disable,new,check}`
   (`navigator/lib/plugins/cli.py`; only those verbs after `plugin`, so `nav plugin` alone still opens a directory of that
@@ -89,6 +89,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   (Dolphin's `user.xdg.tags` in the panels: mark, column, order, Tag..., Find by tag), `photos` (EXIF columns,
   rename by date taken, transform pictures; Pillow), `k8s` (Kubernetes pods as `k8s://`, `kubectl exec`),
   `assistant` (Claude explains files, writes commands and commit messages; the `anthropic` SDK),
+  `s3` (Amazon S3 and compatible endpoints as `s3://`/`s3+http://`; boto3 -- Navigator's own drive until
+  2026-12-10, its link manager the generic one read through a `sessions.LinkForm`),
   `mail` (`.eml`/`.mbox` as archives), `snapshots` (previous versions from snapper/Timeshift/ZFS/NetApp),
   `vcs` (hg/svn/jj status letters), `packages` (owning package column, `pkg://` drive),
   `pdftools` (merge, split, extract, rotate, encrypt PDFs), `music` (song tag columns, rename by and edit tags;

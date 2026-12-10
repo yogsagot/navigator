@@ -15,7 +15,6 @@ Paneeli voi näyttää muutakin kuin levysi hakemistot. Missä tahansa se onkin,
 | *SSH (SFTP)*, `Alt+F11` | Palvelimeen SSH:n kautta |
 | *FTP* | FTP- tai FTPS-palvelimeen |
 | *SMB* | Windows-jakoon |
-| *S3* | S3:n tai yhteensopivan palvelun säilöön |
 | *Docker-säiliö*, *Podman-säiliö* | Käynnissä olevan säiliön tiedostoihin |
 | *Android-laite* | Puhelimeen tai tablettiin `adb`:n kautta |
 | *rclone-etäkohde* | Mihin tahansa `rclone`ssa määritettyyn etäkohteeseen, kuten Google Driveen tai Dropboxiin |

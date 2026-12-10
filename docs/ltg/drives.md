@@ -15,7 +15,6 @@ Paneļs var ruodeit vairuok nakai tikai jiusu diska direktorejis. Kur tys nabyut
 | *SSH (SFTP)*, `Alt+F11` | Serveri, lītojūt SSH |
 | *FTP* | FTP voi FTPS serveri |
 | *SMB* | Windows kūplītuošonys mapi |
-| *S3* | S3 voi sadereiga pakolpuojuma kausu |
 | *Docker konteiners*, *Podman konteiners* | Failus dorbuojūšā konteinerā |
 | *Android īreice* | Tolruni voi planšeti, lītojūt `adb` |
 | *rclone kruotuve* | Jebkaidu `rclone` īstatātū attuoli, piemāram Google Drive voi Dropbox |

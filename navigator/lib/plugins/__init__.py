@@ -428,7 +428,7 @@ class Host:
                         as_written: bool = False, caption: str = "", connect: Callable[..., Any] | None = None,
                         edit: Callable[..., Any] | None = None, shell: Callable[[Any], list[str]] | None = None,
                         manager: bool = False, closes: Callable[[int], bool] | None = None,
-                        live: Callable[[], list[Any]] | None = None) -> None:
+                        live: Callable[[], list[Any]] | None = None, form: Any = None) -> None:
         """``scheme://`` places are connections made by *module* (its name, or
         the module: ``available() -> str | None`` and ``connect(site, answers) ->
         Drive``).  The scheme is global (``ValueError`` for one in use).
@@ -448,12 +448,17 @@ class Host:
         unless 255, ``ssh``'s failure).  ``live() -> [(caption,
         profiles.Entry)]``, with *manager*, run on a thread, lists what is
         there to connect to now under the saved links, as Docker's running
-        containers are.  See :func:`navigator.lib.drives.sessions.register_scheme`."""
+        containers are.  *form*, with *manager*, a
+        ``navigator.lib.drives.sessions.LinkForm``: how the generic boxes read
+        its lines -- a TLS box choosing between it and a *plain* scheme, the
+        lines' captions, the host to start from, the password's question.
+        See :func:`navigator.lib.drives.sessions.register_scheme`."""
         from navigator.lib.drives import sessions
 
         sessions.register_scheme(scheme, getattr(module, "__name__", module), sign=sign, name=name, hint=hint,
                                  as_written=as_written, caption=caption, connect=connect, owner=self.name,
-                                 edit=edit, shell=shell, manager=manager, closes=closes, live=live)
+                                 edit=edit, shell=shell, manager=manager, closes=closes, live=live,
+                                 form=form)
         self.on_close(lambda: sessions.unregister_scheme(scheme))
 
     def register_archive_reader(self, kind: str, sniff: Callable[[Any, bytes], bool],

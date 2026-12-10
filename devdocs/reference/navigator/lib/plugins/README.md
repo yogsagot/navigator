@@ -306,7 +306,7 @@ prefix they are named under, [`help_prefix`](#hosthelp_prefix).
 #### `Host.register_scheme()`
 
 ```python
-def register_scheme(scheme: str, module: Any, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False, closes: Callable[[int], bool] | None=None, live: Callable[[], list[Any]] | None=None) -> None
+def register_scheme(scheme: str, module: Any, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False, closes: Callable[[int], bool] | None=None, live: Callable[[], list[Any]] | None=None, form: Any=None) -> None
 ```
 
 `scheme://` places are connections made by *module* (its name, or
@@ -328,7 +328,11 @@ bool`` says whether that shell's window closes when it ends so (else
 unless 255, `ssh`'s failure).  ``live() -> [(caption,
 profiles.Entry)]``, with *manager*, run on a thread, lists what is
 there to connect to now under the saved links, as Docker's running
-containers are.  See [`navigator.lib.drives.sessions.register_scheme()`](../drives/sessions.md#register_scheme).
+containers are.  *form*, with *manager*, a
+`navigator.lib.drives.sessions.LinkForm`: how the generic boxes read
+its lines -- a TLS box choosing between it and a *plain* scheme, the
+lines' captions, the host to start from, the password's question.
+See [`navigator.lib.drives.sessions.register_scheme()`](../drives/sessions.md#register_scheme).
 
 #### `Host.register_archive_reader()`
 

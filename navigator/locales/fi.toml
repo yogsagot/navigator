@@ -2483,8 +2483,6 @@ flag = "FI"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows-jako)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "FI"
 "rclone has no remote called {host}" = "rclonella ei ole etäkohdetta nimeltä {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone ei vastannut kutsuun {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Ei AWS-tunnuksia: anna käyttöavain käyttäjätunnuksena tai määritä ne hakemistoon ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host} ei ole tavoitettavissa: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} hylkäsi AWS-tunnukset: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Mikään asema ei puhu {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "FI"
 "{protocol} link" = "{protocol}-yhteys"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~J~ako/hak."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~P~äätepiste"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~K~äyttöavain"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/hak."
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~S~äiliö"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "FI"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-yhteys ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Muokkaa GVfs/KIO-yhteyttä ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Salaa ~T~LS:llä (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Muokkaa SSH-yhteyttä (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "FI"
 "SMB link (Windows share)" = "SMB-yhteys (Windows-jako)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Muokkaa SMB-yhteyttä (Windows-jako)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3-yhteys (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Muokkaa S3-yhteyttä (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker-säiliö"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "FI"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Laita julkinen avaimesi palvelimelle (ssh-copy-id), jottei salasanaa kysytä"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "J~a~ko/hak."
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "Pää~t~episte"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Käyttö~a~vain"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "S~ä~iliö"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "FI"
 "Type a container's name, or choose one below" = "Kirjoita säiliön nimi tai valitse alta"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ei ole asennettu (se tulee OpenSSH-asiakkaan mukana)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Sal~a~a TLS:llä (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Sal~a~a TLS:llä (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "FI"
 "New ~F~TP link..." = "Uusi ~F~TP-yhteys..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Uusi S~M~B-yhteys (Windows-jako)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Uusi S~3~-yhteys (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Uusi ~D~ocker-säiliön yhteys..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "FI"
 "Comms" = "Yhteys"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "FI"
 "Wrong passphrase for {key}. Try again:" = "Väärä salalause avaimelle {key}. Yritä uudelleen:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Avaimen {key} salalause:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Väärä salainen avain käyttäjälle {who}. Yritä uudelleen:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Käyttäjän {who} salainen avain:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Yhdistetään palvelimeen {host} protokollalla {protocol}"
 # navigator/widgets/shell/shell/links.py:298

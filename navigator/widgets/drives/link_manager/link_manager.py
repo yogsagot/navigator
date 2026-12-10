@@ -14,9 +14,10 @@ Leaving a changed connection asks whether to save it.  *Connect* answers a
 :class:`~navigator.widgets.drives.connect_dialog.ConnectRequest`, Cancel None.
 
 What differs between protocols is :data:`FAMILIES`' and :meth:`LinkManagerDialog._dress`'s:
-the schemes listed, the captions, the TLS box (FTP's ``ftps``, S3's
-``s3``/``s3+http``), S3's endpoint to start from, the share or bucket as the
-first name of SMB's and S3's directory, and GVfs/KIO's single URI line.
+the schemes listed, the captions, the TLS box (FTP's ``ftps``), the share as
+the first name of SMB's directory, and GVfs/KIO's single URI line.  A
+plugin's protocol says the same through its ``sessions.LinkForm`` (S3's
+``s3``/``s3+http``, its endpoint to start from, the bucket).
 
 A *live* family -- Docker's, Podman's, Android's -- lists below its kept
 connections what is there now: the containers running, the devices
@@ -52,7 +53,7 @@ class Family:
     """One protocol's manager: what it lists and how its lines read."""
 
     #: The family's name, its menu item's scheme: ``sftp``, ``ftp``, ``smb``,
-    #: ``s3`` or ``gvfs``.
+    #: ``gvfs`` or a plugin's.
     key: str
     #: The schemes it lists and writes; GVfs/KIO's are the backend's (:func:`schemes_of`).
     schemes: tuple[str, ...] = ()
@@ -64,6 +65,8 @@ class Family:
     history: str = ""
     #: What is there now is listed under the kept connections (:func:`live_targets`).
     live: bool = False
+    #: A plugin's protocol's ``sessions.LinkForm``: its lines' captions, the host to start from.
+    form: Any = None
 
 
 #: Every family, by its key.
@@ -71,7 +74,6 @@ FAMILIES: dict[str, Family] = {
     "sftp": Family("sftp", ("sftp",), history="ssh"),
     "ftp": Family("ftp", ("ftp", "ftps"), secure=("ftps", "ftp"), history="ftp"),
     "smb": Family("smb", ("smb",), rooted=True, history="smb"),
-    "s3": Family("s3", ("s3", "s3+http"), secure=("s3", "s3+http"), rooted=True, history="s3"),
     "gvfs": Family("gvfs", history="gvfs"),
     "docker": Family("docker", ("docker",), history="docker", live=True),
     "podman": Family("podman", ("podman",), history="podman", live=True),
@@ -84,16 +86,21 @@ FAMILIES: dict[str, Family] = {
 LIVE_PROVIDERS: dict[str, Any] = {}
 
 
-def add_family(scheme: str, owner: str = "", *, live: Any = None) -> Family:
+def add_family(scheme: str, owner: str = "", *, live: Any = None, form: Any = None) -> Family:
     """A plugin's protocol's manager (``sessions.register_scheme(manager=True)``):
     the generic one -- host, login, port, directory -- listing and writing the
     *scheme*'s saved links, its lines' histories its own.  With *live* --
     ``live() -> [(caption, Entry)]`` -- a live family, as Docker's is: what is
-    there now listed under them (:func:`live_targets`).  Taken away by
-    :func:`remove_family`."""
+    there now listed under them (:func:`live_targets`).  With *form* -- a
+    ``sessions.LinkForm`` -- its TLS box, rooted directory and captions.
+    Taken away by :func:`remove_family`."""
     if scheme in FAMILIES:
         raise ValueError(f"there is a link manager for {scheme!r} already")
-    FAMILIES[scheme] = Family(scheme, (scheme,), history=f"plugin_{scheme}", live=live is not None)
+    plain = form.plain if form is not None else ""
+    FAMILIES[scheme] = Family(scheme, (scheme, plain) if plain else (scheme,),
+                              secure=(scheme, plain) if plain else None,
+                              rooted=bool(form is not None and form.rooted),
+                              history=f"plugin_{scheme}", live=live is not None, form=form)
     if live is not None:
         LIVE_PROVIDERS[scheme] = live
     return FAMILIES[scheme]
@@ -191,8 +198,8 @@ def unique_name(base: str, taken: set[str]) -> str:
 
 
 class LinkManagerDialog(Dialog):
-    """Utilities > *SSH link*, *FTP link*, *SMB link*, *S3 link*, *GVfs/KIO link*
-    and *Remote shell*: one protocol's connection manager."""
+    """Utilities > *SSH link*, *FTP link*, *SMB link*, *GVfs/KIO link*, a
+    plugin's protocol and *Remote shell*: one protocol's connection manager."""
 
     def __init__(self, entries: list[Entry] | None = None, *, family: str = "sftp", mode: str = "panel",
                  missing: str | None = None, **kwargs: Any) -> None:
@@ -270,13 +277,17 @@ class LinkManagerDialog(Dialog):
             self.missing.y, self.missing.height = 15, 1
         if key == "smb":
             self.directory.label_text = tr("Sh~a~re/dir")
-        if key == "s3":
-            self.host.label_text = tr("End~p~oint")
-            self.user.label_text = tr("Access ~k~ey")
-            self.directory.label_text = tr("~B~ucket/dir")
+        form = self.family.form
+        if form is not None:
+            # A plugin's protocol: its captions (translated by the plugin), its unused lines hidden.
+            lines = {"host": self.host, "user": self.user, "port": self.port, "directory": self.directory}
+            for name, caption in form.labels.items():
+                lines[name].label_text = caption
+            for name in form.hidden:
+                lines[name].visible = False
         if self.family.secure is not None:
             self.secure.visible = True
-            self.secure.items = [tr("Encr~y~pt with TLS (HTTPS)") if key == "s3" else tr("Encr~y~pt with TLS (FTPS)")]
+            self.secure.items = [form.tls if form is not None and form.tls else tr("Encr~y~pt with TLS (FTPS)")]
         if key in ("docker", "podman"):
             # Letters free in the box: ~C~onnect has C, ~D~irectory D.
             self.host.label_text = tr("Cont~a~iner")
@@ -313,13 +324,12 @@ class LinkManagerDialog(Dialog):
                 else tr("For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/"))
 
     def _blank(self) -> Entry:
-        """The lines of a connection not yet written: S3's endpoint, and the
-        TLS box ticked where the protocol has one -- what ``ConnectDialog``
-        started from."""
-        if self.family.key == "s3":
-            from navigator.lib.drives.s3 import AWS_HOST
-
-            return Entry("", "s3", AWS_HOST)
+        """The lines of a connection not yet written: a plugin's host to
+        start from (S3's endpoint), and the TLS box ticked where a plugin's
+        protocol has one -- what ``ConnectDialog`` started from."""
+        form = self.family.form
+        if form is not None:
+            return Entry("", self.family.key, form.start)
         scheme = self.family.secure[1] if self.family.key == "ftp" else self.family.key
         return Entry("", "" if self.family.key == "gvfs" else scheme, "")
 

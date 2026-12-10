@@ -18,7 +18,6 @@ tilkoblingene du har gjort, slik at du kan koble til igjen; [Tilkoblinger](conne
 | *SSH (SFTP)*, `Alt+F11` | En server over SSH |
 | *FTP* | En FTP- eller FTPS-server |
 | *SMB* | En Windows-deling |
-| *S3* | En bøtte i S3 eller en kompatibel tjeneste |
 | *Docker-container*, *Podman-container* | Filene inni en container som kjører |
 | *Android-enhet* | En telefon eller et nettbrett, over `adb` |
 | *rclone-fjern* | Hvilken som helst fjern som er satt opp i `rclone`, for eksempel Google Drive eller Dropbox |

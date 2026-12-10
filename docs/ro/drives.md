@@ -18,7 +18,6 @@ conexiunilor pe care le-ați făcut, pentru reconectare; [Conexiuni](connections
 | *SSH (SFTP)*, `Alt+F11` | Un server prin SSH |
 | *FTP* | Un server FTP sau FTPS |
 | *SMB* | O partajare Windows |
-| *S3* | Un bucket în S3 sau într-un serviciu compatibil |
 | *Container Docker*, *Container Podman* | Fișierele dintr-un container care rulează |
 | *Dispozitiv Android* | Un telefon sau o tabletă, prin `adb` |
 | *Distanță rclone* | Orice locație la distanță configurată în `rclone`, cum ar fi Google Drive sau Dropbox |

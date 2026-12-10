@@ -2483,8 +2483,6 @@ flag = "UA"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (спільна тека Windows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "UA"
 "rclone has no remote called {host}" = "У rclone немає сховища з назвою {host}"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone не відповів на {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Немає облікових даних AWS: укажіть ключ доступу як логін або налаштуйте їх у ~/.aws"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Немає зв'язку з {host}: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} відхилив облікові дані AWS: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Немає диска, що розуміє {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "UA"
 "{protocol} link" = "Зв'язок {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Р~есурс/каталог"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~Т~очка доступу"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~К~люч доступу"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~Б~акет/каталог"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "Конт~е~йнер"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "UA"
 "GVfs/KIO link ({protocol})" = "Зв'язок через GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Змінити зв'язок через GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "~Ш~ифрувати TLS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Змінити зв'язок через SSH (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "UA"
 "SMB link (Windows share)" = "Зв'язок через SMB (спільна тека Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Змінити зв'язок через SMB (спільна тека Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "Зв'язок через S3 (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Змінити зв'язок через S3 (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Контейнер Docker"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "UA"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Розмістити ваш відкритий ключ на сервері (ssh-copy-id), щоб пароль більше не питався"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "~Р~есурс/каталог"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "Точка ~д~оступу"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Кл~ю~ч доступу"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Конте~й~нер"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "UA"
 "Type a container's name, or choose one below" = "Введіть ім'я контейнера чи виберіть нижче"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id не встановлено (він входить до клієнта OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "~Ш~ифрувати (TLS, HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "~Ш~ифрувати (TLS, FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "UA"
 "New ~F~TP link..." = "Новий зв'язок через ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Новий зв'язок через S~M~B (спільна тека Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Новий зв'язок через S~3~ (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Новий зв'язок із контейнером ~D~ocker..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "UA"
 "Comms" = "Зв'язок"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "UA"
 "Wrong passphrase for {key}. Try again:" = "Неправильна фраза-пароль для {key}. Спробуйте ще раз:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Фраза-пароль для {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Неправильний секретний ключ для {who}. Спробуйте ще раз:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Секретний ключ для {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "З'єднання з {host} через {protocol}"
 # navigator/widgets/shell/shell/links.py:298

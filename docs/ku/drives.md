@@ -18,7 +18,6 @@ da ku dîsa girê bidî; [Girêdan](connections.md) qutiya wê vedibêje.
 | *SSH (SFTP)*, `Alt+F11` | Serverekî bi SSH |
 | *FTP* | Serverekî FTP an FTPS |
 | *SMB* | Parvekirineke Windows |
-| *S3* | Bucketeke di S3 an karûbarekî lihevhatî de |
 | *Konteynera Docker*, *Konteynera Podman* | Pelên di hundirê konteynerekî dixebite de |
 | *Amûra Android* | Telefon an tablet, bi `adb` |
 | *Depoya dûr a rclone* | Her depoya dûr a ku di `rclone` de hatiye sazkirin, wekî Google Drive an Dropbox |

@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` un `RIGHT` ir direktorijas, kurās atveras abi paneļi. Ja dota viena, abi paneļi atveras tajā; ja neviena —
 abi atveras pašreizējā direktorijā. Jebkura var būt vietas ārpus diska adrese, piemēram, `sftp://user@host/dir`,
-`ftp://host/`, `smb://host/share` vai `s3://s3.amazonaws.com/bucket`; skatiet [Vietas ārpus diska](drives.md).
+`ftp://host/`, `smb://host/share` vai `trash:///`; skatiet [Vietas ārpus diska](drives.md).
 
 Komandrindā dota opcija ir spēkā tikai šai sesijai. Tā ir svarīgāka par [iestatījumiem](settings.md) un nekad
 netiek tajos ierakstīta.

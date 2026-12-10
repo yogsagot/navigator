@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 `LEFT` dan `RIGHT` adalah direktori tempat kedua panel dibuka. Dengan satu direktori, kedua panel dibuka di sana;
 tanpa direktori, keduanya dibuka di direktori saat ini. Masing-masing dapat berupa alamat tempat selain disk,
-misalnya `sftp://user@host/dir`, `ftp://host/`, `smb://host/share`, atau `s3://s3.amazonaws.com/bucket`; lihat
+misalnya `sftp://user@host/dir`, `ftp://host/`, `smb://host/share`, atau `trash:///`; lihat
 [Tempat selain disk](drives.md).
 
 Opsi yang diberikan di baris perintah hanya berlaku untuk sesi itu. Opsi itu mengalahkan

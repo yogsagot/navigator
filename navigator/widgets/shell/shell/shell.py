@@ -35,7 +35,6 @@ from navigator.widgets.manager.commands import HideLeft, HideRight, ToggleMark
 from navigator.widgets.shell.commands import (
     PluginLink,
     PluginShell,
-    S3Link,
     GvfsLink,
     DockerLink,
     PodmanLink,
@@ -383,7 +382,7 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
             from navigator.lib.system.background import BACKGROUND
 
             return "" if BACKGROUND.jobs else tr("Nothing is running in the background")
-        if isinstance(command, (NavyLink, FtpLink, SmbLink, S3Link, OpenTrash, EmptyTrash)):
+        if isinstance(command, (NavyLink, FtpLink, SmbLink, OpenTrash, EmptyTrash)):
             return "" if self.active_manager is not None else no_manager
         if isinstance(command, (DockerLink, PodmanLink, AdbLink, RcloneLink)):
             from navigator.lib.drives import sessions

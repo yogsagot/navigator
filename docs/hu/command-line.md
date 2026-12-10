@@ -8,7 +8,7 @@ nav [LEFT] [RIGHT] [options]
 
 A `LEFT` és a `RIGHT` az a két könyvtár, amelyben a két panel megnyílik. Ha csak egyet ad meg, mindkét panel ott
 nyílik meg; ha egyet sem, mindkettő az aktuális könyvtárban. Bármelyik lehet egy lemezen kívüli hely címe is,
-például `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` vagy `s3://s3.amazonaws.com/bucket`; lásd
+például `sftp://user@host/dir`, `ftp://host/`, `smb://host/share` vagy `trash:///`; lásd
 [Helyek a lemezen kívül](drives.md).
 
 A parancssorban megadott kapcsoló csak az adott munkamenetre érvényes. Elsőbbséget élvez a

@@ -2483,8 +2483,6 @@ flag = "HU"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (Windows-megosztás)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "HU"
 "rclone has no remote called {host}" = "Az rclone-nak nincs {host} nevű távolija"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "Az rclone nem válaszolt erre: {method}"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Nincsenek AWS-hitelesítőadatok: adjon meg egy hozzáférési kulcsot bejelentkezésként, vagy állítsa be őket a ~/.aws-ben"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host} nem érhető el: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} elutasította az AWS-hitelesítőadatokat: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Egyik meghajtó sem beszéli ezt: {scheme}://"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "HU"
 "{protocol} link" = "{protocol}-kapcsolat"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~M~egosztás/kvt."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~V~égpont"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~H~ozzáférési kulcs"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~B~ucket/kvt."
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~onténer"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "HU"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-kapcsolat ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO-kapcsolat szerkesztése ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Titkosítás ~T~LS-sel (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH-kapcsolat szerkesztése (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "HU"
 "SMB link (Windows share)" = "SMB-kapcsolat (Windows-megosztás)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB-kapcsolat szerkesztése (Windows-megosztás)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3-kapcsolat (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3-kapcsolat szerkesztése (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker-konténer"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "HU"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "A nyilvános kulcsa felrakása a kiszolgálóra (ssh-copy-id), hogy ne kérjen jelszót"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "M~e~gosztás/kvt."
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "Vé~g~pont"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Hozzáférési ~k~ulcs"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "Kon~t~éner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "HU"
 "Type a container's name, or choose one below" = "Írja be egy konténer nevét, vagy válasszon lent"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Az ssh-copy-id nincs telepítve (az OpenSSH-ügyféllel érkezik)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Titk~o~sítás TLS-sel (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Titk~o~sítás TLS-sel (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "HU"
 "New ~F~TP link..." = "Új ~F~TP-kapcsolat..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Új S~M~B-kapcsolat (Windows-megosztás)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Új S~3~-kapcsolat (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Új ~D~ocker-konténer kapcsolat..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "HU"
 "Comms" = "Komm"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "HU"
 "Wrong passphrase for {key}. Try again:" = "Hibás jelmondat ehhez: {key}. Próbálja újra:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Jelmondat ehhez: {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Hibás titkos kulcs ehhez: {who}. Próbálja újra:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Titkos kulcs ehhez: {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Csatlakozás ehhez: {host}, ezen át: {protocol}"
 # navigator/widgets/shell/shell/links.py:298

@@ -2483,8 +2483,6 @@ flag = "JP"
 "~F~TP..." = "FTP(~F~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "SMB (Windows 共有)(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S3 (Amazon S3)(~3~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP、WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3229,12 +3227,6 @@ flag = "JP"
 "rclone has no remote called {host}" = "rclone に {host} という名前のリモートはありません"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone が {method} に応答しませんでした"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "AWS の認証情報がありません: ログイン名にアクセスキーを指定するか、~/.aws に設定してください"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "{host} に到達できません: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} が AWS の認証情報を拒否しました: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "{scheme}:// を扱えるドライブはありません"
 # navigator/lib/drives/sftp.py:243
@@ -3841,12 +3833,6 @@ flag = "JP"
 "{protocol} link" = "{protocol} リンク"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "共有/ディレクトリ(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "エンドポイント(~E~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "アクセスキー(~A~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "バケット/ディレクトリ(~B~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "コンテナ(~C~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3857,8 +3843,6 @@ flag = "JP"
 "GVfs/KIO link ({protocol})" = "GVfs/KIO リンク ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO リンクの編集 ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "TLS で暗号化(~T~) (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH リンクの編集 (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3869,10 +3853,6 @@ flag = "JP"
 "SMB link (Windows share)" = "SMB リンク (Windows 共有)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "SMB リンクの編集 (Windows 共有)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "S3 リンク (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "S3 リンクの編集 (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Docker コンテナ"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3945,10 +3925,6 @@ flag = "JP"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "公開鍵をサーバーに置きます(ssh-copy-id)。以後パスワードは聞かれません"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "共有/パス(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "エンドポイント(~P~)"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "アクセスキー(~K~)"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "コンテナ(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3991,8 +3967,6 @@ flag = "JP"
 "Type a container's name, or choose one below" = "コンテナ名を入力するか、下から選択してください"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id がインストールされていません(OpenSSH クライアントに含まれます)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "TLS で暗号化 (HTTPS)(~Y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS で暗号化 (FTPS)(~Y~)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4041,8 +4015,6 @@ flag = "JP"
 "New ~F~TP link..." = "新規 FTP リンク(~F~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "新規 SMB リンク(~M~) (Windows 共有)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "新規 S3 リンク(~3~) (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "新規 Docker コンテナリンク(~D~)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5692,8 +5664,6 @@ flag = "JP"
 "Comms" = "通信"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5884,10 +5854,6 @@ flag = "JP"
 "Wrong passphrase for {key}. Try again:" = "{key} のパスフレーズが違います。再入力:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} のパスフレーズ:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "{who} のシークレットキーが違います。再入力:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "{who} のシークレットキー:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol} で {host} に接続中"
 # navigator/widgets/shell/shell/links.py:298

@@ -350,7 +350,6 @@ def test_a_double_click_away_from_a_changed_connection_only_asks(desk):
 def every_protocol(saved):
     profiles.save("mirror", "ftp", "ftp.example")
     profiles.save("vault", "ftps", "secure.example", "eve", 990, "/pub")
-    profiles.save("bucket", "s3+http", "minio.lan", "key", 9000, "/photos")
     profiles.save("phone", "mtp", "Pixel", "", 0, "/DCIM")
 
 
@@ -364,7 +363,6 @@ def test_each_manager_lists_its_own_protocol(every_protocol, monkeypatch):
     assert [e.name for e in entries_for("sftp")] == ["web", "box"]
     assert [e.name for e in entries_for("ftp")] == ["mirror", "vault"]
     assert [e.name for e in entries_for("smb")] == ["nas"]
-    assert [e.name for e in entries_for("s3")] == ["bucket"]
     assert [e.name for e in entries_for("gvfs")] == ["phone"]
 
 
@@ -402,18 +400,58 @@ def test_smb_s_share_is_the_directory_s_first_name(desk):
     assert dialog.accept() == ConnectRequest("smb", "nas", "alice", 0, "/public/docs")
 
 
-def test_s3_starts_at_aws_with_tls_and_unticked_is_plain_http(desk):
-    from navigator.lib.drives.s3 import AWS_HOST
+@pytest.fixture
+def formed():
+    """A plugin's protocol with a ``LinkForm`` (as S3's plugin registers ``s3``/``s3+http``): ``obj`` over
+    TLS, ``obj+http`` without, the bucket the directory's first name, its own captions and question."""
+    from navigator.lib.drives import sessions
 
-    dialog = LinkManagerDialog([], family="s3")
-    assert dialog.title == "S3 link (Amazon S3)"
-    assert (dialog.host.label_text, dialog.user.label_text, dialog.directory.label_text) == (
-        "End~p~oint", "Access ~k~ey", "~B~ucket/dir")
-    assert dialog.host.value == AWS_HOST and dialog.secure.value == 1
+    form = sessions.LinkForm(plain="obj+http", tls="Encr~y~pt with TLS (HTTPS)", rooted=True,
+                             start="objects.example", labels={"host": "End~p~oint", "user": "~A~ccess key"},
+                             hidden=("port",), password=lambda who, wrong: f"Secret for {who}")
+    sessions.register_scheme("obj+http", "navigator.lib.drives.ftp", sign="OBJ", name="Objects")
+    sessions.register_scheme("obj", "navigator.lib.drives.ftp", sign="OBJ", name="Objects",
+                             caption="~O~bjects...", manager=True, form=form)
+    yield form
+    sessions.unregister_scheme("obj")
+    sessions.unregister_scheme("obj+http")
+
+
+def test_a_plugins_form_gives_its_manager_a_tls_box_a_start_and_a_rooted_directory(formed, desk):
+    from navigator.widgets.drives.link_manager import family_of
+
+    assert family_of("obj+http") == "obj"
+    dialog = LinkManagerDialog([], family="obj")
+    assert dialog.title == "Objects link"
+    assert (dialog.host.label_text, dialog.user.label_text) == ("End~p~oint", "~A~ccess key")
+    assert not dialog.port.visible and dialog.secure.visible
+    assert dialog.secure.items == ["Encr~y~pt with TLS (HTTPS)"]
+    assert dialog.host.value == "objects.example" and dialog.secure.value == 1
     dialog.directory.value = "photos"
-    assert dialog.accept() == ConnectRequest("s3", AWS_HOST, "", 0, "/photos")
+    assert dialog.accept() == ConnectRequest("obj", "objects.example", "", 0, "/photos")
     dialog.secure.value = 0
-    assert dialog.accept().scheme == "s3+http"
+    assert dialog.accept().scheme == "obj+http"
+
+
+def test_a_plugins_form_reads_the_same_in_the_connect_box(formed, desk):
+    from navigator.widgets.drives.connect_dialog import ConnectDialog
+
+    dialog = ConnectDialog(ConnectRequest("obj+http", "minio.lan", "key", 9000, "/b"), editing=True)
+    assert dialog.title == "Objects link" and dialog.host.label_text == "End~p~oint"
+    assert dialog.secure.visible and dialog.secure.value == 0
+    dialog.secure.value = 1
+    dialog.directory.value = "bucket/dir"
+    assert dialog.accept() == ConnectRequest("obj", "minio.lan", "key", 9000, "/bucket/dir", "minio.lan", True)
+    fresh = ConnectDialog(scheme="obj")
+    assert fresh.host.value == "objects.example" and fresh.secure.value == 1
+
+
+def test_a_form_needs_the_link_manager():
+    from navigator.lib.drives import sessions
+
+    with pytest.raises(ValueError):
+        sessions.register_scheme("lonely", "navigator.lib.drives.memory", caption="~L~onely...",
+                                 connect=None, form=sessions.LinkForm())
 
 
 @pytest.fixture

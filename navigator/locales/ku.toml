@@ -2482,8 +2482,6 @@ name = "Kurmancî"
 "~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
 "S~M~B (Windows share)..." = "S~M~B (parvekirina Windows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
 "~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:401
@@ -3228,12 +3226,6 @@ name = "Kurmancî"
 "rclone has no remote called {host}" = "rclone depoyeke dûr bi navê {host} tune"
 # navigator/lib/drives/rclone.py:422
 "rclone did not answer {method}" = "rclone bersiva {method} neda"
-# navigator/lib/drives/s3.py:621
-"No AWS credentials: give an access key as the login, or set them up in ~/.aws" = "Pêbaweriyên AWS tune: kilîta gihîştinê wekî navê têketinê bide, an wan di ~/.aws de saz bike"
-# navigator/lib/drives/s3.py:221
-"Cannot reach {host}: {reason}" = "Nikare bigihêje {host}: {reason}"
-# navigator/lib/drives/s3.py:628
-"{host} refused the AWS credentials: {strerror}" = "{host} pêbaweriyên AWS red kirin: {strerror}"
 # navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Tu dîsk {scheme}:// nizane"
 # navigator/lib/drives/sftp.py:243
@@ -3840,12 +3832,6 @@ name = "Kurmancî"
 "{protocol} link" = "Girêdana {protocol}"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~arvekirin/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
-"~E~ndpoint" = "~X~ala dawî"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
-"~A~ccess key" = "~K~ilîta gihîştinê"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
-"~B~ucket/dir" = "~S~etil/dir"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~onteyner"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:139
@@ -3856,8 +3842,6 @@ name = "Kurmancî"
 "GVfs/KIO link ({protocol})" = "Girêdana GVfs/KIO ({protocol})"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Girêdana GVfs/KIO biguherîne ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
-"Encrypt with ~T~LS (HTTPS)" = "Bi ~T~LS şîfre bike (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Girêdana SSH biguherîne (SFTP)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:59
@@ -3868,10 +3852,6 @@ name = "Kurmancî"
 "SMB link (Windows share)" = "Girêdana SMB (parvekirina Windows)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:60
 "Edit SMB link (Windows share)" = "Girêdana SMB biguherîne (parvekirina Windows)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"S3 link (Amazon S3)" = "Girêdana S3 (Amazon S3)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:61
-"Edit S3 link (Amazon S3)" = "Girêdana S3 biguherîne (Amazon S3)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
 "Docker container" = "Konteynera Docker"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:62
@@ -3944,10 +3924,6 @@ name = "Kurmancî"
 "Put your public key on the server (ssh-copy-id), so no password is asked" = "Kilîta xwe ya giştî li ser pêşkêşkar deyne (ssh-copy-id), da ku şîfre neyê pirsîn"
 # navigator/widgets/drives/link_manager/link_manager.py:259
 "Sh~a~re/dir" = "Pa~r~vekirin/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:261
-"End~p~oint" = "Xala ~d~awî"
-# navigator/widgets/drives/link_manager/link_manager.py:262
-"Access ~k~ey" = "Kilîta ~g~ihîştinê"
 # navigator/widgets/drives/link_manager/link_manager.py:269
 "Cont~a~iner" = "K~o~nteyner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
@@ -3990,8 +3966,6 @@ name = "Kurmancî"
 "Type a container's name, or choose one below" = "Navê konteynerê binivîse, an ji jêr hilbijêre"
 # navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ne sazkirî ye (bi klîentê OpenSSH re tê)"
-# navigator/widgets/drives/link_manager/link_manager.py:266
-"Encr~y~pt with TLS (HTTPS)" = "Bi TLS ~ş~îfre bike (HTTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Bi TLS ~ş~îfre bike (FTPS)"
 # navigator/widgets/drives/link_manager/link_manager.py:405
@@ -4040,8 +4014,6 @@ name = "Kurmancî"
 "New ~F~TP link..." = "Girêdana nû ya ~F~TP..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Girêdana nû ya S~M~B (parvekirina Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
-"New S~3~ link (Amazon S3)..." = "Girêdana nû ya S~3~ (Amazon S3)..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Girêdana nû ya konteynera ~D~ocker..."
 # navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
@@ -5691,8 +5663,6 @@ name = "Kurmancî"
 "Comms" = "Ragihandin"
 # navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1072
-"S3" = "S3"
 # navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1092
@@ -5883,10 +5853,6 @@ name = "Kurmancî"
 "Wrong passphrase for {key}. Try again:" = "Rista şîfreyê ya {key} çewt e. Dîsa biceribîne:"
 # navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Rista şîfreyê ya {key}:"
-# navigator/widgets/shell/shell/links.py:290
-"Wrong secret key for {who}. Try again:" = "Kilîta veşartî ya {who} çewt e. Dîsa biceribîne:"
-# navigator/widgets/shell/shell/links.py:291
-"Secret key for {who}:" = "Kilîta veşartî ya {who}:"
 # navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Bi {protocol} bi {host} ve tê girêdan"
 # navigator/widgets/shell/shell/links.py:298

@@ -20,7 +20,6 @@ from navigator.widgets.shell.commands import (
     PluginLink,
     PluginShell,
     EditLinks,
-    S3Link,
     GvfsLink,
     DockerLink,
     PodmanLink,
@@ -57,10 +56,6 @@ class Links(_Base):
         """Utilities > *SMB link*: a Windows or Samba share asked for, and the active panel sent there
         (:meth:`navy_link`)."""
         return self._link_command("smb")
-
-    async def on_s3_link(self, event: S3Link) -> bool:
-        """Utilities > *S3 link*: an S3 endpoint asked for, and the active panel sent there (:meth:`navy_link`)."""
-        return self._link_command("s3")
 
     async def on_gvfs_link(self, event: GvfsLink) -> bool:
         """Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active
@@ -127,8 +122,10 @@ class Links(_Base):
             from navigator.widgets.drives.link_manager import family_of
 
             return await self.link_manager(panel, family_of(scheme))
-        family = (("ftp", "ftps") if scheme in ("ftp", "ftps") else ("s3", "s3+http") if scheme in ("s3", "s3+http")
-                  else (scheme,))
+        from navigator.widgets.drives.link_manager import FAMILIES, family_of
+
+        known = FAMILIES.get(family_of(scheme))
+        family = known.schemes if known is not None and scheme in known.schemes else (scheme,)
         missing = sessions.available(scheme)
         request = await ConnectDialog(request, missing=missing, recent=recent.recent(family),
                                       scheme=scheme).execute(app)
@@ -148,8 +145,8 @@ class Links(_Base):
         return True
 
     async def link_manager(self, panel: Any, family: str) -> bool:
-        """Utilities > *SSH link*, *FTP link*, *SMB link*, *S3 link* and
-        *GVfs/KIO link*: *family*'s connection manager (``LinkManagerDialog``),
+        """Utilities > *SSH link*, *FTP link*, *SMB link*, *GVfs/KIO link* and a
+        plugin's protocol: *family*'s connection manager (``LinkManagerDialog``),
         and *panel* sent where *Connect* says.  True once the panel is there."""
         from navigator.lib.drives import recent, sessions
         from navigator.widgets.drives.link_manager import FAMILIES, LinkManagerDialog, entries_for, location_of
@@ -304,11 +301,10 @@ class Links(_Base):
                     can_keep = (sessions.module_name(site.scheme) != sessions.GVFS
                                  and await asyncio.to_thread(credentials.keyring_available))
                     who = f"{needed.user}@{needed.host}" if needed.user else needed.host
-                    if site.scheme in ("s3", "s3+http"):
-                        # S3's password is the access key's secret.
-                        prompt = (tr("Wrong secret key for {who}. Try again:") if needed.wrong
-                                  else tr("Secret key for {who}:")).format(
-                            who=escape_caption(who))
+                    added = sessions.form_entry(site.scheme)
+                    if added is not None and added.form.password is not None:
+                        # A plugin's protocol's own words: S3's password is the access key's secret.
+                        prompt = added.form.password(escape_caption(who), needed.wrong)
                     elif site.scheme == "rclone":
                         # rclone's password is its encrypted configuration's, not the remote's.
                         prompt = (tr("Wrong password for rclone's configuration. Try again:") if needed.wrong

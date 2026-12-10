@@ -1,6 +1,6 @@
 ---
 name: navigator-drives
-description: Remote and virtual drives -- navigator/lib/drives/ (Location and Site, Drive/LocalDrive/MemoryDrive/SftpDrive/FtpDrive/SmbDrive/ArchiveDrive/TrashDrive (trash:///), ExecDrive with DockerDrive (docker://, podman://) and AdbDrive (adb://) -- every step a docker exec / adb shell -T process, the live lists of containers and devices, capabilities, zip and tar archives (and 7z/rar through 7-Zip's, unrar's and rar's command lines) entered with Enter (DN's TArcDrive), Extract to / Test / Shift+F2, archive columns, drive_of/mount/unmount, listing.py with DirEntry and the local scan), SESSIONS (connect and its NeedPassword/NeedPassphrase/UnknownHostKey questions, the SFTP channel pool, the transport watcher and one silent reconnect, idle reaping, closing → panels fall back like DN's cmCloseLinked), credentials (ssh config/agent/keys, known_hosts, optional keyring), RemoteProfile, UseFile temp copies and upload-back, copy/erase across drives through the one copier, Panel.location vs Panel.path, Manager's _LOCAL_ONLY gate, Utilities > Link > SSH/FTP/SMB/S3/GVfs/Docker/Podman/Android link managers (Alt+F11 for SSH) / Remote shell > SSH/Docker/Podman/Android (ssh -t, docker exec -it, adb shell; DN's cmTerminal) / Disconnect (Alt+H), the Link part of the Alt+F1/F2 box, Options > Configuration > Communications, and how to add a protocol. Use when touching anything that may not be a local path.
+description: Remote and virtual drives -- navigator/lib/drives/ (Location and Site, Drive/LocalDrive/MemoryDrive/SftpDrive/FtpDrive/SmbDrive/ArchiveDrive/TrashDrive (trash:///), ExecDrive with DockerDrive (docker://, podman://) and AdbDrive (adb://) -- every step a docker exec / adb shell -T process, the live lists of containers and devices, capabilities, zip and tar archives (and 7z/rar through 7-Zip's, unrar's and rar's command lines) entered with Enter (DN's TArcDrive), Extract to / Test / Shift+F2, archive columns, drive_of/mount/unmount, listing.py with DirEntry and the local scan), SESSIONS (connect and its NeedPassword/NeedPassphrase/UnknownHostKey questions, the SFTP channel pool, the transport watcher and one silent reconnect, idle reaping, closing → panels fall back like DN's cmCloseLinked), credentials (ssh config/agent/keys, known_hosts, optional keyring), RemoteProfile, UseFile temp copies and upload-back, copy/erase across drives through the one copier, Panel.location vs Panel.path, Manager's _LOCAL_ONLY gate, Utilities > Link > SSH/FTP/SMB/GVfs/Docker/Podman/Android link managers (Alt+F11 for SSH) / Remote shell > SSH/Docker/Podman/Android (ssh -t, docker exec -it, adb shell; DN's cmTerminal) / Disconnect (Alt+H), the Link part of the Alt+F1/F2 box, Options > Configuration > Communications, and how to add a protocol. Use when touching anything that may not be a local path.
 ---
 
 # Drives
@@ -8,7 +8,7 @@ description: Remote and virtual drives -- navigator/lib/drives/ (Location and Si
 DOS Navigator's panel held a **`TDrive`** (`DRIVES.PAS`): the disk, an archive (`TArcDrive`), a *Find:* listing
 (`TFindDrive`), `TEMP:` (`TTempDrive`), or the PC at the other end of a cable (`TLinkDrive`, `NAVYLINK.PAS`, *Navigator
 Link*, Alt+F11). `navigator/lib/drives/` is that object for a modern system. There are the disk, an in-memory drive
-(the tests', later `TEMP:`), SFTP, FTP/FTPS, SMB, S3, a Docker or Podman container, an Android device over adb,
+(the tests', later `TEMP:`), SFTP, FTP/FTPS, SMB, a Docker or Podman container, an Android device over adb,
 any remote `rclone config` has (`rclone://`), archives (`ARCVIEW.PAS`) and the Trash (`trash:///`). NFS is only
 ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` has the plan and the phases.
 
@@ -172,21 +172,16 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   the connection itself (not an `OSError`) is `DriveGone`; `LogonFailure`/`AccessDenied` on connecting is
   `NeedPassword`. No user is the guest, or Kerberos with a ticket. No chmod or owners (Windows ACLs). `smb.CLIENT`
   is the module spoken through -- a test puts a stand-in there. Title `SMB:host:/share/path`.
-- **`s3.py`** (`s3://[key@]endpoint[:port]/bucket/key`, `s3+http://` for plain HTTP; boto3, one of
-  Navigator's own dependencies). **No new `Site` fields**: the scheme is the transport, the host the endpoint
-  (`s3.amazonaws.com` / `s3.REGION.amazonaws.com` is Amazon's -- virtual-hosted, a bucket's region learnt once from
-  `head_bucket`'s `x-amz-bucket-region` and a client per region; any other host an endpoint of its own by URL,
-  path-style, region `us-east-1` unless `~/.aws` says), the user who (empty: the AWS chain; a `~/.aws` profile's
-  name: that profile; else an access key ID whose secret is `NeedPassword`'s, keyring first). `connect` proves the
-  keys with `list_buckets` (a refused one on `answers.start`'s bucket with `head_bucket`); bad keys
-  (`InvalidAccessKeyId`, `SignatureDoesNotMatch`, ...) are a wrong password. **The first name is the bucket**; the
-  root lists the account's buckets plus those reached by name; F7 there makes a bucket, rmdir deletes an empty one.
-  **Directories are prefixes** (`list_objects_v2`, `/` delimiter, the `dir/` marker F7 leaves skipped). Writes are a
-  multipart upload as they come (`_Upload`, `PART_SIZE` 8 MiB, one `put_object` when smaller; its `__exit__`
-  aborts on an exception, so Stop or a failure leaves nothing); no append. A file's rename is a managed server-side
-  copy and a delete; a directory's is `EXDEV`, the copier then copying and deleting. `open_random` is ranged GETs
-  (F3 by chunks). No modes, owners, links or times. Unreachable after botocore's retries is `DriveGone`.
-  `make_client` is the hook a test replaces. Title `S3:endpoint:/bucket/dir`; `describe` adds `Region`.
+- **S3 is the `s3` plugin** (`plugins/s3`, since 2026-12-10; Navigator's own drive before, boto3 then a
+  run-time dependency of the base). Its drive's notes are the plugin's `drive.py` docstring. What it shows of the
+  base: **`sessions.LinkForm`** (`register_scheme(form=)`, with `manager=True`) is how a plugin's protocol bends the
+  generic link manager and connect box -- `plain` (the TLS box's unticked scheme, registered by the plugin too:
+  `s3+http`; `Family.secure`/`schemes` are made from it, so `family_of("s3+http")` is `s3`), `tls`, `rooted` (the
+  bucket is the directory's first name), `labels` (the manager's captions) and `box_labels`/`box_tls` (the connect
+  box's, whose other captions hold other hotkeys -- S3 kept both boxes' old translated captions), `hidden`, `start`
+  (the host a new link opens on) and `password(who, wrong)` (`reach()`'s question; S3's *Secret key for ...*).
+  `sessions.form_entry(scheme)` finds the entry for either scheme. Saved S3 links stay in the database without the
+  plugin; their scheme is then spoken by nothing.
 - **Containers and devices** (`execdrive.py`, `docker.py`, `podman.py`, `adb.py`; `docker://[user@]name/path`,
   `podman://...`, `adb://serial/path`). No file protocol at the other end, only `sh` and its tools (GNU, busybox,
   toybox): **every step is one process** through `ExecDrive._run` (the one seam -- a persistent shell can stand in
@@ -260,13 +255,12 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   nothing to run there.
 - **Each protocol is named and has its own entry**, all in Utilities > **Lin~k~ ▸** (`utilities_link`; a
   departure, asked for: one entry a protocol, grouped, no box first asking which): *SSH (SFTP)...* (Alt+F11,
-  `NavyLink`), *FTP...* (`FtpLink`), *SMB (Windows share)...* (`SmbLink`), *S3 (Amazon S3)...* (`S3Link`),
+  `NavyLink`), *FTP...* (`FtpLink`), *SMB (Windows share)...* (`SmbLink`),
   *GVfs/KIO...* (`GvfsLink`), *Docker container...* (`DockerLink`), *Podman container...* (`PodmanLink`),
   *Android device (adb)...* (`AdbLink`), each `Shell.navy_link(panel, scheme=)`; the
   `ConnectDialog(scheme=)` is that protocol's (`titles(scheme)`), FTP's with *Encrypt with TLS (FTPS)* (`secure`,
-  the scheme then `ftps`), SMB's *Directory* captioned *Share/dir* (a share typed without `/` is made `/share`),
-  S3's *Endpoint* (opening on `s3.amazonaws.com`), *Access key* and *Bucket/dir*, its `secure` box *Encrypt with
-  TLS (HTTPS)* (unticked: `s3+http`); `reach()` asks S3's password as *Secret key for ...*.
+  the scheme then `ftps`), SMB's *Directory* captioned *Share/dir* (a share typed without `/` is made `/share`);
+  a plugin's protocol as its `LinkForm` says (S3's, above). Plugins' entries follow Navigator's, under a line.
   The recent list is the protocol's (`recent.recent(("ftp", "ftps"))` for FTP's box). The Link list has a *New ...
   link* per protocol (its mapping is the scheme), each greyed with its extra when missing. `sessions.PROTOCOLS`
   names them all.
@@ -517,9 +511,8 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   on a thread by the caller; `family_of(scheme)` maps back), the lines on the right under `ConnectDialog`'s ids,
   *Name* (`label`) on top, then `host`, `user`, `port`, `directory`. `FAMILIES` and `_dress()` hold what differs:
   - `sftp` -- as below; histories `ssh_*`. `ftp` -- lists `ftp`/`ftps`; the `secure` box (*Encr~y~pt with TLS
-    (FTPS)*) is the scheme, unticked to start. `smb` -- *Sh~a~re/dir*, a leading `/` added (`rooted`). `s3` --
-    lists `s3`/`s3+http`; *End~p~oint* (one-off and New start at `AWS_HOST`), *Access ~k~ey*, *~B~ucket/dir*
-    (rooted), the box (*HTTPS*) ticked to start. `gvfs` -- the backend's `link_schemes()` less Navigator's own
+    (FTPS)*) is the scheme, unticked to start. `smb` -- *Sh~a~re/dir*, a leading `/` added (`rooted`). A plugin's
+    family (`add_family`) takes `secure`, `rooted`, captions and its blank line from its `LinkForm`. `gvfs` -- the backend's `link_schemes()` less Navigator's own
     (`schemes_of`): *Name* and a `uri` line alone (`uri_of`/`Location.parse` both ways; status line moved up);
     `problem()` refuses a URI nothing reaches with the old *is no place GVfs/KIO reaches* strings; *New* cannot
     keep an empty place (no scheme, so in no list): from a chosen one it starts a one-off to type the URI into.
@@ -563,7 +556,7 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   - A `user@host:port` typed in Host wins over Login/Port. *Connect* (default) answers a `ConnectRequest`;
     `missing` (no paramiko) blocks it only in `mode="panel"`. **Nothing is taken from the panel** (asked for: a
     box whose contents follow what the panel shows is implicit behaviour): it always opens on a one-off.
-    FTP/SMB/S3/GVfs, the Link box's F2 and *Saved links* keep `ConnectDialog` (which has *~C~ontainer*/*~U~ser*
+    FTP/SMB/GVfs and plugins', the Link box's F2 and *Saved links* keep `ConnectDialog` (which has *~C~ontainer*/*~U~ser*
     and *~S~erial* for the new three).
 - **Remote shell** (Utilities > **Rem~o~te shell ▸**, `utilities_shell`: *SSH...* `Terminal` -- DN's `cmTerminal`,
   the modem terminal, which stood before *Hang up* -- *Docker container...* `DockerShell`, *Podman container...*
@@ -637,9 +630,8 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   tested -- skipped without 7-Zip (the official `7zz` tarball unpacked onto `PATH` is enough); a real rar made,
   written, erased in and encrypted, skipped without both `rar` and `unrar`.
   `tests/test_dcerpc.py`: `NetrShareEnum` against a pipe answering in fragments; `tests/test_smb.py` puts that pipe
-  behind its stand-in `smbclient`. `tests/test_s3.py` (skipped without moto) runs moto's
-  `ThreadedMotoServer` once per module and reaches it as an endpoint of its own over `s3+http` (path-style, as a
-  MinIO); moto checks no keys, so a refused secret is a stand-in client (`s3.make_client`).
+  behind its stand-in `smbclient`. `plugins/s3/tests` (skipped without moto) run moto's `ThreadedMotoServer` and
+  reach it over `s3+http`; `tests/test_link_manager.py`'s `formed` fixture checks `LinkForm` with a made-up `obj`.
 - `tests/test_ftp.py` (skipped without pyftpdlib) against `tests/ftp_server.py` run **as a process of its own**
   (pyftpdlib's timers are per process: two servers in one trip over each other), with an MLSD and a LIST-only
   server (`[mlsd]`/`[list]`); `drop()` kills and restarts it on its port. `tests/test_smb.py` puts a stand-in

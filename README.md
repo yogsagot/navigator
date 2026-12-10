@@ -111,7 +111,7 @@ and it names what to install.
 nav                              # both panels on the current directory
 nav ~/src /tmp                   # left and right
 nav -e notes.txt                 # open a file in the editor at the start
-nav sftp://user@host/var/log     # a side on a server (also ftp://, smb://, s3://)
+nav sftp://user@host/var/log     # a side on a server (also ftp://, smb://)
 nav --theme nord                 # one of 25 colour schemes; --list-themes names them
 ```
 
