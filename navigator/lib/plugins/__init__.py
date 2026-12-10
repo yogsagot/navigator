@@ -696,7 +696,7 @@ class Host:
         return full
 
     def add_menu_item(self, menu: Any, text: str, command: Any = None, key: str = "", *,
-                      before: Any = None, after: Any = None) -> Any:
+                      before: Any = None, after: Any = None, in_place: bool = False) -> Any:
         """``menu.add_item(...)`` (a submenu found as ``app.shell.menu.utilities``,
         or one of the plugin's own), the item taken out again when the plugin goes.
 
@@ -705,20 +705,28 @@ class Host:
         and taken away with its last item -- so ``Utilities`` gains one entry
         however many plugins are installed.  A game goes to ≡ > *Games*
         (:meth:`add_game`).  A submenu deeper down (``file_rename_tools``) is
-        added to as it is."""
-        home = self._home(menu)
+        added to as it is.
+
+        *in_place* adds to a bar's menu itself, at *before*/*after*: for a
+        feature that was Navigator's own before it became a plugin and keeps
+        its place there (Disk > *Directory sizes*), not for a new one."""
+        home = self._home(menu, in_place)
         return self._added(home, home.add_item(text, command, key, before=before, after=after))
 
-    def add_menu_submenu(self, menu: Any, text: str, *, before: Any = None, after: Any = None) -> Any:
+    def add_menu_submenu(self, menu: Any, text: str, *, before: Any = None, after: Any = None,
+                         in_place: bool = False) -> Any:
         """``menu.add_submenu(...)``, taken out again when the plugin goes; in the
-        *Plugins* submenu of one of the bar's menus, as :meth:`add_menu_item`."""
-        home = self._home(menu)
+        *Plugins* submenu of one of the bar's menus, or *in_place*, as
+        :meth:`add_menu_item`."""
+        home = self._home(menu, in_place)
         return self._added(home, home.add_submenu(text, before=before, after=after))
 
-    def add_menu_line(self, menu: Any, *, before: Any = None, after: Any = None) -> Any:
+    def add_menu_line(self, menu: Any, *, before: Any = None, after: Any = None,
+                      in_place: bool = False) -> Any:
         """``menu.add_line(...)``, taken out again when the plugin goes; in the
-        *Plugins* submenu of one of the bar's menus, as :meth:`add_menu_item`."""
-        home = self._home(menu)
+        *Plugins* submenu of one of the bar's menus, or *in_place*, as
+        :meth:`add_menu_item`."""
+        home = self._home(menu, in_place)
         return self._added(home, home.add_line(before=before, after=after))
 
     def add_game(self, text: str, command: Any = None, key: str = "") -> Any:
@@ -740,11 +748,13 @@ class Host:
         self.on_close(remove)
         return entry
 
-    def _home(self, menu: Any) -> Any:
+    def _home(self, menu: Any, in_place: bool = False) -> Any:
         """Where an entry for *menu* goes: one of the menu bar's own menus gives
-        its *Plugins* submenu, anything else is itself."""
+        its *Plugins* submenu, anything else -- or *in_place* -- is itself."""
         from navml.widgets.menu.menu_bar.menu_bar import MenuBar
 
+        if in_place:
+            return menu
         if isinstance(getattr(menu, "parent", None), MenuBar) and not getattr(menu, "plugin_items", False):
             return _plugins_submenu(menu)[0]
         return menu

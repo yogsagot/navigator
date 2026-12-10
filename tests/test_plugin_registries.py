@@ -732,3 +732,44 @@ def test_the_key_bindings_file_keeps_a_section_of_a_plugin_not_loaded(tmp_path, 
     # Loaded again, written again: still once.
     keybindings.write(keybindings.sections(Navigator), {})
     assert file.read_text().count("[plugin_gone]") == 1
+
+
+def test_an_item_added_in_place_goes_into_the_bars_menu_itself_and_leaves_with_the_plugin(tmp_path):
+    folder = tmp_path / "plugins"
+    folder.mkdir()
+    write(folder, "moved", """
+        from dataclasses import dataclass
+
+        from navkit.commands import Command
+
+        @dataclass(frozen=True, slots=True)
+        class Moved(Command):
+            title = "moved"
+
+        async def nothing(app, command):
+            pass
+
+        def register(host):
+            host.register_command(Moved, nothing)
+
+        def start(app):
+            host = app.plugins.get("moved").host
+            first = app.shell.menu.disk.all_entries()[0]
+            host.add_menu_item(app.shell.menu.disk, "~Q~ moved", Moved, after=first, in_place=True)
+        """)
+    app = navigator(tmp_path)
+    app.plugins = Plugins.discover(folder=folder, entry_points=[])
+    app.plugins.register()
+    module = app.plugins.get("moved").module
+    seen = {}
+
+    def look(a):
+        entries = a.shell.menu.disk.all_entries()
+        seen["second"] = getattr(entries[1], "command", None)
+        seen["plugins"] = any(getattr(e, "plugin_items", False) for e in entries)
+
+    run_app(app, [Until(lambda a: app.plugins.get("moved").state == "started"), look])
+    # Right after the first entry, with no Plugins submenu made for it ...
+    assert seen["second"] is module.Moved and seen["plugins"] is False
+    # ... and gone once the plugin stopped.
+    assert app.shell.menu.disk.item_for(module.Moved) is None

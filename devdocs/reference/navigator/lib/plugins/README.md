@@ -548,7 +548,7 @@ opens on it.
 #### `Host.add_menu_item()`
 
 ```python
-def add_menu_item(menu: Any, text: str, command: Any=None, key: str='', *, before: Any=None, after: Any=None) -> Any
+def add_menu_item(menu: Any, text: str, command: Any=None, key: str='', *, before: Any=None, after: Any=None, in_place: bool=False) -> Any
 ```
 
 `menu.add_item(...)` (a submenu found as `app.shell.menu.utilities`,
@@ -561,23 +561,29 @@ however many plugins are installed.  A game goes to ≡ > *Games*
 ([`add_game()`](#hostadd_game)).  A submenu deeper down (`file_rename_tools`) is
 added to as it is.
 
+*in_place* adds to a bar's menu itself, at *before*/*after*: for a
+feature that was Navigator's own before it became a plugin and keeps
+its place there (Disk > *Directory sizes*), not for a new one.
+
 #### `Host.add_menu_submenu()`
 
 ```python
-def add_menu_submenu(menu: Any, text: str, *, before: Any=None, after: Any=None) -> Any
+def add_menu_submenu(menu: Any, text: str, *, before: Any=None, after: Any=None, in_place: bool=False) -> Any
 ```
 
 `menu.add_submenu(...)`, taken out again when the plugin goes; in the
-*Plugins* submenu of one of the bar's menus, as [`add_menu_item()`](#hostadd_menu_item).
+*Plugins* submenu of one of the bar's menus, or *in_place*, as
+[`add_menu_item()`](#hostadd_menu_item).
 
 #### `Host.add_menu_line()`
 
 ```python
-def add_menu_line(menu: Any, *, before: Any=None, after: Any=None) -> Any
+def add_menu_line(menu: Any, *, before: Any=None, after: Any=None, in_place: bool=False) -> Any
 ```
 
 `menu.add_line(...)`, taken out again when the plugin goes; in the
-*Plugins* submenu of one of the bar's menus, as [`add_menu_item()`](#hostadd_menu_item).
+*Plugins* submenu of one of the bar's menus, or *in_place*, as
+[`add_menu_item()`](#hostadd_menu_item).
 
 #### `Host.add_game()`
 
@@ -594,11 +600,11 @@ from `start`: the menu is the application's.
 #### `Host._home()`
 
 ```python
-def _home(menu: Any) -> Any
+def _home(menu: Any, in_place: bool=False) -> Any
 ```
 
 Where an entry for *menu* goes: one of the menu bar's own menus gives
-its *Plugins* submenu, anything else is itself.
+its *Plugins* submenu, anything else -- or *in_place* -- is itself.
 
 #### `Host.on_close()`
 
