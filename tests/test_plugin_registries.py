@@ -695,7 +695,6 @@ def test_a_sheet_that_breaks_another_sheet_is_found_and_dropped(tmp_path, monkey
         return real_load(sheets)
 
     monkeypatch.setattr(scheme, "load", load)
-    monkeypatch.setattr(scheme, "read", lambda *sources: load([scheme._source(s) for s in sources]))
     scheme.register_sheet("innocent", "$plugin-ok: #010101;")
     scheme.register_sheet("culprit", "$plugin-bad: #020202;")
     loaded = scheme.load_scheme()
@@ -712,7 +711,6 @@ def test_a_sheet_error_no_plugin_caused_is_raised_as_before(monkeypatch):
         raise StylesheetError("broken theme", 1, "theme")
 
     monkeypatch.setattr(scheme, "load", load)
-    monkeypatch.setattr(scheme, "read", lambda *sources: load(sources))
     scheme.register_sheet("fine", "$plugin-fine: #030303;")
     with pytest.raises(StylesheetError, match="broken theme"):
         scheme.load_scheme()
