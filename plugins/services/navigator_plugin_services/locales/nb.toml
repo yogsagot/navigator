@@ -1,0 +1,254 @@
+[meta]
+name = "Norsk bokmål"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Tjenester"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Vis bare enhetene der navn eller beskrivelse inneholder dette"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Tøm filteret"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~E~gne"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Din egen tjenestebehandlers enheter (systemctl --user), ikke systemets"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~A~lle typer"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Også timere, sockets, monteringer og resten, ikke bare tjenester"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~S~tart"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "St~o~pp"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~J~ournal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~R~ediger"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~T~jenester"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Start, stopp, aktiver og følg systemets tjenester"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Les p~å~ nytt"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Sorter etter ~n~avn"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Sorter etter ~t~ilstand"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Sorter etter ~o~ppstart"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Sorter etter ~b~eskrivelse"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Brukerenh~e~ter"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Vis bare enhetene der navn eller beskrivelse inneholder det skrevne"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Enhetens journal i visningen, som følger slutten"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Rediger enhetsfil"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Enhetens fil i redigereren, en pakkes via en drop-in-override; når den lagres, leser systemd enhetsfilene sine på nytt"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "~D~etails..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Start på nytt"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Last inn på n~y~tt"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Sto~p~p..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Aktive~r~"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Startes ved oppstart, eller ved innlogging for en brukerenhet"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Deakti~v~er"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Startes ikke lenger ved oppstart"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~asker..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Startes aldri, ikke engang av en annen enhet"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Avmas~k~er"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Tjeneste~b~ehandler"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "T~j~enester leser hvert"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "sekund (0: bare ved Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Journallinjer ~F~3 viser først"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Systemets tjenester: start, stopp, aktiver dem, følg loggen deres"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Tjenestenes rader"
+# navigator_plugin_services/commands.py:29
+"Start" = "Start"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Stopp"
+# navigator_plugin_services/commands.py:50
+"Reload" = "LesNy"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Aktiver"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Deakt."
+# navigator_plugin_services/commands.py:71
+"Mask" = "Masker"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Avmask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Journal"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Rediger"
+# navigator_plugin_services/commands.py:97
+"Details" = "Details"
+# navigator_plugin_services/commands.py:103
+"User" = "Bruker"
+# navigator_plugin_services/commands.py:109
+"All" = "Alle"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filter"
+# navigator_plugin_services/commands.py:121
+"Name" = "Navn"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Tilstand"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Oppstart"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Beskrivelse"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Enhet"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Tjeneste"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Logg: {unit} (linjene i {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Logg: {unit} ({path}, funnet på navnet)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Logg: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Bare root og gruppen systemd-journal leser hele journalen til {unit}: som deg vises bare dine egne linjer."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Bare root leser {path}, der loggen til {unit} er."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} av {count} enhet samsvarer med filteret", "{shown} av {count} enheter samsvarer med filteret"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} enhet, {running} kjører, {failed} mislyktes", "{count} enheter, {running} kjører, {failed} mislyktes"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Ikke noe {manager} gjør"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Markøren står ikke på en enhet"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} tilhører pakken: den overstyres i {path}, som bare root kan opprette."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Starte {unit} på nytt nå, så den leser de nye innstillingene?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Stoppe {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Maskere {unit}? Den starter ikke i det hele tatt før den avmaskeres."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Kan ikke {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Tjenester ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; tilstander krever root: Ctrl+R leser dem som root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Bare root leser om de aktiverte tjenestene til {manager} kjører."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; tilstander lest som root {time}, Ctrl+R leser dem igjen"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Filen til {unit} ble lagret, men systemd kan ikke bes om å lese den på nytt: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Ingen tjenestebehandler Navigator kjenner kjører her: systemd, OpenRC, runit eller SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} har ingen logg for {unit}, og det finnes ingen systemloggfil"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} svarte ikke i tide"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Det finnes ingen rc-service: installer OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC er ikke systemets tjenestebehandler"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Ikke noe Navigator gjør med en tjeneste"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Ikke navnet på en tjeneste"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Status: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Kjørenivåer: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skript: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Innstillinger for {unit}, lest av {path} hver gang den starter."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "En innstilling her vinner over skriptets egen; start {unit} på nytt for at den skal gjelde."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Innstillingene {path} gjør:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Det finnes ingen sv: installer runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit er ikke systemets tjenestebehandler"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit har ingen tjenestemappe her"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: tilgang nektet"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Oppstart: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} er ikke aktivert: aktiver den først"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Definert i {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} slik den er:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} har ingen tjenestemappe"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} leser ingen innstillingsfil, så run-skriptet redigeres: en oppdatering av pakken kan erstatte det."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} er ikke definert i {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} er ikke en lenke Navigator fjerner"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Logger til {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Det finnes ingen systemctl: installer systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd er ikke systemets tjenestebehandler"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Ikke noe Navigator gjør med en enhet"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Ikke navnet på en enhet"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "En listeinnstilling som ExecStart= tømmes først av en egen linje, bare ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} er maskert: avmasker den først"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} har ingen enhetsfil å redigere"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override for {unit}: det som settes her vinner over {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Det finnes ingen /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit er ikke systemets tjenestebehandler"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Ikke en tjenestes skript"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} har ingen status-handling"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} leser ingen innstillingsfil, så skriptet redigeres: en oppdatering av pakken kan erstatte det eller spørre om det."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automatisk (den som kjører)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- brukes fra neste gang Tjenester åpnes"

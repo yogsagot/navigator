@@ -1,55 +1,5 @@
 # Eszközök
 
-## Folyamatlista
-
-Az *Eszközök > Folyamatlista* a futó folyamatokat mutatja.
-
-![A Folyamatlista ablak: nyolc folyamat a felhasználójukkal, állapotukkal, CPU-részesedésükkel, memóriájukkal és parancsukkal](shots/process-list.svg)
-
-| Billentyű | Mit csinál |
-|---|---|
-| Gépelés, `F4` | A lista szűrése azokra a folyamatokra, amelyek parancsa, neve, felhasználója vagy száma tartalmazza a szöveget; az `Esc` törli |
-| `Ctrl+T` | A folyamatok mutatása szülők és gyermekek fájaként |
-| `Ctrl+H` | Csak a saját folyamatok mutatása |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Rendezés szám, felhasználó, állapot, CPU-terhelés, memória, parancs szerint |
-| `Left`, `Right` | A hosszú parancsok görgetése |
-| `F3` | Egy folyamat részleteinek mutatása |
-| `F7` | Egy választott szignál küldése |
-| `F8`, `Del` | A folyamat leállítása, rákérdezés után |
-| `Ctrl+R` | A lista újraolvasása |
-
-Egy oszlop címére kattintva aszerint rendez. Ha egy szignál küldését jogosultság hiányában elutasítja a rendszer, a
-Navigator felajánlja, hogy rootként küldje el.
-
-## Szolgáltatások
-
-Az *Eszközök > Szolgáltatások* felsorolja a rendszer szolgáltatásait, és vezérli őket a systemd, az OpenRC, a runit
-vagy a SysVinit segítségével.
-
-![A Szolgáltatások ablak: hét egység az állapotukkal, és hogy elindulnak-e rendszerindításkor](shots/services.svg)
-
-| Billentyű | Mit csinál |
-|---|---|
-| `Enter` | Egy szolgáltatás részleteinek mutatása |
-| `F3` | A naplójának mutatása és követése |
-| `F4` | A konfigurációjának szerkesztése |
-| `F5`, `F6`, `F7` | Indítás, újraindítás, újratöltés |
-| `F8`, `Del` | Leállítás, rákérdezés után |
-| `Ctrl+E`, `Ctrl+D` | A rendszerindításkori indítás engedélyezése és letiltása |
-| `Ctrl+U` | A saját szolgáltatások mutatása |
-| `Ctrl+A` | Minden típusú egység mutatása |
-| `Ctrl+S` | A lista szűrése |
-| `Ctrl+R` | A lista újraolvasása |
-
-Egy rendszerszolgáltatás módosításához általában root szükséges, amit a Navigator felajánl.
-
-## Rendszerfigyelő
-
-Az *Eszközök > Rendszerfigyelő* mutatja az egyes processzorok terhelését, a használt memóriát és cserehelyet,
-valamint a gép által jelentett hőmérsékleteket és ventilátor-fordulatszámokat.
-
-![A Rendszerfigyelő ablak: egy sáv minden processzorhoz, a memóriához és a cserehelyhez, valamint két hőmérséklet](shots/system-monitor.svg)
-
 ## A környezet szerkesztése
 
 Az *Eszközök > Környezet szerkesztése* mutatja azokat a környezeti változókat, amelyeket a Navigatorból indított

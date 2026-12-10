@@ -1173,44 +1173,6 @@ class SynchronizeData(Section):
     asymmetric: bool = Setting(False, doc="The right side becomes a copy of the left: what only it has is deleted")
 
 
-class ProcessesData(Section):
-    """Utilities > Process list.  Not DN's: a departure, asked for -- DOS ran
-    one program at a time and DN had no processes to list."""
-
-    name = "processes"
-    title = "Utilities > Process list (not DN's)"
-
-    refresh: int = Setting(2, doc="Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R")
-
-
-class ServicesData(Section):
-    """Utilities > Services.  Not DN's: a departure, asked for -- DOS had no
-    service manager."""
-
-    name = "services"
-    title = "Utilities > Services (not DN's)"
-
-    #: ``navigator.lib.system.services.MANAGERS``, written out: settings are
-    #: read before anything that could import the backends.
-    MANAGERS: ClassVar[tuple[str, ...]] = ("auto", "systemd", "openrc", "runit", "sysvinit")
-
-    manager: str = Setting("auto", choices=MANAGERS,
-                           doc="The service manager Services works: auto (the one running), systemd, openrc, "
-                               "runit or sysvinit")
-    refresh: int = Setting(3, doc="Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R")
-    journal_lines: int = Setting(200, doc="How many of a unit's last journal lines F3 shows before following it")
-
-
-class MonitorData(Section):
-    """Utilities > System monitor.  Not DN's: a departure, asked for -- DOS
-    had one processor and nothing to measure it by."""
-
-    name = "monitor"
-    title = "Utilities > System monitor (not DN's)"
-
-    refresh: int = Setting(1, doc="Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R")
-
-
 class RemoteData(Section):
     """Connections to other drives: Options > Configuration > *Communications*,
     where DN set up the modem and the cable its Navigator Link ran over
@@ -1245,7 +1207,7 @@ SECTIONS: tuple[type[Section], ...] = (
     AppearanceData, SystemData, StartupData, InterfaceData, ConfirmsData,
     EditorDefaultsData, ViewerDefaultsData, FMSetupData, PanelDefaultsData,
     DriveInfoData, ColumnDefaultsData, HighlightGroupsData, SaversData, CountryData, TetrisData,
-    CalculatorData, UUCodeData, SplitData, MakeListData, ChecksumData, TextConversionData, SynchronizeData, ProcessesData, ServicesData, MonitorData, RemoteData,
+    CalculatorData, UUCodeData, SplitData, MakeListData, ChecksumData, TextConversionData, SynchronizeData, RemoteData,
 )
 
 #: ``{section: keys}`` an older ``navigator.ini`` may hold for DN options that
@@ -1289,9 +1251,6 @@ class Settings:
     checksum: ChecksumData
     text_conversion: TextConversionData
     synchronize: SynchronizeData
-    processes: ProcessesData
-    services: ServicesData
-    monitor: MonitorData
     remote: RemoteData
 
     def __init__(self) -> None:

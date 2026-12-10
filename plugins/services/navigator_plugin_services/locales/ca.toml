@@ -1,0 +1,254 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Serveis"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~iltre"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Mostra només les unitats el nom o la descripció de les quals contingui això"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Neteja el filtre"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~U~suari"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Les unitats del vostre gestor de serveis (systemctl --user), no les del sistema"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "T~o~ts"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Temporitzadors, sòcols, muntatges i la resta també, no només serveis"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~I~nicia"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~A~tura"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~J~ournal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "E~d~ita"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~S~erveis"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Inicia, atura, activa i segueix els serveis del sistema"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Relle~g~eix"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Ordena per ~n~om"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Ordena per ~e~stat"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Ordena per ~a~rrencada"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Ordena per ~d~escripció"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Unitats d'~u~suari"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Mostra només les unitats el nom o la descripció de les quals contingui el que s'escriu"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "El journal de la unitat al visualitzador, seguint-ne el final"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Edita el fitxer de la unitat"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "El fitxer de la unitat a l'editor, el d'un paquet mitjançant un drop-in override; en desar, systemd torna a llegir els fitxers d'unitat"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Detal~l~s..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Reinicia"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Re~c~arrega"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Atu~r~a..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Acti~v~a"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "S'inicia en arrencar, o en iniciar la sessió per a una unitat d'usuari"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "De~s~activa"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Ja no s'inicia en arrencar"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ask..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "No s'inicia mai, ni tan sols per una altra unitat"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Unmas~k~"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Gestor de ~s~erveis"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "Serveis ~l~legeix cada"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "segons (0: només amb Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Línies del ~j~ournal a F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Els serveis del sistema: inicia'ls, atura'ls, activa'ls i segueix-ne el registre"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Files de serveis"
+# navigator_plugin_services/commands.py:29
+"Start" = "Inici"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Atura"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Recarrega"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Activa"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Desactiva"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Emmascara"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Desemmascara"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Diari"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Edita"
+# navigator_plugin_services/commands.py:97
+"Details" = "Detalls"
+# navigator_plugin_services/commands.py:103
+"User" = "Usuari"
+# navigator_plugin_services/commands.py:109
+"All" = "Tot"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filtre"
+# navigator_plugin_services/commands.py:121
+"Name" = "Nom"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Estat"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Arrencada"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Descripció"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Unitat"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Servei"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Registre: {unit} (les seves línies a {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Registre: {unit} ({path}, trobat pel nom)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Registre: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Només root i el grup systemd-journal llegeixen tot el journal de {unit}: com a vosaltres, només es veuen les vostres línies."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Només root llegeix {path}, on és el registre de {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} de {count} unitat coincideix amb el filtre", "{shown} de {count} unitats coincideixen amb el filtre"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} unitat, {running} en execució, {failed} han fallat", "{count} unitats, {running} en execució, {failed} han fallat"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "No és res que faci {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "El cursor no és en cap unitat"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} és del paquet: se substitueix a {path}, que només pot crear root."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Reiniciar {unit} ara, perquè llegeixi la seva configuració nova?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Aturar {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Emmascarar {unit}? No s'iniciarà gens fins que es desemmascari."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "No es pot {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Serveis ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; els estats necessiten root: Ctrl+R els llegeix com a root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Només root llegeix si s'executen els serveis activats de {manager}."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; estats llegits com a root a les {time}, Ctrl+R els torna a llegir"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "S'ha desat el fitxer de {unit}, però no es pot dir a systemd que el torni a llegir: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Aquí no s'executa cap gestor de serveis que el Navigator conegui: systemd, OpenRC, runit o SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} no desa cap registre de {unit}, i no hi ha fitxer de registre del sistema"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} no ha respost a temps"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "No hi ha rc-service: instal·leu OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC no és el gestor de serveis del sistema"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "No és res que el Navigator faci a un servei"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "No és el nom d'un servei"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Estat: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Nivells d'execució: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Script: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Configuració de {unit}, que {path} llegeix cada vegada que s'inicia."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Un paràmetre definit aquí preval sobre el de l'script mateix; reinicieu {unit} perquè compti."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "La configuració que fa {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "No hi ha sv: instal·leu runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit no és el gestor de serveis del sistema"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit no té aquí cap directori de serveis"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: accés denegat"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Arrencada: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} no està activada: activeu-la primer"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Definit a {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} tal com és:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} no té directori de servei"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} no llegeix cap fitxer de configuració, així que s'edita el seu script run: una actualització del paquet el pot substituir."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} no està definida a {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} no és un enllaç que el Navigator retiri"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Registra a {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "No hi ha systemctl: instal·leu systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd no és el gestor de serveis del sistema"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "No és res que el Navigator faci a una unitat"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "No és el nom d'una unitat"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Un paràmetre de llista com ExecStart= es buida primer amb una línia pròpia, només ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} està emmascarada: desemmascareu-la primer"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} no té fitxer d'unitat per editar"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override per a {unit}: el que es defineixi aquí preval sobre {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "No hi ha /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit no és el gestor de serveis del sistema"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "No és l'script d'un servei"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} no té acció status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} no llegeix cap fitxer de configuració, així que s'edita el seu script: una actualització del paquet el pot substituir o preguntar-ne."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automàtic (el que s'executa)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- s'usa a partir de la propera vegada que s'obri Serveis"

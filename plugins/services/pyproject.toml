@@ -1,0 +1,28 @@
+# The services plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-services"
+version = "0.1.0"
+description = "Services for Navigator: the system's services through systemd, OpenRC, runit or SysVinit"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  The service manager's own commands do the work.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/services"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+services = "navigator_plugin_services:ServicesPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_services*"]
+
+# What is not Python: the manifest, catalogues, help.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]

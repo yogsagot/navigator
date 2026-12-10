@@ -237,12 +237,3 @@ renkleri alacağı `highlight.ini` dosyasında ayarlanır ([Sözdizimi vurgulama
 - *Uzak kabuğun ssh seçenekleri*: her uzak kabuğun `ssh` komutuna eklenen sözcükler.
 - *Uzun işlem gözetimsiz bitince bildir*: terminal arka plandayken uzun bir işlemin bittiğinin masaüstüne nasıl
   bildirileceği.
-
-## Araçlar
-
-![Ayarlar kutusu Araçlar sayfasında: age'in kimlik dosyaları ve süreç listesinin, hizmetlerin ve sistem monitörünün ne sıklıkla okuduğu](shots/settings-tools.svg)
-
-- *Süreç listesi okuma: her*, *Hizmetler okuma: her*, *Sistem monitörü okuma: her*: bu pencerelerin ne sıklıkla
-  yenileneceği.
-- *Hizmet yöneticisi*: Hizmetler penceresinin hangi hizmet yöneticisiyle konuştuğu.
-- *F3'te ilk günlük satırları*: `F3` tuşunun bir hizmetin günlüğünün ne kadarını açtığı.

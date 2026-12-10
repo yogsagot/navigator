@@ -1,54 +1,5 @@
 # Työkalut
 
-## Prosessiluettelo
-
-*Työkalut > Prosessiluettelo* näyttää käynnissä olevat prosessit.
-
-![Prosessiluettelo-ikkuna: kahdeksan prosessia käyttäjineen, tiloineen, suoritinosuuksineen, muisteineen ja komentoineen](shots/process-list.svg)
-
-| Näppäin | Toiminto |
-|---|---|
-| Kirjoittaminen, `F4` | Suodata luettelo prosesseihin, joiden komento, nimi, käyttäjä tai numero sisältää tekstin; `Esc` tyhjentää sen |
-| `Ctrl+T` | Näytä prosessit vanhempien ja lasten puuna |
-| `Ctrl+H` | Näytä vain omat prosessit |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Järjestä numeron, käyttäjän, tilan, suoritinkuorman, muistin tai komennon mukaan |
-| `Left`, `Right` | Vieritä pitkiä komentoja |
-| `F3` | Näytä prosessin tiedot |
-| `F7` | Lähetä valitsemasi signaali |
-| `F8`, `Del` | Lopeta prosessi kysyttyäsi |
-| `Ctrl+R` | Lue luettelo uudelleen |
-
-Sarakkeen otsikon napsautus järjestää luettelon sen mukaan. Kun signaali evätään oikeuksien puutteen vuoksi, sinulle tarjotaan
-sen lähettämistä rootina.
-
-## Palvelut
-
-*Työkalut > Palvelut* luettelee järjestelmän palvelut ja ohjaa niitä systemd:n, OpenRC:n, runitin tai SysVinitin kautta.
-
-![Palvelut-ikkuna: seitsemän yksikköä tiloineen ja tieto siitä, käynnistyvätkö ne käynnistyksessä](shots/services.svg)
-
-| Näppäin | Toiminto |
-|---|---|
-| `Enter` | Näytä palvelun tiedot |
-| `F3` | Näytä sen loki ja seuraa sitä |
-| `F4` | Muokkaa sen asetuksia |
-| `F5`, `F6`, `F7` | Käynnistä, käynnistä uudelleen, lataa uudelleen |
-| `F8`, `Del` | Pysäytä kysyttyäsi |
-| `Ctrl+E`, `Ctrl+D` | Ota käyttöön ja poista käytöstä käynnistyminen käynnistyksessä |
-| `Ctrl+U` | Näytä omat palvelusi |
-| `Ctrl+A` | Näytä kaikentyyppiset yksiköt |
-| `Ctrl+S` | Suodata luettelo |
-| `Ctrl+R` | Lue luettelo uudelleen |
-
-Järjestelmäpalvelun muuttaminen vaatii yleensä rootin, jota sinulle tarjotaan.
-
-## Järjestelmänvalvonta
-
-*Työkalut > Järjestelmänvalvonta* näyttää kunkin suorittimen kuorman, käytössä olevan muistin ja swapin sekä
-koneen ilmoittamat lämpötilat ja tuulettimien nopeudet.
-
-![Järjestelmänvalvonta-ikkuna: palkki kullekin suorittimelle, muistille ja swapille sekä kaksi lämpötilaa](shots/system-monitor.svg)
-
 ## Ympäristön muokkaus
 
 *Työkalut > Muokkaa ympäristöä* näyttää ympäristömuuttujat, jotka annetaan Navigatorista käynnistetyille ohjelmille, ja

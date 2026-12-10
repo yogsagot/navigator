@@ -260,6 +260,7 @@ class SysVinit:
         return verbs()
 
     def valid_name(self, name: str) -> bool:
+        """Whether *name* may go on the manager's command line as a service's."""
         return valid_service(name)
 
     def installed(self, name: str) -> bool:
@@ -275,12 +276,15 @@ class SysVinit:
         return info.st_uid == OWNER and not info.st_mode & (stat.S_IWGRP | stat.S_IWOTH)
 
     def act(self, unit: Unit, verb: str) -> None:
+        """*verb* (one of :attr:`verbs`) done to *unit*, as root."""
         act(unit, verb)
 
     def after_edit(self, user: bool) -> None:
+        """What makes an edited unit file count (systemd's daemon-reload); nothing for the others."""
         pass
 
     def states(self) -> dict[str, tuple[str, str]]:
+        """Every service's ``(state, sub)``, read by the manager's own fixed status command."""
         return states()
 
 

@@ -68,15 +68,19 @@ class Systemd:
     states_need_root = False
 
     def valid_name(self, name: str) -> bool:
+        """Whether *name* may go on the manager's command line as a service's."""
         return valid_unit(name)
 
     def installed(self, name: str) -> bool:
+        """Whether *name* is a service here, beyond :meth:`valid_name`."""
         return True
 
     def act(self, unit: Unit, verb: str) -> None:
+        """*verb* (one of :attr:`verbs`) done to *unit*, as root."""
         act(unit, verb)
 
     def after_edit(self, user: bool) -> None:
+        """What makes an edited unit file count (systemd's daemon-reload); nothing for the others."""
         daemon_reload(user)
 
 

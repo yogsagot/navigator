@@ -240,12 +240,3 @@ imposta in `highlight.ini` ([Evidenziazione della sintassi](editor.md#evidenziaz
 - *Opzioni ssh della shell remota*: parole aggiunte al comando `ssh` di ogni shell remota.
 - *Notifica quando un'operazione lunga finisce inosservata*: come viene avvisato il desktop che un'operazione lunga
   è terminata mentre il terminale era in secondo piano.
-
-## Strumenti
-
-![Il riquadro Impostazioni alla pagina Strumenti: i file di identità di age, e ogni quanto leggono l'elenco dei processi, i servizi e il monitor di sistema](shots/settings-tools.svg)
-
-- *Elenco processi legge ogni*, *Servizi: legge ogni*, *Monitor di sistema legge ogni*: ogni quanto si aggiornano
-  quelle finestre.
-- *Gestore servizi*: con quale gestore dei servizi dialoga la finestra Servizi.
-- *Righe di journal in F3*: quanta parte del log di un servizio apre `F3`.

@@ -230,12 +230,3 @@ nustatoma `highlight.ini` ([Sintaksės paryškinimas](editor.md#sintaksės-pary�
 - *Nuotolinio apvalkalo ssh parinktys*: žodžiai, pridedami prie kiekvieno nuotolinio apvalkalo `ssh` komandos.
 - *Pranešti, kai ilga operacija baigiasi nestebima*: kaip darbalaukiui pranešama, kad ilga operacija baigėsi, kol
   terminalas buvo fone.
-
-## Įrankiai
-
-![Nustatymų langas ties puslapiu Įrankiai: age tapatybės failai ir kaip dažnai skaito procesų sąrašas, paslaugos ir sistemos monitorius](shots/settings-tools.svg)
-
-- *Procesų sąrašas skaito kas*, *Paslaugos skaito kas*, *Sistemos monitorius skaito kas*: kaip dažnai šie langai
-  atsinaujina.
-- *Paslaugų tvarkytuvė*: su kuria paslaugų tvarkytuve bendrauja langas Paslaugos.
-- *Žurnalo eilutės F3 rodyti*: kiek paslaugos žurnalo `F3` parodo iš pradžių.

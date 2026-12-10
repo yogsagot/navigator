@@ -57,7 +57,7 @@ Paggamit ng Navigator:
 Mga tool:
 
 - [Ang calculator](calculator.md): ang apat na mukha nito, mga expression at mga key
-- [Mga utility](utilities.md): ang process list, mga serbisyo, ang system monitor, ang environment, impormasyon ng system, ang kalendaryo, ang character table, SmartPad, ang system menu
+- [Mga utility](utilities.md): ang environment, impormasyon ng system, ang kalendaryo, ang character table, SmartPad, ang system menu
 - [Ang laro](game.md): ang mga key nito, ang Top Ten, ang setup nito
 
 - [Tulong sa tulong](help.md): tulong kung nasaan ka, at ang mga key ng window na ito

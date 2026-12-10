@@ -65,7 +65,7 @@ Xebat bi Navigator re:
 Amûr:
 
 - [Hesabker](calculator.md): çar rûyên wê, hevok û bişkojk
-- [Amûr](utilities.md): lîsteya pêvajoyan, karûbar, çavdêriya pergalê, jîngeh, agahiya pergalê, salname, tabloya
+- [Amûr](utilities.md): jîngeh, agahiya pergalê, salname, tabloya
   karakteran, SmartPad, menuya pergalê
 - [Lîstik](game.md): bişkojkên wê, Deh Yekemîn, mîhenga wê
 

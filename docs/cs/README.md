@@ -66,7 +66,7 @@ Práce s Navigatorem:
 Nástroje:
 
 - [Kalkulačka](calculator.md): její čtyři podoby, výrazy a klávesy
-- [Nástroje](utilities.md): seznam procesů, služby, monitor systému, prostředí, informace o systému, kalendář,
+- [Nástroje](utilities.md): prostředí, informace o systému, kalendář,
   tabulka znaků, SmartPad, systémová nabídka
 - [Hra](game.md): její klávesy, Top Ten, její nastavení
 

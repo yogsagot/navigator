@@ -68,7 +68,7 @@ Bekerja dengan Navigator:
 Alat:
 
 - [Kalkulator](calculator.md): keempat wajahnya, ekspresi dan tombol
-- [Utilitas](utilities.md): daftar proses, layanan, pemantau sistem, lingkungan, informasi sistem, kalender, tabel
+- [Utilitas](utilities.md): lingkungan, informasi sistem, kalender, tabel
   karakter, SmartPad, menu sistem
 - [Permainan](game.md): tombol-tombolnya, Sepuluh Teratas, pengaturannya
 

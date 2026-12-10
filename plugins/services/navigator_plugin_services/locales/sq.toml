@@ -1,0 +1,254 @@
+[meta]
+name = "Shqip"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Shërbimet"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~iltri"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Shfaq vetëm njësitë emri ose përshkrimi i të cilave përmban këtë"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Pastro filtrin"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~P~ërdoruesi"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Njësitë e menaxherit tuaj të shërbimeve (systemctl --user), jo të sistemit"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~T~ë gjitha"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Kohëmatës, foleza, montime dhe të tjerat, jo vetëm shërbime"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "N~i~s"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~N~dal"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~J~ournal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~R~edakto"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Shër~b~imet"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Nis, ndal, aktivizo dhe ndiq shërbimet e sistemit"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Rile~x~o"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Rendit sipas ~e~mrit"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Rendit sipas ~g~jendjes"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Rendit sipas ~n~isjes"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Rendit sipas ~p~ërshkrimit"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Një~s~itë e përdoruesit"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Shfaq vetëm njësitë emri ose përshkrimi i të cilave përmban atë që shkruhet"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Journal i njësisë në shikues, duke ndjekur fundin e tij"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Redakto skedarin e njësisë"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Skedari i njësisë në redaktues, ai i një pakete përmes një drop-in override; pas ruajtjes systemd rilexon skedarët e njësive"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "~D~etajet..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Rinis"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Ringark~o~"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Nda~l~..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "~A~ktivizo"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Niset në ndezje, ose në hyrje për një njësi përdoruesi"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Çakti~v~izo"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Nuk niset më në ndezje"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ask..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Nuk niset kurrë, as nga një njësi tjetër"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Unmas~k~"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Menaxheri i ~s~hërbimeve"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "S~h~ërbimet çdo"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "sekonda (0: vetëm me Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Rreshtat e ~j~ournal në F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Shërbimet e sistemit: nisi, ndali, aktivizoji, ndiq regjistrin e tyre"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Rreshtat e shërbimeve"
+# navigator_plugin_services/commands.py:29
+"Start" = "Nisja"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Ndal"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Ringarko"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Aktivizo"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Çaktivizo"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Maskë"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Hiq maskën"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Ditar"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Redakto"
+# navigator_plugin_services/commands.py:97
+"Details" = "Detaje"
+# navigator_plugin_services/commands.py:103
+"User" = "Përdorues"
+# navigator_plugin_services/commands.py:109
+"All" = "Të gjitha"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filtri"
+# navigator_plugin_services/commands.py:121
+"Name" = "Emri"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Gjendja"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Nisja"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Përshkrimi"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Njësia"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Shërbimi"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Regjistri: {unit} (rreshtat e tij në {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Regjistri: {unit} ({path}, gjetur nga emri)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Regjistri: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Vetëm root dhe grupi systemd-journal lexojnë gjithë journal-in e {unit}: si ju, shfaqen vetëm rreshtat tuaj."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Vetëm root lexon {path}, ku është regjistri i {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} nga {count} njësi përputhet me filtrin", "{shown} nga {count} njësi përputhen me filtrin"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} njësi, {running} punojnë, {failed} dështuan", "{count} njësi, {running} punojnë, {failed} dështuan"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Nuk është diçka që bën {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Kursori nuk është mbi asnjë njësi"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} i përket paketës: mbivendoset në {path}, që vetëm root mund ta krijojë."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Të riniset {unit} tani, që të lexojë cilësimet e reja?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Të ndalet {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Të maskohet {unit}? Nuk do të niset fare derisa t'i hiqet maska."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit}: {verb} nuk u krye: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Shërbimet ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; gjendjet kërkojnë root: Ctrl+R i lexon si root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Vetëm root lexon nëse punojnë shërbimet aktive të {manager}."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; gjendjet u lexuan si root në {time}, Ctrl+R i rilexon"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Skedari i {unit} u ruajt, por systemd nuk mund të njoftohet ta rilexojë: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Këtu nuk punon asnjë menaxher shërbimesh që Navigator njeh: systemd, OpenRC, runit ose SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} nuk mban regjistër për {unit}, dhe nuk ka skedar regjistri të sistemit"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} nuk u përgjigj në kohë"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Nuk ka rc-service: instaloni OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC nuk është menaxheri i shërbimeve të sistemit"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Nuk është diçka që Navigator i bën një shërbimi"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Nuk është emër shërbimi"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Gjendja: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Nivelet e ekzekutimit: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skripti: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Cilësimet e {unit}, që {path} lexon sa herë niset."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Një cilësim i bërë këtu ka përparësi mbi atë të skriptit; rinisni {unit} që të ketë efekt."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Cilësimet që bën {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Nuk ka sv: instaloni runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit nuk është menaxheri i shërbimeve të sistemit"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit nuk ka këtu dosje shërbimesh"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: aksesi u refuzua"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Nisja: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} nuk është aktive: aktivizojeni së pari"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Përcaktuar në {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} siç është:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} nuk ka dosje shërbimi"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} nuk lexon skedar cilësimesh, ndaj redaktohet skripti i saj run: një përditësim i paketës mund ta zëvendësojë."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} nuk është përcaktuar në {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} nuk është lidhje që Navigator heq"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Regjistron në {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Nuk ka systemctl: instaloni systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd nuk është menaxheri i shërbimeve të sistemit"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Nuk është diçka që Navigator i bën një njësie"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Nuk është emër njësie"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Një cilësim liste si ExecStart= zbrazet së pari me një rresht të vetin, vetëm ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} është e maskuar: hiqeni maskën së pari"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} nuk ka skedar njësie për t'u redaktuar"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override për {unit}: ajo që cilësohet këtu ka përparësi mbi {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Nuk ka /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit nuk është menaxheri i shërbimeve të sistemit"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Nuk është skript shërbimi"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} nuk ka veprimin status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} nuk lexon skedar cilësimesh, ndaj redaktohet skripti i saj: një përditësim i paketës mund ta zëvendësojë ose të pyesë për të."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automatik (ai që punon)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- përdoret nga hera tjetër që hapen Shërbimet"

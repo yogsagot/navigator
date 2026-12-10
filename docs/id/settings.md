@@ -241,12 +241,3 @@ diatur dalam `highlight.ini` ([Penyorotan sintaksis](editor.md#penyorotan-sintak
 - *Opsi ssh shell jarak jauh*: kata-kata yang ditambahkan ke perintah `ssh` setiap shell jarak jauh.
 - *Beri tahu bila operasi panjang selesai tanpa diawasi*: bagaimana desktop diberi tahu bahwa operasi panjang
   telah selesai saat terminal berada di latar belakang.
-
-## Alat
-
-![Kotak Pengaturan pada halaman Alat: berkas identitas age, dan seberapa sering daftar proses, layanan dan pemantau sistem membaca](shots/settings-tools.svg)
-
-- *Daftar proses dibaca tiap*, *Layanan dibaca tiap*, *Pemantau sistem dibaca tiap*: seberapa sering
-  jendela-jendela itu diperbarui.
-- *Pengelola layanan*: pengelola layanan mana yang diajak bicara oleh jendela Layanan.
-- *Baris jurnal awal di F3*: seberapa banyak log layanan yang ditampilkan saat `F3` membukanya.

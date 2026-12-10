@@ -241,12 +241,3 @@ editor são definidas em `highlight.ini` ([Realce de sintaxe](editor.md#realce-d
 - *Opções do ssh no shell remoto*: palavras acrescentadas ao comando `ssh` de todo shell remoto.
 - *Notificar quando uma operação longa termina sem ninguém ver*: como o desktop é avisado de que uma operação
   longa terminou enquanto o terminal estava em segundo plano.
-
-## Ferramentas
-
-![A caixa Configurações na página Ferramentas: os arquivos de identidade do age, e com que frequência a lista de processos, os serviços e o monitor do sistema leem](shots/settings-tools.svg)
-
-- *Lista de processos lê a cada*, *Serviços leem a cada*, *Monitor do sistema lê a cada*: com que frequência
-  essas janelas se atualizam.
-- *Gerenciador de serviços*: com qual gerenciador de serviços a janela Serviços conversa.
-- *Linhas de journal no F3*: quanto do log de um serviço o `F3` mostra ao abrir.

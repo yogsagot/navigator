@@ -236,12 +236,3 @@ Bu qruplar panellərdə adları rəngləndirir; baxışda və redaktorda faylın
 - *Uzaq shell-in ssh seçimləri*: hər uzaq shell-in `ssh` əmrinə əlavə edilən sözlər.
 - *Uzun əməliyyat izlənmədən bitəndə xəbər ver*: terminal arxa planda olarkən uzun əməliyyatın bitdiyinin
   masaüstünə necə bildirildiyi.
-
-## Alətlər
-
-![Parametrlər pəncərəsi Alətlər səhifəsində: age-in identifikasiya faylları və proses siyahısının, xidmətlərin və sistem monitorunun nə tez-tez oxuduğu](shots/settings-tools.svg)
-
-- *Proses siyahısı oxuyur hər*, *Xidmətlər oxunur hər*, *Sistem monitoru oxuyur hər*: bu pəncərələrin nə tez-tez
-  yeniləndiyi.
-- *Xidmət meneceri*: Xidmətlər pəncərəsinin hansı xidmət meneceri ilə danışdığı.
-- *F3 jurnal sətirləri*: `F3`-ün xidmətin jurnalını nə qədər açdığı.

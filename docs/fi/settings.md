@@ -237,12 +237,3 @@ määritetään tiedostossa `highlight.ini` ([Syntaksinkorostus](editor.md#synta
 - *Etäkomentotulkin ssh-valinnat*: sanat, jotka lisätään jokaisen etäkomentotulkin `ssh`-komentoon.
 - *Ilmoita, kun pitkä toiminto päättyy valvomatta*: miten työpöydälle kerrotaan, että pitkä toiminto on päättynyt,
   kun pääte oli taustalla.
-
-## Työkalut
-
-![Asetukset-ikkuna Työkalut-sivullaan: age-identiteettitiedostot sekä kuinka usein prosessiluettelo, palvelut ja järjestelmänvalvonta lukevat](shots/settings-tools.svg)
-
-- *Prosessiluettelo lukee joka*, *Palvelut lukevat joka*, *Järj.valvonta lukee joka*: kuinka usein nämä ikkunat
-  päivittyvät.
-- *Palveluiden hallinta*: minkä palveluhallinnan kanssa Palvelut-ikkuna keskustelee.
-- *Lokirivit, jotka F3 näyttää*: kuinka suuren osan palvelun lokista `F3` avaa ensin.

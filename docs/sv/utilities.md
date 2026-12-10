@@ -1,54 +1,5 @@
 # Verktyg
 
-## Processlista
-
-*Verktyg > Processlista* visar de processer som körs.
-
-![Fönstret Processlista: åtta processer med deras användare, tillstånd, CPU-andel, minne och kommando](shots/process-list.svg)
-
-| Tangent | Vad den gör |
-|---|---|
-| Skriva, `F4` | Filtrera listan till de processer vars kommando, namn, användare eller nummer innehåller texten; `Esc` tömmer filtret |
-| `Ctrl+T` | Visa processerna som ett träd av föräldrar och barn |
-| `Ctrl+H` | Visa bara dina egna processer |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sortera efter nummer, användare, tillstånd, CPU-belastning, minne, kommando |
-| `Left`, `Right` | Rulla långa kommandon |
-| `F3` | Visa detaljerna för en process |
-| `F7` | Skicka en signal som du väljer |
-| `F8`, `Del` | Avsluta processen, efter att ha frågat |
-| `Ctrl+R` | Läs in listan igen |
-
-Ett klick på en kolumns rubrik sorterar efter den. När en signal nekas i brist på behörighet erbjuds du att skicka
-den som root.
-
-## Tjänster
-
-*Verktyg > Tjänster* listar systemets tjänster och styr dem, genom systemd, OpenRC, runit eller SysVinit.
-
-![Fönstret Tjänster: sju enheter med sitt tillstånd och om de startar vid uppstart](shots/services.svg)
-
-| Tangent | Vad den gör |
-|---|---|
-| `Enter` | Visa detaljerna för en tjänst |
-| `F3` | Visa dess logg och följ den |
-| `F4` | Redigera dess konfiguration |
-| `F5`, `F6`, `F7` | Starta, starta om, läs in igen |
-| `F8`, `Del` | Stoppa, efter att ha frågat |
-| `Ctrl+E`, `Ctrl+D` | Aktivera och inaktivera start vid uppstart |
-| `Ctrl+U` | Visa dina egna tjänster |
-| `Ctrl+A` | Visa enheter av alla typer |
-| `Ctrl+S` | Filtrera listan |
-| `Ctrl+R` | Läs in listan igen |
-
-Att ändra en systemtjänst kräver oftast root, vilket du erbjuds.
-
-## Systemmonitor
-
-*Verktyg > Systemmonitor* visar belastningen på varje processor, minnet och växlingsutrymmet som används, och de
-temperaturer och fläkthastigheter som datorn rapporterar.
-
-![Fönstret Systemmonitor: en stapel för varje processor, minne och växlingsutrymme, och två temperaturer](shots/system-monitor.svg)
-
 ## Redigera miljön
 
 *Verktyg > Redigera miljö* visar de miljövariabler som program startade från Navigator får, och låter dig ändra

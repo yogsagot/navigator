@@ -232,12 +232,3 @@ is set in `highlight.ini` ([Syntax highlighting](editor.md#syntax-highlighting))
 - *Remote shell's ssh options*: words added to the `ssh` command of every remote shell.
 - *Notify when a long operation ends unwatched*: how the desktop is told that a long operation has ended while
   the terminal was in the background.
-
-## Tools
-
-![The Settings box on its Tools page: age's identity files, and how often the process list, services and system monitor read](shots/settings-tools.svg)
-
-- *Process list reads every*, *Services read every*, *System monitor reads every*: how often those windows
-  refresh.
-- *Service manager*: which service manager the Services window talks to.
-- *Journal lines F3 shows first*: how much of a service's log `F3` opens on.

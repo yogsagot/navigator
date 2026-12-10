@@ -28,6 +28,11 @@ of that operation goes through it without asking again** (DN's *All*).
   - **`hold()`/`unhold()`**: a window that keeps a file open through the helper (F3's `_RootRandom`) holds it;
     neither `release()` nor the reaper closes a held helper. The handle's `close()` unholds and releases.
   - **`ELEVATION.command`** replaces the tool's argv: tests run the helper unprivileged with it (`tests/test_elevate.py`).
+- **The helper runs no plugin's code** (decided 2026-12-10, when Services became a plugin): its service ops
+  (`service`, `service_states`, `after_edit`, `journal_follow`/`journal_stop`) import
+  `navigator/lib/system/rootservices/`, Navigator's own trimmed copy of the services plugin's backends' root half.
+  A plugin asks for them by name through `ELEVATION.call`; a new root op for a plugin goes into the base, never a
+  registry of plugin modules. `tests/test_rootservices.py` guards that no test runs a real command.
 - **`navigator/lib/system/roothelper.py`** -- the root process. Messages are a 4-byte big-endian length, that much
   JSON, then `size` raw bytes. **Only names in `OPS` (the public methods of `_Helper`) may be asked**; an unknown op is
   `EINVAL`. Answers are `{"ok": ...}` or an `OSError` as `errno/strerror/filename`, re-raised as the same `OSError`

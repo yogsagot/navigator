@@ -4,10 +4,14 @@
 
 Source: [`navigator/widgets/shell/process_list/process_list.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/process_list/process_list.py)
 
-The list inside Utilities > Process list: a row per process, under column titles.
+Lists under column titles: [`ColumnList`](#columnlist), and the *Filter* line beside one ([`ProcessFilter`](#processfilter)).
+
+The Process list's own list is the processes plugin's `ProcessList` now (2026-12-10); this is what it was
+built on, which the git and cron plugins and Options' plugin catalogue build their lists on too.  What
+follows says it as it was first written, of the Process list.
 
 A [`ListViewer`](../../../../navml/widgets/dialog/list_viewer/list_viewer.md#listviewer) over
-[`navigator.lib.system.processes.Row`](../../../lib/system/processes.md#row) items, laid out as Disk > Volumes'
+the processes plugin's `Row` items, laid out as Disk > Volumes'
 list is: the titles centred in the band under the top edge, a `│` between
 columns from the titles down to the last row, the cursor bar across them.
 *PID*, *User*, *S* (the state letter), *CPU %* and *Memory* keep their
@@ -210,183 +214,6 @@ async def on_key(event: KeyEvent) -> bool
 
 Handle a key press.  Return True to stop it propagating.
 
-### `ProcessList`
-
-```python
-class ProcessList(ColumnList)
-```
-
-Processes: number, owner, state, CPU share, resident memory and command.
-
-#### `ProcessList.WIDTHS`
-
-```python
-WIDTHS = (PID_WIDTH, USER_WIDTH, STATE_WIDTH, CPU_WIDTH, MEMORY_WIDTH, None)
-```
-
-#### `ProcessList.SORTS`
-
-```python
-SORTS = COLUMN_SORTS
-```
-
-#### `ProcessList.tree`
-
-```python
-tree: bool = reactive(False)
-```
-
-Each row is drawn under its parent's.
-
-#### `ProcessList.sort`
-
-```python
-sort: str = reactive('pid')
-```
-
-The sort in force and its way round, for the title's mark.
-
-#### `ProcessList.descending`
-
-```python
-descending: bool = reactive(False)
-```
-
-#### `ProcessList.uid`
-
-```python
-uid: int = reactive(-1)
-```
-
-The user whose rows are `.mine`.
-
-#### `ProcessList.x_delta`
-
-```python
-x_delta: int = reactive(0)
-```
-
-Columns the *Command* column is scrolled to the left, by Left and
-Right: a departure, asked for, as the viewer's sideways scroll -- FAR's
-process panel cut a command where its column ended.
-
-#### `ProcessList.keys`
-
-```python
-keys = {'ctrl+s': QuickSearch}
-```
-
-#### `ProcessList.titles()`
-
-```python
-def titles() -> tuple[str, ...]
-```
-
-The process list's column titles: PID, user, state, CPU, memory and command.
-
-#### `ProcessList.cells()`
-
-```python
-def cells(row: processes.Row) -> list[tuple[str, bool]]
-```
-
-*row*'s text in each column, and whether it is right-aligned; the
-command scrolled `x_delta` columns to the left.
-
-#### `ProcessList.command_text()`
-
-```python
-def command_text(row: processes.Row) -> str
-```
-
-*row*'s *Command* cell whole: its branch in the tree, then the command.
-
-#### `ProcessList.command_x`
-
-```python
-property command_x: int
-```
-
-Where the *Command* column starts, in the list's columns.
-
-#### `ProcessList.command_room`
-
-```python
-property command_room: int
-```
-
-How many columns of a command show: its column less a blank each side.
-
-#### `ProcessList.command_span`
-
-```python
-property command_span: int
-```
-
-The widest command on screen, in columns: the bottom bar's range.
-
-#### `ProcessList.overflows_across`
-
-```python
-property overflows_across: bool
-```
-
-Whether a command on screen is cut, or the column is scrolled: the bottom bar.
-
-#### `ProcessList.scroll_command()`
-
-```python
-def scroll_command(columns: int) -> None
-```
-
-The *Command* column *columns* further right (left, negative), no
-further than the widest command on screen ends.
-
-#### `ProcessList.branch()`
-
-```python
-def branch(row: processes.Row) -> str
-```
-
-The box characters before a command in the tree: `│ ` for each
-level above with more to come, then `├─` or `└─`.
-
-#### `ProcessList.row_text()`
-
-```python
-def row_text(index: int, item: Any) -> str
-```
-
-*Documented on [`ListViewer.row_text`](../../../../navml/widgets/dialog/list_viewer/list_viewer.md#listviewerrow_text):*
-
-The text for one row.  `str(item)` unless told otherwise.
-
-#### `ProcessList.row_tooltip()`
-
-```python
-def row_tooltip(index: int, item: Any) -> str
-```
-
-The whole command, and the state in words.
-
-#### `ProcessList.row_style()`
-
-```python
-def row_style(index: int, item: Any) -> Style
-```
-
-*Documented on [`ListViewer.row_style`](../../../../navml/widgets/dialog/list_viewer/list_viewer.md#listviewerrow_style):*
-
-How one row should look, including whether it is the cursor.
-
-#### `ProcessList.list_key()`
-
-```python
-def list_key(event: KeyEvent) -> bool
-```
-
-Left and Right scroll the *Command* column, Ctrl by `BIG_STEP`.
-
 ### `ProcessFilter`
 
 ```python
@@ -394,7 +221,7 @@ class ProcessFilter(InputLine)
 ```
 
 The window's *Filter* line: what is typed narrows the list
-([`navigator.lib.system.processes.matches()`](../../../lib/system/processes.md#matches)).  Enter and the list's
+(the processes plugin's `processes.matches`).  Enter and the list's
 movement keys give the keyboard back to `rows` (any list: the
 process and service lists, *Commands history*), the movement made
 there; Esc empties the line, and an empty line leaves Esc to the window.
@@ -424,54 +251,6 @@ async def on_key(event: KeyEvent) -> bool
 Handle a key press.  Return True to stop it propagating.
 
 ## Data
-
-### `PID_WIDTH`
-
-```python
-PID_WIDTH = 9
-```
-
-The fixed columns' widths; the command has the rest.
-
-### `USER_WIDTH`
-
-```python
-USER_WIDTH = 12
-```
-
-### `STATE_WIDTH`
-
-```python
-STATE_WIDTH = 3
-```
-
-### `CPU_WIDTH`
-
-```python
-CPU_WIDTH = 7
-```
-
-### `MEMORY_WIDTH`
-
-```python
-MEMORY_WIDTH = 8
-```
-
-### `COLUMN_SORTS`
-
-```python
-COLUMN_SORTS = ('pid', 'user', 'state', 'cpu', 'memory', 'command')
-```
-
-Each column's sort key, in the columns' order.
-
-### `_STATE_CLASSES`
-
-```python
-_STATE_CLASSES = {'Z': 'zombie', 'T': 'stopped', 't': 'stopped', 'R': 'running', 'D': 'waiting'}
-```
-
-The state letters a row is coloured by, as a class on its `row` part.
 
 ### `BIG_STEP`
 

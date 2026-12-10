@@ -1867,8 +1867,6 @@ flag = "PH"
 "Which files the panels show in which colour" = "Aling mga file ang ipinapakita ng panel sa aling kulay"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Mga remote na koneksyon: keep-alive, timeout, idle na link at binagong file"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Mga identity file ng encryption, at gaano kadalas nagbabasa muli ang mga window ng Mga Utility"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Sistema"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "PH"
 "Highlight" = "Highlight"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Komunikasyon"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Mga tool"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Sa pagsisimula"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "PH"
 "Keep root open ~w~hile idle" = "~B~ukas ang root habang idle"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuto (0: bawat beses)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~P~rocess list bawat"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "segundo (0: Ctrl+R lamang)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Service ~m~anager"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "Mga s~e~rvice bawat"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "Unang linya ng ~j~ournal sa F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "S~y~stem monitor bawat"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "Nire-render ng F3"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "PH"
 "Calculator, calendar, remote links, the user menu and histories" = "Calculator, kalendaryo, remote link, ang user menu at mga history"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Impormasyon ng S~y~stem"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~P~rocess list"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Ang mga tumatakbong proseso: pagsunud-sunurin, tingnan ang isa, padalhan ng signal"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "Mga ~s~ervice"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Ang mga service ng system: simulan, ihinto, i-enable, sundan ang log"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "System mo~n~itor"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Load ng bawat processor, ang memory at ang mga sensor ng temperatura, live"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~endaryo"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "PH"
 "Bring back the progress box of a copy or an erase running in the background" = "Ibalik ang progress box ng kopya o pagburang tumatakbo sa background"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Mga Parameter ng Menu"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "System monitor"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Memory"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Mga sensor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Mo~n~itor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Ang mga processor, ang memory at ang mga sensor"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Process list"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Ipakita lamang ang mga prosesong may ganito sa utos, pangalan, user o PID"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Akin ~l~amang"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Ang sarili mong mga proseso lamang"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Bawat proseso sa ilalim ng magulang nito"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~ignal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~D~etalye"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~M~ga proseso"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Pagsunud-sunurin, hanapin at padalhan ng signal ang mga tumatakbong proseso"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Ayon sa ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Ayon sa ~u~ser"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Ayon sa ~e~stado"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Ayon sa ~l~oad ng CPU"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Ayon sa ~m~emory"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "A~y~on sa utos"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "Pu~n~o"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Akin lam~a~ng"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Ipakita lamang ang mga prosesong may tinype sa utos, pangalan, user o PID"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~D~etalye..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "S~i~gnal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "Pa~t~ayin..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Mga service"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Ipakita lamang ang mga unit na may ganito sa pangalan o paglalarawan"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~U~ser unit"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Mga unit ng sarili mong service manager (systemctl --user), hindi ng system"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~A~numang uri"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Mga timer, socket, mount at iba pa rin, hindi lamang service"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "Si~m~ulan"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~I~hinto"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~J~ournal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Simulan, ihinto, i-enable at sundan ang mga service ng system"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Ayon sa ~p~angalan"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Ayon sa ~e~stado"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Ayon sa pa~g~-start"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Ayo~n~ sa paglalarawan"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "~U~ser unit"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Ipakita lamang ang mga unit na may tinype sa pangalan o paglalarawan"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Ang journal ng unit sa viewer, sinusundan ang dulo"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "I-edit ang unit file"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Ang file ng unit sa editor, sa package sa pamamagitan ng drop-in override; kapag na-save, binabasa muli ng systemd ang mga unit file"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Detal~y~e..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "I-restart"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "I-rel~o~ad"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Ihin~t~o..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "I-enab~l~e"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Sinisimulan sa boot, o sa log-in para sa user unit"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "I-~d~isable"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Hindi na sinisimulan sa boot"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~I~-mask..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Hindi kailanman sinisimulan, kahit ng ibang unit"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "I-unmas~k~"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Impormasyon ng System"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "PH"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Kulang ang memory para matapos ang operasyon."
-# navigator/lib/system/processes.py:54
-"running" = "tumatakbo"
-# navigator/lib/system/processes.py:54
-"sleeping" = "natutulog"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "naghihintay sa disk"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombie"
-# navigator/lib/system/processes.py:55
-"stopped" = "nakahinto"
-# navigator/lib/system/processes.py:55
-"traced" = "tina-trace"
-# navigator/lib/system/processes.py:55
-"dead" = "patay"
-# navigator/lib/system/processes.py:55
-"idle" = "idle"
-# navigator/lib/system/processes.py:55
-"parked" = "naka-park"
-# navigator/lib/system/processes.py:56
-"paging" = "paging"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Natapos na ang proseso"
-# navigator/lib/system/processes.py:401
-"Process" = "Proseso"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Pangalan"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Utos"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Programa"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Estado"
-# navigator/lib/system/processes.py:408
-"Parent" = "Magulang"
-# navigator/lib/system/processes.py:409
-"Started" = "Sinimulan"
-# navigator/lib/system/processes.py:410
-"Threads" = "Mga thread"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Resident"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtual"
-# navigator/lib/system/processes.py:414
-"Open files" = "Mga bukas na file"
-# navigator/lib/system/processes.py:415
-"Environment" = "Environment"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "di-kilalang uri"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "PH"
 "none, statically linked" = "wala, statically linked"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "wala"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Walang service manager na kilala ng Navigator na tumatakbo dito: systemd, OpenRC, runit o SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "Walang log ang {manager} para sa {unit}, at walang system log file"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "Hindi sumagot sa oras ang {name}"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Walang rc-service: i-install ang OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "Hindi OpenRC ang service manager ng system"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Estado: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Mga runlevel: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Script: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Mga setting para sa {unit}, binabasa ng {path} sa bawat pagsisimula."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Nananaig ang setting na ginawa dito sa sarili ng script; i-restart ang {unit} para magkabisa."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Ang mga setting na ginagawa ng {path}:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Walang sv: i-install ang runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "Hindi runit ang service manager ng system"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "Walang direktoryo ng service ang runit dito"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: tinanggihan ang access"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Pagsisimula: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "Hindi naka-enable ang {unit}: i-enable muna ito"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Itinakda sa {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "Ang {path} gaya ng dati:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "Walang direktoryo ng service ang {unit}"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "Walang binabasang settings file ang {unit}, kaya ang run script nito ang ine-edit: maaari itong palitan ng update ng package nito."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "Hindi itinakda ang {unit} sa {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "Hindi ang {path} ang link na inaalis ng Navigator"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Nagla-log sa {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Walang systemctl: i-install ang systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "Hindi systemd ang service manager ng system"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Hindi ito ginagawa ng Navigator sa isang unit"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Hindi pangalan ng unit"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Ang list setting gaya ng ExecStart= ay unang inaalisan ng laman ng sarili nitong linya, ExecStart= lamang."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "Naka-mask ang {unit}: i-unmask muna ito"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "Walang unit file na mae-edit ang {unit}"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override para sa {unit}: nananaig ang itinakda dito sa {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Walang /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "Hindi SysVinit ang service manager ng system"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Hindi script ng service"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "Walang status action ang {path}"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "Walang binabasang settings file ang {unit}, kaya ang script nito ang ine-edit: maaari itong palitan o itanong ng update ng package nito."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Uri ng makina"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "PH"
 "File > Encoding > Convert text (not DN's)" = "File > Encoding > I-convert ang teksto (hindi sa DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Ihambing ang mga direktoryo > I-sync (hindi sa DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Mga Utility > Process list (hindi sa DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Mga Utility > Mga service (hindi sa DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Mga Utility > System monitor (hindi sa DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Mga Opsyon > Configuration > Komunikasyon (cmSetupModem ng DN)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "PH"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Ang mga saver na naghahalinhinan kapag nagpapahinga ang screen; inaalis ng Alisin ang nasa cursor"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Lahat ng saver na mayroon; idinadagdag ng Idagdag ang nasa cursor sa mga napili"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Awtomatiko (ang tumatakbo)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- gagamitin sa susunod na pagbukas ng Mga service"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Kar: {char} Decimal: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "PH"
 "Unmount" = "I-unmount"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "I-eject"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Mga proseso"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Akin"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Signal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Patayin"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Detalye"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Ihinto"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "I-reload"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "I-enable"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "I-disable"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "I-mask"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "I-unmask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Pag-start"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Paglalarawan"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "PH"
 "The same keys again stop it" = "Hinihinto ito ng parehong key muli"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Nire-record ang mga key sa macro {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} sa {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Nasa o lampas sa kritikal na temperatura nito"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Nasa o lampas sa mataas na temperatura nito"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Ginagamit: lahat bawas ang makukuha pa nang walang swapping"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Ipinangako sa mga programa (Committed_AS) sa pinapayagan ng kernel (CommitLimit); maaaring lumampas sa 100% kapag overcommitted ang memory"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Ginagamit na swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "mataas {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritikal {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Estado {state}, {threads} thread"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proseso, {mine} sa iyo", "{count} proseso, {mine} sa iyo"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} sa {count} proseso ang tumutugma sa filter", "{shown} sa {count} proseso ang tumutugma sa filter"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Walang proseso sa cursor"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Hilingin sa prosesong {pid} ({name}) na tumigil?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Signal {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Hindi mapadalhan ng signal ang prosesong {pid} ({name}): {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Proseso {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "PH"
 "Click, or {menu}, to close it now" = "I-click, o {menu}, para isara ito ngayon"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Isara ang ~r~oot access"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Unit"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Service"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Journal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Log: {unit} (ang mga linya nito sa {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Log: {unit} ({path}, nahanap sa pangalan nito)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Log: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Ang root at ang grupong systemd-journal lamang ang nakakabasa ng buong journal ng {unit}: bilang ikaw, ang sarili mong linya lamang ang lumalabas."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Ang root lamang ang nakakabasa ng {path}, kung nasaan ang log ng {unit}."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} sa {count} unit ang tumutugma sa filter", "{shown} sa {count} unit ang tumutugma sa filter"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} unit, {running} tumatakbo, {failed} nabigo", "{count} unit, {running} tumatakbo, {failed} nabigo"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Hindi ito ginagawa ng {manager}"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Walang unit sa cursor"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "Sa package ang {unit}: na-override ito sa {path}, na ang root lamang ang makakagawa."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "I-restart ang {unit} ngayon, para mabasa nito ang bagong setting?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Ihinto ang {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "I-mask ang {unit}? Hindi ito magsisimula hangga't hindi na-unmask."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Hindi ma-{verb} ang {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Mga service ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; kailangan ng root ang mga estado: binabasa ng Ctrl+R bilang root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Ang root lamang ang nakakabasa kung tumatakbo ang mga naka-enable na service ng {manager}."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; binasa bilang root ang mga estado noong {time}, binabasa muli ng Ctrl+R"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Na-save ang file ng {unit}, pero hindi masabihan ang systemd na basahin ito muli: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Mag-type para i-filter"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "PH"
 "A command is still running" = "May utos pang tumatakbo"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Editor lamang ang may mga tanaw"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Walang /proc na mababasahan ng mga proseso"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Walang /proc/stat na mababasahan ng mga processor"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Walang bukas na root access"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "PH"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Window ng mga volume"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Hilera ng process list"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Hilera ng mga service"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Window ng sync"
 # navigator/lib/config/keybindings.py
 "Trees" = "Mga puno"
@@ -6757,16 +6381,6 @@ flag = "PH"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Pareho ang mga oras na eksaktong isang oras ang pagitan, gaya ng iniwan ng daylight saving"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Nagiging kopya ng kaliwa ang kanang panig: binubura ang nasa kanan lamang"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Mga segundo sa pagitan ng pagbasa ng process list habang bukas; 0 bumabasa lamang sa Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Ang service manager na gamit ng Mga service: auto (ang tumatakbo), systemd, openrc, runit o sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Mga segundo sa pagitan ng pagbasa ng mga unit habang bukas ang Mga service; 0 bumabasa lamang sa Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Ilang huling linya ng journal ng unit ang ipinapakita ng F3 bago sundan ito"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Mga segundo sa pagitan ng pagbasa ng system monitor habang bukas; 0 bumabasa lamang sa Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Mga segundo sa pagitan ng mga keep-alive na mensahe sa server; 0 walang ipinapadala"
 # navigator/settings.py

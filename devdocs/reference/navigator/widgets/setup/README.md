@@ -47,5 +47,4 @@ A **group**, not a component -- see *Components come in groups* in
 - [`settings_page`](settings_page.md) -- A setup page whose controls say which setting each edits: `key: "temp_dir"`.
 - [`startup_page`](startup_page/README.md) -- Options > Configuration > Startup.
 - [`system_setup_page`](system_setup_page/README.md) -- Options > Configuration > System Setup.
-- [`tools_page`](tools_page/README.md) -- Options > Settings > Tools: Utilities' windows.
 - [`viewer_types_page`](viewer_types_page/README.md) -- Options > Settings > Viewer file types: which files F3 shows rendered.

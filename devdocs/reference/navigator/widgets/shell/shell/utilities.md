@@ -297,30 +297,6 @@ async def on_open_tree_window(event: OpenTreeWindow) -> bool
 
 Disk > Directory tree: a tree window, opened on the active panel's directory.
 
-#### `Utilities.on_open_process_window()`
-
-```python
-async def on_open_process_window(event: OpenProcessWindow) -> bool
-```
-
-Utilities > Process list: a new [`ProcessWindow`](../process_window/process_window.md#processwindow) on the desktop.
-
-#### `Utilities.on_open_service_window()`
-
-```python
-async def on_open_service_window(event: OpenServiceWindow) -> bool
-```
-
-Utilities > Services: the system's services in a window.
-
-#### `Utilities.on_open_monitor_window()`
-
-```python
-async def on_open_monitor_window(event: OpenMonitorWindow) -> bool
-```
-
-Utilities > System monitor: the processors, the memory and the sensors in a window.
-
 #### `Utilities.on_open_volumes_window()`
 
 ```python

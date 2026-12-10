@@ -67,7 +67,7 @@ Navigator bilen işlemek:
 Gurallar:
 
 - [Kalkulýator](calculator.md): onuň dört görnüşi, aňlatmalar we düwmeler
-- [Gurallar](utilities.md): prosesler sanawy, hyzmatlar, ulgam monitory, gurşaw, ulgam maglumaty, senenama,
+- [Gurallar](utilities.md): gurşaw, ulgam maglumaty, senenama,
   nyşanlar tablisasy, SmartPad, ulgam menýusy
 - [Oýun](game.md): onuň düwmeleri, Top Ten, sazlamalary
 

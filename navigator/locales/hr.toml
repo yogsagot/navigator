@@ -1867,8 +1867,6 @@ flag = "HR"
 "Which files the panels show in which colour" = "Koje datoteke ploče prikazuju kojom bojom"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Udaljene veze: keep-alive, vremenska ograničenja, neaktivne veze i promijenjene datoteke"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Datoteke identiteta šifriranja, i koliko često prozori Alata ponovno čitaju"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Sustav"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "HR"
 "Highlight" = "Isticanje"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Komunikacija"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Alati"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Pri pokretanju"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "HR"
 "Keep root open ~w~hile idle" = "Drži root ~o~tvoren"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuta (0: svaki put)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "Popis ~p~rocesa čita svakih"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "sekundi (0: samo na Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Upravitelj ~u~sluga"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "U~s~luge čitaju svakih"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "Retci ~ž~urnala za F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~N~adzor sustava čita svakih"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 iscrtava"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "HR"
 "Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, kalendar, udaljene veze, korisnički izbornik i povijesti"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Podaci o s~u~stavu"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "Popis pro~c~esa"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Pokrenuti procesi: razvrstaj ih, pogledaj jedan, pošalji mu signal"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "Uslu~g~e"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Usluge sustava: pokreni, zaustavi, omogući ih, prati njihov zapisnik"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "~N~adzor sustava"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Opterećenje svakog procesora, memorija i senzori temperature, čitani uživo"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~endar"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "HR"
 "Bring back the progress box of a copy or an erase running in the background" = "Vrati okvir napretka kopiranja ili brisanja koje teče u pozadini"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametri izbornika"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Nadzor sustava"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Memorija"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Senzori"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~N~adzor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Procesori, memorija i senzori"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Popis procesa"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Prikaži samo procese čija naredba, naziv, korisnik ili PID sadrži ovo"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Samo ~m~oji"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Samo vaši vlastiti procesi"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Svaki proces ispod svog roditelja"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "S~i~gnal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~D~etalji"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~P~rocesi"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Razvrstavaj, pretražuj i šalji signale pokrenutim procesima"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Razvrstaj po ~P~ID-u"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Razvrstaj po ~k~orisniku"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Razvrstaj po ~s~tanju"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Razvrstaj po ~o~pterećenju CPU-a"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Razvrstaj po ~m~emoriji"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Razvrstaj po ~n~aredbi"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "S~t~ablo"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Samo mo~j~i"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Prikaži samo procese čija naredba, naziv, korisnik ili PID sadrži upisano"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~D~etalji..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "Si~g~nal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~U~bij..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Usluge"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Prikaži samo jedinice čiji naziv ili opis sadrži ovo"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~M~oje"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Jedinice vašeg vlastitog upravitelja usluga (systemctl --user), ne sustavske"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "S~v~e"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "I mjerači vremena, utičnice, montiranja i ostalo, ne samo usluge"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "Po~k~reni"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~Z~austavi"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~Ž~urnal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Pokreći, zaustavljaj, omogućuj i prati usluge sustava"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Razvrstaj po ~n~azivu"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Razvrstaj po ~s~tanju"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Razvrstaj po ~p~okretanju"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Razvrstaj po ~o~pisu"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Korisničke ~j~edinice"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Prikaži samo jedinice čiji naziv ili opis sadrži upisano"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Žurnal jedinice u pregledniku, prateći njegov kraj"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Uredi datoteku jedinice"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Datoteka jedinice u uređivaču, paketna preko drop-in override; nakon spremanja systemd ponovno čita svoje datoteke jedinica"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "De~t~alji..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Ponovno pokreni"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "~R~eload"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "~Z~austavi..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "Omog~u~ći"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Pokreće se pri podizanju, ili pri prijavi za korisničku jedinicu"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Onemo~g~ući"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Više se ne pokreće pri podizanju"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~askiraj..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Nikad se ne pokreće, ni putem druge jedinice"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "~D~emaskiraj"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Podaci o sustavu"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "HR"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Nedovoljno memorije za dovršetak postupka."
-# navigator/lib/system/processes.py:54
-"running" = "pokrenut"
-# navigator/lib/system/processes.py:54
-"sleeping" = "spava"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "čeka disk"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombi"
-# navigator/lib/system/processes.py:55
-"stopped" = "zaustavljen"
-# navigator/lib/system/processes.py:55
-"traced" = "praćen"
-# navigator/lib/system/processes.py:55
-"dead" = "mrtav"
-# navigator/lib/system/processes.py:55
-"idle" = "neaktivan"
-# navigator/lib/system/processes.py:55
-"parked" = "parkiran"
-# navigator/lib/system/processes.py:56
-"paging" = "straničenje"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Proces je završio"
-# navigator/lib/system/processes.py:401
-"Process" = "Proces"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Naziv"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Naredba"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Program"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Stanje"
-# navigator/lib/system/processes.py:408
-"Parent" = "Roditelj"
-# navigator/lib/system/processes.py:409
-"Started" = "Pokrenut"
-# navigator/lib/system/processes.py:410
-"Threads" = "Niti"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Rezidentno"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtualno"
-# navigator/lib/system/processes.py:414
-"Open files" = "Otvorene datoteke"
-# navigator/lib/system/processes.py:415
-"Environment" = "Okruženje"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "nepoznata vrsta"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "HR"
 "none, statically linked" = "nema, statički povezano"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "nema"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Ovdje ne radi nijedan upravitelj usluga koji Navigator poznaje: systemd, OpenRC, runit ili SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} ne vodi zapisnik za {unit}, i nema datoteke sustavskog zapisnika"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} nije odgovorio na vrijeme"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Nema rc-service: instalirajte OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC nije upravitelj usluga sustava"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Stanje: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Razine izvođenja: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Skripta: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Postavke za {unit}, koje {path} čita pri svakom pokretanju."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Postavka ovdje ima prednost pred postavkom skripte; ponovno pokrenite {unit} da vrijedi."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Postavke koje {path} radi:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Nema sv: instalirajte runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit nije upravitelj usluga sustava"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit ovdje nema mapu usluga"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: pristup odbijen"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Pokretanje: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} nije omogućena: prvo je omogućite"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Definirano u {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} kakav jest:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} nema mapu usluge"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} ne čita datoteku postavki, pa se uređuje njezina run skripta: nadogradnja paketa može je zamijeniti."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} nije definirana u {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} nije veza koju Navigator uklanja"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Zapisuje u {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Nema systemctl: instalirajte systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd nije upravitelj usluga sustava"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Nije nešto što Navigator radi s jedinicom"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Nije naziv jedinice"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Popisna postavka poput ExecStart= prvo se prazni vlastitim retkom, samo ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} je maskirana: prvo je demaskirajte"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} nema datoteku jedinice za uređivanje"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override za {unit}: ono što se ovdje postavi ima prednost pred {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Nema /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit nije upravitelj usluga sustava"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Nije skripta usluge"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} nema radnju status"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} ne čita datoteku postavki, pa se uređuje njezina skripta: nadogradnja paketa može je zamijeniti ili pitati za nju."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Vrsta stroja"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "HR"
 "File > Encoding > Convert text (not DN's)" = "Datoteka > Kodiranje > Pretvori tekst (nije iz DN-a)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Ploča > Usporedi mape > Uskladi (nije iz DN-a)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Alati > Popis procesa (nije iz DN-a)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Alati > Usluge (nije iz DN-a)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Alati > Nadzor sustava (nije iz DN-a)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Mogućnosti > Konfiguracija > Komunikacija (DN-ov cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "HR"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Čuvari koji se izmjenjuju kad zaslon miruje; Ukloni vadi onaj pod pokazivačem"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Svaki postojeći čuvar; Dodaj stavlja onaj pod pokazivačem među odabrane"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automatski (pokrenuti)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- koristi se od sljedećeg otvaranja Usluga"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Znak: {char} Dek: {decimal:3d} Heks: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "HR"
 "Unmount" = "Odmont"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Izbaci"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Procesi"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Moji"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Signal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Ubij"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Detalji"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Stop"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Reload"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Omogući"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Onemog"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Maskiraj"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Demask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Pokret."
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Opis"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "HR"
 "The same keys again stop it" = "Iste tipke ponovno to zaustavljaju"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Snimanje tipki u makronaredbu {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} od {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Na kritičnoj temperaturi ili iznad"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Na visokoj temperaturi ili iznad"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "U upotrebi: sve osim onoga što se još može dobiti bez swapa"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Obećano programima (Committed_AS) od onoga što jezgra dopušta (CommitLimit); može prijeći 100% kad je memorija prebukirana"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Swap u upotrebi"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} o/min"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "visoka {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritična {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Stanje {state}, {threads} niti"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proces, {mine} vaših", "{count} procesa, {mine} vaših", "{count} procesa, {mine} vaših"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} od {count} procesa odgovara filtru", "{shown} od {count} procesa odgovara filtru", "{shown} od {count} procesa odgovara filtru"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Pokazivač nije ni na jednom procesu"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Zatražiti od procesa {pid} ({name}) da završi?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Signal za {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Ne može se poslati signal procesu {pid} ({name}): {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Proces {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "HR"
 "Click, or {menu}, to close it now" = "Kliknite, ili {menu}, da ga sada zatvorite"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Zatvori ~r~oot pristup"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Jedinica"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Usluga"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Žurnal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Zapisnik: {unit} (njegovi retci u {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Zapisnik: {unit} ({path}, pronađen po nazivu)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Zapisnik: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Cijeli žurnal od {unit} čitaju samo root i grupa systemd-journal: kao vi vidite samo svoje retke."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Samo root čita {path}, gdje je zapisnik od {unit}."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} od {count} jedinice odgovara filtru", "{shown} od {count} jedinice odgovara filtru", "{shown} od {count} jedinica odgovara filtru"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} jedinica, {running} pokrenuto, {failed} neuspjelo", "{count} jedinice, {running} pokrenuto, {failed} neuspjelo", "{count} jedinica, {running} pokrenuto, {failed} neuspjelo"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Nije nešto što {manager} radi"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Pokazivač nije ni na jednoj jedinici"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} pripada paketu: nadjačava se u {path}, koji smije stvoriti samo root."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Ponovno pokrenuti {unit} sada, da pročita nove postavke?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Zaustaviti {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Maskirati {unit}? Uopće se neće pokretati dok se ne demaskira."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Ne može se {verb} {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Usluge ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; stanja traže root: Ctrl+R ih čita kao root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Samo root čita rade li omogućene usluge upravitelja {manager}."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; stanja pročitana kao root u {time}, Ctrl+R ih ponovno čita"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Datoteka od {unit} je spremljena, ali systemd se ne može uputiti da je ponovno pročita: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Tipkajte za filtriranje"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "HR"
 "A command is still running" = "Naredba se još izvodi"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Samo uređivač ima prikaze"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Nema /proc za čitanje procesa"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Nema /proc/stat za čitanje procesora"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Nijedan root pristup nije otvoren"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "HR"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Prozor volumena"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Retci popisa procesa"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Retci usluga"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Prozor usklađivanja"
 # navigator/lib/config/keybindings.py
 "Trees" = "Stabla"
@@ -6757,16 +6381,6 @@ flag = "HR"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Vremena točno sat razlike su ista, kako ih ostavlja ljetno vrijeme"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Desna strana postaje kopija lijeve: ono što samo ona ima briše se"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Sekunde između čitanja popisa procesa dok je otvoren; 0 čita samo na Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Upravitelj usluga s kojim Usluge rade: auto (pokrenuti), systemd, openrc, runit ili sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Sekunde između čitanja jedinica dok su Usluge otvorene; 0 čita samo na Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Koliko zadnjih redaka žurnala jedinice F3 prikazuje prije praćenja"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Sekunde između čitanja nadzora sustava dok je otvoren; 0 čita samo na Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Sekunde između keep-alive poruka poslužitelju; 0 ne šalje nijednu"
 # navigator/settings.py

@@ -1277,35 +1277,13 @@ def test_viewer_types_sets_the_render_switches_and_masks_and_leaves_the_rest_of_
     assert "markdown_masks = *.mdx;*.md" in config_path().read_text(encoding="utf-8")
 
 
-def test_tools_sets_the_utilities_windows(tmp_path, quiet_console):
-    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
-
-    def change(a):
-        page = a.modal.tools
-        page.processes_refresh.value = "05"
-        page.services_manager.value = "OpenRC"
-        page.journal_lines.value = "0500"
-        page.monitor_refresh.value = "03"
-
-    run_app(app, [_settings("tools"), lambda a: None, change, KeyEvent("enter"), lambda a: None])
-    assert SETTINGS.processes.refresh == 5 and SETTINGS.monitor.refresh == 3
-    assert (SETTINGS.services.manager, SETTINGS.services.journal_lines) == ("openrc", 500)
-    text = config_path().read_text(encoding="utf-8")
-    assert "[processes]" in text and "manager = openrc" in text
-
-
 def test_the_new_pages_controls_all_say_what_they_set(tmp_path, quiet_console):
-    from navigator.widgets.setup.tools_page import ToolsPage
     from navigator.widgets.setup.viewer_types_page import ViewerTypesPage
 
     viewer = ViewerTypesPage()
     for name in ("markdown", "html", "images", "tables", "structured"):
         assert getattr(viewer, name).tooltips[0] and getattr(viewer, f"{name}_masks").tooltip
     assert viewer.database_masks.tooltip
-    tools = ToolsPage()
-    for control in (tools.processes_refresh, tools.services_manager,
-                    tools.services_refresh, tools.journal_lines, tools.monitor_refresh):
-        assert control.tooltip
 
 
 def test_no_setting_is_stored_without_being_read(tmp_path):

@@ -242,12 +242,3 @@ krijgt, wordt ingesteld in `highlight.ini` ([Syntaxmarkering](editor.md#syntaxma
 - *ssh-opties van de externe shell*: woorden die aan de `ssh`-opdracht van elke externe shell worden toegevoegd.
 - *Melden als een lange bewerking onbekeken eindigt*: hoe het bureaublad te horen krijgt dat een lange bewerking
   is afgelopen terwijl de terminal op de achtergrond stond.
-
-## Hulpmiddelen
-
-![Het venster Instellingen op de pagina Hulpmiddelen: de identiteitsbestanden van age, en hoe vaak de proceslijst, services en systeemmonitor lezen](shots/settings-tools.svg)
-
-- *Proceslijst leest elke*, *Services leest elke*, *Systeemmonitor leest elke*: hoe vaak die vensters worden
-  vernieuwd.
-- *Servicebeheerder*: met welke servicebeheerder het venster Services praat.
-- *Journaalregels voor F3*: hoeveel van het logboek van een service `F3` als eerste opent.

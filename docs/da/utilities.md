@@ -1,54 +1,5 @@
 # Værktøjer
 
-## Procesliste
-
-*Værktøjer > Procesliste* viser de kørende processer.
-
-![Vinduet Procesliste: otte processer med deres bruger, tilstand, CPU-andel, hukommelse og kommando](shots/process-list.svg)
-
-| Tast | Hvad den gør |
-|---|---|
-| Skrivning, `F4` | Filtrerer listen til de processer, hvis kommando, navn, bruger eller nummer indeholder teksten; `Esc` rydder det |
-| `Ctrl+T` | Viser processerne som et træ af forældre og børn |
-| `Ctrl+H` | Viser kun dine egne processer |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sorterer efter nummer, bruger, tilstand, CPU-belastning, hukommelse, kommando |
-| `Left`, `Right` | Ruller lange kommandoer |
-| `F3` | Viser en proces' detaljer |
-| `F7` | Sender et signal, du vælger |
-| `F8`, `Del` | Afslutter processen efter forespørgsel |
-| `Ctrl+R` | Læser listen igen |
-
-Et klik på en kolonnes titel sorterer efter den. Når et signal afvises på grund af manglende rettigheder, tilbydes du at sende
-det som root.
-
-## Tjenester
-
-*Værktøjer > Tjenester* viser systemets tjenester og styrer dem gennem systemd, OpenRC, runit eller SysVinit.
-
-![Vinduet Tjenester: syv enheder med deres tilstand og om de starter ved opstart](shots/services.svg)
-
-| Tast | Hvad den gør |
-|---|---|
-| `Enter` | Viser en tjenestes detaljer |
-| `F3` | Viser dens log og følger den |
-| `F4` | Redigerer dens konfiguration |
-| `F5`, `F6`, `F7` | Starter, genstarter, genindlæser |
-| `F8`, `Del` | Stopper efter forespørgsel |
-| `Ctrl+E`, `Ctrl+D` | Slår start ved opstart til og fra |
-| `Ctrl+U` | Viser dine egne tjenester |
-| `Ctrl+A` | Viser enheder af alle typer |
-| `Ctrl+S` | Filtrerer listen |
-| `Ctrl+R` | Læser listen igen |
-
-Ændring af en systemtjeneste kræver som regel root, hvilket du tilbydes.
-
-## Systemmonitor
-
-*Værktøjer > Systemmonitor* viser belastningen på hver processor, den brugte hukommelse og swap samt de temperaturer
-og blæserhastigheder, maskinen rapporterer.
-
-![Vinduet Systemmonitor: en bjælke for hver processor, hukommelse og swap og to temperaturer](shots/system-monitor.svg)
-
 ## Redigér miljøet
 
 *Værktøjer > Redigér miljø* viser de miljøvariabler, som programmer startet fra Navigator får, og

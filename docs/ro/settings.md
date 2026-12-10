@@ -241,12 +241,3 @@ Aceste grupuri colorează numele din panouri; ce culori primește textul din int
 - *Opțiuni ssh shell la distanță*: cuvinte adăugate la comanda `ssh` a fiecărui shell la distanță.
 - *Notificare când o operație lungă se termină nesupravegheată*: cum este anunțat desktopul că o operație lungă
   s-a terminat în timp ce terminalul era în fundal.
-
-## Unelte
-
-![Caseta Setări la pagina Unelte: fișierele de identitate age și cât de des citesc lista de procese, serviciile și monitorul de sistem](shots/settings-tools.svg)
-
-- *Lista de procese citește la*, *Serviciile citesc la*, *Monitorul de sistem citește la*: cât de des se
-  reîmprospătează aceste ferestre.
-- *Manager de servicii*: cu ce manager de servicii comunică fereastra Servicii.
-- *Jurnal: linii arătate de F3*: cât din jurnalul unui serviciu afișează `F3` la deschidere.

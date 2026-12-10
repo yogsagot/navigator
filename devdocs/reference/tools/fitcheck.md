@@ -160,7 +160,7 @@ console, a menu): nothing for this check to measure.
 ### `NOT_BARE`
 
 ```python
-NOT_BARE = frozenset({'Dialog', 'Window', 'Manager', 'JournalWindow', 'ProcessWindow', '...
+NOT_BARE = frozenset({'Dialog', 'Window', 'Manager', 'JournalWindow', 'VolumesWindow'})
 ```
 
 Classes left out of the bare pass: bases, the file manager, a window made

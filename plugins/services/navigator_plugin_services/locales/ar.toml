@@ -1,0 +1,254 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "الخدمات"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "تصف~ي~ة"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "اعرض فقط الوحدات التي يحوي اسمها أو وصفها هذا"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "امسح التصفية"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "وحدات ال~م~ستخدم"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "وحدات مدير خدماتك الخاص (systemctl --user)، لا وحدات النظام"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~ك~ل الأنواع"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "المؤقتات والمقابس ونقاط الوصل والبقية أيضًا، لا الخدمات وحدها"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~ش~غّل"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~أ~وقف"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "السج~ل~"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~ت~حرير"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "ال~خ~دمات"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "تشغيل خدمات النظام وإيقافها وتمكينها ومتابعتها"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~إ~عادة القراءة"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "ترتيب حسب الا~س~م"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "رتّب حسب ال~ح~الة"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "رتّب حسب الإ~ق~لاع"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "رتّب حسب ال~و~صف"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "وحدات المستخ~د~م"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "اعرض فقط الوحدات التي يحوي اسمها أو وصفها ما كُتب"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "سجل الوحدة في العارض، مع متابعة نهايته"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "حرّر ملف الوحدة"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "ملف الوحدة في المحرر، وملف الحزمة عبر ملف تجاوز؛ بعد حفظه يعيد systemd قراءة ملفات الوحدات"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "التف~ا~صيل..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "أعد التشغيل"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "أعد ال~ت~حميل"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "أوق~ف~..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "مكّ~ن~"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "تُشغَّل عند الإقلاع، أو عند الدخول لوحدة مستخدم"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "~ع~طّل"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "لا تُشغَّل عند الإقلاع بعد الآن"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "اح~ج~ب..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "لا تُشغَّل أبدًا، ولا حتى من وحدة أخرى"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "ا~ر~فع الحجب"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "~م~دير الخدمات"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~ا~لخدمات تُقرأ كل"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "ثانية (0: بـ Ctrl+R فقط)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "أسطر ~س~جل F3 الأولى"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "خدمات النظام: تشغيلها وإيقافها وتمكينها ومتابعة سجلها"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "صفوف الخدمات"
+# navigator_plugin_services/commands.py:29
+"Start" = "بدء"
+# navigator_plugin_services/commands.py:36
+"Stop" = "أوقف"
+# navigator_plugin_services/commands.py:50
+"Reload" = "أعد التحميل"
+# navigator_plugin_services/commands.py:57
+"Enable" = "مكّن"
+# navigator_plugin_services/commands.py:64
+"Disable" = "عطّل"
+# navigator_plugin_services/commands.py:71
+"Mask" = "احجب"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "ارفع الحجب"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "سجل"
+# navigator_plugin_services/commands.py:91
+"Edit" = "تحرير"
+# navigator_plugin_services/commands.py:97
+"Details" = "التفاصيل"
+# navigator_plugin_services/commands.py:103
+"User" = "مستخدم"
+# navigator_plugin_services/commands.py:109
+"All" = "الكل"
+# navigator_plugin_services/commands.py:115
+"Filter" = "مرشح"
+# navigator_plugin_services/commands.py:121
+"Name" = "الاسم"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "الحالة"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "الإقلاع"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "الوصف"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "الوحدة"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "الخدمة"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "السجل: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "السجل: {unit} (أسطره في {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "السجل: {unit} ({path}، وُجد باسمه)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "السجل: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "لا يقرأ سجل {unit} كله إلا root ومجموعة systemd-journal: باسمك تظهر أسطرك وحدها."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "لا يقرأ {path} إلا root، وفيه سجل {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} من {count} وحدة تطابق المرشح", "{shown} من وحدة واحدة تطابق المرشح", "{shown} من وحدتين تطابق المرشح", "{shown} من {count} وحدات تطابق المرشح", "{shown} من {count} وحدةً تطابق المرشح", "{shown} من {count} وحدة تطابق المرشح"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} وحدة، {running} تعمل، {failed} فشلت", "وحدة واحدة، {running} تعمل، {failed} فشلت", "وحدتان، {running} تعمل، {failed} فشلت", "{count} وحدات، {running} تعمل، {failed} فشلت", "{count} وحدةً، {running} تعمل، {failed} فشلت", "{count} وحدة، {running} تعمل، {failed} فشلت"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "ليس هذا مما يفعله {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "المؤشر ليس على وحدة"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} تابعة للحزمة: تُتجاوز في {path}، الذي لا ينشئه إلا root."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "أأعيد تشغيل {unit} الآن ليقرأ إعداداته الجديدة؟"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "أأوقف {unit}؟"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "أأحجب {unit}؟ لن تُشغَّل إطلاقًا حتى يُرفع الحجب."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "تعذّر {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "الخدمات ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}؛ الحالات تحتاج root: يقرؤها Ctrl+R بصلاحيات root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "لا يرى إلا root هل تعمل خدمات {manager} الممكّنة."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}؛ قُرئت الحالات بصلاحيات root عند {time}، ويعيد Ctrl+R قراءتها"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "حُفظ ملف {unit}، لكن تعذّر أن يُطلب من systemd إعادة قراءته: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "لا يعمل هنا أي مدير خدمات يعرفه Navigator: systemd أو OpenRC أو runit أو SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "لا يحتفظ {manager} بسجل لـ {unit}، ولا يوجد ملف سجل للنظام"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "لم يستجب {name} في الوقت المناسب"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "لا يوجد rc-service: ثبّت OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "ليس OpenRC مدير خدمات النظام"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "ليس شيئًا يفعله Navigator بالخدمة"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "ليس اسم خدمة"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "الحالة: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "مستويات التشغيل: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "البرنامج النصي: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "إعدادات {unit}، التي يقرؤها {path} في كل تشغيل."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "ما يُضبط هنا يغلب إعدادات البرنامج النصي نفسه؛ أعد تشغيل {unit} ليسري."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "الإعدادات التي يضبطها {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "لا يوجد sv: ثبّت runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "ليس runit مدير خدمات النظام"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "ليس لـ runit مجلد خدمات هنا"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: تم رفض الوصول"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "الإقلاع: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} غير ممكّنة: مكّنها أولًا"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "معرّفة في {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} كما هو:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "ليس لـ {unit} مجلد خدمة"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "لا تقرأ {unit} ملف إعدادات، لذا يُحرَّر برنامج run الخاص بها: قد يستبدله تحديث حزمتها."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} غير معرّفة في {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} ليس رابطًا يزيله Navigator"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "تكتب سجلها في {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "لا يوجد systemctl: ثبّت systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "ليس systemd مدير خدمات النظام"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "ليس شيئًا يفعله Navigator بالوحدة"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "ليس اسم وحدة"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "إعداد القائمة مثل ExecStart= يُفرَّغ أولًا بسطر خاص به، ExecStart= وحده."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} محجوبة: ارفع الحجب أولًا"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "ليس لـ {unit} ملف وحدة لتحريره"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "تجاوز لـ {unit}: ما يُضبط هنا يغلب {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "لا يوجد /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "ليس SysVinit مدير خدمات النظام"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "ليس نص خدمة"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "ليس لـ {path} إجراء status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "لا تقرأ {unit} ملف إعدادات، لذا يُحرَّر برنامجها النصي: قد يستبدله تحديث حزمتها أو يسأل عنه."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "تلقائي (الذي يعمل)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- يُستخدم من المرة التالية التي تُفتح فيها الخدمات"

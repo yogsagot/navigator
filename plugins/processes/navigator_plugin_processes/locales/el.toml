@@ -1,0 +1,200 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Παρακολούθηση συστήματος"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Μνήμη"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Αισθητήρες"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~Π~αρακολούθηση"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Οι επεξεργαστές, η μνήμη και οι αισθητήρες"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Α~ν~ανέωση"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Λίστα διεργασιών"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~Φ~ίλτρο"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Εμφάνιση μόνο των διεργασιών των οποίων η εντολή, όνομα, χρήστης ή PID περιέχει αυτό"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Καθαρισμός του φίλτρου"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Μόνο ~δ~ικές μου"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Μόνο οι δικές σας διεργασίες"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "Δέ~ν~τρο"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Κάθε διεργασία κάτω από τη γονική της"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~Σ~ήμα"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "Δι~α~γραφή"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~Λ~επτομέρειες"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "Δ~ι~εργασίες"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Ταξινόμηση, αναζήτηση και σήματα στις διεργασίες που τρέχουν"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Ταξινόμηση κατά ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Ταξινόμηση κατά ~χ~ρήστη"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Τ~α~ξινόμηση κατά κατάσταση"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Ταξινόμηση κατά φορτίο ~C~PU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ταξινόμηση κατά ~μ~νήμη"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Ταξινόμηση κατά ~ε~ντολή"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~Δ~έντρο"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Μόν~ο~ δικές μου"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Εμφάνιση μόνο των διεργασιών των οποίων η εντολή, όνομα, χρήστης ή PID περιέχει ό,τι πληκτρολογείται"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~Λ~επτομέρειες..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~Σ~ήμα..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~Τ~ερματισμός..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "Λίστα ~δ~ιεργασιών κάθε"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "δευτερόλεπτα (0: μόνο με Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Παρακολούθηση ~σ~υστήματος κάθε"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Δεν υπάρχει /proc/stat για ανάγνωση των επεξεργαστών"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Δεν υπάρχει /proc για ανάγνωση διεργασιών"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Γραμμές λίστας διεργασιών"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "Λίστα ~δ~ιεργασιών"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Οι διεργασίες που τρέχουν: ταξινόμηση, προβολή μίας, αποστολή σήματος"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Παρακ~ο~λούθηση συστήματος"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Το φορτίο κάθε επεξεργαστή, η μνήμη και οι αισθητήρες θερμοκρασίας, ζωντανά"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Διεργασίες"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Χρήστης"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Κατάσταση"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Εντολή"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Δέντρο"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Δικές μου"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Φίλτρο"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Σήμα"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Τερμ"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Λεπτομ."
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Εικονική"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} από {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Όλα"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Στην κρίσιμη θερμοκρασία ή πάνω από αυτήν"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Στην υψηλή θερμοκρασία ή πάνω από αυτήν"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Σε χρήση: όλη, μείον όση μπορεί ακόμη να δοθεί χωρίς swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Υποσχεμένη στα προγράμματα (Committed_AS) από όσα επιτρέπει ο πυρήνας (CommitLimit)· μπορεί να ξεπεράσει το 100% όταν η μνήμη είναι υπερδεσμευμένη"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap σε χρήση"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "υψηλή {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "κρίσιμη {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "καμία"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Κατάσταση {state}, {threads} νήματα"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} διεργασία, {mine} δικές σας", "{count} διεργασίες, {mine} δικές σας"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} από {count} διεργασία ταιριάζουν με το φίλτρο", "{shown} από {count} διεργασίες ταιριάζουν με το φίλτρο"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Ο δρομέας δεν είναι σε καμία διεργασία"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Ο Navigator δεν στέλνει σήματα σε εκείνη τη διεργασία"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Να ζητηθεί από τη διεργασία {pid} ({name}) να τερματιστεί;"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Σήμα στη {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Δεν είναι δυνατή η αποστολή σήματος στη διεργασία {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Διεργασία {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "τρέχει"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "κοιμάται"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "αναμένει δίσκο"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "ζόμπι"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "σταματημένη"
+# navigator_plugin_processes/processes.py:55
+"traced" = "ιχνηλατείται"
+# navigator_plugin_processes/processes.py:55
+"dead" = "νεκρή"
+# navigator_plugin_processes/processes.py:55
+"idle" = "αδρανής"
+# navigator_plugin_processes/processes.py:55
+"parked" = "σταθμευμένη"
+# navigator_plugin_processes/processes.py:56
+"paging" = "σελιδοποίηση"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Η διεργασία τερματίστηκε"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Διεργασία"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Όνομα"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Πρόγραμμα"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Γονική"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Ξεκίνησε"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Νήματα"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Προτεραιότητα"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Μόνιμη"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Ανοιχτά αρχεία"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Περιβάλλον"

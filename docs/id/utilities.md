@@ -1,54 +1,5 @@
 # Utilitas
 
-## Daftar proses
-
-*Utilitas > Daftar proses* menampilkan proses yang sedang berjalan.
-
-![Jendela Daftar proses: delapan proses dengan pengguna, status, porsi CPU, memori, dan perintahnya](shots/process-list.svg)
-
-| Tombol | Fungsinya |
-|---|---|
-| Mengetik, `F4` | Menyaring daftar menjadi proses yang perintah, nama, pengguna, atau nomornya memuat teks itu; `Esc` mengosongkannya |
-| `Ctrl+T` | Menampilkan proses sebagai pohon induk dan anak |
-| `Ctrl+H` | Menampilkan hanya proses milik Anda |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Mengurutkan menurut nomor, pengguna, status, beban CPU, memori, perintah |
-| `Left`, `Right` | Menggulir perintah yang panjang |
-| `F3` | Menampilkan rincian sebuah proses |
-| `F7` | Mengirim sinyal pilihan Anda |
-| `F8`, `Del` | Mengakhiri proses, setelah bertanya |
-| `Ctrl+R` | Membaca ulang daftar |
-
-Klik pada judul kolom mengurutkan menurut kolom itu. Bila sebuah sinyal ditolak karena kurang izin, Anda
-ditawari untuk mengirimkannya sebagai root.
-
-## Layanan
-
-*Utilitas > Layanan* mendaftar layanan sistem dan mengendalikannya, melalui systemd, OpenRC, runit, atau SysVinit.
-
-![Jendela Layanan: tujuh unit dengan statusnya dan apakah unit itu dimulai saat boot](shots/services.svg)
-
-| Tombol | Fungsinya |
-|---|---|
-| `Enter` | Menampilkan rincian sebuah layanan |
-| `F3` | Menampilkan lognya, dan mengikutinya |
-| `F4` | Menyunting konfigurasinya |
-| `F5`, `F6`, `F7` | Memulai, memulai ulang, memuat ulang |
-| `F8`, `Del` | Menghentikan, setelah bertanya |
-| `Ctrl+E`, `Ctrl+D` | Mengaktifkan dan menonaktifkan mulai saat boot |
-| `Ctrl+U` | Menampilkan layanan milik Anda sendiri |
-| `Ctrl+A` | Menampilkan unit dari segala jenis |
-| `Ctrl+S` | Menyaring daftar |
-| `Ctrl+R` | Membaca ulang daftar |
-
-Mengubah layanan sistem biasanya memerlukan root, yang akan ditawarkan kepada Anda.
-
-## Pemantau sistem
-
-*Utilitas > Pemantau sistem* menampilkan beban setiap prosesor, memori dan swap yang terpakai, serta suhu dan
-kecepatan kipas yang dilaporkan mesin.
-
-![Jendela Pemantau sistem: satu bilah untuk setiap prosesor, memori dan swap, serta dua suhu](shots/system-monitor.svg)
-
 ## Menyunting lingkungan
 
 *Utilitas > Edit lingkungan* menampilkan variabel lingkungan yang diberikan kepada program yang dijalankan dari

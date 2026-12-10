@@ -66,7 +66,7 @@ Navigator ilə işləmək:
 Alətlər:
 
 - [Kalkulyator](calculator.md): dörd görünüşü, ifadələr və düymələr
-- [Utilitlər](utilities.md): proseslər siyahısı, xidmətlər, sistem monitoru, mühit, sistem məlumatı, təqvim, simvol
+- [Utilitlər](utilities.md): mühit, sistem məlumatı, təqvim, simvol
   cədvəli, SmartPad, sistem menyusu
 - [Oyun](game.md): düymələri, Top Ten, qurulması
 

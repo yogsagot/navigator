@@ -234,11 +234,3 @@ në `highlight.ini` ([Theksimi i sintaksës](editor.md#ngjyrosja-e-sintaksës)).
 - *Opsionet ssh të guaskës së largët*: fjalë që i shtohen komandës `ssh` të çdo guaske të largët.
 - *Njofto kur mbaron një veprim i gjatë*: si i thuhet desktopit se një veprim i gjatë ka mbaruar ndërsa terminali
   ishte në sfond.
-
-## Mjetet
-
-![Kutia e cilësimeve në faqen Mjetet: skedarët e identitetit të age, dhe sa shpesh lexojnë lista e proceseve, shërbimet dhe monitori i sistemit](shots/settings-tools.svg)
-
-- *Lista e proceseve çdo*, *Shërbimet çdo*, *Monitori i sistemit çdo*: sa shpesh rifreskohen ato dritare.
-- *Menaxheri i shërbimeve*: me cilin menaxher shërbimesh flet dritarja Shërbimet.
-- *Rreshtat e journal në F3*: sa nga ditari i një shërbimi hap `F3`.

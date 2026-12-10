@@ -1,0 +1,200 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Համակարգի մոնիտոր"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Հիշողություն"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Սենսորներ"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~Մ~ոնիտոր"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Պրոցեսորներ, հիշողություն և սենսորներ"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Վ~ե~րընթերցել"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Պրոցեսների ցանկ"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~Զ~տիչ"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Ցույց տալ միայն պրոցեսները, որոնց հրամանը, անունը, օգտատերը կամ PID-ը պարունակում է սա"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Մաքրել զտիչը"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Միայն ~ի~մը"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Միայն ձեր պրոցեսները"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~Ծ~առ"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Յուրաքանչյուր պրոցես իր ծնողի տակ"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~Ա~զդանշան"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~Ջ~նջել"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~Մ~անրամասներ"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~Պ~րոցեսներ"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Տեսակավորել, որոնել և ազդանշել ընթացող պրոցեսները"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Ըստ ~P~ID-ի"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Ըստ ~օ~գտատիրոջ"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Ըստ ~վ~իճակի"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Ըստ CPU ~բ~եռի"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ըստ ~հ~իշողության"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "~Ը~ստ հրամանի"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~Ծ~առ"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Միայն ի~մ~ը"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Ցույց տալ միայն պրոցեսները, որոնց հրամանը, անունը, օգտատերը կամ PID-ը պարունակում է մուտքագրվածը"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "Մա~ն~րամասներ..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~Ա~զդանշան..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~Պ~րոցեսները ամեն"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "վայրկյան (0՝ Ctrl+R-ով)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Մոնիտորը ~ա~մեն"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Պրոցեսորները կարդալու համար /proc/stat չկա"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Պրոցեսները կարդալու համար /proc չկա"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Պրոցեսների ցանկի տողեր"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~Պ~րոցեսների ցանկ"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Ընթացող պրոցեսները՝ տեսակավորել, դիտել, ազդանշան ուղարկել"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Համակարգի ~մ~ոնիտոր"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Յուրաքանչյուր պրոցեսորի բեռը, հիշողությունը և ջերմաստիճանի սենսորները՝ ուղիղ"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Պրոցեսներ"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Օգտատեր"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Վիճակ"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Հրաման"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Ծառ"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Իմը"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Զտիչ"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Ազդանշան"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Մանրամ."
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Վիրտուալ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used}-ը {total}-ից"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Բոլորը"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Կրիտիկական ջերմաստիճանում կամ ավելի"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Բարձր ջերմաստիճանում կամ ավելի"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Օգտագործվող՝ ամբողջը, բացի այն, ինչ դեռ հասանելի է առանց swap-ի"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Ծրագրերին խոստացվածը (Committed_AS) միջուկի թույլատրածից (CommitLimit), կարող է անցնել 100%-ը, երբ հիշողությունը overcommit է"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Օգտագործվող swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "բարձր {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "կրիտիկական {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "ոչ մի"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Վիճակ {state}, {threads} հոսք"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} պրոցես, {mine}-ը ձերը", "{count} պրոցես, {mine}-ը ձերը"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown}-ը {count} պրոցեսից համընկնում է զտիչին", "{shown}-ը {count} պրոցեսից համընկնում է զտիչին"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Կուրսորը ոչ մի պրոցեսի վրա չէ"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator-ը չի ազդանշում այդ պրոցեսին"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Խնդրե՞լ {pid} ({name}) պրոցեսին ավարտվել"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Ազդանշան {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Հնարավոր չէ ազդանշել {pid} ({name}) պրոցեսին՝ {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Պրոցես {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "աշխատում է"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "քնած է"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "սպասում է սկավառակին"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "զոմբի"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "կանգնեցված"
+# navigator_plugin_processes/processes.py:55
+"traced" = "հետագծված"
+# navigator_plugin_processes/processes.py:55
+"dead" = "մեռած"
+# navigator_plugin_processes/processes.py:55
+"idle" = "անգործ"
+# navigator_plugin_processes/processes.py:55
+"parked" = "կայանված"
+# navigator_plugin_processes/processes.py:56
+"paging" = "էջավորում"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Պրոցեսն ավարտվել է"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Պրոցես"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Անուն"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Ծրագիր"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Ծնող"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Մեկնարկել է"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Հոսքեր"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Ռեզիդենտ"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Բաց ֆայլեր"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Միջավայր"

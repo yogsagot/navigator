@@ -1868,8 +1868,6 @@ direction = "rtl"
 "Which files the panels show in which colour" = "پنل‌ها کدام فایل‌ها را با کدام رنگ نشان می‌دهند"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "اتصال‌های دوردست: keep-alive، مهلت‌ها، پیوندهای بیکار و فایل‌های تغییرکرده"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "فایل‌های هویت رمزنگاری، و اینکه پنجره‌های ابزارها هر چند وقت دوباره می‌خوانند"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "سیستم"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1898,8 +1896,6 @@ direction = "rtl"
 "Highlight" = "برجسته‌سازی"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "ارتباطات"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "ابزارها"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "هنگام شروع"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1954,18 +1950,6 @@ direction = "rtl"
 "Keep root open ~w~hile idle" = "~r~oot بیکار باز بماند"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "دقیقه (0: هر بار)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~ف~هرست فرایندها خوانده شود هر"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "ثانیه (0: فقط با Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "~م~دیر سرویس"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "~س~رویس‌ها خوانده شوند هر"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "~خ~ط‌های ژورنال در F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~پ~ایشگر سیستم می‌خواند هر"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 پردازش می‌کند"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2408,18 +2392,6 @@ direction = "rtl"
 "Calculator, calendar, remote links, the user menu and histories" = "ماشین‌حساب، تقویم، پیوندهای دوردست، منوی کاربر و تاریخچه‌ها"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "اطلاعات ~س~یستم"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "فهرست ~ف~رایندها"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "فرایندهای در حال اجرا: مرتب‌سازی، دیدن، فرستادن سیگنال"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "س~ر~ویس‌ها"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "سرویس‌های سیستم: شروع، توقف، فعال‌سازی و دنبال کردن گزارش"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "~پ~ایشگر سیستم"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "بار هر پردازنده، حافظه و حسگرهای دما، به‌صورت زنده"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "~ت~قویم"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2630,120 +2602,10 @@ direction = "rtl"
 "Bring back the progress box of a copy or an erase running in the background" = "بازگرداندن جعبه پیشرفت کپی یا حذفی که در پس‌زمینه اجرا می‌شود"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "پارامترهای منو"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "پایشگر سیستم"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "حافظه"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "حسگرها"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~پ~ایشگر"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "پردازنده‌ها، حافظه و حسگرها"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "فهرست فرایندها"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "فقط فرایندهایی که فرمان، نام، کاربر یا PID آنها این را دارد"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "فقط ~م~ال من"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "فقط فرایندهای خودتان"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "هر فرایند زیر والدش"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~س~یگنال"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~ج~زئیات"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~ف~رایندها"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "مرتب‌سازی، جستجو و فرستادن سیگنال به فرایندها"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "بر پایه ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "بر پایه ~ک~اربر"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "بر پایه ~و~ضعیت"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "بر پایه بار ~C~PU"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "بر پایه ~ح~افظه"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "بر پایه ~ف~رمان"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "~د~رخت"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "فقط م~ا~ل من"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "فقط فرایندهایی که فرمان، نام، کاربر یا PID آنها متن تایپ‌شده را دارد"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~ج~زئیات..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~س~یگنال..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "ک~ش~تن..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "سرویس‌ها"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "فقط واحدهایی که نام یا توضیح آنها این را دارد"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~ک~اربری"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "واحدهای مدیر سرویس خودتان (systemctl --user)، نه سیستم"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~ه~مه"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "زمان‌سنج‌ها، سوکت‌ها، سوارها و بقیه نیز، نه فقط سرویس‌ها"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "~ش~روع"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~ت~وقف"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "ژورن~ا~ل"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "شروع، توقف، فعال‌سازی و دنبال کردن سرویس‌های سیستم"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "بر پایه ~ن~ام"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "بر پایه ~و~ضعیت"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "بر پایه ~ر~اه‌اندازی"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "بر پایه ~ت~وضیح"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "واحدهای ~ک~اربر"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "فقط واحدهایی که نام یا توضیح آنها متن تایپ‌شده را دارد"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "ژورنال واحد در نمایشگر، با دنبال کردن پایانش"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "ویرایش فایل واحد"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "فایل واحد در ویرایشگر، مال بسته از راه یک drop-in override؛ پس از ذخیره، systemd فایل‌های واحد را دوباره می‌خواند"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "ج~ز~ئیات..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "شروع دوباره"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "بارگذاری ~د~وباره"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "تو~ق~ف..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~ف~عال"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "هنگام راه‌اندازی آغاز می‌شود، یا هنگام ورود برای واحد کاربر"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "~غ~یرفعال"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "دیگر هنگام راه‌اندازی آغاز نمی‌شود"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~ask..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "هرگز آغاز نمی‌شود، حتی با واحد دیگری"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Unmas~k~"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "اطلاعات سیستم"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3422,54 +3284,10 @@ direction = "rtl"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "حافظه برای پایان کار کافی نیست."
-# navigator/lib/system/processes.py:54
-"running" = "در حال اجرا"
-# navigator/lib/system/processes.py:54
-"sleeping" = "در خواب"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "در انتظار دیسک"
-# navigator/lib/system/processes.py:54
-"zombie" = "زامبی"
-# navigator/lib/system/processes.py:55
-"stopped" = "متوقف"
-# navigator/lib/system/processes.py:55
-"traced" = "ردیابی‌شده"
-# navigator/lib/system/processes.py:55
-"dead" = "مرده"
-# navigator/lib/system/processes.py:55
-"idle" = "بیکار"
-# navigator/lib/system/processes.py:55
-"parked" = "پارک‌شده"
-# navigator/lib/system/processes.py:56
-"paging" = "صفحه‌بندی"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "فرایند پایان یافته"
-# navigator/lib/system/processes.py:401
-"Process" = "فرایند"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "نام"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "فرمان"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "برنامه"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "وضعیت"
-# navigator/lib/system/processes.py:408
-"Parent" = "والد"
-# navigator/lib/system/processes.py:409
-"Started" = "آغاز"
-# navigator/lib/system/processes.py:410
-"Threads" = "رشته‌ها"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "ماندگار"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "مجازی"
-# navigator/lib/system/processes.py:414
-"Open files" = "فایل‌های باز"
-# navigator/lib/system/processes.py:415
-"Environment" = "محیط"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "نوع ناشناس"
 # navigator/lib/system/programinfo.py:435
@@ -3500,88 +3318,20 @@ direction = "rtl"
 "none, statically linked" = "هیچ، پیوند ایستا"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "هیچ"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "هیچ مدیر سرویسی که Navigator بشناسد اینجا اجرا نمی‌شود: systemd، OpenRC، runit یا SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} برای {unit} گزارشی نگه نمی‌دارد و فایل گزارش سیستمی نیست"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} به‌موقع پاسخ نداد"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service نیست: OpenRC را نصب کنید"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC مدیر سرویس سیستم نیست"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "وضعیت: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Runlevels: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "اسکریپت: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "تنظیمات {unit}، که {path} در هر آغاز می‌خواند."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "تنظیمی که اینجا انجام شود بر مال خود اسکریپت برتری دارد؛ برای اثر، {unit} را دوباره آغاز کنید."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "تنظیماتی که {path} می‌سازد:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv نیست: runit را نصب کنید"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit مدیر سرویس سیستم نیست"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit اینجا پوشه سرویس ندارد"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: دسترسی رد شد"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "راه‌اندازی: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} فعال نیست: نخست فعالش کنید"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "تعریف‌شده در {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} همان‌گونه که هست:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} پوشه سرویس ندارد"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} فایل تنظیمات نمی‌خواند، پس اسکریپت run آن ویرایش می‌شود: به‌روزرسانی بسته‌اش ممکن است آن را جایگزین کند."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} در {path} تعریف نشده"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} پیوندی نیست که Navigator حذف کند"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "گزارش در {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl نیست: systemd را نصب کنید"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd مدیر سرویس سیستم نیست"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Navigator این کار را با واحد نمی‌کند"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "نام واحد نیست"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "یک تنظیم فهرستی مانند ExecStart= نخست با یک خط جدا، فقط ExecStart=، خالی می‌شود."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} پوشانده شده: نخست پوشش را بردارید"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} فایل واحد برای ویرایش ندارد"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override برای {unit}: آنچه اینجا تنظیم شود بر {path} برتری دارد."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d نیست"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit مدیر سرویس سیستم نیست"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "اسکریپت سرویس نیست"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} کنش status ندارد"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} فایل تنظیمات نمی‌خواند، پس اسکریپتش ویرایش می‌شود: به‌روزرسانی بسته‌اش ممکن است آن را جایگزین کند یا بپرسد."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "نوع ماشین"
 # navigator/lib/system/sysinfo.py:146
@@ -3672,12 +3422,6 @@ direction = "rtl"
 "File > Encoding > Convert text (not DN's)" = "فایل > کدگذاری > تبدیل متن (در DN نبود)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "پنل > مقایسه پوشه‌ها > همگام‌سازی (در DN نبود)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "ابزارها > فهرست فرایندها (در DN نبود)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "ابزارها > سرویس‌ها (در DN نبود)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "ابزارها > پایشگر سیستم (در DN نبود)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "گزینه‌ها > پیکربندی > ارتباطات (cmSetupModem در DN)"
 # navigator/settings.py:1544
@@ -5263,10 +5007,6 @@ direction = "rtl"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "محافظ‌هایی که هنگام استراحت صفحه نوبتی اجرا می‌شوند؛ حذف، مورد زیر مکان‌نما را برمی‌دارد"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "همه محافظ‌ها؛ افزودن، مورد زیر مکان‌نما را میان انتخاب‌شده‌ها می‌گذارد"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "خودکار (آنکه در حال اجراست)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- از دفعه بعدی که سرویس‌ها باز شود به کار می‌رود"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "نویسه: {char} دهدهی: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5323,32 +5063,6 @@ direction = "rtl"
 "Unmount" = "پیاده"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "بیرون"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "فرایندها"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "مال من"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "سیگنال"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "کشتن"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "جزئیات"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "توقف"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "بازبار"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "فعال"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "غیرفعال"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Mask"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Unmask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "راه‌اندازی"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "توضیح"
 # navigator/widgets/shell/commands.py:633
@@ -5441,44 +5155,6 @@ direction = "rtl"
 "The same keys again stop it" = "همان کلیدها دوباره متوقفش می‌کنند"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "ضبط کلیدها در ماکرو {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} از {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "در دمای بحرانی یا بالاتر"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "در دمای بالا یا بالاتر"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "در استفاده: همه آن منهای آنچه بی‌سواپ هنوز در دسترس است"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "وعده‌داده به برنامه‌ها (Committed_AS) از آنچه هسته اجازه می‌دهد (CommitLimit)؛ وقتی حافظه بیش‌وعده باشد می‌تواند از ۱۰۰٪ بگذرد"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "سواپ در استفاده"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "بالا {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "بحرانی {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "وضعیت {state}، {threads} رشته"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} فرایند، {mine} مال شما", "{count} فرایند، {mine} مال شما"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} از {count} فرایند با صافی جور است", "{shown} از {count} فرایند با صافی جور است"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "مکان‌نما روی هیچ فرایندی نیست"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "از فرایند {pid} ({name}) خواسته شود پایان یابد؟"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "سیگنال {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "فرستادن سیگنال به فرایند {pid} ({name}) ممکن نیست: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "فرایند {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5491,50 +5167,6 @@ direction = "rtl"
 "Click, or {menu}, to close it now" = "برای بستن همین حالا کلیک کنید، یا {menu}"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "بستن دسترسی ~ر~وت"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "واحد"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "سرویس"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "ژورنال: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "گزارش: {unit} (خط‌هایش در {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "گزارش: {unit} ({path}، یافته با نامش)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "گزارش: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "فقط root و گروه systemd-journal کل ژورنال {unit} را می‌خوانند: به نام شما فقط خط‌های خودتان دیده می‌شود."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "فقط root فایل {path} را که گزارش {unit} در آن است می‌خواند."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} از {count} واحد با صافی جور است", "{shown} از {count} واحد با صافی جور است"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} واحد، {running} در حال اجرا، {failed} ناموفق", "{count} واحد، {running} در حال اجرا، {failed} ناموفق"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "کاری نیست که {manager} انجام دهد"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "مکان‌نما روی هیچ واحدی نیست"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} مال بسته است: در {path} بازتعریف می‌شود که فقط root می‌تواند بسازد."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "{unit} همین حالا دوباره آغاز شود تا تنظیمات تازه‌اش را بخواند؟"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit} متوقف شود؟"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit} پوشانده شود؟ تا برداشتن پوشش هرگز آغاز نمی‌شود."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{unit}: {verb} ممکن نیست: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "سرویس‌ها ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}؛ وضعیت‌ها به root نیاز دارند: Ctrl+R آنها را به‌عنوان root می‌خواند"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "فقط root می‌خواند که آیا سرویس‌های فعال {manager} اجرا می‌شوند."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}؛ وضعیت‌ها در {time} به‌عنوان root خوانده شدند، Ctrl+R دوباره می‌خواند"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "فایل {unit} ذخیره شد، ولی نمی‌توان به systemd گفت دوباره بخواند: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "برای صافی تایپ کنید"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5607,10 +5239,6 @@ direction = "rtl"
 "A command is still running" = "یک فرمان هنوز در حال اجراست"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "فقط ویرایشگر نما دارد"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "/proc برای خواندن فرایندها نیست"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "/proc/stat برای خواندن پردازنده‌ها نیست"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "هیچ دسترسی root باز نیست"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6260,10 +5888,6 @@ direction = "rtl"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "پنجره حجم‌ها"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "ردیف‌های فهرست فرایندها"
-# navigator/lib/config/keybindings.py
-"Services rows" = "ردیف‌های سرویس‌ها"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "پنجره همگام‌سازی"
 # navigator/lib/config/keybindings.py
 "Trees" = "درخت‌ها"
@@ -6758,16 +6382,6 @@ direction = "rtl"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "زمان‌هایی که دقیقاً یک ساعت فاصله دارند یکسان‌اند، همان‌گونه که ساعت تابستانی می‌گذاردشان"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "سمت راست کپی سمت چپ می‌شود: آنچه فقط خودش دارد حذف می‌شود"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "ثانیه‌های میان خواندن‌های فهرست فرایندها وقتی باز است؛ 0 فقط با Ctrl+R می‌خواند"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "مدیر سرویسی که سرویس‌ها با آن کار می‌کند: auto (آنکه در حال اجراست)، systemd، openrc، runit یا sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "ثانیه‌های میان خواندن‌های واحدها وقتی سرویس‌ها باز است؛ 0 فقط با Ctrl+R می‌خواند"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3 پیش از دنبال کردن چند خط آخر ژورنال یک واحد را نشان می‌دهد"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "ثانیه‌های میان خواندن‌های پایشگر سیستم وقتی باز است؛ 0 فقط با Ctrl+R می‌خواند"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "ثانیه‌های میان پیام‌های keep-alive به سرور؛ 0 هیچ نمی‌فرستد"
 # navigator/settings.py

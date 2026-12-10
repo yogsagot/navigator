@@ -66,7 +66,7 @@ Filer og mapper:
 Verktøy:
 
 - [Kalkulatoren](calculator.md): de fire utseendene, uttrykk og taster
-- [Verktøy](utilities.md): prosesslisten, tjenester, systemmonitoren, miljøet, systeminformasjon, kalenderen,
+- [Verktøy](utilities.md): miljøet, systeminformasjon, kalenderen,
   tegntabellen, SmartPad, systemmenyen
 - [Spillet](game.md): tastene, Topp ti, oppsettet
 

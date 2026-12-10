@@ -1,52 +1,5 @@
 # Amûr
 
-## Lîsteya proseyan
-
-*Amûr > Lîsteya proseyan* proseyên ku dixebitin nîşan dide.
-
-![Paceya Lîsteya proseyan: heşt prose bi bikarhêner, rewş, par ji CPU, bîr û fermana wan](shots/process-list.svg)
-
-| Bişkojk | Çi dike |
-|---|---|
-| Nivîsandin, `F4` | Lîsteyê li proseyên ku ferman, nav, bikarhêner an jimara wan nivîsê dihewîne parzûn dike; `Esc` wê paqij dike |
-| `Ctrl+T` | Proseyan wekî darê dêûbav û zarokan nîşan dide |
-| `Ctrl+H` | Tenê proseyên xwe nîşan dide |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Li gorî jimare, bikarhêner, rewş, barê CPU, bîr, fermanê rêz dike |
-| `Left`, `Right` | Fermanên dirêj dihejîne |
-| `F3` | Hûrgiliyên prosesekê nîşan dide |
-| `F7` | Îşaretekê ku hûn hildibijêrin dişîne |
-| `F8`, `Del` | Prosesê diqedîne, piştî pirsê |
-| `Ctrl+R` | Lîsteyê dîsa dixwîne |
-
-Tikandin li ser sernavê stûnekê li gorî wê rêz dike. Gava îşaret ji ber kêmasiya destûrê tê red kirin pêşniyar tê kirin ku hûn wê wekî root bişînin.
-
-## Xizmet
-
-*Amûr > Xizmet* xizmetên pergalê lîste dike û wan birêve dibe, bi systemd, OpenRC, runit an SysVinit.
-
-![Paceya Xizmet: heft yekeyên bi rewşa xwe û ka di bootê de dest pê dikin](shots/services.svg)
-
-| Bişkojk | Çi dike |
-|---|---|
-| `Enter` | Hûrgiliyên xizmetekê nîşan dide |
-| `F3` | Têketina wê nîşan dide, û wê dişopîne |
-| `F4` | Mîhengên wê diguherîne |
-| `F5`, `F6`, `F7` | Dest pê dike, ji nû ve dest pê dike, ji nû ve bar dike |
-| `F8`, `Del` | Radiwestîne, piştî pirsê |
-| `Ctrl+E`, `Ctrl+D` | Destpêkirina di bootê de çalak û neçalak dike |
-| `Ctrl+U` | Xizmetên xwe nîşan dide |
-| `Ctrl+A` | Yekeyên her cureyî nîşan dide |
-| `Ctrl+S` | Lîsteyê parzûn dike |
-| `Ctrl+R` | Lîsteyê dîsa dixwîne |
-
-Guhertina xizmeteke pergalê bi gelemperî root hewce dike, ku tê pêşniyar kirin.
-
-## Çavdêriya pergalê
-
-*Amûr > Çavdêriya pergalê* barê her prosesorê, bîra û swapa ku tê bikaranîn, û germahî û lezên fanan ên ku makîne radigihîne nîşan dide.
-
-![Paceya Çavdêriya pergalê: barek ji bo her prosesorê, bîr û swap, û du germahî](shots/system-monitor.svg)
-
 ## Jîngehê biguherîne
 
 *Amûr > Jîngehê biguherîne* guherbarên jîngehê yên ku bernameyên ji Navigator dest pê dikin distînin nîşan dide, û dihêle hûn wan biguherînin.

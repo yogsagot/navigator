@@ -66,7 +66,7 @@ Arbeta med Navigator:
 Verktyg:
 
 - [Kalkylatorn](calculator.md): dess fyra utseenden, uttryck och tangenter
-- [Verktyg](utilities.md): processlistan, tjänster, systemövervakaren, miljön, systeminformation, kalendern,
+- [Verktyg](utilities.md): miljön, systeminformation, kalendern,
   teckentabellen, SmartPad, systemmenyn
 - [Spelet](game.md): dess tangenter, topplistan, dess inställningar
 

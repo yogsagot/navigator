@@ -57,7 +57,7 @@ Navigatorin käyttö:
 Työkalut:
 
 - [Laskin](calculator.md): sen neljä ulkoasua, lausekkeet ja näppäimet
-- [Työkalut](utilities.md): prosessiluettelo, palvelut, järjestelmän valvonta, ympäristö, järjestelmätiedot, kalenteri, merkkitaulukko, SmartPad, järjestelmävalikko
+- [Työkalut](utilities.md): ympäristö, järjestelmätiedot, kalenteri, merkkitaulukko, SmartPad, järjestelmävalikko
 - [Peli](game.md): sen näppäimet, kymmenen parasta, asetukset
 
 - [Ohje ohjeesta](help.md): ohje siellä missä olet, ja tämän ikkunan näppäimet

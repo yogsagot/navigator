@@ -67,7 +67,7 @@ At arbejde med Navigator:
 Værktøjer:
 
 - [Lommeregneren](calculator.md): dens fire udseender, udtryk og taster
-- [Værktøjer](utilities.md): proceslisten, tjenester, systemovervågningen, miljøet, systemoplysninger, kalenderen,
+- [Værktøjer](utilities.md): miljøet, systemoplysninger, kalenderen,
   tegntabellen, SmartPad, systemmenuen
 - [Spillet](game.md): dets taster, Top Ti, dets opsætning
 

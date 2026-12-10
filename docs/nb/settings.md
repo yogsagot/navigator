@@ -233,12 +233,3 @@ i `highlight.ini` ([Syntaksfarging](editor.md#syntaksfremheving)).
 - *ssh-valg for eksternt skall*: ord som legges til `ssh`-kommandoen i hvert eksterne skall.
 - *Varsle når en lang handling slutter uovervåket*: hvordan skrivebordet får beskjed om at en lang handling er
   ferdig mens terminalen lå i bakgrunnen.
-
-## Verktøy
-
-![Innstillinger-boksen på siden Verktøy: ages identitetsfiler, og hvor ofte prosesslisten, tjenestene og systemmonitoren leser](shots/settings-tools.svg)
-
-- *Prosesslisten leser hvert*, *Tjenester leser hvert*, *Systemmonitoren leser hvert*: hvor ofte disse vinduene
-  oppdateres.
-- *Tjenestebehandler*: hvilken tjenestebehandler Tjenester-vinduet snakker med.
-- *Journallinjer F3 viser først*: hvor mye av en tjenestes logg `F3` åpner på.

@@ -1,0 +1,200 @@
+[meta]
+name = "Filipino"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "System monitor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Memory"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Mga sensor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Mo~n~itor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Ang mga processor, ang memory at ang mga sensor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~B~asahin muli"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Process list"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Ipakita lamang ang mga prosesong may ganito sa utos, pangalan, user o PID"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "I-clear ang filter"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Akin ~l~amang"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Ang sarili mong mga proseso lamang"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~P~uno"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Bawat proseso sa ilalim ng magulang nito"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~ignal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~B~urahin"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~D~etalye"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~M~ga proseso"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Pagsunud-sunurin, hanapin at padalhan ng signal ang mga tumatakbong proseso"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Ayon sa ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Ayon sa ~u~ser"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Ayon sa ~e~stado"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Ayon sa ~l~oad ng CPU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ayon sa ~m~emory"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "A~y~on sa utos"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "Pu~n~o"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Akin lam~a~ng"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Ipakita lamang ang mga prosesong may tinype sa utos, pangalan, user o PID"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~D~etalye..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "S~i~gnal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "Pa~t~ayin..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rocess list bawat"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "segundo (0: Ctrl+R lamang)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "S~y~stem monitor bawat"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Walang /proc/stat na mababasahan ng mga processor"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Walang /proc na mababasahan ng mga proseso"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Hilera ng process list"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~rocess list"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Ang mga tumatakbong proseso: pagsunud-sunurin, tingnan ang isa, padalhan ng signal"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "System mo~n~itor"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Load ng bawat processor, ang memory at ang mga sensor ng temperatura, live"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Mga proseso"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "User"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Estado"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Utos"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Puno"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Akin"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filter"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Patayin"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Detalye"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtual"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} sa {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Lahat"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Nasa o lampas sa kritikal na temperatura nito"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Nasa o lampas sa mataas na temperatura nito"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Ginagamit: lahat bawas ang makukuha pa nang walang swapping"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Ipinangako sa mga programa (Committed_AS) sa pinapayagan ng kernel (CommitLimit); maaaring lumampas sa 100% kapag overcommitted ang memory"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Ginagamit na swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "mataas {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritikal {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "wala"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Estado {state}, {threads} thread"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} proseso, {mine} sa iyo", "{count} proseso, {mine} sa iyo"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} sa {count} proseso ang tumutugma sa filter", "{shown} sa {count} proseso ang tumutugma sa filter"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Walang proseso sa cursor"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Hindi nagpapadala ng signal ang Navigator sa prosesong iyon"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Hilingin sa prosesong {pid} ({name}) na tumigil?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signal {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Hindi mapadalhan ng signal ang prosesong {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Proseso {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "tumatakbo"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "natutulog"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "naghihintay sa disk"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombie"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "nakahinto"
+# navigator_plugin_processes/processes.py:55
+"traced" = "tina-trace"
+# navigator_plugin_processes/processes.py:55
+"dead" = "patay"
+# navigator_plugin_processes/processes.py:55
+"idle" = "idle"
+# navigator_plugin_processes/processes.py:55
+"parked" = "naka-park"
+# navigator_plugin_processes/processes.py:56
+"paging" = "paging"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Natapos na ang proseso"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Proseso"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Pangalan"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programa"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Magulang"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Sinimulan"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Mga thread"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Resident"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Mga bukas na file"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Environment"

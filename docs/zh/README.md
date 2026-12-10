@@ -57,7 +57,7 @@ Navigator 是为现代终端重新打造的 DOS Navigator 双面板文件管理�
 工具：
 
 - [计算器](calculator.md)：四种界面、表达式和按键
-- [工具](utilities.md)：进程列表、服务、系统监视器、环境变量、系统信息、日历、字符表、SmartPad、系统菜单
+- [工具](utilities.md)：环境变量、系统信息、日历、字符表、SmartPad、系统菜单
 - [游戏](game.md)：按键、前十名、游戏设置
 
 - [帮助说明](help.md)：当前位置的帮助，以及本窗口的按键

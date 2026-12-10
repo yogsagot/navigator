@@ -1,0 +1,200 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "ตัวเฝ้าดูระบบ"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "หน่วยความจำ"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "เซนเซอร์"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "ตัวเฝ้าดู(~N~)"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "โปรเซสเซอร์ หน่วยความจำ และเซนเซอร์"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "อ่านใหม่(~R~)"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "รายการโปรเซส"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "ตัวกรอง(~F~)"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "แสดงเฉพาะโปรเซสที่คำสั่ง ชื่อ ผู้ใช้ หรือ PID มีข้อความนี้"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "ล้างตัวกรอง"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "เฉพาะของฉัน(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "เฉพาะโปรเซสของคุณ"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "ต้นไม้(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "แต่ละโปรเซสอยู่ใต้โปรเซสแม่"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "สัญญาณ(~S~)"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "ลบ(~K~)"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "รายละเอียด(~D~)"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "โปรเซส(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "เรียง ค้นหา และส่งสัญญาณให้โปรเซสที่ทำงานอยู่"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "เรียงตาม PID(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "เรียงตามผู้ใช้(~U~)"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "เรียงตามสถานะ(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "เรียงตามโหลด CPU(~L~)"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "เรียงตามหน่วยความจำ(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "เรียงตามคำสั่ง(~N~)"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "ต้นไม้(~E~)"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "เฉพาะของฉัน(~I~)"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "แสดงเฉพาะโปรเซสที่คำสั่ง ชื่อ ผู้ใช้ หรือ PID มีสิ่งที่พิมพ์"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "รายละเอียด(~D~)..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "สัญญาณ(~S~)..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "Kill(~K~)..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "รายการโปรเซสอ่านทุก(~P~)"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "วินาที (0: เฉพาะ Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "ตัวเฝ้าดูระบบอ่านทุก(~Y~)"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "ไม่มี /proc/stat สำหรับอ่านโปรเซสเซอร์"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "ไม่มี /proc สำหรับอ่านโปรเซส"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "แถวรายการโปรเซส"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "รายการโปรเซส(~P~)"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "โปรเซสที่กำลังทำงาน: เรียง ดูทีละตัว ส่งสัญญาณ"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "ตัวเฝ้าดูระบบ(~N~)"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "โหลดของแต่ละโปรเซสเซอร์ หน่วยความจำ และเซนเซอร์อุณหภูมิ แบบสด"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "โปรเซส"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "ผู้ใช้"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "สถานะ"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "คำสั่ง"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "ต้นไม้"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "ของฉัน"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "ตัวกรอง"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "สัญญาณ"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "รายละเอียด"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "เสมือน"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} จาก {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "ทั้งหมด"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "ถึงหรือเกินอุณหภูมิวิกฤต"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "ถึงหรือเกินอุณหภูมิสูง"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "ใช้อยู่: ทั้งหมดลบส่วนที่ยังใช้ได้โดยไม่ต้อง swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "ที่สัญญาให้โปรแกรม (Committed_AS) จากที่เคอร์เนลอนุญาต (CommitLimit) อาจเกิน 100% เมื่อ overcommit หน่วยความจำ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "swap ที่ใช้"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "สูง {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "วิกฤต {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "ไม่มี"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "สถานะ {state} {threads} เธรด"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} โปรเซส ของคุณ {mine}"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} จาก {count} โปรเซสตรงกับตัวกรอง"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "เคอร์เซอร์ไม่ได้อยู่บนโปรเซส"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator ไม่ส่งสัญญาณให้โปรเซสนั้น"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "ขอให้โปรเซส {pid} ({name}) จบหรือไม่"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "สัญญาณ {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "ส่งสัญญาณให้โปรเซส {pid} ({name}) ไม่ได้: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "โปรเซส {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "กำลังทำงาน"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "หลับ"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "รอดิสก์"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "ซอมบี้"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "หยุด"
+# navigator_plugin_processes/processes.py:55
+"traced" = "ถูกติดตาม"
+# navigator_plugin_processes/processes.py:55
+"dead" = "ตาย"
+# navigator_plugin_processes/processes.py:55
+"idle" = "ว่าง"
+# navigator_plugin_processes/processes.py:55
+"parked" = "จอด"
+# navigator_plugin_processes/processes.py:56
+"paging" = "เพจจิ้ง"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "โปรเซสจบแล้ว"
+# navigator_plugin_processes/processes.py:404
+"Process" = "โปรเซส"
+# navigator_plugin_processes/processes.py:405
+"Name" = "ชื่อ"
+# navigator_plugin_processes/processes.py:407
+"Program" = "โปรแกรม"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "แม่"
+# navigator_plugin_processes/processes.py:412
+"Started" = "เริ่ม"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "เธรด"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Resident"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "ไฟล์ที่เปิด"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "สภาพแวดล้อม"

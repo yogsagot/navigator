@@ -1,0 +1,254 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Servicii"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~iltru"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Afișarea doar a unităților al căror nume sau descriere conține asta"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Golirea filtrului"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "P~r~oprii"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Unitățile propriului manager de servicii (systemctl --user), nu ale sistemului"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~T~oate"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Și cronometre, socketuri, montări și restul, nu doar servicii"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~P~ornire"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~O~prire"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~J~urnal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~E~ditare"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Serv~i~cii"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Pornirea, oprirea, activarea și urmărirea serviciilor sistemului"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~R~ecitire"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Sortare după ~n~ume"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Sortare după ~s~tare"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Sortare după p~o~rnire"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Sortare după ~d~escriere"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Unități ~u~tilizator"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Afișarea doar a unităților al căror nume sau descriere conține ce se tastează"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Jurnalul unității în vizualizator, urmărindu-i sfârșitul"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Editare fișier unitate"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Fișierul unității în editor, al unui pachet printr-o suprascriere drop-in; la salvare, systemd recitește fișierele unităților"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Deta~l~ii..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Repornire"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Reîncăr~c~are"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Opr~i~re..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Acti~v~are"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Pornit la boot, sau la autentificare pentru o unitate utilizator"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "D~e~zactivare"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Nu mai e pornit la boot"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ascare..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Niciodată pornit, nici măcar de altă unitate"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Dem~a~scare"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "~M~anager de servicii"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "S~e~rviciile citesc la"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "secunde (0: doar la Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "~J~urnal: linii arătate de F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Serviciile sistemului: pornire, oprire, activare, urmărirea jurnalului"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Rânduri servicii"
+# navigator_plugin_services/commands.py:29
+"Start" = "Start"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Oprire"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Reîncărc"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Activ"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Dezact"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Masc"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Demasc"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Jurnal"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Edit."
+# navigator_plugin_services/commands.py:97
+"Details" = "Detalii"
+# navigator_plugin_services/commands.py:103
+"User" = "Utilizator"
+# navigator_plugin_services/commands.py:109
+"All" = "Tot"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filtru"
+# navigator_plugin_services/commands.py:121
+"Name" = "Nume"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Stare"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Pornire"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Descriere"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Unitate"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Serviciu"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Jurnal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Jurnal: {unit} (liniile lui din {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Jurnal: {unit} ({path}, găsit după nume)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Jurnal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Doar root și grupul systemd-journal citesc tot jurnalul lui {unit}: ca dumneavoastră, se văd doar liniile proprii."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Doar root citește {path}, unde e jurnalul lui {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} din {count} unitate se potrivesc cu filtrul", "{shown} din {count} unități se potrivesc cu filtrul", "{shown} din {count} de unități se potrivesc cu filtrul"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} unitate, {running} rulează, {failed} eșuate", "{count} unități, {running} rulează, {failed} eșuate", "{count} de unități, {running} rulează, {failed} eșuate"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Nu e ceva ce face {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Cursorul nu e pe nicio unitate"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} e a pachetului: e suprascrisă în {path}, pe care doar root îl poate crea."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Reporniți {unit} acum, ca să-și citească noile setări?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Opriți {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Mascați {unit}? Nu va mai porni deloc până nu e demascată."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Nu se poate {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Servicii ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; stările cer root: Ctrl+R le citește ca root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Doar root citește dacă serviciile activate ale lui {manager} rulează."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; stări citite ca root la {time}, Ctrl+R le recitește"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Fișierul lui {unit} a fost salvat, dar systemd nu poate fi anunțat să-l recitească: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Aici nu rulează niciun manager de servicii cunoscut de Navigator: systemd, OpenRC, runit sau SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} nu ține jurnal pentru {unit}, și nu există fișier de jurnal al sistemului"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} nu a răspuns la timp"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Nu există rc-service: instalați OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC nu este managerul de servicii al sistemului"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Nu e ceva ce face Navigator unui serviciu"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Nu este numele unui serviciu"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Stare: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Niveluri de rulare: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Script: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Setări pentru {unit}, citite de {path} la fiecare pornire."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "O setare făcută aici are prioritate față de cea a scriptului; reporniți {unit} ca să conteze."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Setările făcute de {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Nu există sv: instalați runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit nu este managerul de servicii al sistemului"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit nu are director de servicii aici"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: acces refuzat"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Pornire: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} nu este activat: activați-l mai întâi"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Definit în {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} așa cum este:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} nu are director de serviciu"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} nu citește niciun fișier de setări, așa că se editează scriptul lui de rulare: o actualizare a pachetului îl poate înlocui."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} nu este definit în {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} nu e o legătură pe care Navigator o elimină"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Jurnal în {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Nu există systemctl: instalați systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd nu este managerul de servicii al sistemului"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Nu e ceva ce face Navigator unei unități"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Nu este numele unei unități"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "O setare listă ca ExecStart= e golită întâi printr-o linie proprie, doar ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} e mascată: demascați-o mai întâi"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} nu are fișier de unitate de editat"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Suprascriere pentru {unit}: ce e setat aici are prioritate față de {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Nu există /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit nu este managerul de servicii al sistemului"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Nu este scriptul unui serviciu"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} nu are acțiunea status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} nu citește niciun fișier de setări, așa că se editează scriptul lui: o actualizare a pachetului îl poate înlocui sau poate întreba despre el."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automat (cel care rulează)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- folosit de la următoarea deschidere a Serviciilor"

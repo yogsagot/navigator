@@ -29,9 +29,6 @@ from navigator.widgets.shell.commands import (
     NewManager,
     OpenTreeWindow,
     OpenVolumesWindow,
-    OpenProcessWindow,
-    OpenServiceWindow,
-    OpenMonitorWindow,
     OpenRecentProject,
 )
 from navigator.settings import SETTINGS
@@ -589,27 +586,6 @@ class Utilities(_Base):
         else:
             start = panel.path if panel.location.is_local else None
             self.desktop.open(TreeWindow(start=start, hidden=panel.show_hidden))
-        return True
-
-    async def on_open_process_window(self, event: OpenProcessWindow) -> bool:
-        """Utilities > Process list: a new :class:`ProcessWindow` on the desktop."""
-        from navigator.widgets.shell.process_window import ProcessWindow
-
-        self.desktop.open(ProcessWindow())
-        return True
-
-    async def on_open_service_window(self, event: OpenServiceWindow) -> bool:
-        """Utilities > Services: the system's services in a window."""
-        from navigator.widgets.shell.service_window import ServiceWindow
-
-        self.desktop.open(ServiceWindow())
-        return True
-
-    async def on_open_monitor_window(self, event: OpenMonitorWindow) -> bool:
-        """Utilities > System monitor: the processors, the memory and the sensors in a window."""
-        from navigator.widgets.shell.monitor_window import MonitorWindow
-
-        self.desktop.open(MonitorWindow())
         return True
 
     async def on_open_volumes_window(self, event: OpenVolumesWindow) -> bool:

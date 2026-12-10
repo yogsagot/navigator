@@ -69,7 +69,7 @@ Navigator bilan ishlash:
 Vositalar:
 
 - [Kalkulyator](calculator.md): uning toʻrt koʻrinishi, ifodalar va tugmalar
-- [Yordamchi dasturlar](utilities.md): jarayonlar roʻyxati, xizmatlar, tizim monitori, muhit, tizim maʼlumoti,
+- [Yordamchi dasturlar](utilities.md): muhit, tizim maʼlumoti,
   taqvim, belgilar jadvali, SmartPad, tizim menyusi
 - [Oʻyin](game.md): uning tugmalari, eng yaxshi oʻntalik, sozlash
 

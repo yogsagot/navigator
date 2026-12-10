@@ -1,0 +1,116 @@
+from navigator.widgets.manager.commands import Rescan
+from navigator_plugin_processes.monitor_meters import CpuMeters, MemoryMeters, SensorList
+from navml.commands import CloseWindow
+from navml.widgets.dialog.commands import SelectNext, SelectPrevious
+from navml.widgets.dialog.group_box import GroupBox
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+from navml.widgets.timer import Timer
+
+#: Utilities > System monitor: every processor's load, the memory and the
+#: sensors, read again every ``[monitor] refresh`` seconds.  **Not DOS
+#: Navigator's**: a departure, asked for -- DOS had one processor and nothing
+#: to measure it by.  The window beside Process list, built as it is;
+#: ``navigator/lib/system/monitor.py`` says how ``/proc`` and ``/sys`` are read.
+#:
+#: Three boxes, titled on their frames as System Information's are: *CPU* --
+#: every processor together, then each one in columns, its share and its
+#: clock; *Memory* -- what is in use, the commit charge (*Virtual*) and swap;
+#: *Sensors* -- each chip's temperatures and fans, left out where there are
+#: none.  **The window opens at the size its content needs**, so 4 processors
+#: and 64 give boxes of different heights, and it fits itself again when a
+#: processor or a sensor comes or goes -- until the user moves, resizes,
+#: zooms or tiles it, when the size is theirs.  A box too short for what it
+#: lists scrolls (the arrows, PgUp/PgDn, the wheel); Tab goes from one to the
+#: other.  Esc closes it; Ctrl+R and Alt+R read again at once.
+MonitorWindow(Window):
+    help_topic: "utilities.md#system-monitor"
+    title: "System monitor"
+    min_width: 40
+    min_height: 11
+
+    keys:
+        escape: CloseWindow
+        ctrl+r: Rescan
+        alt+r: Rescan
+        tab: SelectNext
+        shift+tab: SelectPrevious
+
+    #: The commands this component handles itself.
+    commands:
+        Rescan: root.reload()
+        SelectNext: root._step(1)
+        SelectPrevious: root._step(-1)
+
+    first_focus: cpu
+
+    local_menu: monitor_menu
+
+    GroupBox:
+        id: cpu_box
+        y: 1
+        height: root.heights[0]
+        anchors:
+            left: 2
+            right: 2
+        title: "CPU"
+
+        CpuMeters:
+            id: cpu
+            anchors:
+                left: 2
+                right: 1
+                top: 1
+                bottom: 1
+
+    GroupBox:
+        id: memory_box
+        height: root.heights[1]
+        anchors:
+            left: 2
+            right: 2
+            below: cpu_box
+        title: "Memory"
+
+        MemoryMeters:
+            id: memory
+            anchors:
+                left: 2
+                right: 2
+                top: 1
+                bottom: 1
+
+    GroupBox:
+        id: sensor_box
+        height: root.heights[2]
+        anchors:
+            left: 2
+            right: 2
+            below: memory_box
+        visible: root.heights[2] >= 3
+        title: "Sensors"
+
+        SensorList:
+            id: sensors
+            anchors:
+                left: 2
+                right: 1
+                top: 1
+                bottom: 1
+
+    #: The window's own menu on the bar after *File* while it is active, as
+    #: Process list's is.  Also its right-click menu.
+    SubMenu: text='Mo~n~itor', after='File'
+        id: monitor_menu
+        tooltip: "The processors, the memory and the sensors"
+        MenuItem: text='~R~e-read', command=Rescan, key='Ctrl-R'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: A read every ``[monitor] refresh`` seconds, none while it is 0; a new value is taken at once.
+    Timer:
+        id: ticker
+        interval: root.refresh_ms()
+        on_timer: await root._tick()

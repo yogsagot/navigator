@@ -1,0 +1,254 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Ծառայություններ"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~Զ~տիչ"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Ցույց տալ միայն միավորները, որոնց անունը կամ նկարագրությունը պարունակում է սա"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Մաքրել զտիչը"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~Ի~մը"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Ձեր ծառայությունների կառավարչի միավորները (systemctl --user), ոչ համակարգինը"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~Բ~ոլորը"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Ժամաչափեր, սոկետներ, միացումներ և մնացածը, ոչ միայն ծառայություններ"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~Ս~կսել"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~Կ~անգ"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "Մա~տ~յան"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~Խ~մբագրել"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~Ծ~առայություններ"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Սկսել, կանգնեցնել, միացնել և հետևել համակարգի ծառայություններին"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Վ~ե~րընթերցել"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Ըստ ~ա~նվան"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Ըստ ~վ~իճակի"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Ըստ ~մ~եկնարկի"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Ըստ ~ն~կարագրության"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "~Օ~գտատիրոջ միավորներ"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Ցույց տալ միայն միավորները, որոնց անունը կամ նկարագրությունը պարունակում է մուտքագրվածը"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Միավորի մատյանը դիտիչում՝ վերջին հետևելով"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Խմբագրել միավորի ֆայլը"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Միավորի ֆայլը խմբագրիչում, փաթեթինը՝ drop-in override-ով, պահելիս systemd-ը նորից կարդում է միավորների ֆայլերը"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Ման~ր~ամասներ..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Վերագործարկել"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Վերբե~ռ~նել"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "~Կ~անգնեցնել..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Մ~ի~ացնել"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Սկսվում է բեռնման ժամանակ, կամ մուտքի ժամանակ՝ օգտատիրոջ միավորի համար"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Ան~ջ~ատել"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Այլևս չի սկսվում բեռնման ժամանակ"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ask..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Երբեք չի սկսվում, նույնիսկ այլ միավորի կողմից"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Unmas~k~"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Ծառայությունների ~կ~առավարիչ"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~Ծ~առայությունները ամեն"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "վայրկյան (0՝ Ctrl+R-ով)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 ~մ~ատյանի տողեր"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Համակարգի ծառայությունները՝ սկսել, կանգնեցնել, միացնել, հետևել մատյանին"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Ծառայությունների տողեր"
+# navigator_plugin_services/commands.py:29
+"Start" = "Սկիզբ"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Կանգ"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Վերբեռն."
+# navigator_plugin_services/commands.py:57
+"Enable" = "Միացնել"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Անջատել"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Mask"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Unmask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Մատյան"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Փոխել"
+# navigator_plugin_services/commands.py:97
+"Details" = "Մանրամ."
+# navigator_plugin_services/commands.py:103
+"User" = "Օգտատեր"
+# navigator_plugin_services/commands.py:109
+"All" = "Բոլորը"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Զտիչ"
+# navigator_plugin_services/commands.py:121
+"Name" = "Անուն"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Վիճակ"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Մեկնարկ"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Նկարագրություն"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Միավոր"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Ծառայություն"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Մատյան՝ {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Մատյան՝ {unit} (նրա տողերը {path}-ում)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Մատյան՝ {unit} ({path}, գտնված անունով)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Մատյան՝ {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}-ի ամբողջ մատյանը կարդում են միայն root-ը և systemd-journal խումբը՝ ձեր անունից երևում են միայն ձեր տողերը։"
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Միայն root-ն է կարդում {path}-ը, որտեղ {unit}-ի մատյանն է։"
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown}-ը {count} միավորից համընկնում է զտիչին", "{shown}-ը {count} միավորից համընկնում է զտիչին"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} միավոր, {running} աշխատող, {failed} ձախողված", "{count} միավոր, {running} աշխատող, {failed} ձախողված"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager}-ը դա չի անում"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Կուրսորը ոչ մի միավորի վրա չէ"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit}-ը փաթեթինն է՝ այն վերասահմանվում է {path}-ում, որը միայն root-ը կարող է ստեղծել։"
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Վերագործարկե՞լ {unit}-ը հիմա, որ կարդա նոր կարգավորումները"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Կանգնեցնե՞լ {unit}-ը"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Դիմակավորե՞լ {unit}-ը։ Այն ընդհանրապես չի սկսվի մինչև դիմակի հանումը։"
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit}՝ {verb} հնարավոր չէ՝ {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Ծառայություններ ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}, վիճակներին պետք է root՝ Ctrl+R-ը կարդում է root-ով"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Միայն root-ն է կարդում, թե արդյոք {manager}-ի միացված ծառայություններն աշխատում են։"
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}, վիճակները կարդացվել են root-ով {time}-ին, Ctrl+R-ը կրկին է կարդում"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit}-ի ֆայլը պահվեց, բայց systemd-ին հնարավոր չէ ասել նորից կարդալ՝ {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Այստեղ Navigator-ին հայտնի ծառայությունների կառավարիչ չի աշխատում՝ systemd, OpenRC, runit կամ SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager}-ը {unit}-ի համար մատյան չի պահում, և համակարգային մատյանի ֆայլ չկա"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name}-ը ժամանակին չպատասխանեց"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service չկա՝ տեղադրեք OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC-ն համակարգի ծառայությունների կառավարիչը չէ"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator-ը դա չի անում ծառայությանը"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Ծառայության անուն չէ"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Վիճակ՝ {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Runlevels: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Սկրիպտ՝ {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit}-ի կարգավորումները, որոնք {path}-ը կարդում է ամեն մեկնարկին։"
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Այստեղ արված կարգավորումը գերակայում է սկրիպտինին, վերագործարկեք {unit}-ը, որ ուժի մեջ մտնի։"
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path}-ի ստեղծած կարգավորումները՝"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv չկա՝ տեղադրեք runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit-ը համակարգի ծառայությունների կառավարիչը չէ"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit-ը այստեղ ծառայությունների թղթապանակ չունի"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv. մուտքն արգելված է"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Մեկնարկ՝ {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit}-ը միացված չէ՝ նախ միացրեք"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Սահմանված է {path}-ում"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path}-ը ինչպես կա՝"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit}-ը ծառայության թղթապանակ չունի"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit}-ը կարգավորումների ֆայլ չի կարդում, ուստի խմբագրվում է նրա run սկրիպտը՝ փաթեթի թարմացումը կարող է փոխարինել այն։"
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit}-ը սահմանված չէ {path}-ում"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path}-ը այն հղումը չէ, որը Navigator-ը հեռացնում է"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Գրում է մատյան {path}-ում"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl չկա՝ տեղադրեք systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd-ը համակարգի ծառայությունների կառավարիչը չէ"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator-ը դա չի անում միավորին"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Միավորի անուն չէ"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart=-ի նման ցանկային կարգավորումը նախ դատարկվում է առանձին տողով՝ միայն ExecStart=։"
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit}-ը դիմակավորված է՝ նախ հանեք դիմակը"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit}-ը խմբագրելու միավորի ֆայլ չունի"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit}-ի override՝ այստեղ սահմանվածը գերակայում է {path}-ին։"
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d չկա"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit-ը համակարգի ծառայությունների կառավարիչը չէ"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Ծառայության սկրիպտ չէ"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path}-ը status գործողություն չունի"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit}-ը կարգավորումների ֆայլ չի կարդում, ուստի խմբագրվում է նրա սկրիպտը՝ փաթեթի թարմացումը կարող է փոխարինել այն կամ հարցնել։"
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Ավտոմատ (աշխատողը)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- օգտագործվում է Ծառայությունների հաջորդ բացումից"

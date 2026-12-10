@@ -1,55 +1,5 @@
 # Utilitários
 
-## Lista de processos
-
-*Utilitários > Lista de processos* mostra os processos em execução.
-
-![A janela Lista de processos: oito processos com o usuário, o estado, a parcela de CPU, a memória e o comando](shots/process-list.svg)
-
-| Tecla | O que faz |
-|---|---|
-| Digitar, `F4` | Filtra a lista para os processos cujo comando, nome, usuário ou número contém o texto; `Esc` limpa o filtro |
-| `Ctrl+T` | Mostra os processos como uma árvore de pais e filhos |
-| `Ctrl+H` | Mostra apenas os seus próprios processos |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Ordenam por número, usuário, estado, carga de CPU, memória, comando |
-| `Left`, `Right` | Rolam os comandos longos |
-| `F3` | Mostra os detalhes de um processo |
-| `F7` | Envia um sinal à sua escolha |
-| `F8`, `Del` | Encerram o processo, depois de perguntar |
-| `Ctrl+R` | Lê a lista de novo |
-
-Um clique no título de uma coluna ordena por ela. Quando um sinal é recusado por falta de permissão, é oferecido
-enviá-lo como root.
-
-## Serviços
-
-*Utilitários > Serviços* lista os serviços do sistema e os controla, por meio do systemd, do OpenRC, do runit ou do
-SysVinit.
-
-![A janela Serviços: sete unidades com o estado e se iniciam no boot](shots/services.svg)
-
-| Tecla | O que faz |
-|---|---|
-| `Enter` | Mostra os detalhes de um serviço |
-| `F3` | Mostra o log dele, e o acompanha |
-| `F4` | Edita a configuração dele |
-| `F5`, `F6`, `F7` | Iniciar, reiniciar, recarregar |
-| `F8`, `Del` | Parar, depois de perguntar |
-| `Ctrl+E`, `Ctrl+D` | Habilitam e desabilitam o início no boot |
-| `Ctrl+U` | Mostra os seus próprios serviços |
-| `Ctrl+A` | Mostra unidades de todos os tipos |
-| `Ctrl+S` | Filtra a lista |
-| `Ctrl+R` | Lê a lista de novo |
-
-Alterar um serviço do sistema geralmente exige root, o que é oferecido.
-
-## Monitor do sistema
-
-*Utilitários > Monitor do sistema* mostra a carga de cada processador, a memória e o swap em uso, e as temperaturas
-e as velocidades dos ventiladores que a máquina informa.
-
-![A janela Monitor do sistema: uma barra para cada processador, a memória e o swap, e duas temperaturas](shots/system-monitor.svg)
-
 ## Editar o ambiente
 
 *Utilitários > Editar ambiente* mostra as variáveis de ambiente que os programas iniciados pelo Navigator recebem,

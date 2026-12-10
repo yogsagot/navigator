@@ -69,7 +69,7 @@ Munka a Navigatorral:
 Eszközök:
 
 - [A számológép](calculator.md): négy arca, kifejezések és billentyűk
-- [Segédprogramok](utilities.md): a folyamatlista, a szolgáltatások, a rendszerfigyelő, a környezet, a
+- [Segédprogramok](utilities.md): a környezet, a
   rendszerinformációk, a naptár, a karaktertábla, a SmartPad, a rendszermenü
 - [A játék](game.md): billentyűi, a Top Ten, a beállítása
 

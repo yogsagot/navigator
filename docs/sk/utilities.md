@@ -1,54 +1,5 @@
 # Nástroje
 
-## Zoznam procesov
-
-*Nástroje > Zoznam procesov* zobrazí bežiace procesy.
-
-![Okno Zoznam procesov: osem procesov s ich používateľom, stavom, podielom CPU, pamäťou a príkazom](shots/process-list.svg)
-
-| Kláves | Čo robí |
-|---|---|
-| Písanie, `F4` | Zúži zoznam na procesy, ktorých príkaz, názov, používateľ alebo číslo obsahuje text; `Esc` ho vymaže |
-| `Ctrl+T` | Zobrazí procesy ako strom rodičov a potomkov |
-| `Ctrl+H` | Zobrazí iba vaše vlastné procesy |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Zoradí podľa čísla, používateľa, stavu, zaťaženia CPU, pamäte, príkazu |
-| `Left`, `Right` | Posúva dlhé príkazy |
-| `F3` | Zobrazí podrobnosti procesu |
-| `F7` | Pošle signál podľa vášho výberu |
-| `F8`, `Del` | Ukončí proces po opýtaní |
-| `Ctrl+R` | Znova načíta zoznam |
-
-Kliknutie na titulok stĺpca zoradí podľa neho. Keď je signál odmietnutý pre nedostatok oprávnení, ponúkne sa vám
-poslať ho ako root.
-
-## Služby
-
-*Nástroje > Služby* zobrazí systémové služby a ovláda ich cez systemd, OpenRC, runit alebo SysVinit.
-
-![Okno Služby: sedem jednotiek s ich stavom a tým, či sa spúšťajú pri štarte systému](shots/services.svg)
-
-| Kláves | Čo robí |
-|---|---|
-| `Enter` | Zobrazí podrobnosti služby |
-| `F3` | Zobrazí jej záznam a sleduje ho |
-| `F4` | Upraví jej konfiguráciu |
-| `F5`, `F6`, `F7` | Spustí, reštartuje, znova načíta |
-| `F8`, `Del` | Zastaví po opýtaní |
-| `Ctrl+E`, `Ctrl+D` | Povolí a zakáže spúšťanie pri štarte systému |
-| `Ctrl+U` | Zobrazí vaše vlastné služby |
-| `Ctrl+A` | Zobrazí jednotky každého typu |
-| `Ctrl+S` | Filtruje zoznam |
-| `Ctrl+R` | Znova načíta zoznam |
-
-Zmena systémovej služby zvyčajne vyžaduje root, čo sa vám ponúkne.
-
-## Monitor systému
-
-*Nástroje > Monitor systému* zobrazí zaťaženie každého procesora, použitú pamäť a swap a teploty
-a otáčky ventilátorov, ktoré počítač hlási.
-
-![Okno Monitor systému: stĺpec pre každý procesor, pamäť a swap a dve teploty](shots/system-monitor.svg)
-
 ## Úprava prostredia
 
 *Nástroje > Upraviť prostredie* zobrazí premenné prostredia, ktoré dostávajú programy spustené z Navigatora,

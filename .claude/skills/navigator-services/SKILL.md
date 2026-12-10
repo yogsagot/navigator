@@ -2,6 +2,13 @@
 name: navigator-services
 description: Utilities > Services, a departure from DN (DOS had no service manager) -- navigator/lib/system/services/ (the Backend interface in common.py with Unit, run/failure, Journal/LogFile/EditPlan, Follower; __init__.py's BACKENDS, current() and [services] manager, the dispatchers gather/act/details/log/edit_plan/after_edit, ordered/matches; systemd.py merging systemctl list-units and list-unit-files, drop-in overrides, daemon-reload, journalctl; openrc.py with rc-status --servicelist, rc-update show --verbose, rc-service, the own or filtered system log, /etc/conf.d; runit.py with definition directories, links in the supervised directory, sv status and its root-only supervise/, svlogd's current, conf or run; sysvinit.py with /etc/init.d scripts, LSB headers, hidden shutdown scripts, status only where handled, rc?.d links, update-rc.d/chkconfig, root-owned scripts only, /etc/default), the root helper's service/service_states/after_edit/journal_follow/journal_stop ops, ServiceList (a ColumnList), ServiceWindow (greying what a backend has not, ? states read as root, F3/F4/F5-F8, Ctrl+E/Ctrl+D, As root), F3's JournalWindow and log-file viewer, and [services] manager/refresh/journal_lines. Use when changing the Services window, adding a service manager, or changing what one runs.
 ---
+## Now the `services` plugin (2026-12-10)
+
+**Services moved out of Navigator into `plugins/services/navigator_plugin_services/`**: the paths below that name
+`navigator/lib/system/...` or `navigator/widgets/shell/...` for it are the plugin's `services/ (the backends), service_window/ (with journal_window.py), service_list/` now, and its
+settings are `[plugin_services]` on its own Options > Settings page (Navigator's *Tools* page is gone). It is listed under
+Utilities > *Plugins* (a stand-alone departure window). **The root half stays in the base**: `navigator/lib/system/rootservices/` is Navigator's own copy of what the root helper's `service`, `service_states`, `after_edit`, `journal_follow`/`journal_stop` ops run (names checked, each manager's fixed commands, runit/SysVinit states, daemon-reload, journalctl) -- the user's decision, so no plugin code ever runs as root; keep it in step with the plugin's backends by hand. Its tests are `tests/test_rootservices.py`, with an autouse guard that fails any real command; the plugin's conftest guards its own `common.run` against service managers' programs too (a real `systemctl` once made polkit ask the user for a password). The cron plugin keeps its own copy of the timer bits it used (`navigator_plugin_cron/timers.py`): no plugin depends on another.
+
 
 # Services
 

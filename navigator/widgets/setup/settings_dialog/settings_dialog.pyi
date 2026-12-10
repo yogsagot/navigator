@@ -19,7 +19,6 @@ from navigator.widgets.setup.interface_page import InterfacePage
 from navigator.widgets.setup.savers_page import SaversPage
 from navigator.widgets.setup.startup_page import StartupPage
 from navigator.widgets.setup.system_setup_page import SystemSetupPage
-from navigator.widgets.setup.tools_page import ToolsPage
 from navigator.widgets.setup.viewer_types_page import ViewerTypesPage
 
 from typing import Any
@@ -47,7 +46,6 @@ class SettingsDialog(Dialog, _Component):
     column_defaults: ColumnDefaultsPage
     highlight_groups: HighlightPage
     remote: CommunicationsPage
-    tools: ToolsPage
     def __init__(self, tab: str = ..., side: str | None = ..., **kwargs: Any) -> None: ...
     def _buttons_under_pages(self) -> None: ...
     async def show_info(self, event: Event) -> None: ...

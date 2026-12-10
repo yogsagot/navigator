@@ -1,0 +1,254 @@
+[meta]
+name = "Filipino"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Mga service"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Ipakita lamang ang mga unit na may ganito sa pangalan o paglalarawan"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "I-clear ang filter"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~U~ser unit"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Mga unit ng sarili mong service manager (systemctl --user), hindi ng system"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~A~numang uri"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Mga timer, socket, mount at iba pa rin, hindi lamang service"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Si~m~ulan"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~I~hinto"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~J~ournal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "I-~e~dit"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Mga ~s~ervice"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Simulan, ihinto, i-enable at sundan ang mga service ng system"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~B~asahin muli"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Ayon sa ~p~angalan"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Ayon sa ~e~stado"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Ayon sa pa~g~-start"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Ayo~n~ sa paglalarawan"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "~U~ser unit"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Ipakita lamang ang mga unit na may tinype sa pangalan o paglalarawan"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Ang journal ng unit sa viewer, sinusundan ang dulo"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "I-edit ang unit file"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Ang file ng unit sa editor, sa package sa pamamagitan ng drop-in override; kapag na-save, binabasa muli ng systemd ang mga unit file"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Detal~y~e..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "I-restart"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "I-rel~o~ad"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Ihin~t~o..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "I-enab~l~e"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Sinisimulan sa boot, o sa log-in para sa user unit"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "I-~d~isable"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Hindi na sinisimulan sa boot"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~I~-mask..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Hindi kailanman sinisimulan, kahit ng ibang unit"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "I-unmas~k~"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Service ~m~anager"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "Mga s~e~rvice bawat"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "segundo (0: Ctrl+R lamang)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Unang linya ng ~j~ournal sa F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Ang mga service ng system: simulan, ihinto, i-enable, sundan ang log"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Hilera ng mga service"
+# navigator_plugin_services/commands.py:29
+"Start" = "Simula"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Ihinto"
+# navigator_plugin_services/commands.py:50
+"Reload" = "I-reload"
+# navigator_plugin_services/commands.py:57
+"Enable" = "I-enable"
+# navigator_plugin_services/commands.py:64
+"Disable" = "I-disable"
+# navigator_plugin_services/commands.py:71
+"Mask" = "I-mask"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "I-unmask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Journal"
+# navigator_plugin_services/commands.py:91
+"Edit" = "I-edit"
+# navigator_plugin_services/commands.py:97
+"Details" = "Detalye"
+# navigator_plugin_services/commands.py:103
+"User" = "User"
+# navigator_plugin_services/commands.py:109
+"All" = "Lahat"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filter"
+# navigator_plugin_services/commands.py:121
+"Name" = "Pangalan"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Estado"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Pag-start"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Paglalarawan"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Unit"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Service"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Journal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Log: {unit} (ang mga linya nito sa {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Log: {unit} ({path}, nahanap sa pangalan nito)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Log: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Ang root at ang grupong systemd-journal lamang ang nakakabasa ng buong journal ng {unit}: bilang ikaw, ang sarili mong linya lamang ang lumalabas."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Ang root lamang ang nakakabasa ng {path}, kung nasaan ang log ng {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} sa {count} unit ang tumutugma sa filter", "{shown} sa {count} unit ang tumutugma sa filter"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} unit, {running} tumatakbo, {failed} nabigo", "{count} unit, {running} tumatakbo, {failed} nabigo"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Hindi ito ginagawa ng {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Walang unit sa cursor"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "Sa package ang {unit}: na-override ito sa {path}, na ang root lamang ang makakagawa."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "I-restart ang {unit} ngayon, para mabasa nito ang bagong setting?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Ihinto ang {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "I-mask ang {unit}? Hindi ito magsisimula hangga't hindi na-unmask."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Hindi ma-{verb} ang {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Mga service ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; kailangan ng root ang mga estado: binabasa ng Ctrl+R bilang root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Ang root lamang ang nakakabasa kung tumatakbo ang mga naka-enable na service ng {manager}."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; binasa bilang root ang mga estado noong {time}, binabasa muli ng Ctrl+R"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Na-save ang file ng {unit}, pero hindi masabihan ang systemd na basahin ito muli: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Walang service manager na kilala ng Navigator na tumatakbo dito: systemd, OpenRC, runit o SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "Walang log ang {manager} para sa {unit}, at walang system log file"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "Hindi sumagot sa oras ang {name}"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Walang rc-service: i-install ang OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "Hindi OpenRC ang service manager ng system"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Hindi ito ginagawa ng Navigator sa isang service"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Hindi pangalan ng service"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Estado: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Mga runlevel: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Script: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Mga setting para sa {unit}, binabasa ng {path} sa bawat pagsisimula."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Nananaig ang setting na ginawa dito sa sarili ng script; i-restart ang {unit} para magkabisa."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Ang mga setting na ginagawa ng {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Walang sv: i-install ang runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "Hindi runit ang service manager ng system"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "Walang direktoryo ng service ang runit dito"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: tinanggihan ang access"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Pagsisimula: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "Hindi naka-enable ang {unit}: i-enable muna ito"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Itinakda sa {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "Ang {path} gaya ng dati:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "Walang direktoryo ng service ang {unit}"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "Walang binabasang settings file ang {unit}, kaya ang run script nito ang ine-edit: maaari itong palitan ng update ng package nito."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "Hindi itinakda ang {unit} sa {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "Hindi ang {path} ang link na inaalis ng Navigator"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Nagla-log sa {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Walang systemctl: i-install ang systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "Hindi systemd ang service manager ng system"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Hindi ito ginagawa ng Navigator sa isang unit"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Hindi pangalan ng unit"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Ang list setting gaya ng ExecStart= ay unang inaalisan ng laman ng sarili nitong linya, ExecStart= lamang."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "Naka-mask ang {unit}: i-unmask muna ito"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "Walang unit file na mae-edit ang {unit}"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override para sa {unit}: nananaig ang itinakda dito sa {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Walang /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "Hindi SysVinit ang service manager ng system"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Hindi script ng service"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "Walang status action ang {path}"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "Walang binabasang settings file ang {unit}, kaya ang script nito ang ine-edit: maaari itong palitan o itanong ng update ng package nito."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Awtomatiko (ang tumatakbo)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- gagamitin sa susunod na pagbukas ng Mga service"

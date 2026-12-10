@@ -1,54 +1,5 @@
 # Reiki
 
-## Procesu saroksts
-
-*Reiki > Procesu saroksts* ruoda struoduojūšus procesus.
-
-![Procesu saroksta lūgs: aseņi procesi ar lītuotuoju, stuovokli, CPU daļu, atmiņu un komandu](shots/process-list.svg)
-
-| Tausteņs | Kū tys dora |
-|---|---|
-| Raksteišona, `F4` | Filtrej sarokstu iz tim procesim, kuru komanda, vuords, lītuotuojs voi numurs satur tekstu; `Esc` tū nūtira |
-| `Ctrl+T` | Ruoda procesus kai vacuoku un bārnu kūku |
-| `Ctrl+H` | Ruoda viņ tovus pošu procesus |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Kuortoj pa numuru, lītuotuoju, stuovokli, CPU slūgu, atmiņu, komandu |
-| `Left`, `Right` | Ritynoj garuos komandys |
-| `F3` | Ruoda procesa detaļys |
-| `F7` | Sūta izavielātu signalu |
-| `F8`, `Del` | Beidz procesu, pyrms tuo pavaicojūt |
-| `Ctrl+R` | Puorlasa sarokstu |
-
-Klikšķs uz škiltuves viersrokstu kuortoj pa tū. Ka signalu atsoka atļaujis dēļ, tev piedovoj tū sūtēt
-kai root.
-
-## Pakolpuojumi
-
-*Reiki > Pakolpuojumi* ruoda sistemys pakolpuojumus un vodoj tūs ar systemd, OpenRC, runit voi SysVinit paleigu.
-
-![Pakolpuojumu lūgs: septeņys vīneibys ar juo stuovokli un tū, voi tuos suokās sistemys palaišonā](shots/services.svg)
-
-| Tausteņs | Kū tys dora |
-|---|---|
-| `Enter` | Ruoda pakolpuojuma detaļys |
-| `F3` | Ruoda juo žurnalu un seko tam |
-| `F4` | Lobuoj juo konfiguracīju |
-| `F5`, `F6`, `F7` | Palaiž, puorstartej, puorluodej |
-| `F8`, `Del` | Aptur, pyrms tuo pavaicojūt |
-| `Ctrl+E`, `Ctrl+D` | Īslēdz un atslēdz suokšonu sistemys palaišonā |
-| `Ctrl+U` | Ruoda tovus pošu pakolpuojumus |
-| `Ctrl+A` | Ruoda vysu tipu vīneibys |
-| `Ctrl+S` | Filtrej sarokstu |
-| `Ctrl+R` | Puorlasa sarokstu |
-
-Sistemys pakolpuojuma maiņai parostai vajag root, kuru tev piedovoj.
-
-## Sistemys monitors
-
-*Reiki > Sistemys monitors* ruoda kotra procesora slūgu, lītuotū atmiņu un swap, un temperaturys
-un ventilatoru ātrumus, kurus dators pazinoj.
-
-![Sistemys monitora lūgs: josla kotram procesoram, atmiņai un swap, un divys temperaturys](shots/system-monitor.svg)
-
 ## Vidis maineigī
 
 *Reiki > Vidis maineigī* ruoda vidis maineigūs, kuri teik dūti programom, kuras palaiž nu Navigator, un

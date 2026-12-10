@@ -1,54 +1,5 @@
 # Įrankiai
 
-## Procesų sąrašas
-
-*Įrankiai > Procesų sąrašas* rodo veikiančius procesus.
-
-![Langas Procesų sąrašas: aštuoni procesai su naudotoju, būsena, procesoriaus dalimi, atmintimi ir komanda](shots/process-list.svg)
-
-| Klavišas | Ką daro |
-|---|---|
-| Rinkimas, `F4` | Filtruoti sąrašą iki procesų, kurių komandoje, varde, naudotojo varde ar numeryje yra tekstas; `Esc` jį išvalo |
-| `Ctrl+T` | Rodyti procesus kaip tėvų ir vaikų medį |
-| `Ctrl+H` | Rodyti tik jūsų pačių procesus |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Rūšiuoti pagal numerį, naudotoją, būseną, procesoriaus apkrovą, atmintį, komandą |
-| `Left`, `Right` | Slinkti ilgas komandas |
-| `F3` | Parodyti proceso išsamią informaciją |
-| `F7` | Siųsti jūsų pasirinktą signalą |
-| `F8`, `Del` | Užbaigti procesą, prieš tai paklausus |
-| `Ctrl+R` | Iš naujo perskaityti sąrašą |
-
-Spustelėjus stulpelio pavadinimą, rūšiuojama pagal jį. Kai signalas atmetamas dėl leidimų trūkumo, siūloma jį
-išsiųsti kaip root.
-
-## Paslaugos
-
-*Įrankiai > Paslaugos* išvardija sistemos paslaugas ir jas valdo per systemd, OpenRC, runit ar SysVinit.
-
-![Langas Paslaugos: septyni vienetai su jų būsena ir ar jie paleidžiami įkrovos metu](shots/services.svg)
-
-| Klavišas | Ką daro |
-|---|---|
-| `Enter` | Parodyti paslaugos išsamią informaciją |
-| `F3` | Parodyti jos žurnalą ir jį sekti |
-| `F4` | Redaguoti jos konfigūraciją |
-| `F5`, `F6`, `F7` | Paleisti, perleisti, perkrauti konfigūraciją |
-| `F8`, `Del` | Sustabdyti, prieš tai paklausus |
-| `Ctrl+E`, `Ctrl+D` | Įjungti ir išjungti paleidimą įkrovos metu |
-| `Ctrl+U` | Rodyti jūsų pačių paslaugas |
-| `Ctrl+A` | Rodyti visų tipų vienetus |
-| `Ctrl+S` | Filtruoti sąrašą |
-| `Ctrl+R` | Iš naujo perskaityti sąrašą |
-
-Sistemos paslaugos keitimui paprastai reikia root teisių, kurių jums pasiūloma.
-
-## Sistemos monitorius
-
-*Įrankiai > Sistemos monitorius* rodo kiekvieno procesoriaus apkrovą, naudojamą atmintį ir sukeitimo sritį
-(swap), taip pat temperatūras ir ventiliatorių greičius, apie kuriuos praneša kompiuteris.
-
-![Langas Sistemos monitorius: juosta kiekvienam procesoriui, atmintis ir swap bei dvi temperatūros](shots/system-monitor.svg)
-
 ## Redaguoti aplinką
 
 *Įrankiai > Redaguoti aplinką* rodo aplinkos kintamuosius, kuriuos gauna iš Navigator paleistos programos, ir

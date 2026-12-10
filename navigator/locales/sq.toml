@@ -1867,8 +1867,6 @@ flag = "AL"
 "Which files the panels show in which colour" = "Cilët skedarë shfaqin panelet dhe me çfarë ngjyre"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Lidhjet e largëta: keep-alive, kohë pritjeje, lidhje pasive dhe skedarë të ndryshuar"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Skedarët e identitetit të enkriptimit, dhe sa shpesh rilexojnë dritaret e Mjeteve"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Sistemi"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "AL"
 "Highlight" = "Theksimi"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Komunikimet"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Mjetet"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Opsionet e nisjes"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "AL"
 "Keep root open ~w~hile idle" = "M~b~aj root të hapur"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuta (0: çdo herë)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "Lista e ~p~roceseve çdo"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "sekonda (0: vetëm me Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Menaxheri i ~s~hërbimeve"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "S~h~ërbimet çdo"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "Rreshtat e ~j~ournal në F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~M~onitori i sistemit çdo"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 përpunon"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "AL"
 "Calculator, calendar, remote links, the user menu and histories" = "Kalkulatori, kalendari, lidhjet e largëta, menyja e përdoruesit dhe historikët"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "In~f~ormacion i sistemit"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "Lista e ~p~roceseve"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Proceset që punojnë: renditi, shiko njërin, dërgoji një sinjal"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "Shër~b~imet"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Shërbimet e sistemit: nisi, ndali, aktivizoji, ndiq regjistrin e tyre"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Mo~n~itori i sistemit"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Ngarkesa e çdo procesori, kujtesa dhe sensorët e temperaturës, drejtpërdrejt"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~endari"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "AL"
 "Bring back the progress box of a copy or an erase running in the background" = "Rikthe kutinë e përparimit të një kopjimi ose fshirjeje në sfond"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametrat e menysë"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Monitori i sistemit"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Kujtesa"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Sensorët"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Mo~n~itori"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Procesorët, kujtesa dhe sensorët"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Lista e proceseve"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Shfaq vetëm proceset komanda, emri, përdoruesi ose PID e të cilave përmban këtë"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Vetëm të ~m~ijat"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Vetëm proceset tuaja"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Çdo proces nën prindin e vet"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~injali"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~D~etajet"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "P~r~oceset"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Rendit, kërko dhe dërgo sinjale te proceset që punojnë"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Rendit sipas ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "R~e~ndit sipas përdoruesit"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Rendit sipas ~g~jendjes"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Rendit sipas ngarkesës ~C~PU"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Rendit sipas ~k~ujtesës"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Re~n~dit sipas komandës"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "Pe~m~a"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Vetëm të m~i~jat"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Shfaq vetëm proceset komanda, emri, përdoruesi ose PID e të cilave përmban atë që shkruhet"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~D~etajet..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~S~injali..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "Ki~l~l..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Shërbimet"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Shfaq vetëm njësitë emri ose përshkrimi i të cilave përmban këtë"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~P~ërdoruesi"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Njësitë e menaxherit tuaj të shërbimeve (systemctl --user), jo të sistemit"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~T~ë gjitha"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Kohëmatës, foleza, montime dhe të tjerat, jo vetëm shërbime"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "N~i~s"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~N~dal"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~J~ournal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Nis, ndal, aktivizo dhe ndiq shërbimet e sistemit"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Rendit sipas ~e~mrit"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Rendit sipas ~g~jendjes"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Rendit sipas ~n~isjes"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Rendit sipas ~p~ërshkrimit"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Një~s~itë e përdoruesit"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Shfaq vetëm njësitë emri ose përshkrimi i të cilave përmban atë që shkruhet"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Journal i njësisë në shikues, duke ndjekur fundin e tij"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Redakto skedarin e njësisë"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Skedari i njësisë në redaktues, ai i një pakete përmes një drop-in override; pas ruajtjes systemd rilexon skedarët e njësive"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "~D~etajet..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Rinis"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Ringark~o~"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Nda~l~..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~A~ktivizo"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Niset në ndezje, ose në hyrje për një njësi përdoruesi"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Çakti~v~izo"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Nuk niset më në ndezje"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~ask..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Nuk niset kurrë, as nga një njësi tjetër"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Unmas~k~"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Informacion i sistemit"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "AL"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Nuk ka kujtesë të mjaftueshme për të përfunduar veprimin."
-# navigator/lib/system/processes.py:54
-"running" = "punon"
-# navigator/lib/system/processes.py:54
-"sleeping" = "fle"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "pret diskun"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombi"
-# navigator/lib/system/processes.py:55
-"stopped" = "ndalur"
-# navigator/lib/system/processes.py:55
-"traced" = "gjurmuar"
-# navigator/lib/system/processes.py:55
-"dead" = "vdekur"
-# navigator/lib/system/processes.py:55
-"idle" = "pasiv"
-# navigator/lib/system/processes.py:55
-"parked" = "parkuar"
-# navigator/lib/system/processes.py:56
-"paging" = "faqëzim"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Procesi ka mbaruar"
-# navigator/lib/system/processes.py:401
-"Process" = "Procesi"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Emri"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Komanda"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Programi"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Gjendja"
-# navigator/lib/system/processes.py:408
-"Parent" = "Prindi"
-# navigator/lib/system/processes.py:409
-"Started" = "Nisur"
-# navigator/lib/system/processes.py:410
-"Threads" = "Fijet"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Rezidente"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtuale"
-# navigator/lib/system/processes.py:414
-"Open files" = "Skedarë të hapur"
-# navigator/lib/system/processes.py:415
-"Environment" = "Mjedisi"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "lloj i panjohur"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "AL"
 "none, statically linked" = "asnjë, i lidhur statikisht"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "asnjë"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Këtu nuk punon asnjë menaxher shërbimesh që Navigator njeh: systemd, OpenRC, runit ose SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} nuk mban regjistër për {unit}, dhe nuk ka skedar regjistri të sistemit"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} nuk u përgjigj në kohë"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Nuk ka rc-service: instaloni OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC nuk është menaxheri i shërbimeve të sistemit"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Gjendja: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Nivelet e ekzekutimit: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Skripti: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Cilësimet e {unit}, që {path} lexon sa herë niset."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Një cilësim i bërë këtu ka përparësi mbi atë të skriptit; rinisni {unit} që të ketë efekt."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Cilësimet që bën {path}:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Nuk ka sv: instaloni runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit nuk është menaxheri i shërbimeve të sistemit"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit nuk ka këtu dosje shërbimesh"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: aksesi u refuzua"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Nisja: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} nuk është aktive: aktivizojeni së pari"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Përcaktuar në {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} siç është:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} nuk ka dosje shërbimi"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} nuk lexon skedar cilësimesh, ndaj redaktohet skripti i saj run: një përditësim i paketës mund ta zëvendësojë."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} nuk është përcaktuar në {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} nuk është lidhje që Navigator heq"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Regjistron në {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Nuk ka systemctl: instaloni systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd nuk është menaxheri i shërbimeve të sistemit"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Nuk është diçka që Navigator i bën një njësie"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Nuk është emër njësie"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Një cilësim liste si ExecStart= zbrazet së pari me një rresht të vetin, vetëm ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} është e maskuar: hiqeni maskën së pari"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} nuk ka skedar njësie për t'u redaktuar"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override për {unit}: ajo që cilësohet këtu ka përparësi mbi {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Nuk ka /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit nuk është menaxheri i shërbimeve të sistemit"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Nuk është skript shërbimi"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} nuk ka veprimin status"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} nuk lexon skedar cilësimesh, ndaj redaktohet skripti i saj: një përditësim i paketës mund ta zëvendësojë ose të pyesë për të."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Lloji i makinës"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "AL"
 "File > Encoding > Convert text (not DN's)" = "Skedari > Kodimi > Konverto tekstin (jo i DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneli > Krahaso dosjet > Sinkronizo (jo i DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Mjetet > Lista e proceseve (jo i DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Mjetet > Shërbimet (jo i DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Mjetet > Monitori i sistemit (jo i DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opsione > Konfigurimi > Komunikimet (cmSetupModem i DN)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "AL"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Mbrojtësit që alternohen kur ekrani pushon; Hiq nxjerr atë te kursori"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Të gjithë mbrojtësit që ka; Shto vendos atë te kursori mes të zgjedhurave"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automatik (ai që punon)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- përdoret nga hera tjetër që hapen Shërbimet"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Shenja: {char} Dhj: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "AL"
 "Unmount" = "Çmonto"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Nxirr"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Proceset"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Të mijat"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Sinjal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Vrit"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Detaje"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Ndal"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Ringarko"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Aktivizo"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Çaktivizo"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Maskë"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Hiq maskën"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Nisja"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Përshkrimi"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "AL"
 "The same keys again stop it" = "Të njëjtat taste sërish e ndalin"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Po regjistrohen tastet në makron {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} nga {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Në ose mbi temperaturën e saj kritike"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Në ose mbi temperaturën e saj të lartë"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Në përdorim: e gjitha minus atë që mund të merret ende pa swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Premtuar programeve (Committed_AS) nga ajo që lejon kerneli (CommitLimit); mund të kalojë 100% kur kujtesa është mbipremtuar"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Swap në përdorim"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "e lartë {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritike {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Gjendja {state}, {threads} fije"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proces, {mine} tuajat", "{count} procese, {mine} tuajat"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} nga {count} proces përputhet me filtrin", "{shown} nga {count} procese përputhen me filtrin"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Kursori nuk është mbi asnjë proces"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "T'i kërkohet procesit {pid} ({name}) të mbarojë?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Sinjal {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Procesit {pid} ({name}) nuk mund t'i dërgohet sinjal: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Procesi {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "AL"
 "Click, or {menu}, to close it now" = "Klikoni, ose {menu}, për ta mbyllur tani"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Mbyll aksesin ~r~oot"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Njësia"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Shërbimi"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Journal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Regjistri: {unit} (rreshtat e tij në {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Regjistri: {unit} ({path}, gjetur nga emri)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Regjistri: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Vetëm root dhe grupi systemd-journal lexojnë gjithë journal-in e {unit}: si ju, shfaqen vetëm rreshtat tuaj."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Vetëm root lexon {path}, ku është regjistri i {unit}."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} nga {count} njësi përputhet me filtrin", "{shown} nga {count} njësi përputhen me filtrin"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} njësi, {running} punojnë, {failed} dështuan", "{count} njësi, {running} punojnë, {failed} dështuan"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Nuk është diçka që bën {manager}"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Kursori nuk është mbi asnjë njësi"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} i përket paketës: mbivendoset në {path}, që vetëm root mund ta krijojë."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Të riniset {unit} tani, që të lexojë cilësimet e reja?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Të ndalet {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Të maskohet {unit}? Nuk do të niset fare derisa t'i hiqet maska."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{unit}: {verb} nuk u krye: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Shërbimet ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; gjendjet kërkojnë root: Ctrl+R i lexon si root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Vetëm root lexon nëse punojnë shërbimet aktive të {manager}."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; gjendjet u lexuan si root në {time}, Ctrl+R i rilexon"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Skedari i {unit} u ruajt, por systemd nuk mund të njoftohet ta rilexojë: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Shkruani për të filtruar"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "AL"
 "A command is still running" = "Një komandë po punon ende"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Vetëm redaktuesi ka pamje"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Nuk ka /proc nga ku të lexohen proceset"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Nuk ka /proc/stat nga ku të lexohen procesorët"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Nuk ka akses root të hapur"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "AL"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Dritarja e vëllimeve"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Rreshtat e listës së proceseve"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Rreshtat e shërbimeve"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Dritarja e sinkronizimit"
 # navigator/lib/config/keybindings.py
 "Trees" = "Pemët"
@@ -6757,16 +6381,6 @@ flag = "AL"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Kohët saktësisht një orë larg janë njësoj, siç i lë ora verore"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Ana e djathtë bëhet kopje e së majtës: ajo që ka vetëm ajo fshihet"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Sekondat mes leximeve të listës së proceseve ndërsa është e hapur; 0 lexon vetëm me Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Menaxheri i shërbimeve me të cilin punojnë Shërbimet: auto (ai që punon), systemd, openrc, runit ose sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Sekondat mes leximeve të njësive ndërsa Shërbimet janë të hapura; 0 lexon vetëm me Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Sa nga rreshtat e fundit të journal-it të një njësie shfaq F3 para se ta ndjekë"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Sekondat mes leximeve të monitorit të sistemit ndërsa është i hapur; 0 lexon vetëm me Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Sekondat mes mesazheve keep-alive te një server; 0 nuk dërgon asnjë"
 # navigator/settings.py

@@ -1,0 +1,200 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Rendszerfigyelő"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Memória"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Érzékelők"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~F~igyelő"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "A processzorok, a memória és az érzékelők"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Friss~í~tés"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Folyamatlista"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "Sz~ű~rő"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Csak azok a folyamatok, amelyek parancsa, neve, felhasználója vagy PID-je ezt tartalmazza"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "A szűrő törlése"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "~C~sak a sajátok"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Csak a saját folyamatai"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~F~a"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Minden folyamat a szülője alatt"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~J~elzés"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~T~örlés"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~R~észletek"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "F~o~lyamatok"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "A futó folyamatok rendezése, keresése és jelzések küldése"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Rendezés ~P~ID szerint"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "R~e~ndezés felhasználó szerint"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Rendezés ~á~llapot szerint"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Rendezés CPU-~t~erhelés szerint"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Rendezés ~m~emória szerint"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Re~n~dezés parancs szerint"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~F~a"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Csak a s~a~játok"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Csak azok a folyamatok, amelyek parancsa, neve, felhasználója vagy PID-je a beírtat tartalmazza"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~R~észletek..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~J~elzés..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~L~elövés..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~F~olyamatlista frissítése:"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "másodperc (0: csak Ctrl+R-re)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~R~endszerfigyelő frissítése:"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Nincs /proc/stat a processzorok olvasásához"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Nincs /proc a folyamatok olvasásához"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Folyamatlista sorai"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~F~olyamatlista"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "A futó folyamatok: rendezés, egy megtekintése, jelzés küldése"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Re~n~dszerfigyelő"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Minden processzor terhelése, a memória és a hőmérséklet-érzékelők, élőben"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Folyamatok"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Felhasználó"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Állapot"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Parancs"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Fa"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Sajátok"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Szűrő"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Jelzés"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Lelő"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Részlet"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtuális"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} / {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Mind"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "A kritikus hőmérsékleten vagy afölött"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "A magas hőmérsékleten vagy afölött"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Használatban: mind, kivéve ami még lapozás nélkül megkapható"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "A programoknak ígért (Committed_AS) abból, amit a kernel enged (CommitLimit); túllépheti a 100%-ot, ha a memória túlfoglalt"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Használt swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} f/p"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "magas {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritikus {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "nincs"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Állapot: {state}, {threads} szál"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} folyamat, {mine} saját", "{count} folyamat, {mine} saját"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown}/{count} folyamat illik a szűrőre", "{shown}/{count} folyamat illik a szűrőre"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "A kurzor nincs folyamaton"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "A Navigator nem küld jelzést annak a folyamatnak"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Megkéri a(z) {pid} ({name}) folyamatot a befejezésre?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Jelzés ennek: {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Nem küldhető jelzés a(z) {pid} ({name}) folyamatnak: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "{pid} folyamat"
+# navigator_plugin_processes/processes.py:54
+"running" = "fut"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "alszik"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "lemezre vár"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "leállítva"
+# navigator_plugin_processes/processes.py:55
+"traced" = "nyomkövetve"
+# navigator_plugin_processes/processes.py:55
+"dead" = "halott"
+# navigator_plugin_processes/processes.py:55
+"idle" = "tétlen"
+# navigator_plugin_processes/processes.py:55
+"parked" = "parkolt"
+# navigator_plugin_processes/processes.py:56
+"paging" = "lapozás"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "A folyamat véget ért"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Folyamat"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Név"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Program"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Szülő"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Indítva"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Szálak"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Prioritás"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Rezidens"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Nyitott fájlok"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Környezet"

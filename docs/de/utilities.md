@@ -1,54 +1,5 @@
 # Extras
 
-## Prozessliste
-
-*Extras > Prozessliste* zeigt die laufenden Prozesse.
-
-![Das Fenster Prozessliste: acht Prozesse mit ihrem Benutzer, Zustand, CPU-Anteil, Speicher und Befehl](shots/process-list.svg)
-
-| Taste | Wirkung |
-|---|---|
-| Tippen, `F4` | Die Liste auf die Prozesse filtern, deren Befehl, Name, Benutzer oder Nummer den Text enthält; `Esc` leert den Filter |
-| `Ctrl+T` | Die Prozesse als Baum aus Eltern und Kindern zeigen |
-| `Ctrl+H` | Nur Ihre eigenen Prozesse zeigen |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Nach Nummer, Benutzer, Zustand, CPU-Last, Speicher, Befehl sortieren |
-| `Left`, `Right` | Lange Befehle seitlich verschieben |
-| `F3` | Die Einzelheiten eines Prozesses zeigen |
-| `F7` | Ein Signal Ihrer Wahl senden |
-| `F8`, `Del` | Den Prozess nach Rückfrage beenden |
-| `Ctrl+R` | Die Liste neu einlesen |
-
-Ein Klick auf den Titel einer Spalte sortiert nach ihr. Wird ein Signal mangels Berechtigung abgelehnt, wird Ihnen
-angeboten, es als root zu senden.
-
-## Dienste
-
-*Extras > Dienste* listet die Dienste des Systems auf und steuert sie, über systemd, OpenRC, runit oder SysVinit.
-
-![Das Fenster Dienste: sieben Units mit ihrem Zustand und ob sie beim Booten starten](shots/services.svg)
-
-| Taste | Wirkung |
-|---|---|
-| `Enter` | Die Einzelheiten eines Dienstes zeigen |
-| `F3` | Sein Protokoll zeigen und ihm folgen |
-| `F4` | Seine Konfiguration bearbeiten |
-| `F5`, `F6`, `F7` | Starten, neu starten, neu laden |
-| `F8`, `Del` | Nach Rückfrage stoppen |
-| `Ctrl+E`, `Ctrl+D` | Den Start beim Booten aktivieren und deaktivieren |
-| `Ctrl+U` | Ihre eigenen Dienste zeigen |
-| `Ctrl+A` | Units jedes Typs zeigen |
-| `Ctrl+S` | Die Liste filtern |
-| `Ctrl+R` | Die Liste neu einlesen |
-
-Das Ändern eines Systemdienstes braucht meist root, was Ihnen angeboten wird.
-
-## Systemmonitor
-
-*Extras > Systemmonitor* zeigt die Last jedes Prozessors, den belegten Speicher und Auslagerungsspeicher sowie die
-Temperaturen und Lüfterdrehzahlen, die der Rechner meldet.
-
-![Das Fenster Systemmonitor: ein Balken für jeden Prozessor, Speicher und Auslagerungsspeicher, und zwei Temperaturen](shots/system-monitor.svg)
-
 ## Die Umgebung bearbeiten
 
 *Extras > Umgebung bearbeiten* zeigt die Umgebungsvariablen, die Programme erhalten, die aus Navigator gestartet

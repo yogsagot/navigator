@@ -66,7 +66,7 @@ Working with Navigator:
 Tools:
 
 - [The calculator](calculator.md): its four faces, expressions and keys
-- [Utilities](utilities.md): the process list, services, the system monitor, the environment, system
+- [Utilities](utilities.md): the environment, system
   information, the calendar, the character table, SmartPad, the system menu
 - [The game](game.md): its keys, the Top Ten, its setup
 

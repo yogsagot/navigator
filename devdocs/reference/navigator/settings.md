@@ -2409,108 +2409,6 @@ hour_shift: bool = Setting(False, doc='Times exactly an hour apart are the same,
 asymmetric: bool = Setting(False, doc='The right side becomes a copy of the left: what only it h...
 ```
 
-### `ProcessesData`
-
-```python
-class ProcessesData(Section)
-```
-
-Utilities > Process list.  Not DN's: a departure, asked for -- DOS ran
-one program at a time and DN had no processes to list.
-
-#### `ProcessesData.name`
-
-```python
-name = 'processes'
-```
-
-#### `ProcessesData.title`
-
-```python
-title = "Utilities > Process list (not DN's)"
-```
-
-#### `ProcessesData.refresh`
-
-```python
-refresh: int = Setting(2, doc='Seconds between reads of the process list while it is open; 0...
-```
-
-### `ServicesData`
-
-```python
-class ServicesData(Section)
-```
-
-Utilities > Services.  Not DN's: a departure, asked for -- DOS had no
-service manager.
-
-#### `ServicesData.name`
-
-```python
-name = 'services'
-```
-
-#### `ServicesData.title`
-
-```python
-title = "Utilities > Services (not DN's)"
-```
-
-#### `ServicesData.MANAGERS`
-
-```python
-MANAGERS: ClassVar[tuple[str, ...]] = ('auto', 'systemd', 'openrc', 'runit', 'sysvinit')
-```
-
-`navigator.lib.system.services.MANAGERS`, written out: settings are
-read before anything that could import the backends.
-
-#### `ServicesData.manager`
-
-```python
-manager: str = Setting('auto', choices=MANAGERS, doc='The service manager Services works: au...
-```
-
-#### `ServicesData.refresh`
-
-```python
-refresh: int = Setting(3, doc='Seconds between reads of the units while Services is open; 0 ...
-```
-
-#### `ServicesData.journal_lines`
-
-```python
-journal_lines: int = Setting(200, doc="How many of a unit's last journal lines F3 shows before fol...
-```
-
-### `MonitorData`
-
-```python
-class MonitorData(Section)
-```
-
-Utilities > System monitor.  Not DN's: a departure, asked for -- DOS
-had one processor and nothing to measure it by.
-
-#### `MonitorData.name`
-
-```python
-name = 'monitor'
-```
-
-#### `MonitorData.title`
-
-```python
-title = "Utilities > System monitor (not DN's)"
-```
-
-#### `MonitorData.refresh`
-
-```python
-refresh: int = Setting(1, doc='Seconds between reads of the system monitor while it is open;...
-```
-
 ### `RemoteData`
 
 ```python
@@ -2721,24 +2619,6 @@ text_conversion: TextConversionData
 
 ```python
 synchronize: SynchronizeData
-```
-
-#### `Settings.processes`
-
-```python
-processes: ProcessesData
-```
-
-#### `Settings.services`
-
-```python
-services: ServicesData
-```
-
-#### `Settings.monitor`
-
-```python
-monitor: MonitorData
 ```
 
 #### `Settings.remote`

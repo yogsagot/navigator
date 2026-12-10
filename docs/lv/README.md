@@ -67,7 +67,7 @@ Darbs ar Navigator:
 Rīki:
 
 - [Kalkulators](calculator.md): tā četri izskati, izteiksmes un taustiņi
-- [Rīki](utilities.md): procesu saraksts, pakalpojumi, sistēmas monitors, vide, sistēmas informācija, kalendārs,
+- [Rīki](utilities.md): vide, sistēmas informācija, kalendārs,
   rakstzīmju tabula, SmartPad, sistēmas izvēlne
 - [Spēle](game.md): tās taustiņi, labāko desmitnieks, tās iestatīšana
 

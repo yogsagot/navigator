@@ -1,54 +1,5 @@
 # Mga utility
 
-## Process list
-
-Ipinapakita ng *Mga utility > Process list* ang mga tumatakbong proseso.
-
-![Ang window ng Process list: walong proseso kasama ang user, estado, bahagi ng CPU, memory at utos nila](shots/process-list.svg)
-
-| Key | Ano ang ginagawa nito |
-|---|---|
-| Pag-type, `F4` | I-filter ang listahan sa mga prosesong ang utos, pangalan, user o numero ay naglalaman ng teksto; nililinis ito ng `Esc` |
-| `Ctrl+T` | Ipakita ang mga proseso bilang puno ng mga magulang at anak |
-| `Ctrl+H` | Ipakita lamang ang sarili mong mga proseso |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | I-sort ayon sa numero, user, estado, load ng CPU, memory, utos |
-| `Left`, `Right` | I-scroll ang mahahabang utos |
-| `F3` | Ipakita ang mga detalye ng isang proseso |
-| `F7` | Magpadala ng signal na pipiliin mo |
-| `F8`, `Del` | Tapusin ang proseso, pagkatapos magtanong |
-| `Ctrl+R` | Basahin muli ang listahan |
-
-Ang pag-click sa pamagat ng column ay nagso-sort ayon dito. Kapag tinanggihan ang signal dahil sa kakulangan ng pahintulot, inaalok sa iyo na ipadala
-ito bilang root.
-
-## Mga service
-
-Inililista ng *Mga utility > Mga service* ang mga service ng system at kinokontrol ang mga ito, sa pamamagitan ng systemd, OpenRC, runit o SysVinit.
-
-![Ang window ng Mga service: pitong unit kasama ang estado nila at kung nagsisimula sila sa boot](shots/services.svg)
-
-| Key | Ano ang ginagawa nito |
-|---|---|
-| `Enter` | Ipakita ang mga detalye ng isang service |
-| `F3` | Ipakita ang log nito, at sundan ito |
-| `F4` | I-edit ang configuration nito |
-| `F5`, `F6`, `F7` | Simulan, i-restart, i-reload |
-| `F8`, `Del` | Ihinto, pagkatapos magtanong |
-| `Ctrl+E`, `Ctrl+D` | I-enable at i-disable ang pagsisimula sa boot |
-| `Ctrl+U` | Ipakita ang sarili mong mga service |
-| `Ctrl+A` | Ipakita ang mga unit ng bawat uri |
-| `Ctrl+S` | I-filter ang listahan |
-| `Ctrl+R` | Basahin muli ang listahan |
-
-Kadalasang kailangan ng root ang pagbabago ng system service, na inaalok sa iyo.
-
-## System monitor
-
-Ipinapakita ng *Mga utility > System monitor* ang load ng bawat processor, ang memory at swap na ginagamit, at ang mga temperatura
-at bilis ng fan na iniuulat ng makina.
-
-![Ang window ng System monitor: isang bar para sa bawat processor, memory at swap, at dalawang temperatura](shots/system-monitor.svg)
-
 ## I-edit ang environment
 
 Ipinapakita ng *Mga utility > I-edit ang environment* ang mga environment variable na ibinibigay sa mga programang sinimulan mula sa Navigator, at

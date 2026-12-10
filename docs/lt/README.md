@@ -67,7 +67,7 @@ Darbas su Navigator:
 Įrankiai:
 
 - [Skaičiuotuvas](calculator.md): jo keturi variantai, reiškiniai ir klavišai
-- [Įrankiai](utilities.md): procesų sąrašas, paslaugos, sistemos monitorius, aplinka, sistemos informacija,
+- [Įrankiai](utilities.md): aplinka, sistemos informacija,
   kalendorius, simbolių lentelė, SmartPad, sistemos meniu
 - [Žaidimas](game.md): jo klavišai, dešimtukas, sąranka
 

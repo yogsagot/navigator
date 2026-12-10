@@ -57,7 +57,7 @@ Dorbs ar Navigatoru:
 Reiki:
 
 - [Kalkulators](calculator.md): jō četri skoti, izteiksmis i tausteni
-- [Reiki](utilities.md): procesu saroksts, pakolpuojumi, sistemys monitors, vide, sistemys informaceja, kalendars, simbolu tabula, SmartPad, sistemys izvieļnis
+- [Reiki](utilities.md): vide, sistemys informaceja, kalendars, simbolu tabula, SmartPad, sistemys izvieļnis
 - [Spēle](game.md): jōs tausteni, Top Ten, īstateišona
 
 - [Paleigs par paleigu](help.md): paleigs tur, kur jius asat, i itō lūga tausteni

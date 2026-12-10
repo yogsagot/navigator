@@ -1,0 +1,200 @@
+[meta]
+name = "Svenska"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Systemmonitor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Minne"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Sensorer"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Mo~n~itor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Processorerna, minnet och sensorerna"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Läs ~o~m"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Processlista"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Visa bara processerna vars kommando, namn, användare eller PID innehåller detta"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Rensa filtret"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Bara ~m~ina"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Bara dina egna processer"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~T~räd"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Varje process under sin förälder"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~ignal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "Ta ~b~ort"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~D~etails"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rocesser"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Sortera, sök och signalera de körande processerna"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Sortera efter ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Sortera efter ~a~nvändare"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Sortera efter tillstå~n~d"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Sortera efter CPU-~l~ast"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Sortera efter ~m~inne"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Sortera ~e~fter kommando"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "T~r~äd"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Bara m~i~na"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Visa bara processerna vars kommando, namn, användare eller PID innehåller det skrivna"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~D~etails..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~S~ignal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rocesslistan läser var"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekund (0: bara vid Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "S~y~stemmonitorn läser var"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Det finns ingen /proc/stat att läsa processorerna från"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Det finns ingen /proc att läsa processer från"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Processlistans rader"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~rocesslista"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "De körande processerna: sortera dem, se en, skicka den en signal"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "System~m~onitor"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Varje processors last, minnet och temperatursensorerna, lästa live"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Processer"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Användare"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Tillstånd"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Kommando"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Träd"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Mina"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filter"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Details"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtuellt"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} av {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Alla"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Vid eller över sin kritiska temperatur"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Vid eller över sin höga temperatur"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Använt: allt utom det som fortfarande kan fås utan växling"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Utlovat till programmen (Committed_AS) av vad kärnan tillåter (CommitLimit); det kan passera 100% när minnet överbokas"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Använd växling"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} varv/min"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "hög {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritisk {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "inga"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Tillstånd {state}, {threads} trådar"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} process, {mine} dina", "{count} processer, {mine} dina"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} av {count} process matchar filtret", "{shown} av {count} processer matchar filtret"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Markören står inte på någon process"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator signalerar inte den processen"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Be process {pid} ({name}) att avsluta?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signal till {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Kan inte signalera process {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Process {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "körs"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "sover"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "väntar på disk"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombie"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "stoppad"
+# navigator_plugin_processes/processes.py:55
+"traced" = "spårad"
+# navigator_plugin_processes/processes.py:55
+"dead" = "död"
+# navigator_plugin_processes/processes.py:55
+"idle" = "inaktiv"
+# navigator_plugin_processes/processes.py:55
+"parked" = "parkerad"
+# navigator_plugin_processes/processes.py:56
+"paging" = "växlar"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Processen har avslutats"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Process"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Namn"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Program"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Förälder"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Startad"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Threads"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Resident"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Öppna filer"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Miljö"

@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "services"
+name = "Services"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_services:ServicesPlugin"
+description = "Utilities > Plugins > Services: start, stop, enable and disable services, follow their journal or log, edit their unit file -- systemd, OpenRC, runit or SysVinit."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/services"
+license = "MIT"
+category = "system"
+tags = ["services", "systemd", "openrc", "runit", "sysvinit", "journal", "daemons"]
+
+# What "remove with its data" deletes: its settings ([plugin_services]) and any keys rebound in its windows.
+[data]
+settings = true
+tables = false
+keybindings = true

@@ -1,54 +1,5 @@
 # Utilitaires
 
-## Liste des processus
-
-*Utilitaires > Liste des processus* affiche les processus en cours d'exécution.
-
-![La fenêtre Liste des processus : huit processus avec leur utilisateur, leur état, leur part de processeur, leur mémoire et leur commande](shots/process-list.svg)
-
-| Touche | Effet |
-|---|---|
-| Saisie, `F4` | Filtrer la liste sur les processus dont la commande, le nom, l'utilisateur ou le numéro contient le texte ; `Esc` l'efface |
-| `Ctrl+T` | Afficher les processus sous forme d'arbre de parents et d'enfants |
-| `Ctrl+H` | N'afficher que vos propres processus |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Trier par numéro, utilisateur, état, charge processeur, mémoire, commande |
-| `Left`, `Right` | Faire défiler les commandes longues |
-| `F3` | Afficher les détails d'un processus |
-| `F7` | Envoyer un signal de votre choix |
-| `F8`, `Del` | Terminer le processus, après confirmation |
-| `Ctrl+R` | Relire la liste |
-
-Un clic sur le titre d'une colonne trie selon celle-ci. Quand un signal est refusé faute de permission, il vous est
-proposé de l'envoyer en tant que root.
-
-## Services
-
-*Utilitaires > Services* liste les services du système et les contrôle, par systemd, OpenRC, runit ou SysVinit.
-
-![La fenêtre Services : sept unités avec leur état et le fait qu'elles démarrent ou non avec le système](shots/services.svg)
-
-| Touche | Effet |
-|---|---|
-| `Enter` | Afficher les détails d'un service |
-| `F3` | Afficher son journal, et le suivre |
-| `F4` | Modifier sa configuration |
-| `F5`, `F6`, `F7` | Démarrer, redémarrer, recharger |
-| `F8`, `Del` | Arrêter, après confirmation |
-| `Ctrl+E`, `Ctrl+D` | Activer et désactiver le démarrage avec le système |
-| `Ctrl+U` | Afficher vos propres services |
-| `Ctrl+A` | Afficher les unités de tous types |
-| `Ctrl+S` | Filtrer la liste |
-| `Ctrl+R` | Relire la liste |
-
-Modifier un service du système exige généralement root, ce qui vous est proposé.
-
-## Moniteur système
-
-*Utilitaires > Moniteur système* affiche la charge de chaque processeur, la mémoire et le swap utilisés, ainsi que
-les températures et les vitesses des ventilateurs que la machine indique.
-
-![La fenêtre Moniteur système : une barre pour chaque processeur, la mémoire et le swap, et deux températures](shots/system-monitor.svg)
-
 ## Modifier l'environnement
 
 *Utilitaires > Environnement* affiche les variables d'environnement transmises aux programmes lancés depuis

@@ -1867,8 +1867,6 @@ flag = "AZ"
 "Which files the panels show in which colour" = "Panellərin hansı faylı hansı rəngdə göstərdiyi"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Uzaq bağlantılar: keep-alive, gözləmələr, boş linklər və dəyişmiş fayllar"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Şifrələmənin identifikasiya faylları və Utilitlər pəncərələrinin nə qədər tez yenidən oxuduğu"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Sistem"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "AZ"
 "Highlight" = "Vurğulama"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Rabitə"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Alətlər"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Başlanğıc seçimləri"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "AZ"
 "Keep root open ~w~hile idle" = "Boşda root-u açı~q~ saxla"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "dəqiqə (0: hər dəfə)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~P~roses siyahısı oxuyur hər"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "saniyə (0: yalnız Ctrl+R ilə)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Xidmət ~m~eneceri"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "~X~idmətlər oxunur hər"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3 ~j~urnal sətirləri"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~S~istem monitoru oxuyur hər"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 işləyir"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "AZ"
 "Calculator, calendar, remote links, the user menu and histories" = "Kalkulyator, təqvim, uzaq linklər, istifadəçi menyusu və tarixçələr"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Sistem ~m~əlumatı"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~P~roses siyahısı"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "İşləyən proseslər: sırala, birinə bax, siqnal göndər"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~X~idmətlər"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Sistemin xidmətləri: başlat, dayandır, aktivləşdir, jurnalını izlə"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Sistem mo~n~itoru"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Hər prosessorun yükü, yaddaş və temperatur sensorları, canlı oxunur"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Təq~v~im"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "AZ"
 "Bring back the progress box of a copy or an erase running in the background" = "Fonda işləyən kopyanın və ya silmənin gediş qutusunu geri qaytar"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menyu parametrləri"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Sistem monitoru"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Yaddaş"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Sensorlar"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Mo~n~itor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Prosessorlar, yaddaş və sensorlar"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Proses siyahısı"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Yalnız əmri, adı, istifadəçisi və ya PID-i bunu saxlayan prosesləri göstər"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Yalnız ~m~ənim"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Yalnız öz prosesləriniz"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Hər proses valideyninin altında"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~iqnal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~T~əfsilat"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~P~roseslər"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "İşləyən prosesləri sırala, axtar və siqnal göndər"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "~P~ID-ə görə sırala"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "İstifadəçiyə ~g~örə sırala"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "~V~əziyyətə görə sırala"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "CPU ~y~ükünə görə sırala"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Ya~d~daşa görə sırala"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Ə~m~rə görə sırala"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "~A~ğac"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Yalnız mə~n~im"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Yalnız əmri, adı, istifadəçisi və ya PID-i yazılanı saxlayan prosesləri göstər"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~T~əfsilat..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~S~iqnal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~K~ill..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Xidmətlər"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Yalnız adı və ya təsviri bunu saxlayan vahidləri göstər"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "İ~s~tifadəçi"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Sistemin deyil, öz xidmət menecerinizin vahidləri (systemctl --user)"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~H~amı növlər"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Taymerlər, soketlər, qoşmalar və qalanları da, təkcə xidmətlər yox"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "Ba~ş~lat"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~D~ayandır"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~J~urnal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Sistemin xidmətlərini başlat, dayandır, aktivləşdir və izlə"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "~A~da görə sırala"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "~V~əziyyətə görə sırala"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Başlan~ğ~ıca görə sırala"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "~T~əsvirə görə sırala"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "İ~s~tifadəçi vahidi"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Yalnız adı və ya təsviri yazılanı saxlayan vahidləri göstər"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Vahidin jurnalı baxışda, sonunu izləyərək"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Vahid faylını redaktə et"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Vahidin faylı redaktorda, paketinki drop-in override vasitəsilə; saxlananda systemd vahid fayllarını yenidən oxuyur"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Təfsi~l~at..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Yenidən başlat"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "~Y~enidən yüklə"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Daya~n~dır..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "Akt~i~vləşdir"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Açılışda, istifadəçi vahidi üçün isə girişdə başladılır"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "~D~eaktivləşdir"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Artıq açılışda başladılmır"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~ask..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Heç vaxt, başqa vahid tərəfindən də başladılmır"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Unmas~k~"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Sistem məlumatı"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "AZ"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Əməliyyatı tamamlamaq üçün yaddaş çatmır."
-# navigator/lib/system/processes.py:54
-"running" = "işləyir"
-# navigator/lib/system/processes.py:54
-"sleeping" = "yatır"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "diski gözləyir"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombi"
-# navigator/lib/system/processes.py:55
-"stopped" = "dayanıb"
-# navigator/lib/system/processes.py:55
-"traced" = "izlənir"
-# navigator/lib/system/processes.py:55
-"dead" = "ölü"
-# navigator/lib/system/processes.py:55
-"idle" = "boş"
-# navigator/lib/system/processes.py:55
-"parked" = "park edilib"
-# navigator/lib/system/processes.py:56
-"paging" = "səhifələnir"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Proses bitib"
-# navigator/lib/system/processes.py:401
-"Process" = "Proses"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Ad"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Əmr"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Proqram"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Vəziyyət"
-# navigator/lib/system/processes.py:408
-"Parent" = "Valideyn"
-# navigator/lib/system/processes.py:409
-"Started" = "Başlayıb"
-# navigator/lib/system/processes.py:410
-"Threads" = "Axınlar"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Rezident"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtual"
-# navigator/lib/system/processes.py:414
-"Open files" = "Açıq fayllar"
-# navigator/lib/system/processes.py:415
-"Environment" = "Mühit"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "naməlum növ"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "AZ"
 "none, statically linked" = "yoxdur, statik bağlanıb"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "yoxdur"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Burada Navigator-un tanıdığı xidmət meneceri işləmir: systemd, OpenRC, runit və ya SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} {unit} üçün jurnal saxlamır və sistem jurnal faylı yoxdur"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} vaxtında cavab vermədi"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service yoxdur: OpenRC quraşdırın"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC sistemin xidmət meneceri deyil"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Vəziyyət: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Runlevels: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Skript: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "{unit} üçün parametrlər, hər başlayanda {path} tərəfindən oxunur."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Burada edilən parametr skriptin özününkünü üstələyir; qüvvəyə minməsi üçün {unit}-i yenidən başladın."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "{path}-in yaratdığı parametrlər:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv yoxdur: runit quraşdırın"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit sistemin xidmət meneceri deyil"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit-in burada xidmət qovluğu yoxdur"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: giriş qadağandır"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Başlanğıc: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} aktiv deyil: əvvəlcə aktivləşdirin"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "{path} daxilində təyin edilib"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} olduğu kimi:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit}-in xidmət qovluğu yoxdur"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} parametr faylı oxumur, ona görə işə salma skripti redaktə edilir: paketinin yenilənməsi onu əvəz edə bilər."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} {path} daxilində təyin edilməyib"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} Navigator-un sildiyi link deyil"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "{path} faylına jurnal yazır"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl yoxdur: systemd quraşdırın"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd sistemin xidmət meneceri deyil"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Navigator vahidə bunu etmir"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Vahidin adı deyil"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= kimi siyahı parametri əvvəlcə ayrıca sətirlə, təkcə ExecStart= ilə boşaldılır."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} maskalanıb: əvvəlcə maskanı götürün"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit}-in redaktə ediləcək vahid faylı yoxdur"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "{unit} üçün override: burada təyin edilən {path}-i üstələyir."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d yoxdur"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit sistemin xidmət meneceri deyil"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Xidmətin skripti deyil"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path}-də status əməliyyatı yoxdur"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} parametr faylı oxumur, ona görə skripti redaktə edilir: paketinin yenilənməsi onu əvəz edə və ya bu barədə soruşa bilər."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Maşının növü"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "AZ"
 "File > Encoding > Convert text (not DN's)" = "Fayl > Kodlaşdırma > Mətni çevir (DN-də yoxdur)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Qovluqları müqayisə et > Sinxronlaşdır (DN-də yoxdur)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Utilitlər > Proses siyahısı (DN-də yoxdur)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Utilitlər > Xidmətlər (DN-də yoxdur)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Utilitlər > Sistem monitoru (DN-də yoxdur)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Seçimlər > Konfiqurasiya > Rabitə (DN-in cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "AZ"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Ekran dincələndə növbə ilə işləyən qoruyucular; Çıxar kursordakını götürür"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Bütün qoruyucular; Əlavə et kursordakını seçilmişlərə qoyur"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Avtomatik (işləyən)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- Xidmətlər növbəti dəfə açılandan istifadə olunur"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Simvol: {char} Onluq: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "AZ"
 "Unmount" = "Ayır"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Çıxart"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Proseslər"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Mənim"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Siqnal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Kill"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Təfsilat"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Dayan"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Yenilə"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Aktiv"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Deaktiv"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Mask"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Unmask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Başlanğıc"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Təsvir"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "AZ"
 "The same keys again stop it" = "Eyni düymələr onu dayandırır"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Düymələr {slot} makrosuna yazılır"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{total}-dan {used}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Kritik temperaturda və ya ondan yuxarı"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Yüksək temperaturda və ya ondan yuxarı"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "İstifadədə: hamısı, swap-sız hələ alına bilənlər çıxılmaqla"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Proqramlara vəd edilən (Committed_AS), nüvənin icazə verdiyindən (CommitLimit); yaddaş overcommit olanda 100%-i keçə bilər"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "İstifadədəki swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "yüksək {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritik {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Vəziyyət {state}, {threads} axın"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proses, {mine} sizin", "{count} proses, {mine} sizin"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{count} prosesdən {shown} filtrə uyğundur", "{count} prosesdən {shown} filtrə uyğundur"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Kursor heç bir prosesdə deyil"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "{pid} ({name}) prosesindən bitməsi istənsin?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Siqnal {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "{pid} ({name}) prosesinə siqnal göndərmək olmur: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Proses {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "AZ"
 "Click, or {menu}, to close it now" = "İndi bağlamaq üçün klikləyin və ya {menu}"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "~R~oot girişini bağla"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Vahid"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Xidmət"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Jurnal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Jurnal: {unit} (sətirləri {path} daxilində)"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Jurnal: {unit} ({path}, adı ilə tapılıb)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Jurnal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}-in bütün jurnalını yalnız root və systemd-journal qrupu oxuyur: sizin adınızdan yalnız öz sətirləriniz görünür."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "{unit}-in jurnalının olduğu {path}-i yalnız root oxuyur."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{count} vahiddən {shown} filtrə uyğundur", "{count} vahiddən {shown} filtrə uyğundur"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} vahid, {running} işləyir, {failed} uğursuz", "{count} vahid, {running} işləyir, {failed} uğursuz"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "{manager} bunu etmir"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Kursor heç bir vahiddə deyil"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} paketindir: o, {path} daxilində override edilir, onu yalnız root yarada bilər."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "{unit} indi yenidən başladılsın ki, yeni parametrləri oxusun?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit} dayandırılsın?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit} maskalansın? Maskası götürülənə qədər heç başlamayacaq."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{unit}: {verb} mümkün deyil: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Xidmətlər ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; vəziyyətlər üçün root lazımdır: Ctrl+R onları root kimi oxuyur"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "{manager}-in aktiv xidmətlərinin işlədiyini yalnız root oxuyur."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; vəziyyətlər {time} root kimi oxunub, Ctrl+R yenidən oxuyur"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} faylı saxlanıldı, amma systemd-yə onu yenidən oxumağı demək olmur: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Filtrləmək üçün yazın"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "AZ"
 "A command is still running" = "Əmr hələ işləyir"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Görünüşlər yalnız redaktordadır"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Prosesləri oxumaq üçün /proc yoxdur"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Prosessorları oxumaq üçün /proc/stat yoxdur"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Açıq root girişi yoxdur"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "AZ"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Həcmlər pəncərəsi"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Proses siyahısı sətirləri"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Xidmətlər sətirləri"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Sinxronlaşdırma pəncərəsi"
 # navigator/lib/config/keybindings.py
 "Trees" = "Ağaclar"
@@ -6757,16 +6381,6 @@ flag = "AZ"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Düz bir saat fərqli vaxtlar eynidir, yay vaxtının qoyduğu kimi"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Sağ tərəf solun nüsxəsi olur: yalnız onda olan silinir"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Proses siyahısı açıq ikən oxunuşlar arasındakı saniyələr; 0 yalnız Ctrl+R ilə oxuyur"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Xidmətlərin işlədiyi xidmət meneceri: auto (işləyən), systemd, openrc, runit və ya sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Xidmətlər açıq ikən vahidlərin oxunuşları arasındakı saniyələr; 0 yalnız Ctrl+R ilə oxuyur"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3-ün izləməzdən əvvəl vahidin son jurnal sətirlərindən neçəsini göstərdiyi"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Sistem monitoru açıq ikən oxunuşlar arasındakı saniyələr; 0 yalnız Ctrl+R ilə oxuyur"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Serverə keep-alive mesajları arasındakı saniyələr; 0 heç biri göndərmir"
 # navigator/settings.py

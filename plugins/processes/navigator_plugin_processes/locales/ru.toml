@@ -1,0 +1,200 @@
+[meta]
+name = "Русский"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Монитор системы"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "ЦП"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Память"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Датчики"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Мон~и~тор"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Процессоры, память и датчики"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~О~бновить"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Список процессов"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~Ф~ильтр"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Показывать только процессы, чья команда, имя, пользователь или PID содержат этот текст"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Очистить фильтр"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Только ~м~ои"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Только ваши процессы"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "Д~е~рево"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Каждый процесс под родителем"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~С~игнал"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~У~далить"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~Д~етали"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~П~роцессы"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Сортировка, поиск и сигналы запущенным процессам"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Сортировка по ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Сортировка по ~п~ользователю"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Сортировка по ~с~остоянию"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Сортировка по ~н~агрузке ЦП"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Сортировка по п~а~мяти"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Сортировка по ~к~оманде"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "Д~е~рево"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Только ~м~ои"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Показывать только процессы, чья команда, имя, пользователь или PID содержат введённый текст"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~Д~етали..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "С~и~гнал..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "Заве~р~шить..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~П~роцессы: читать каждые"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "секунд (0: только по Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Мо~н~итор: читать каждые"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Нет /proc/stat, из которого можно прочитать процессоры"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Нет /proc, из которого читать процессы"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Строки списка процессов"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "Список про~ц~ессов"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Запущенные процессы: сортировка, сведения, отправка сигнала"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Монитор систем~ы~"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Загрузка каждого процессора, память и датчики температуры в реальном времени"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Процессы"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Польз"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Состояние"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Команда"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Дерево"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Мои"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Фильтр"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Сигнал"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Завершить"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Детали"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Виртуальная"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Подкачка"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} из {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Все"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Достигнута или превышена критическая температура"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Достигнута или превышена высокая температура"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Занято: всё, кроме того, что ещё можно получить без подкачки"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Обещано программам (Committed_AS) из того, что разрешает ядро (CommitLimit); при избыточном выделении памяти может превышать 100%"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Занятая подкачка"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} об/мин"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "высокая {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "критическая {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "нет"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "ЦП %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Состояние {state}, потоков: {threads}"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} процесс, ваших {mine}", "{count} процесса, ваших {mine}", "{count} процессов, ваших {mine}"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["Фильтру соответствуют {shown} из {count} процесса", "Фильтру соответствуют {shown} из {count} процессов", "Фильтру соответствуют {shown} из {count} процессов"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Курсор не на процессе"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator не посылает сигналы этому процессу"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Попросить процесс {pid} ({name}) завершиться?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Сигнал {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Не удалось послать сигнал процессу {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Процесс {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "выполняется"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "спит"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "ждёт диск"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "зомби"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "остановлен"
+# navigator_plugin_processes/processes.py:55
+"traced" = "трассируется"
+# navigator_plugin_processes/processes.py:55
+"dead" = "мёртв"
+# navigator_plugin_processes/processes.py:55
+"idle" = "простаивает"
+# navigator_plugin_processes/processes.py:55
+"parked" = "припаркован"
+# navigator_plugin_processes/processes.py:56
+"paging" = "подкачка"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Процесс завершился"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Процесс"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Имя"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Программа"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Родитель"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Запущен"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Потоки"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Приоритет"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Резидентная"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Открытые файлы"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Окружение"

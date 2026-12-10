@@ -229,11 +229,3 @@ valið fyrir spjaldið. Litirnir sjálfir tilheyra þemanu og er breytt undir *V
 - *ssh-valkostir fjarskeljar*: orð sem er bætt við `ssh` skipun hverrar fjarskeljar.
 - *Láta vita þegar löng aðgerð lýkur*: hvernig skjáborðinu er sagt að löng aðgerð hafi endað meðan útstöðin var í
   bakgrunni.
-
-## Tól
-
-![Stillingagluggi á síðunni Tól: auðkennisskrár age, og hve oft ferlalistinn, þjónusturnar og kerfisvakinn lesa](shots/settings-tools.svg)
-
-- *Ferlalisti les á*, *Þjónustur lesa á*, *Kerfisvaki les á*: hve oft þeir gluggar uppfærast.
-- *Þjónustustjóri*: við hvaða þjónustustjóra glugginn Þjónustur talar.
-- *Dagbókarlínur í F3*: hve mikið af dagbók þjónustu `F3` opnar á.

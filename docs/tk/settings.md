@@ -230,12 +230,3 @@ bellenýär ([Sintaksisi bölmek](editor.md#sintaksis-bölmegi)).
 - *Uzak gabygyň ssh parametrleri*: her uzak gabygyň `ssh` buýrugyna goşulýan sözler.
 - *Uzyn iş görülmän gutaranda habar bermek*: terminal arka planda bolanda uzyn iş gutaranda iş stoluna nähili habar
   berilýär.
-
-## Gurallar
-
-![Sazlamalar penjiresi Gurallar sahypasynda: age-iň şahsyýet faýllary we prosesler sanawynyň, hyzmatlaryň we ulgam monitorynyň näçe wagtdan bir okaýandygy](shots/settings-tools.svg)
-
-- *Prosesler sanawy okaýar, her*, *Hyzmatlar okaýar, her*, *Ulgam monitory okaýar, her*: şol penjireleriň näçe
-  wagtdan bir täzelenýändigi.
-- *Hyzmat dolandyryjysy*: Hyzmatlar penjiresiniň haýsy hyzmat dolandyryjysy bilen gürleşýändigi.
-- *F3 görkezýän žurnal setirleri*: `F3` hyzmatyň žurnalynyň näçesini açýar.

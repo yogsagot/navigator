@@ -1867,8 +1867,6 @@ flag = "VN"
 "Which files the panels show in which colour" = "Panel hiện tệp nào bằng màu nào"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Kết nối từ xa: keep-alive, thời gian chờ, liên kết nhàn rỗi và tệp bị đổi"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Tệp định danh mã hóa, và tần suất các cửa sổ Tiện ích đọc lại"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Hệ thống"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "VN"
 "Highlight" = "Tô sáng"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Kết nối"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Công cụ"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Tùy chọn khởi động"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "VN"
 "Keep root open ~w~hile idle" = "Giữ root khi nhàn rỗi (~w~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "phút (0: mỗi lần)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "Đọc tiến trình mỗi (~p~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "giây (0: chỉ khi Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Trình quản lý dịch vụ (~m~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "Dịch vụ đọc mỗi (~e~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "Dòng nhật ký F3 hiện (~j~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "Giám sát hệ thống đọc mỗi (~y~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 kết xuất"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "VN"
 "Calculator, calendar, remote links, the user menu and histories" = "Máy tính, lịch, liên kết từ xa, menu người dùng và lịch sử"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Thông tin hệ thống (~y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "Danh sách tiến trình (~p~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Các tiến trình đang chạy: sắp xếp, xem một tiến trình, gửi tín hiệu"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~D~ịch vụ"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Các dịch vụ hệ thống: khởi động, dừng, bật, theo dõi nhật ký"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Giám sát hệ thống (~n~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Tải của mỗi bộ xử lý, bộ nhớ và cảm biến nhiệt độ, đọc trực tiếp"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "~L~ịch"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "VN"
 "Bring back the progress box of a copy or an erase running in the background" = "Mang lại hộp tiến độ của một lần chép hay xóa đang chạy nền"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Tham số menu"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Giám sát hệ thống"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Bộ nhớ"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Cảm biến"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Giám sát (~n~)"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Các bộ xử lý, bộ nhớ và cảm biến"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Danh sách tiến trình"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Chỉ hiện tiến trình có lệnh, tên, người dùng hoặc PID chứa chuỗi này"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Chỉ của tôi (~m~)"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Chỉ các tiến trình của bạn"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Mỗi tiến trình dưới tiến trình cha"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "Tín ~h~iệu"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "Ch~i~ tiết"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~T~iến trình"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Sắp xếp, tìm và gửi tín hiệu cho tiến trình đang chạy"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Theo ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Theo người ~d~ùng"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Theo trạng thái (~t~)"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Th~e~o tải CPU"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Theo bộ nhớ (~m~)"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Theo lệnh (~n~)"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "Câ~y~"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Chỉ của tôi (~i~)"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Chỉ hiện tiến trình có lệnh, tên, người dùng hoặc PID chứa những gì đã gõ"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "C~h~i tiết..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "Tín hiệ~u~..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~K~ill..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Dịch vụ"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Chỉ hiện unit có tên hoặc mô tả chứa chuỗi này"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~U~nit người dùng"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Unit của trình quản lý dịch vụ riêng của bạn (systemctl --user), không phải của hệ thống"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~M~ọi loại"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Cả timer, socket, mount và các loại khác, không chỉ dịch vụ"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "Chạ~y~"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "Dừn~g~"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "Nhật ~k~ý"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Khởi động, dừng, bật và theo dõi các dịch vụ hệ thống"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "The~o~ tên"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Theo t~r~ạng thái"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Theo khởi động (~u~)"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "T~h~eo mô tả"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Unit người dùng (~e~)"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Chỉ hiện unit có tên hoặc mô tả chứa những gì đã gõ"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Nhật ký của unit trong trình xem, theo dõi phần cuối"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Sửa tệp unit"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Tệp của unit trong trình soạn thảo, của gói thì qua drop-in override; khi lưu, systemd đọc lại các tệp unit"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Chi ~t~iết..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Khởi động lại"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "~N~ạp lại"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Dừng (~p~)..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~B~ật"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Khởi động khi boot, hoặc khi đăng nhập đối với unit người dùng"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Tắt (~i~)"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Không khởi động khi boot nữa"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "Ma~s~k..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Không bao giờ khởi động, kể cả do unit khác"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Unm~a~sk"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Thông tin hệ thống"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "VN"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Không đủ bộ nhớ để hoàn tất thao tác."
-# navigator/lib/system/processes.py:54
-"running" = "đang chạy"
-# navigator/lib/system/processes.py:54
-"sleeping" = "đang ngủ"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "chờ đĩa"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombie"
-# navigator/lib/system/processes.py:55
-"stopped" = "đã dừng"
-# navigator/lib/system/processes.py:55
-"traced" = "đang trace"
-# navigator/lib/system/processes.py:55
-"dead" = "đã chết"
-# navigator/lib/system/processes.py:55
-"idle" = "nhàn rỗi"
-# navigator/lib/system/processes.py:55
-"parked" = "đã đỗ"
-# navigator/lib/system/processes.py:56
-"paging" = "đang phân trang"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Tiến trình đã kết thúc"
-# navigator/lib/system/processes.py:401
-"Process" = "Tiến trình"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Tên"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Lệnh"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Chương trình"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Trạng thái"
-# navigator/lib/system/processes.py:408
-"Parent" = "Cha"
-# navigator/lib/system/processes.py:409
-"Started" = "Bắt đầu"
-# navigator/lib/system/processes.py:410
-"Threads" = "Luồng"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Thường trú"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Ảo"
-# navigator/lib/system/processes.py:414
-"Open files" = "Tệp đang mở"
-# navigator/lib/system/processes.py:415
-"Environment" = "Môi trường"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "loại không rõ"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "VN"
 "none, statically linked" = "không, liên kết tĩnh"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "không"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Không có trình quản lý dịch vụ nào Navigator biết đang chạy ở đây: systemd, OpenRC, runit hoặc SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} không lưu nhật ký cho {unit}, và không có tệp nhật ký hệ thống"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} không trả lời kịp"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Không có rc-service: hãy cài OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC không phải trình quản lý dịch vụ của hệ thống"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Trạng thái: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Runlevel: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Script: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Cài đặt cho {unit}, được {path} đọc mỗi lần khởi động."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Cài đặt ở đây được ưu tiên hơn của script; khởi động lại {unit} để có hiệu lực."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Các cài đặt mà {path} tạo:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Không có sv: hãy cài runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit không phải trình quản lý dịch vụ của hệ thống"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit không có thư mục dịch vụ ở đây"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: truy cập bị từ chối"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Khởi động: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} chưa được bật: hãy bật nó trước"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Được định nghĩa trong {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} như hiện tại:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} không có thư mục dịch vụ"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} không đọc tệp cài đặt nào, nên script chạy của nó được sửa: một bản cập nhật gói có thể thay thế nó."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} không được định nghĩa trong {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} không phải liên kết mà Navigator xóa"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Ghi nhật ký vào {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Không có systemctl: hãy cài systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd không phải trình quản lý dịch vụ của hệ thống"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Đó không phải việc Navigator làm với unit"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Không phải tên unit"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Một cài đặt danh sách như ExecStart= trước tiên được làm trống bằng một dòng riêng, chỉ ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} đang bị mask: hãy unmask trước"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} không có tệp unit để sửa"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override cho {unit}: những gì đặt ở đây được ưu tiên hơn {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Không có /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit không phải trình quản lý dịch vụ của hệ thống"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Không phải script của dịch vụ"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} không có hành động status"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} không đọc tệp cài đặt nào, nên script của nó được sửa: một bản cập nhật gói có thể thay thế hoặc hỏi về nó."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Loại máy"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "VN"
 "File > Encoding > Convert text (not DN's)" = "Tệp > Mã hóa > Chuyển đổi văn bản (không có trong DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > So sánh thư mục > Đồng bộ (không có trong DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Tiện ích > Danh sách tiến trình (không có trong DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Tiện ích > Dịch vụ (không có trong DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Tiện ích > Giám sát hệ thống (không có trong DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Tùy chọn > Cấu hình > Kết nối (cmSetupModem của DN)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "VN"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Các trình bảo vệ thay phiên khi màn hình nghỉ; Bỏ sẽ gỡ cái ở con trỏ"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Mọi trình bảo vệ có sẵn; Thêm đưa cái ở con trỏ vào danh sách đã chọn"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Tự động (cái đang chạy)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- dùng từ lần mở Dịch vụ tiếp theo"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Kt: {char} Thập phân: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "VN"
 "Unmount" = "Tháo"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Đẩy ra"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Tiến trình"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Của tôi"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Tín hiệu"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Kill"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Chi tiết"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Dừng"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Nạp lại"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Bật"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Tắt"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Mask"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Unmask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Khởi động"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Mô tả"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "VN"
 "The same keys again stop it" = "Nhấn lại cùng các phím để dừng"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Đang ghi phím vào macro {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used}/{total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Đạt hoặc vượt nhiệt độ tới hạn"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Đạt hoặc vượt nhiệt độ cao"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Đang dùng: toàn bộ trừ phần còn dùng được mà không cần swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Đã hứa cấp cho chương trình (Committed_AS) trên mức kernel cho phép (CommitLimit); có thể vượt 100% khi bộ nhớ bị overcommit"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Swap đang dùng"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "cao {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "tới hạn {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Trạng thái {state}, {threads} luồng"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} tiến trình, {mine} của bạn"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown}/{count} tiến trình khớp bộ lọc"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Con trỏ không ở trên tiến trình nào"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Yêu cầu tiến trình {pid} ({name}) kết thúc?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Tín hiệu {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Không thể gửi tín hiệu cho tiến trình {pid} ({name}): {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Tiến trình {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "VN"
 "Click, or {menu}, to close it now" = "Nhấp, hoặc {menu}, để đóng ngay"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Đóng quyền ~r~oot"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Unit"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Dịch vụ"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Nhật ký: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Log: {unit} (các dòng của nó trong {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Log: {unit} ({path}, tìm theo tên)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Log: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Chỉ root và nhóm systemd-journal đọc được toàn bộ nhật ký của {unit}: với quyền của bạn, chỉ hiện các dòng của chính bạn."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Chỉ root đọc được {path}, nơi chứa log của {unit}."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown}/{count} unit khớp bộ lọc"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} unit, {running} đang chạy, {failed} lỗi"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Đó không phải việc {manager} làm"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Con trỏ không ở trên unit nào"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} thuộc gói: nó được override trong {path}, nơi chỉ root được tạo."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Khởi động lại {unit} ngay, để nó đọc cài đặt mới?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Dừng {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Mask {unit}? Nó sẽ hoàn toàn không khởi động cho đến khi unmask."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Không thể {verb} {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Dịch vụ ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; trạng thái cần root: Ctrl+R đọc chúng với quyền root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Chỉ root đọc được liệu các dịch vụ đã bật của {manager} có đang chạy."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; trạng thái đọc với quyền root lúc {time}, Ctrl+R đọc lại"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Đã lưu tệp của {unit}, nhưng không thể bảo systemd đọc lại: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Gõ để lọc"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "VN"
 "A command is still running" = "Một lệnh vẫn đang chạy"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Chỉ trình soạn thảo mới có khung nhìn"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Không có /proc để đọc tiến trình"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Không có /proc/stat để đọc bộ xử lý"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Không có quyền root nào đang mở"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "VN"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Cửa sổ volume"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Hàng danh sách tiến trình"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Hàng dịch vụ"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Cửa sổ đồng bộ"
 # navigator/lib/config/keybindings.py
 "Trees" = "Cây"
@@ -6757,16 +6381,6 @@ flag = "VN"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Thời gian lệch đúng một giờ coi là bằng, như đổi giờ mùa hè để lại"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Bên phải thành bản sao của bên trái: những gì chỉ có bên phải bị xóa"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Số giây giữa các lần đọc danh sách tiến trình khi nó mở; 0 chỉ đọc khi Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Trình quản lý dịch vụ mà Dịch vụ dùng: auto (cái đang chạy), systemd, openrc, runit hoặc sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Số giây giữa các lần đọc unit khi Dịch vụ mở; 0 chỉ đọc khi Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3 hiện bao nhiêu dòng nhật ký cuối của unit trước khi theo dõi"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Số giây giữa các lần đọc giám sát hệ thống khi nó mở; 0 chỉ đọc khi Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Số giây giữa các thông điệp keep-alive tới máy chủ; 0 là không gửi"
 # navigator/settings.py

@@ -1,0 +1,200 @@
+[meta]
+name = "ქართული"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "სისტემის მონიტორი"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "მეხსიერება"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "სენსორები"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~მ~ონიტორი"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "პროცესორები, მეხსიერება და სენსორები"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~წ~აკითხვა"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "პროცესების სია"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~ფ~ილტრი"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "მხოლოდ იმ პროცესების ჩვენება, რომელთა ბრძანება, სახელი, მომხმარებელი ან PID ამას შეიცავს"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "ფილტრის გასუფთავება"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "~მ~ხოლოდ ჩემი"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "მხოლოდ თქვენი პროცესები"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~ხ~ე"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "ყოველი პროცესი მშობლის ქვეშ"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~ს~იგნალი"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~წ~აშლა"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~დ~ეტალები"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~პ~როცესები"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "გაშვებული პროცესების დალაგება, ძებნა და სიგნალი"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "~P~ID-ით დალაგება"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "~მ~ომხმარებლით"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "მდ~გ~ომარეობით"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "~C~PU დატვირთვით"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "მ~ე~ხსიერებით"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "~ბ~რძანებით"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~ხ~ე"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "მხ~ო~ლოდ ჩემი"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "მხოლოდ იმ პროცესების ჩვენება, რომელთა ბრძანება, სახელი, მომხმარებელი ან PID აკრეფილს შეიცავს"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "დე~ტ~ალები..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~ს~იგნალი..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~პ~როცესები ყოველ"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "წამში (0: Ctrl+R-ით)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "მონიტორი ~ყ~ოველ"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "პროცესორების წასაკითხად /proc/stat არ არის"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "პროცესების წასაკითხად /proc არ არის"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "პროცესების სიის ხაზები"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~პ~როცესების სია"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "გაშვებული პროცესები: დალაგება, ნახვა, სიგნალის გაგზავნა"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "სისტემის ~მ~ონიტორი"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "თითოეული პროცესორის დატვირთვა, მეხსიერება და ტემპერატურის სენსორები, პირდაპირ"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "პროცესები"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "მომხმარებელი"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "მდგომარეობა"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "ბრძანება"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "ხე"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "ჩემი"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "ფილტრი"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "სიგნალი"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "დეტალები"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "ვირტუალური"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} {total}-დან"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "ყველა"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "კრიტიკულ ტემპერატურაზე ან მეტზე"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "მაღალ ტემპერატურაზე ან მეტზე"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "გამოყენებაში: ყველა, გარდა იმისა, რაც ჯერ კიდევ swap-ის გარეშე მისაწვდომია"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "პროგრამებისთვის დაპირებული (Committed_AS) ბირთვის ნებადართულიდან (CommitLimit); შეიძლება 100%-ს გადააჭარბოს, როცა მეხსიერება overcommit-ია"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "გამოყენებული swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "მაღალი {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "კრიტიკული {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "არცერთი"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "მდგომარეობა {state}, {threads} ნაკადი"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} პროცესი, {mine} თქვენი", "{count} პროცესი, {mine} თქვენი"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} {count} პროცესიდან ფილტრს ემთხვევა", "{shown} {count} პროცესიდან ფილტრს ემთხვევა"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "კურსორი არცერთ პროცესზე არ არის"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator ამ პროცესს სიგნალს არ უგზავნის"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "ვთხოვო პროცესს {pid} ({name}) დასრულება?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "სიგნალი {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "პროცესისთვის {pid} ({name}) სიგნალის გაგზავნა შეუძლებელია: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "პროცესი {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "მუშაობს"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "სძინავს"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "ელოდება დისკს"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "ზომბი"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "გაჩერებული"
+# navigator_plugin_processes/processes.py:55
+"traced" = "ტრასირებული"
+# navigator_plugin_processes/processes.py:55
+"dead" = "მკვდარი"
+# navigator_plugin_processes/processes.py:55
+"idle" = "უქმი"
+# navigator_plugin_processes/processes.py:55
+"parked" = "დაპარკინგებული"
+# navigator_plugin_processes/processes.py:56
+"paging" = "ფეიჯინგი"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "პროცესი დასრულდა"
+# navigator_plugin_processes/processes.py:404
+"Process" = "პროცესი"
+# navigator_plugin_processes/processes.py:405
+"Name" = "სახელი"
+# navigator_plugin_processes/processes.py:407
+"Program" = "პროგრამა"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "მშობელი"
+# navigator_plugin_processes/processes.py:412
+"Started" = "დაიწყო"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "ნაკადები"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "რეზიდენტული"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "ღია ფაილები"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "გარემო"

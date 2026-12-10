@@ -1,0 +1,254 @@
+[meta]
+name = "Türkmençe"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Hyzmatlar"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~S~üzgüç"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Adynda ýa-da beýanynda şu bar birlikleri görkezmek"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Süzgüji arassalamak"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~Ö~züm"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Ulgamyňky däl, öz hyzmat dolandyryjyňyzyň birlikleri (systemctl --user)"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~Ä~hli"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Diňe hyzmatlar däl, taýmerler, soketler, birikdirmeler we galanlary hem"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Iş~l~etmek"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~D~uruzmak"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~Ž~urnal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~Ü~ýtgetmek"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~H~yzmatlar"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Ulgamyň hyzmatlaryny işletmek, duruzmak, açmak we yzarlamak"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Täzeden ~o~ka"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "~A~dy boýunça tertiplemek"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Ýagdaýy boýunça ~t~ertiplemek"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "~I~şleýiş görnüşi boýunça tertiplemek"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "~B~eýany boýunça tertiplemek"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "~U~lanyjy birlikleri"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Adynda ýa-da beýanynda ýazylan zat bar birlikleri görkezmek"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Birligiň žurnaly görüjide, ahyryna eýerip"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Birlik faýlyny düzetmek"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Birligiň faýly redaktorda, paketiňki drop-in override arkaly; ýazylanda systemd birlik faýllaryny täzeden okaýar"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "~J~ikme-jiklikler..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Täzeden işletmek"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Tä~z~eden ýüklemek"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "~D~uruzmak..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Açma~k~"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Ýüklenende, ýa-da ulanyjy birligi üçin girende işledilýär"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Ö~ç~ürmek"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Mundan beýläk ýüklenende işledilmeýär"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~askalamak..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Hiç haçan işledilmeýär, başga birlik tarapyndan hem"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Maska~n~y aýyrmak"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Hyzmat ~d~olandyryjysy"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~H~yzmatlar okaýar, her"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "sekunt (0: diňe Ctrl+R bilen)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 görkezýän ~ž~urnal setirleri"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Ulgamyň hyzmatlary: işletmek, duruzmak, açmak, žurnalyna eýermek"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Hyzmatlaryň setirleri"
+# navigator_plugin_services/commands.py:29
+"Start" = "Başy"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Duruzmak"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Täzeden ýüklemek"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Açmak"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Öçürmek"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Maskalamak"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Maskany aýyrmak"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Žurnal"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Düzet"
+# navigator_plugin_services/commands.py:97
+"Details" = "Jikme-jiklikler"
+# navigator_plugin_services/commands.py:103
+"User" = "Ulan."
+# navigator_plugin_services/commands.py:109
+"All" = "Hemmesi"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Süzgüç"
+# navigator_plugin_services/commands.py:121
+"Name" = "Ady"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Ýagdaýy"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Işledilişi"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Beýany"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Birlik"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Hyzmat"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Žurnal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Žurnal: {unit} (onuň setirleri {path} içinde)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Žurnal: {unit} ({path}, ady boýunça tapyldy)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Žurnal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} žurnalyny doly diňe root we systemd-journal topary okaýar: siz hökmünde diňe öz setirleriňiz görünýär."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "{unit} žurnalynyň durýan {path} faýlyny diňe root okaýar."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{count} birlikden {shown} süzgüje gabat gelýär", "{count} birlikden {shown} süzgüje gabat gelýär"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} birlik, {running} işleýär, {failed} şowsuz", "{count} birlik, {running} işleýär, {failed} şowsuz"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} beýle etmeýär"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Kursor hiç bir birlikde däl"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} pakete degişli: ol {path} içinde override edilýär, ony diňe root döredip biler."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "{unit} täze sazlamalaryny okar ýaly häzir täzeden işletmelimi?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit} duruzmalymy?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit} maskalamalymy? Maskasy aýrylýança asla işlemez."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit} üçin {verb} başa barmady: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Hyzmatlar ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; ýagdaýlar üçin root gerek: Ctrl+R olary root hökmünde okaýar"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "{manager} açylan hyzmatlarynyň işleýändigini diňe root okaýar."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; ýagdaýlar {time} wagtda root hökmünde okaldy, Ctrl+R täzeden okaýar"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} faýly ýazyldy, emma systemd-e ony täzeden okamagy aýdyp bolmaýar: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Bu ýerde Navigator-yň bilýän hyzmat dolandyryjysy işlemeýär: systemd, OpenRC, runit ýa-da SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} {unit} üçin žurnal ýöretmeýär, ulgam žurnal faýly hem ýok"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} wagtynda jogap bermedi"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service ýok: OpenRC guruň"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC ulgamyň hyzmat dolandyryjysy däl"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator hyzmata beýle etmeýär"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Hyzmatyň ady däl"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Ýagdaýy: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Derejeler: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skript: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} sazlamalary, {path} her başlananda okaýar."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Bu ýerde goýlan sazlama skriptiňkiden ýokary; güýje girmegi üçin {unit} täzeden işlediň."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path} goýýan sazlamalar:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv ýok: runit guruň"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit ulgamyň hyzmat dolandyryjysy däl"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit-iň bu ýerde hyzmat bukjasy ýok"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: giriş gadagan"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Işledilişi: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} açylmadyk: ilki ony açyň"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "{path} içinde kesgitlenen"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} bolşy ýaly:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} hyzmat bukjasy ýok"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} sazlamalar faýlyny okamaýar, şonuň üçin onuň run skripti düzedilýär: paketiniň täzelenmesi ony çalşyp biler."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} {path} içinde kesgitlenmedik"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} Navigator-yň aýyrýan baglanyşygy däl"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Žurnal: {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl ýok: systemd guruň"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd ulgamyň hyzmat dolandyryjysy däl"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator birlige beýle etmeýär"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Birligiň ady däl"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= ýaly sanaw sazlamasy ilki aýratyn setir bilen, ýeke ExecStart= bilen boşadylýar."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} maskalanan: ilki maskany aýyryň"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} düzetmek üçin birlik faýly ýok"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit} üçin override: bu ýerde goýlan {path} üstünden ýokary."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d ýok"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit ulgamyň hyzmat dolandyryjysy däl"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Hyzmatyň skripti däl"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} içinde status hereketi ýok"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} sazlamalar faýlyny okamaýar, şonuň üçin onuň skripti düzedilýär: paketiniň täzelenmesi ony çalşyp ýa-da ol barada sorap biler."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Awtomatik (işleýän)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- Hyzmatlar indiki açylanda ulanylýar"

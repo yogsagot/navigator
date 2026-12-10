@@ -68,7 +68,7 @@ Lucrul cu Navigator:
 Instrumente:
 
 - [Calculatorul](calculator.md): cele patru fețe ale lui, expresii și taste
-- [Utilitare](utilities.md): lista proceselor, serviciile, monitorul de sistem, mediul, informațiile de sistem,
+- [Utilitare](utilities.md): mediul, informațiile de sistem,
   calendarul, tabelul de caractere, SmartPad, meniul de sistem
 - [Jocul](game.md): tastele lui, Top Ten, configurarea lui
 

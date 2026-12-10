@@ -69,7 +69,7 @@ Werken met Navigator:
 Hulpmiddelen:
 
 - [De rekenmachine](calculator.md): de vier gezichten, expressies en toetsen
-- [Hulpmiddelen](utilities.md): de proceslijst, services, de systeemmonitor, de omgeving, systeeminformatie, de
+- [Hulpmiddelen](utilities.md): de omgeving, systeeminformatie, de
   kalender, de tekentabel, SmartPad, het systeemmenu
 - [Het spel](game.md): de toetsen, de Top Tien, de instellingen
 

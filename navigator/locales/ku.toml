@@ -1866,8 +1866,6 @@ name = "Kurmancî"
 "Which files the panels show in which colour" = "Panel kîjan pelan bi kîjan rengî nîşan didin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Girêdanên dûr: hiştin, dema li bendê, girêdanên bêkar û pelên guhertî"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Pelên nasnameyê yên şîfrekirinê, û paceyên Amûran çend caran dîsa dixwînin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Pergal"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1896,8 +1894,6 @@ name = "Kurmancî"
 "Highlight" = "Ronîkirin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Ragihandin"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Amûr"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Di destpêkê de"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1952,18 +1948,6 @@ name = "Kurmancî"
 "Keep root open ~w~hile idle" = "Bêk~a~r: root vekirî bimîne"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "deqe (0: her car)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "Lîsteya ~p~rosesan dixwîne, her"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "saniye (0: tenê bi Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Rêveberê ~x~izmetan"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "Xizmet ~d~ixwînin, her"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "Rêzên ~r~ojnameyê yên F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "Çavdêriya pergalê dixwîne, ~h~er"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 amade dike"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2406,18 +2390,6 @@ name = "Kurmancî"
 "Calculator, calendar, remote links, the user menu and histories" = "Hesabker, salname, girêdanên dûr, menûya bikarhêner û dîrok"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Agahi~y~a pergalê"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~L~îsteya prosesan"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Prosesên dixebitin: rêz bike, yekê bibîne, sînyalekê bişîne"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~X~izmet"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Xizmetên pergalê: dest pê bike, rawestîne, çalak bike, rojnameyê bişopîne"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Ç~a~vdêriya pergalê"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Barê her pêvajoyekê, bîr û hestiyarên germahiyê, zindî tên xwendin"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "~S~alname"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2628,120 +2600,10 @@ name = "Kurmancî"
 "Bring back the progress box of a copy or an erase running in the background" = "Qutiya pêşveçûnê ya kopî an jêbirineke di paşperdeyê de vegerîne"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametreyên menûyê"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Çavdêriya pergalê"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Bîr"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Hestiyar"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~Ç~avdêrî"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Pêvajo, bîr û hestiyar"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Lîsteya proseyan"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Tenê prosesên ku di ferman, nav, bikarhêner an PID-ê wan de ev heye nîşan bide"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Tenê yên ~m~in"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Tenê prosesên te"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Her proses li bin dêûbavê xwe"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~înyal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~H~ûrgilî"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~P~roses"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Prosesên dixebitin rêz bike, lê bigere û sînyal bişîne"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Li gorî ~P~ID rêz bike"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Li gorî ~b~ikarhêner rêz bike"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Li gorî ~r~ewşê rêz bike"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Li gorî barê ~C~PU rêz bike"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "~L~i gorî bîrê rêz bike"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Li gorî ~f~ermanê rêz bike"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "~D~ar"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Tenê yên ~m~in"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Tenê prosesên ku di ferman, nav, bikarhêner an PID-ê wan de nivîsa te heye nîşan bide"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~H~ûrgilî..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~S~înyal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~K~uştin..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Xizmet"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Tenê yekeyên ku di nav an danasîna wan de ev heye nîşan bide"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~M~in"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Yekeyên rêveberê xizmetên te (systemctl --user), ne yên pergalê"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~H~emû"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Ne tenê xizmet, demjimêr, soket, girêdan û yên din jî"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "De~s~tpêk"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~R~awestîne"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "R~o~jname"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Xizmetên pergalê dest pê bike, rawestîne, çalak bike û bişopîne"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Li gorî ~n~av rêz bike"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Li gorî ~r~ewşê rêz bike"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Li gorî ~d~estpêkê rêz bike"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Li gorî d~a~nasînê rêz bike"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Yekeyên ~b~ikarhêner"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Tenê yekeyên ku di nav an danasîna wan de nivîsa te heye nîşan bide"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Rojnameya yekeyê di nîşanderê de, dawiya wê dişopîne"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Pelê yekeyê biguherîne"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Pelê yekeyê di edîtorê de, yê pakêtê bi drop-in override; piştî tomarkirinê systemd pelên yekeyan dîsa dixwîne"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Hûr~g~ilî..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Ji nû ve dest pê bike"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "~J~i nû ve bar bike"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Rawes~t~îne..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~Ç~alak bike"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Di destpêkirinê de, an ji bo yekeya bikarhêner di têketinê de dest pê dike"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Neça~l~ak bike"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Êdî di destpêkirinê de dest pê nake"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~ask bike..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Qet dest pê nake, ne jî ji aliyê yekeyeke din"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Mas~k~ê rake"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Agahiya pergalê"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3420,54 +3282,10 @@ name = "Kurmancî"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Ji bo temamkirina karê bîr têrê nake."
-# navigator/lib/system/processes.py:54
-"running" = "dixebite"
-# navigator/lib/system/processes.py:54
-"sleeping" = "radizê"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "li benda dîskê"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombî"
-# navigator/lib/system/processes.py:55
-"stopped" = "rawestandî"
-# navigator/lib/system/processes.py:55
-"traced" = "tê şopandin"
-# navigator/lib/system/processes.py:55
-"dead" = "mirî"
-# navigator/lib/system/processes.py:55
-"idle" = "bêkar"
-# navigator/lib/system/processes.py:55
-"parked" = "rawestî"
-# navigator/lib/system/processes.py:56
-"paging" = "rûpelkirin"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Proses qediya"
-# navigator/lib/system/processes.py:401
-"Process" = "Process"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nav"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Ferman"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Bername"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Rewş"
-# navigator/lib/system/processes.py:408
-"Parent" = "Dêûbav"
-# navigator/lib/system/processes.py:409
-"Started" = "Dest pê kir"
-# navigator/lib/system/processes.py:410
-"Threads" = "Mijar"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Niştecih"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtual"
-# navigator/lib/system/processes.py:414
-"Open files" = "Pelên vekirî"
-# navigator/lib/system/processes.py:415
-"Environment" = "Jîngeh"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "cureyê nenas"
 # navigator/lib/system/programinfo.py:435
@@ -3498,88 +3316,20 @@ name = "Kurmancî"
 "none, statically linked" = "tune, statîk girêdayî"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "tune"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Li vir tu rêveberê xizmetan ê ku Navigator nas dike naxebite: systemd, OpenRC, runit an SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} ji bo {unit} rojname nagire, û pelê rojnameya pergalê jî tune"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} di wextê de bersiv neda"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service tune: OpenRC saz bike"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC ne rêveberê xizmetan ê pergalê ye"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Rewş: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Astên xebatê: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Skrîpt: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Mîhengên {unit}, ku {path} her car di destpêkê de dixwîne."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Mîhenga li vir ji ya skrîptê bi serdikeve; ji bo ku bi bandor be {unit} ji nû ve dest pê bike."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Mîhengên ku {path} datîne:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv tune: runit saz bike"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit ne rêveberê xizmetan ê pergalê ye"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit li vir peldanka xizmetan tune"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: gihîştin hat redkirin"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Destpêk: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} ne çalak e: pêşî wê çalak bike"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Di {path} de hatiye diyarkirin"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} wekî xwe:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} peldanka xizmetê tune"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} pelê mîhengan naxwîne, ji ber vê skrîpta run a wê tê guhertin: nûkirina pakêta wê dikare wê biguherîne."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} di {path} de nehatiye diyarkirin"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} ne girêdaneke ku Navigator radike ye"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Rojname li {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl tune: systemd saz bike"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd ne rêveberê xizmetan ê pergalê ye"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Navigator vê bi yekeyekê nake"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Ne navê yekeyekê ye"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Mîhengeke lîsteyê wek ExecStart= pêşî bi rêzeke xwe, tenê ExecStart=, tê valakirin."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} maskkirî ye: pêşî maskê rake"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} pelê yekeyê yê ji bo guhertinê tune"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override ji bo {unit}: tiştê li vir tê danîn ji {path} bi serdikeve."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d tune"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit ne rêveberê xizmetan ê pergalê ye"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Ne skrîpta xizmetekê ye"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} kara status tune"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} pelê mîhengan naxwîne, ji ber vê skrîpta wê tê guhertin: nûkirina pakêtê dikare wê biguherîne an li ser bipirse."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Cureyê makîneyê"
 # navigator/lib/system/sysinfo.py:146
@@ -3670,12 +3420,6 @@ name = "Kurmancî"
 "File > Encoding > Convert text (not DN's)" = "Pel > Kodkirin > Nivîsê veguherîne (ne ya DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Peldankan berhev bike > Hevdem bike (ne ya DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Amûr > Lîsteya proseyan (ne ya DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Amûr > Xizmet (ne ya DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Amûr > Çavdêriya pergalê (ne ya DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Vebijark > Veavakirin > Ragihandin (cmSetupModem a DN)"
 # navigator/settings.py:1544
@@ -5261,10 +5005,6 @@ name = "Kurmancî"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Parastinên ku dema dîmender bêhna xwe vedide dor digirin; Rake ya li cem nîşankerê derdixe"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Hemû parastin; Lê zêde bike ya li cem nîşankerê dixe nav hilbijartiyan"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Xweber (ya dixebite)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- ji vekirina pêş a Xizmetan ve tê bikaranîn"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Tîp: {char} Dehî: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5321,32 +5061,6 @@ name = "Kurmancî"
 "Unmount" = "Veqetîne"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Derxe"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Proses"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Yên min"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Sînyal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Bikuje"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Hûrgilî"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Rawestîne"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Ji nû ve bar bike"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Çalak bike"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Neçalak bike"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Mask bike"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Maskê rake"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Destpêk"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Danasîn"
 # navigator/widgets/shell/commands.py:633
@@ -5439,44 +5153,6 @@ name = "Kurmancî"
 "The same keys again stop it" = "Heman bişkok wê radiwestînin"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Bişkok di makroya {slot} de tên tomarkirin"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} ji {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Gihîştiye an derbas kiriye germahiya krîtîk"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Gihîştiye an derbas kiriye germahiya bilind"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Di bikaranînê de: hemû, ji bilî tiştê ku bêyî swap hê dikare bê bidestxistin"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Ji bernameyan re hatî soz dan (Committed_AS) ji ya ku kernel destûr dide (CommitLimit); dema bîr zêde tê dayîn dikare ji 100% derbas bibe"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Swapa di bikaranînê de"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "bilind {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "krîtîk {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Rewş {state}, {threads} mijar"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proses, {mine} yên te", "{count} proses, {mine} yên te"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} ji {count} prosesî li parzûnê tê", "{shown} ji {count} prosesan li parzûnê tên"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Nîşanker ne li ser prosesekê ye"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Ji prosesa {pid} ({name}) bixwaze ku biqede?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Sînyal {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Sînyal nayê şandin bo prosesa {pid} ({name}): {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Process {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5489,50 +5165,6 @@ name = "Kurmancî"
 "Click, or {menu}, to close it now" = "Ji bo niha girtinê bitikîne, an {menu}"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Gihîştina ~r~oot bigire"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Yeke"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Xizmet"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Rojname: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Têketin: {unit} (rêzên wê di {path} de)"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Têketin: {unit} ({path}, bi navê wê hat dîtin)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Têketin: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Tenê root û koma systemd-journal tevahiya rojnameya {unit} dixwînin: wek te, tenê rêzên te xuya dibin."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Tenê root {path} dixwîne, ku têketina {unit} lê ye."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} ji {count} yekeyê li parzûnê tê", "{shown} ji {count} yekeyan li parzûnê tên"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} yeke, {running} dixebitin, {failed} bi ser neket", "{count} yeke, {running} dixebitin, {failed} bi ser neketin"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Ne tiştekî ku {manager} dike ye"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Nîşanker ne li ser yekeyekê ye"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} yê pakêtê ye: di {path} de tê override kirin, ku tenê root dikare biafirîne."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "{unit} niha ji nû ve dest pê bike, da ku mîhengên xwe yên nû bixwîne?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit} rawestîne?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit} mask bike? Heta mask neyê rakirin qet dest pê nake."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{verb} ya {unit} bi ser neket: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Xizmet ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; rewş root dixwazin: Ctrl+R wan wek root dixwîne"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Tenê root dixwîne ka xizmetên çalak ên {manager} dixebitin."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; rewş di {time} de wek root hatin xwendin, Ctrl+R dîsa dixwîne"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Pelê {unit} hat tomarkirin, lê nayê gotin systemd ku dîsa bixwîne: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Ji bo parzûnê binivîse"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5605,10 +5237,6 @@ name = "Kurmancî"
 "A command is still running" = "Fermanek hê dixebite"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Tenê edîtor dîtinan heye"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "/proc ji bo xwendina proseyan tune"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "/proc/stat ji bo xwendina pêvajoyan tune"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Tu gihîştina root vekirî nîne"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6258,10 +5886,6 @@ name = "Kurmancî"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Paceya dengdêran"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Rêzên lîsteya proseyan"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Rêzên xizmetan"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Paceya hevdemkirinê"
 # navigator/lib/config/keybindings.py
 "Trees" = "Dar"
@@ -6756,16 +6380,6 @@ name = "Kurmancî"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Demên ku tam seetek ji hev dûr in wek hev in, wek dema havînê dihêle"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Aliyê rastê dibe kopiya çepê: tiştê ku tenê lê heye tê jêbirin"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Saniyeyên di navbera xwendinên lîsteya proseyan de dema vekirî ye; 0 tenê bi Ctrl+R dixwîne"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Rêveberê xizmetan ê ku Xizmet pê dixebite: auto (ya dixebite), systemd, openrc, runit an sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Saniyeyên di navbera xwendinên yekeyan de dema Xizmet vekirî ye; 0 tenê bi Ctrl+R dixwîne"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3 berî şopandinê çend rêzên dawî yên rojnameya yekeyê nîşan dide"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Saniyeyên di navbera xwendinên çavdêriya pergalê de dema vekirî ye; 0 tenê bi Ctrl+R dixwîne"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Saniyeyên di navbera peyamên hiştinê de bo pêşkêşkar; 0 naşîne"
 # navigator/settings.py

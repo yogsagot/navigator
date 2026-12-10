@@ -1,54 +1,5 @@
 # Utiliti
 
-## Senarai proses
-
-*Utiliti > Senarai proses* memaparkan proses yang sedang berjalan.
-
-![Tetingkap Senarai proses: lapan proses dengan pengguna, keadaan, bahagian CPU, memori dan arahannya](shots/process-list.svg)
-
-| Kekunci | Fungsi |
-|---|---|
-| Menaip, `F4` | Tapis senarai kepada proses yang arahan, nama, pengguna atau nombornya mengandungi teks; `Esc` mengosongkannya |
-| `Ctrl+T` | Paparkan proses sebagai pepohon induk dan anak |
-| `Ctrl+H` | Paparkan hanya proses anda sendiri |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Isih mengikut nombor, pengguna, keadaan, beban CPU, memori, arahan |
-| `Left`, `Right` | Tatal arahan yang panjang |
-| `F3` | Paparkan butiran proses |
-| `F7` | Hantar isyarat yang anda pilih |
-| `F8`, `Del` | Tamatkan proses, selepas bertanya |
-| `Ctrl+R` | Baca semula senarai |
-
-Klik pada tajuk lajur mengisih mengikutnya. Apabila isyarat ditolak kerana tiada kebenaran, anda ditawarkan untuk menghantarnya
-sebagai root.
-
-## Perkhidmatan
-
-*Utiliti > Perkhidmatan* menyenaraikan perkhidmatan sistem dan mengawalnya, melalui systemd, OpenRC, runit atau SysVinit.
-
-![Tetingkap Perkhidmatan: tujuh unit dengan keadaannya dan sama ada ia bermula semasa boot](shots/services.svg)
-
-| Kekunci | Fungsi |
-|---|---|
-| `Enter` | Paparkan butiran perkhidmatan |
-| `F3` | Paparkan lognya, dan ikutinya |
-| `F4` | Sunting konfigurasinya |
-| `F5`, `F6`, `F7` | Mulakan, mulakan semula, muat semula |
-| `F8`, `Del` | Hentikan, selepas bertanya |
-| `Ctrl+E`, `Ctrl+D` | Dayakan dan nyahdayakan permulaan semasa boot |
-| `Ctrl+U` | Paparkan perkhidmatan anda sendiri |
-| `Ctrl+A` | Paparkan unit semua jenis |
-| `Ctrl+S` | Tapis senarai |
-| `Ctrl+R` | Baca semula senarai |
-
-Mengubah perkhidmatan sistem biasanya memerlukan root, yang akan ditawarkan kepada anda.
-
-## Pemantau sistem
-
-*Utiliti > Pemantau sistem* memaparkan beban pada setiap pemproses, memori dan swap yang digunakan, serta suhu
-dan kelajuan kipas yang dilaporkan oleh mesin.
-
-![Tetingkap Pemantau sistem: satu bar bagi setiap pemproses, memori dan swap, dan dua suhu](shots/system-monitor.svg)
-
 ## Sunting persekitaran
 
 *Utiliti > Sunting persekitaran* memaparkan pembolehubah persekitaran yang diberikan kepada program yang dimulakan daripada Navigator, dan

@@ -1,0 +1,254 @@
+[meta]
+name = "Türkçe"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Hizmetler"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~iltre"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Yalnızca adı ya da açıklaması bunu içeren birimleri göster"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Filtreyi temizle"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~K~ullanıcı"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Sistemin değil, kendi hizmet yöneticinizin birimleri (systemctl --user)"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~T~üm türler"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Yalnızca hizmetler değil, zamanlayıcılar, soketler, bağlamalar ve diğerleri de"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~B~aşlat"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "D~u~rdur"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~G~ünlük"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~D~üzenle"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~H~izmetler"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Sistem hizmetlerini başlat, durdur, etkinleştir ve izle"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Yeniden ~o~ku"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "~A~da göre sırala"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "~D~uruma göre sırala"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Ba~ş~latma türüne göre"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Açık~l~amaya göre sırala"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Kullanı~c~ı birimleri"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Yalnızca adı ya da açıklaması yazılanı içeren birimleri göster"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Birimin günlüğü görüntüleyicide, sonu izlenerek"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Birim dosyasını düzenle"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Birim dosyası editörde, paketinki drop-in override ile; kaydedilince systemd birim dosyalarını yeniden okur"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Ayrıntıla~r~..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Yeniden başlat"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Yeniden ~y~ükle"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "D~u~rdur..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "~E~tkinleştir"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Açılışta, kullanıcı birimi için oturum açılışında başlatılır"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "De~v~re dışı bırak"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Artık açılışta başlatılmaz"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~askele..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Hiç başlatılmaz, başka bir birimce bile"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Ma~s~keyi kaldır"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "~H~izmet yöneticisi"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "Hi~z~metler okuma: her"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "saniye (0: yalnızca Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3'te ilk ~g~ünlük satırları"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Sistem hizmetleri: başlat, durdur, etkinleştir, günlüğünü izle"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Hizmet satırları"
+# navigator_plugin_services/commands.py:29
+"Start" = "Başla"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Durdur"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Yeniden yükle"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Etkinleştir"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Devre dışı"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Maskele"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Maskesiz"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Günlük"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Düzenle"
+# navigator_plugin_services/commands.py:97
+"Details" = "Ayrıntı"
+# navigator_plugin_services/commands.py:103
+"User" = "Kullanıcı"
+# navigator_plugin_services/commands.py:109
+"All" = "Tümü"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filtre"
+# navigator_plugin_services/commands.py:121
+"Name" = "Ad"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Durum"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Başlatma"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Açıklama"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Birim"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Hizmet"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Günlük: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Günlük: {unit} ({path} içindeki satırları)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Günlük: {unit} ({path}, adından bulundu)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Günlük: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} günlüğünün tümünü yalnızca root ve systemd-journal grubu okur: sizin olarak yalnızca kendi satırlarınız görünür."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "{unit} günlüğünün bulunduğu {path} dosyasını yalnızca root okur."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{count} birimden {shown} tanesi filtreye uyuyor", "{count} birimden {shown} tanesi filtreye uyuyor"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} birim, {running} çalışıyor, {failed} başarısız", "{count} birim, {running} çalışıyor, {failed} başarısız"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} bunu yapmaz"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "İmleç bir birimde değil"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} paketin: yalnızca root'un oluşturabildiği {path} içinde geçersiz kılınır."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "{unit} yeni ayarlarını okusun diye şimdi yeniden başlatılsın mı?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit} durdurulsun mu?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit} maskelensin mi? Maskesi kaldırılana dek hiç başlamaz."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit} için {verb} yapılamıyor: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Hizmetler ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; durumlar root gerektirir: Ctrl+R root olarak okur"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "{manager} etkin hizmetlerinin çalışıp çalışmadığını yalnızca root okur."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; durumlar {time} anında root olarak okundu, Ctrl+R yeniden okur"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} dosyası kaydedildi, ama systemd'ye yeniden okuması söylenemiyor: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Burada Navigator'ın bildiği bir hizmet yöneticisi çalışmıyor: systemd, OpenRC, runit ya da SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager}, {unit} için günlük tutmuyor ve sistem günlük dosyası yok"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} zamanında yanıt vermedi"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service yok: OpenRC kurun"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC sistemin hizmet yöneticisi değil"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator bir hizmete bunu yapmaz"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Bir hizmet adı değil"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Durum: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Çalışma düzeyleri: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Betik: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} ayarları; {path} her başlayışta okur."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Burada yapılan ayar betiğin kendi ayarına üstün gelir; geçerli olması için {unit} hizmetini yeniden başlatın."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path} betiğinin yaptığı ayarlar:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv yok: runit kurun"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit sistemin hizmet yöneticisi değil"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit'in burada hizmet dizini yok"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: erişim reddedildi"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Başlatma: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} etkin değil: önce etkinleştirin"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "{path} içinde tanımlı"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} olduğu gibi:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} için hizmet dizini yok"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} ayar dosyası okumuyor, bu yüzden run betiği düzenlenir: paketinin bir güncellemesi onu değiştirebilir."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit}, {path} içinde tanımlı değil"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path}, Navigator'ın kaldırdığı bir bağlantı değil"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Günlüğü {path} konumuna"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl yok: systemd kurun"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd sistemin hizmet yöneticisi değil"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator bir birime bunu yapmaz"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Bir birim adı değil"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= gibi bir liste ayarı önce kendi satırında tek başına ExecStart= ile boşaltılır."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} maskeli: önce maskesini kaldırın"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} için düzenlenecek birim dosyası yok"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit} için geçersiz kılma: burada ayarlanan {path} dosyasına üstün gelir."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d yok"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit sistemin hizmet yöneticisi değil"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Bir hizmet betiği değil"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} için status eylemi yok"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} ayar dosyası okumuyor, bu yüzden betiği düzenlenir: paketinin bir güncellemesi onu değiştirebilir ya da onu sorabilir."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Otomatik (çalışan)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- Hizmetler bir sonraki açılışta kullanır"

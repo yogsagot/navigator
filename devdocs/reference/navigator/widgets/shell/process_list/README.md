@@ -4,15 +4,15 @@
 
 Source: [`navigator/widgets/shell/process_list/__init__.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/shell/process_list/__init__.py)
 
-The `ProcessList` component: the running processes, one per row, under column titles.
+Lists under column titles (`ColumnList`) and the *Filter* line beside one (`ProcessFilter`): what the
+processes plugin's Process list, git's and cron's lists and the plugin catalogue are built on.
 
 ## Modules
 
-- [`process_list`](process_list.md) -- The list inside Utilities > Process list: a row per process, under column titles.
+- [`process_list`](process_list.md) -- Lists under column titles: [`ColumnList`](process_list.md#columnlist), and the *Filter* line beside one ([`ProcessFilter`](process_list.md#processfilter)).
 
 ## Exports
 
 - [`ColumnList`](process_list.md#columnlist)
 - [`ProcessFilter`](process_list.md#processfilter)
-- [`ProcessList`](process_list.md#processlist)
 - [`SortChosen`](process_list.md#sortchosen)

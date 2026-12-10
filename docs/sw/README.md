@@ -70,7 +70,7 @@ Kufanya kazi na Navigator:
 Zana:
 
 - [Kikokotoo](calculator.md): nyuso zake nne, semi na vitufe
-- [Vifaa](utilities.md): orodha ya michakato, huduma, kifuatiliaji cha mfumo, mazingira, taarifa za mfumo,
+- [Vifaa](utilities.md): mazingira, taarifa za mfumo,
   kalenda, jedwali la herufi, SmartPad, menyu ya mfumo
 - [Mchezo](game.md): vitufe vyake, Kumi Bora, usanidi wake
 

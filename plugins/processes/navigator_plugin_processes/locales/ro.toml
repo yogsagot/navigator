@@ -1,0 +1,200 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Monitor de sistem"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Memorie"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Senzori"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Mo~n~itor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Procesoarele, memoria și senzorii"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~R~ecitire"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Listă de procese"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~iltru"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Afișarea doar a proceselor a căror comandă, nume, utilizator sau PID conține asta"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Golirea filtrului"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Doar ale ~m~ele"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Doar procesele dumneavoastră"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~A~rbore"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Fiecare proces sub părintele său"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~emnal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "Ș~t~ergere"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~D~etalii"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rocese"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Sortarea, căutarea și semnalarea proceselor care rulează"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Sortare după ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Sortare după ~u~tilizator"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Sortare după s~t~are"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Sortare după încărcare ~C~PU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Sortare după ~m~emorie"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Sortare după coma~n~dă"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "Arbor~e~"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Doar ~a~le mele"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Afișarea doar a proceselor a căror comandă, nume, utilizator sau PID conține ce se tastează"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~D~etalii..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~S~emnal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~O~morâre..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "Lista de ~p~rocese citește la"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "secunde (0: doar la Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Monitorul de ~s~istem citește la"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Nu există /proc/stat din care să se citească procesoarele"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Nu există /proc din care să se citească procesele"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Rânduri listă de procese"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "Listă de ~p~rocese"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Procesele care rulează: sortare, vedere unul, trimitere semnal"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "~M~onitor de sistem"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Încărcarea fiecărui procesor, memoria și senzorii de temperatură, citite în direct"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Procese"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Utilizator"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Stare"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Comandă"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Arbore"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Ale mele"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filtru"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Semnal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Omoară"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Detalii"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtuală"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} din {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Tot"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "La sau peste temperatura critică"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "La sau peste temperatura ridicată"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Folosită: toată, minus ce se mai poate obține fără swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Promisă programelor (Committed_AS) din ce permite nucleul (CommitLimit); poate depăși 100% când memoria e supraalocată"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap folosit"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "ridicată {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "critică {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "niciuna"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Stare {state}, {threads} fire"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} proces, {mine} ale dumneavoastră", "{count} procese, {mine} ale dumneavoastră", "{count} de procese, {mine} ale dumneavoastră"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} din {count} proces se potrivesc cu filtrul", "{shown} din {count} procese se potrivesc cu filtrul", "{shown} din {count} de procese se potrivesc cu filtrul"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Cursorul nu e pe niciun proces"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator nu trimite semnale acelui proces"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Cereți procesului {pid} ({name}) să se termine?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Semnal pentru {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Procesului {pid} ({name}) nu i se poate trimite semnal: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Procesul {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "rulează"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "doarme"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "așteaptă discul"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "oprit"
+# navigator_plugin_processes/processes.py:55
+"traced" = "urmărit"
+# navigator_plugin_processes/processes.py:55
+"dead" = "mort"
+# navigator_plugin_processes/processes.py:55
+"idle" = "inactiv"
+# navigator_plugin_processes/processes.py:55
+"parked" = "parcat"
+# navigator_plugin_processes/processes.py:56
+"paging" = "paginare"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Procesul s-a încheiat"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Proces"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Nume"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Program"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Părinte"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Pornit"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Fire"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Prioritate"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Rezidentă"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Fișiere deschise"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Mediu"

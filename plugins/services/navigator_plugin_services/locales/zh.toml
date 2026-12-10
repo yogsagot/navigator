@@ -1,0 +1,254 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "服务"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "过滤(~F~)"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "只显示名称或描述中包含此内容的单元"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "清除过滤"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "用户(~U~)"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "你自己的服务管理器的单元 (systemctl --user), 而非系统的"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "全部(~A~)"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "也包括定时器、套接字、挂载等, 不只是服务"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "启动(~T~)"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "停止(~O~)"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "日志(~J~)"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "编辑(~E~)"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "服务(~S~)"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "启动、停止、启用并跟踪系统服务"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "刷新(~R~)"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "按名称排序(~N~)"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "按状态排序(~S~)"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "按自启动排序(~U~)"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "按描述排序(~D~)"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "用户单元(~E~)"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "只显示名称或描述中包含所输入内容的单元"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "在查看器中显示单元的日志, 跟随其末尾"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "编辑单元文件"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "在编辑器中打开单元的文件, 软件包的文件则通过 drop-in 覆盖文件; 保存后 systemd 重新读取单元文件"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "详细信息(~L~)..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "重启"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "重新加载(~O~)"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "停止(~P~)..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "启用(~B~)"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "开机时启动, 用户单元则在登录时启动"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "禁用(~I~)"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "不再开机启动"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "屏蔽(~M~)..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "永不启动, 即使被其他单元请求"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "取消屏蔽(~K~)"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "服务管理器(~M~)"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "服务读取间隔(~E~)"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "秒 (0: 仅在按 Ctrl+R 时)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 首先显示的日志行数(~J~)"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "系统服务: 启动、停止、启用, 跟踪其日志"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "服务行"
+# navigator_plugin_services/commands.py:29
+"Start" = "开始"
+# navigator_plugin_services/commands.py:36
+"Stop" = "停止"
+# navigator_plugin_services/commands.py:50
+"Reload" = "重新加载"
+# navigator_plugin_services/commands.py:57
+"Enable" = "启用"
+# navigator_plugin_services/commands.py:64
+"Disable" = "禁用"
+# navigator_plugin_services/commands.py:71
+"Mask" = "屏蔽"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "取消屏蔽"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "日志"
+# navigator_plugin_services/commands.py:91
+"Edit" = "编辑"
+# navigator_plugin_services/commands.py:97
+"Details" = "详情"
+# navigator_plugin_services/commands.py:103
+"User" = "用户"
+# navigator_plugin_services/commands.py:109
+"All" = "全部"
+# navigator_plugin_services/commands.py:115
+"Filter" = "过滤"
+# navigator_plugin_services/commands.py:121
+"Name" = "名称"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "状态"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "自启动"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "描述"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "单元"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "服务"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "日志: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "日志: {unit} ({path} 中它的行)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "日志: {unit} ({path}, 按名称找到)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "日志: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "只有 root 和 systemd-journal 组能读取 {unit} 的全部日志: 以你的身份只能看到你自己的行。"
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "只有 root 能读取 {path}, {unit} 的日志在其中。"
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{count} 个单元中有 {shown} 个符合筛选条件"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} 个单元，{running} 个运行中，{failed} 个失败"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} 不做这件事"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "光标不在单元上"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} 属于软件包: 它在 {path} 中被覆盖, 而只有 root 能创建该目录。"
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "现在重启 {unit}, 让它读取新设置吗?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "停止 {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "屏蔽 {unit}? 在取消屏蔽之前它将完全不会启动。"
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "无法对 {unit} 执行 {verb}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "服务 ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; 状态需要 root: Ctrl+R 以 root 读取"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "只有 root 能看到 {manager} 已启用的服务是否在运行。"
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; 状态于 {time} 以 root 读取, Ctrl+R 重新读取"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} 的文件已保存, 但无法让 systemd 重新读取: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "这里没有运行 Navigator 认识的服务管理器: systemd、OpenRC、runit 或 SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} 没有为 {unit} 保留日志, 也没有系统日志文件"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} 没有及时响应"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "没有 rc-service: 请安装 OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC 不是系统的服务管理器"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "这不是 Navigator 对服务执行的操作"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "不是服务名"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "状态: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "运行级别: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "脚本: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} 的设置, {path} 每次启动时读取。"
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "这里的设置优先于脚本自身的设置; 重启 {unit} 后生效。"
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path} 所做的设置:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "没有 sv: 请安装 runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit 不是系统的服务管理器"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "这里没有 runit 的服务目录"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: 访问被拒绝"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "自启动: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} 未启用: 请先启用"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "定义于 {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} 原样内容:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} 没有服务目录"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} 不读取设置文件, 因此编辑其 run 脚本: 软件包更新可能会替换它。"
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} 未在 {path} 中定义"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} 不是 Navigator 会删除的链接"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "日志写入 {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "没有 systemctl: 请安装 systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd 不是系统的服务管理器"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "这不是 Navigator 对单元执行的操作"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "不是单元名"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "像 ExecStart= 这样的列表设置, 先用单独一行 ExecStart= 清空。"
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} 已被屏蔽: 请先取消屏蔽"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} 没有可编辑的单元文件"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit} 的覆盖: 这里的设置优先于 {path}。"
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "没有 /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit 不是系统的服务管理器"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "不是服务脚本"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} 没有 status 操作"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} 不读取设置文件, 因此编辑其脚本: 软件包更新可能会替换它或就此询问。"
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "自动 (正在运行的那个)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- 从下次打开服务时起使用"

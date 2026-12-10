@@ -239,12 +239,3 @@ Kumpulan ini mewarnakan nama dalam panel; warna teks di dalam fail pada pemapar 
 - *Pilihan ssh shell jauh*: perkataan yang ditambah pada arahan `ssh` bagi setiap shell jauh.
 - *Beri tahu apabila operasi panjang selesai tanpa diawasi*: cara desktop diberitahu bahawa operasi yang panjang
   telah tamat semasa terminal berada di latar belakang.
-
-## Alat
-
-![Kotak Tetapan pada halaman Alat: fail identiti age, dan kekerapan senarai proses, perkhidmatan dan pemantau sistem membaca](shots/settings-tools.svg)
-
-- *Senarai proses dibaca setiap*, *Perkhidmatan dibaca setiap*, *Pemantau sistem dibaca setiap*: kekerapan
-  tetingkap itu disegarkan.
-- *Pengurus perkhidmatan*: pengurus perkhidmatan mana yang dihubungi oleh tetingkap Perkhidmatan.
-- *Baris jurnal awal di F3*: berapa banyak log perkhidmatan yang dibuka oleh `F3` pada mulanya.

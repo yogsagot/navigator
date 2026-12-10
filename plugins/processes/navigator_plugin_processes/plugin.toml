@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "processes"
+name = "Processes"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_processes:ProcessesPlugin"
+description = "Utilities > Plugins > Process list (sort, filter, tree, signals) and System monitor (processors, memory, temperatures, fans), read from /proc and /sys."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/processes"
+license = "MIT"
+category = "system"
+tags = ["processes", "top", "htop", "kill", "monitor", "cpu", "memory", "sensors"]
+
+# What "remove with its data" deletes: its settings ([plugin_processes]) and any keys rebound in its windows.
+[data]
+settings = true
+tables = false
+keybindings = true

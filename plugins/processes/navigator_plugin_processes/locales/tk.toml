@@ -1,0 +1,200 @@
+[meta]
+name = "Türkmençe"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Ulgam monitory"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Ýat"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Datçikler"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~M~onitor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Prosessorlar, ýat we datçikler"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Täzeden ~o~ka"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Prosesler sanawy"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~S~üzgüç"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Buýrugynda, adynda, ulanyjysynda ýa-da PID-inde şu bar prosesleri görkezmek"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Süzgüji arassalamak"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Diňe ~m~eniňkiler"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Diňe öz prosesleriňiz"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~A~gaç"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Her proses öz ene prosesiniň aşagynda"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "S~i~gnal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~P~ozmak"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~J~ikme-jiklikler"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "P~r~osesler"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Işleýän prosesleri tertiplemek, gözlemek we olara signal ibermek"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "PID ~b~oýunça tertiplemek"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "~U~lanyjy boýunça tertiplemek"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Ý~a~gdaý boýunça tertiplemek"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "~C~PU ýüki boýunça tertiplemek"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ýat boýunça ~t~ertiplemek"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Buý~r~uk boýunça tertiplemek"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "A~g~aç"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Diňe ~m~eniňkiler"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Buýrugynda, adynda, ulanyjysynda ýa-da PID-inde ýazylan zat bar prosesleri görkezmek"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~J~ikme-jiklikler..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "S~i~gnal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~Ö~ldürmek..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rosesler sanawy okaýar, her"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekunt (0: diňe Ctrl+R bilen)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~U~lgam monitory okaýar, her"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Prosessorlary okamak üçin /proc/stat ýok"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Prosesleri okamak üçin /proc ýok"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Prosesler sanawynyň setirleri"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~rosesler sanawy"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Işleýän prosesler: tertiplemek, birini görmek, oňa signal ibermek"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Ulgam ~m~onitory"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Her prosessoryň ýüklemesi, ýat we temperatura datçikleri, göni okalýar"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Prosesler"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Ulan."
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Ýagdaýy"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Buýruk"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Agaç"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Meniňki"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Süzgüç"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Öldürmek"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Jikme-jiklikler"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Wirtual"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swop"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{total}-dan {used}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Hemmesi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Kritiki temperatura ýetdi ýa-da geçdi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Ýokary temperatura ýetdi ýa-da geçdi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Ulanylýar: hemmesi, swopsuz ýene alyp boljagyny aýryp"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Programmalara wada berlen (Committed_AS) ýadronyň rugsat berýäninden (CommitLimit); ýat artykmaç berlende 100%-den geçip biler"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Ulanylan swop"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} aýl/min"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "ýokary {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritiki {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "ýok"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Ýagdaýy {state}, {threads} akym"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} proses, siziňki {mine}", "{count} proses, siziňki {mine}"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} prosesden {shown} süzgüje gabat gelýär", "{count} prosesden {shown} süzgüje gabat gelýär"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kursor hiç bir prosesde däl"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator ol prosese signal ibermeýär"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "{pid} ({name}) prosesinden gutarmagy soramalymy?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signal {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "{pid} ({name}) prosesine signal iberip bolmaýar: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Process {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "işleýär"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "ukuda"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "diske garaşýar"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "duruzylan"
+# navigator_plugin_processes/processes.py:55
+"traced" = "yzarlanýar"
+# navigator_plugin_processes/processes.py:55
+"dead" = "öli"
+# navigator_plugin_processes/processes.py:55
+"idle" = "boş"
+# navigator_plugin_processes/processes.py:55
+"parked" = "saklanýar"
+# navigator_plugin_processes/processes.py:56
+"paging" = "sahypalaýar"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Proses gutardy"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Process"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Ady"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programma"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Enesi"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Başlanan"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Akymlar"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Rezident"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Açyk faýllar"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Gurşaw"

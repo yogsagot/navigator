@@ -1867,8 +1867,6 @@ flag = "HU"
 "Which files the panels show in which colour" = "Mely fájlokat mutatják a panelek milyen színnel"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Távoli kapcsolatok: keep-alive, időkorlátok, tétlen kapcsolatok és módosított fájlok"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "A titkosítás azonosítófájljai, és milyen gyakran olvasnak újra az Eszközök ablakai"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Rendszer"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "HU"
 "Highlight" = "Kiemelés"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Kommunikáció"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Eszközök"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Indulási beállítások"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "HU"
 "Keep root open ~w~hile idle" = "Root nyitva marad tét~l~enül"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "perc (0: minden alkalommal)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~F~olyamatlista frissítése:"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "másodperc (0: csak Ctrl+R-re)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Szolgáltatás~k~ezelő"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "~S~zolgáltatások frissítése:"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3 által mutatott ~n~aplósorok"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~R~endszerfigyelő frissítése:"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "Az F3 megjeleníti"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "HU"
 "Calculator, calendar, remote links, the user menu and histories" = "Számológép, naptár, távoli kapcsolatok, a felhasználói menü és az előzmények"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~R~endszerinformáció"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~F~olyamatlista"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "A futó folyamatok: rendezés, egy megtekintése, jelzés küldése"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "S~z~olgáltatások"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "A rendszer szolgáltatásai: indítás, leállítás, engedélyezés, naplójuk követése"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Re~n~dszerfigyelő"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Minden processzor terhelése, a memória és a hőmérséklet-érzékelők, élőben"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Na~p~tár"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "HU"
 "Bring back the progress box of a copy or an erase running in the background" = "A háttérben futó másolás vagy törlés folyamatmezőjének visszahozása"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menüparaméterek"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Rendszerfigyelő"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Memória"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Érzékelők"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~F~igyelő"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "A processzorok, a memória és az érzékelők"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Folyamatlista"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Csak azok a folyamatok, amelyek parancsa, neve, felhasználója vagy PID-je ezt tartalmazza"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "~C~sak a sajátok"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Csak a saját folyamatai"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Minden folyamat a szülője alatt"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~J~elzés"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~R~észletek"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "F~o~lyamatok"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "A futó folyamatok rendezése, keresése és jelzések küldése"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Rendezés ~P~ID szerint"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "R~e~ndezés felhasználó szerint"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Rendezés ~á~llapot szerint"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Rendezés CPU-~t~erhelés szerint"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Rendezés ~m~emória szerint"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Re~n~dezés parancs szerint"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "~F~a"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Csak a s~a~játok"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Csak azok a folyamatok, amelyek parancsa, neve, felhasználója vagy PID-je a beírtat tartalmazza"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~R~észletek..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~J~elzés..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~L~elövés..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Szolgáltatások"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Csak azok az egységek, amelyek neve vagy leírása ezt tartalmazza"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "Sa~j~át"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "A saját szolgáltatáskezelője egységei (systemctl --user), nem a rendszeréi"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~M~ind"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Időzítők, socketek, csatolások és a többi is, nem csak szolgáltatások"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "In~d~ít"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~L~eállít"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "N~a~pló"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "A rendszer szolgáltatásainak indítása, leállítása, engedélyezése és követése"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Rendezés ~n~év szerint"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Rendezés ~á~llapot szerint"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Rendezés ~i~ndulás szerint"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Rendez~é~s leírás szerint"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "~F~elhasználói egységek"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Csak azok az egységek, amelyek neve vagy leírása a beírtat tartalmazza"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Az egység naplója a megjelenítőben, a végét követve"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Egységfájl szerkesztése"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Az egység fájlja a szerkesztőben, csomagé drop-in felülbírálással; mentéskor a systemd újraolvassa az egységfájlokat"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Rés~z~letek..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Újraindítás"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Új~r~atöltés"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Leá~l~lítás..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~E~ngedélyezés"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Rendszerindításkor indul, vagy bejelentkezéskor egy felhasználói egységnél"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "~T~iltás"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Már nem indul rendszerindításkor"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "Masz~k~olás..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Soha nem indul, még egy másik egység által sem"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Maszk fel~o~ldása"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Rendszerinformáció"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "HU"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Nincs elég memória a művelet befejezéséhez."
-# navigator/lib/system/processes.py:54
-"running" = "fut"
-# navigator/lib/system/processes.py:54
-"sleeping" = "alszik"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "lemezre vár"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombi"
-# navigator/lib/system/processes.py:55
-"stopped" = "leállítva"
-# navigator/lib/system/processes.py:55
-"traced" = "nyomkövetve"
-# navigator/lib/system/processes.py:55
-"dead" = "halott"
-# navigator/lib/system/processes.py:55
-"idle" = "tétlen"
-# navigator/lib/system/processes.py:55
-"parked" = "parkolt"
-# navigator/lib/system/processes.py:56
-"paging" = "lapozás"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "A folyamat véget ért"
-# navigator/lib/system/processes.py:401
-"Process" = "Folyamat"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Név"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Parancs"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Program"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Állapot"
-# navigator/lib/system/processes.py:408
-"Parent" = "Szülő"
-# navigator/lib/system/processes.py:409
-"Started" = "Indítva"
-# navigator/lib/system/processes.py:410
-"Threads" = "Szálak"
-# navigator/lib/system/processes.py:411
-"Nice" = "Prioritás"
-# navigator/lib/system/processes.py:412
-"Resident" = "Rezidens"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtuális"
-# navigator/lib/system/processes.py:414
-"Open files" = "Nyitott fájlok"
-# navigator/lib/system/processes.py:415
-"Environment" = "Környezet"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "ismeretlen típus"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "HU"
 "none, statically linked" = "nincs, statikusan linkelve"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "nincs"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Itt nem fut a Navigator által ismert szolgáltatáskezelő: systemd, OpenRC, runit vagy SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "A(z) {manager} nem vezet naplót a(z) {unit} egységről, és nincs rendszernaplófájl"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "A(z) {name} nem válaszolt időben"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Nincs rc-service: telepítse az OpenRC-t"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "Az OpenRC nem a rendszer szolgáltatáskezelője"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Állapot: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Futási szintek: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Szkript: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "A(z) {unit} beállításai, amelyeket a(z) {path} minden induláskor beolvas."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Az itt tett beállítás felülírja a szkriptét; indítsa újra a(z) {unit} egységet, hogy érvényes legyen."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "A(z) {path} által tett beállítások:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Nincs sv: telepítse a runitot"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "A runit nem a rendszer szolgáltatáskezelője"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "A runitnak itt nincs szolgáltatáskönyvtára"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: hozzáférés megtagadva"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Indulás: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "A(z) {unit} nincs engedélyezve: előbb engedélyezze"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Megadva itt: {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "A(z) {path}, ahogy van:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "A(z) {unit} egységnek nincs szolgáltatáskönyvtára"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "A(z) {unit} nem olvas beállítási fájlt, ezért a futtató szkriptje szerkesztődik: a csomagja frissítése lecserélheti."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "A(z) {unit} nincs megadva itt: {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "A(z) {path} nem olyan hivatkozás, amelyet a Navigator eltávolít"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Napló ide: {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Nincs systemctl: telepítse a systemd-t"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "A systemd nem a rendszer szolgáltatáskezelője"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Nem olyasmi, amit a Navigator egy egységgel tesz"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Nem egységnév"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Egy listás beállítás, mint az ExecStart=, előbb egy saját sorral ürül, egyedül az ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "A(z) {unit} maszkolva van: előbb oldja fel a maszkot"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "A(z) {unit} egységnek nincs szerkeszthető egységfájlja"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Felülbírálás a(z) {unit} számára: az itt megadott felülírja ezt: {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Nincs /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "A SysVinit nem a rendszer szolgáltatáskezelője"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Nem szolgáltatás szkriptje"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "A(z) {path} fájlnak nincs status művelete"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "A(z) {unit} nem olvas beállítási fájlt, ezért a szkriptje szerkesztődik: a csomagja frissítése lecserélheti vagy rákérdezhet."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Géptípus"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "HU"
 "File > Encoding > Convert text (not DN's)" = "Fájl > Kódolás > Szöveg átalakítása (nem a DN-ből)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Könyvtárak összehasonlítása > Szinkronizálás (nem a DN-ből)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Eszközök > Folyamatlista (nem a DN-ből)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Eszközök > Szolgáltatások (nem a DN-ből)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Eszközök > Rendszerfigyelő (nem a DN-ből)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Beállítások > Konfiguráció > Kommunikáció (a DN cmSetupModem-je)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "HU"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "A képernyővédők, amelyek váltakoznak, amikor a képernyő pihen; az Eltávolít kiveszi a kurzornál lévőt"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Minden képernyővédő; a Hozzáad a kurzornál lévőt a kijelöltek közé teszi"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automatikus (a futó)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- a Szolgáltatások következő megnyitásától használva"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Kar.: {char} Dec: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "HU"
 "Unmount" = "Levál"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Kiad"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Folyamatok"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Sajátok"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Jelzés"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Lelő"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Részlet"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Leállít"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Újratölt"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Engedélyez"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Tilt"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Maszkol"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Feloldás"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Indulás"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Leírás"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "HU"
 "The same keys again stop it" = "Ugyanezek a billentyűk újra leállítják"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Billentyűk rögzítése a(z) {slot}. makróba"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} / {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "A kritikus hőmérsékleten vagy afölött"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "A magas hőmérsékleten vagy afölött"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Használatban: mind, kivéve ami még lapozás nélkül megkapható"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "A programoknak ígért (Committed_AS) abból, amit a kernel enged (CommitLimit); túllépheti a 100%-ot, ha a memória túlfoglalt"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Használt swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} f/p"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "magas {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritikus {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Állapot: {state}, {threads} szál"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} folyamat, {mine} saját", "{count} folyamat, {mine} saját"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown}/{count} folyamat illik a szűrőre", "{shown}/{count} folyamat illik a szűrőre"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "A kurzor nincs folyamaton"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Megkéri a(z) {pid} ({name}) folyamatot a befejezésre?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Jelzés ennek: {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Nem küldhető jelzés a(z) {pid} ({name}) folyamatnak: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "{pid} folyamat"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "HU"
 "Click, or {menu}, to close it now" = "Kattintson, vagy {menu}, a bezárásához most"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "~R~oot-hozzáférés bezárása"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Egység"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Szolgáltatás"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Napló: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Napló: {unit} (sorai itt: {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Napló: {unit} ({path}, név alapján)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Napló: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "A(z) {unit} teljes naplóját csak a root és a systemd-journal csoport olvassa: Önként csak a saját sorai látszanak."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Csak a root olvassa a(z) {path} fájlt, ahol a(z) {unit} naplója van."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown}/{count} egység illik a szűrőre", "{shown}/{count} egység illik a szűrőre"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} egység, {running} fut, {failed} sikertelen", "{count} egység, {running} fut, {failed} sikertelen"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Nem olyasmi, amit a(z) {manager} tesz"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "A kurzor nincs egységen"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "A(z) {unit} a csomagé: felülbírálva itt: {path}, amelyet csak a root hozhat létre."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Újraindítja most a(z) {unit} egységet, hogy beolvassa az új beállításait?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Leállítja: {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Maszkolja: {unit}? Egyáltalán nem indul, amíg a maszk fel nem oldódik."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Nem sikerült ({verb}): {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Szolgáltatások ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; az állapotokhoz root kell: a Ctrl+R rootként olvassa"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Csak a root olvassa, futnak-e a(z) {manager} engedélyezett szolgáltatásai."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; állapotok rootként olvasva ekkor: {time}, a Ctrl+R újraolvassa"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "A(z) {unit} fájlja mentve, de a systemd nem utasítható az újraolvasására: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Gépeljen a szűréshez"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "HU"
 "A command is still running" = "Egy parancs még fut"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Csak egy szerkesztőnek vannak nézetei"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Nincs /proc a folyamatok olvasásához"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Nincs /proc/stat a processzorok olvasásához"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Nincs nyitott root-hozzáférés"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "HU"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Kötetek ablak"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Folyamatlista sorai"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Szolgáltatások sorai"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Szinkronizálási ablak"
 # navigator/lib/config/keybindings.py
 "Trees" = "Fák"
@@ -6757,16 +6381,6 @@ flag = "HU"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "A pontosan egy óra eltérésű idők azonosak, ahogy a nyári időszámítás hagyja őket"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "A jobb oldal a bal másolata lesz: ami csak rajta van, törlődik"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Másodpercek a folyamatlista olvasásai között, amíg nyitva van; 0 csak Ctrl+R-re olvas"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "A szolgáltatáskezelő, amellyel a Szolgáltatások dolgozik: auto (a futó), systemd, openrc, runit vagy sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Másodpercek az egységek olvasásai között, amíg a Szolgáltatások nyitva van; 0 csak Ctrl+R-re olvas"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Egy egység utolsó naplósorai közül hányat mutat az F3 a követés előtt"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Másodpercek a rendszerfigyelő olvasásai között, amíg nyitva van; 0 csak Ctrl+R-re olvas"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Másodpercek a kiszolgálónak küldött keep-alive üzenetek között; 0 egyet sem küld"
 # navigator/settings.py

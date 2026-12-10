@@ -236,12 +236,3 @@ w `highlight.ini` ([Podświetlanie składni](editor.md#podświetlanie-składni))
 - *Opcje ssh zdalnej powłoki*: słowa dodawane do polecenia `ssh` każdej zdalnej powłoki.
 - *Powiadamiaj o końcu długiej operacji bez nadzoru*: jak pulpit jest powiadamiany, że długa operacja się
   zakończyła, gdy terminal był w tle.
-
-## Narzędzia
-
-![Okno Ustawienia na stronie Narzędzia: pliki tożsamości age oraz jak często odświeżają się lista procesów, usługi i monitor systemu](shots/settings-tools.svg)
-
-- *Lista procesów odświeżana co*, *Usługi odświeżane co*, *Monitor systemu odświeżany co*: jak często te okna się
-  odświeżają.
-- *Menedżer usług*: z którym menedżerem usług rozmawia okno Usługi.
-- *Wiersze dziennika w F3*: jaką część dziennika usługi otwiera `F3`.

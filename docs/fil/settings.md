@@ -243,12 +243,3 @@ file sa viewer at editor ay itinatakda sa `highlight.ini` ([Syntax highlighting]
 - *Mga opsyon ng ssh ng remote shell*: mga salitang idinadagdag sa `ssh` command ng bawat remote shell.
 - *Abisuhan kapag natapos nang walang nanonood ang mahabang operasyon*: kung paano sasabihan ang desktop na natapos
   na ang mahabang operasyon habang nasa background ang terminal.
-
-## Mga tool
-
-![Ang Settings box sa pahina nitong Mga tool: ang mga identity file ng age, at kung gaano kadalas bumabasa ang process list, mga service at system monitor](shots/settings-tools.svg)
-
-- *Process list bawat*, *Mga service bawat*, *System monitor bawat*: gaano kadalas nagre-refresh ang mga window na
-  iyon.
-- *Service manager*: aling service manager ang kinakausap ng Services window.
-- *Unang linya ng journal sa F3*: gaano karami sa log ng isang service ang binubuksan ng `F3`.

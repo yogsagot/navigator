@@ -1,0 +1,254 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Szolgáltatások"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "Sz~ű~rő"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Csak azok az egységek, amelyek neve vagy leírása ezt tartalmazza"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "A szűrő törlése"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "Sa~j~át"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "A saját szolgáltatáskezelője egységei (systemctl --user), nem a rendszeréi"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~M~ind"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Időzítők, socketek, csatolások és a többi is, nem csak szolgáltatások"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "In~d~ít"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~L~eállít"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "N~a~pló"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~S~zerk."
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "S~z~olgáltatások"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "A rendszer szolgáltatásainak indítása, leállítása, engedélyezése és követése"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Friss~í~tés"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Rendezés ~n~év szerint"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Rendezés ~á~llapot szerint"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Rendezés ~i~ndulás szerint"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Rendez~é~s leírás szerint"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "~F~elhasználói egységek"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Csak azok az egységek, amelyek neve vagy leírása a beírtat tartalmazza"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Az egység naplója a megjelenítőben, a végét követve"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Egységfájl szerkesztése"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Az egység fájlja a szerkesztőben, csomagé drop-in felülbírálással; mentéskor a systemd újraolvassa az egységfájlokat"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Rés~z~letek..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Újraindítás"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Új~r~atöltés"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Leá~l~lítás..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "~E~ngedélyezés"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Rendszerindításkor indul, vagy bejelentkezéskor egy felhasználói egységnél"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "~T~iltás"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Már nem indul rendszerindításkor"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "Masz~k~olás..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Soha nem indul, még egy másik egység által sem"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Maszk fel~o~ldása"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Szolgáltatás~k~ezelő"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~S~zolgáltatások frissítése:"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "másodperc (0: csak Ctrl+R-re)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 által mutatott ~n~aplósorok"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "A rendszer szolgáltatásai: indítás, leállítás, engedélyezés, naplójuk követése"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Szolgáltatások sorai"
+# navigator_plugin_services/commands.py:29
+"Start" = "Kezdet"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Leállít"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Újratölt"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Engedélyez"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Tilt"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Maszkol"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Feloldás"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Napló"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Szerk."
+# navigator_plugin_services/commands.py:97
+"Details" = "Részlet"
+# navigator_plugin_services/commands.py:103
+"User" = "Felhasználó"
+# navigator_plugin_services/commands.py:109
+"All" = "Mind"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Szűrő"
+# navigator_plugin_services/commands.py:121
+"Name" = "Név"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Állapot"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Indulás"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Leírás"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Egység"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Szolgáltatás"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Napló: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Napló: {unit} (sorai itt: {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Napló: {unit} ({path}, név alapján)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Napló: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "A(z) {unit} teljes naplóját csak a root és a systemd-journal csoport olvassa: Önként csak a saját sorai látszanak."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Csak a root olvassa a(z) {path} fájlt, ahol a(z) {unit} naplója van."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown}/{count} egység illik a szűrőre", "{shown}/{count} egység illik a szűrőre"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} egység, {running} fut, {failed} sikertelen", "{count} egység, {running} fut, {failed} sikertelen"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Nem olyasmi, amit a(z) {manager} tesz"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "A kurzor nincs egységen"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "A(z) {unit} a csomagé: felülbírálva itt: {path}, amelyet csak a root hozhat létre."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Újraindítja most a(z) {unit} egységet, hogy beolvassa az új beállításait?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Leállítja: {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Maszkolja: {unit}? Egyáltalán nem indul, amíg a maszk fel nem oldódik."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Nem sikerült ({verb}): {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Szolgáltatások ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; az állapotokhoz root kell: a Ctrl+R rootként olvassa"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Csak a root olvassa, futnak-e a(z) {manager} engedélyezett szolgáltatásai."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; állapotok rootként olvasva ekkor: {time}, a Ctrl+R újraolvassa"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "A(z) {unit} fájlja mentve, de a systemd nem utasítható az újraolvasására: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Itt nem fut a Navigator által ismert szolgáltatáskezelő: systemd, OpenRC, runit vagy SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "A(z) {manager} nem vezet naplót a(z) {unit} egységről, és nincs rendszernaplófájl"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "A(z) {name} nem válaszolt időben"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Nincs rc-service: telepítse az OpenRC-t"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "Az OpenRC nem a rendszer szolgáltatáskezelője"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Nem olyasmi, amit a Navigator egy szolgáltatással tesz"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Nem szolgáltatásnév"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Állapot: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Futási szintek: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Szkript: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "A(z) {unit} beállításai, amelyeket a(z) {path} minden induláskor beolvas."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Az itt tett beállítás felülírja a szkriptét; indítsa újra a(z) {unit} egységet, hogy érvényes legyen."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "A(z) {path} által tett beállítások:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Nincs sv: telepítse a runitot"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "A runit nem a rendszer szolgáltatáskezelője"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "A runitnak itt nincs szolgáltatáskönyvtára"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: hozzáférés megtagadva"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Indulás: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "A(z) {unit} nincs engedélyezve: előbb engedélyezze"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Megadva itt: {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "A(z) {path}, ahogy van:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "A(z) {unit} egységnek nincs szolgáltatáskönyvtára"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "A(z) {unit} nem olvas beállítási fájlt, ezért a futtató szkriptje szerkesztődik: a csomagja frissítése lecserélheti."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "A(z) {unit} nincs megadva itt: {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "A(z) {path} nem olyan hivatkozás, amelyet a Navigator eltávolít"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Napló ide: {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Nincs systemctl: telepítse a systemd-t"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "A systemd nem a rendszer szolgáltatáskezelője"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Nem olyasmi, amit a Navigator egy egységgel tesz"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Nem egységnév"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Egy listás beállítás, mint az ExecStart=, előbb egy saját sorral ürül, egyedül az ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "A(z) {unit} maszkolva van: előbb oldja fel a maszkot"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "A(z) {unit} egységnek nincs szerkeszthető egységfájlja"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Felülbírálás a(z) {unit} számára: az itt megadott felülírja ezt: {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Nincs /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "A SysVinit nem a rendszer szolgáltatáskezelője"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Nem szolgáltatás szkriptje"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "A(z) {path} fájlnak nincs status művelete"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "A(z) {unit} nem olvas beállítási fájlt, ezért a szkriptje szerkesztődik: a csomagja frissítése lecserélheti vagy rákérdezhet."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automatikus (a futó)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- a Szolgáltatások következő megnyitásától használva"

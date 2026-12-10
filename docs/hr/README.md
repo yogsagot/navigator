@@ -68,7 +68,7 @@ Rad s Navigatorom:
 Alati:
 
 - [Kalkulator](calculator.md): njegova četiri lica, izrazi i tipke
-- [Alati](utilities.md): popis procesa, usluge, nadzor sustava, okolina, podaci o sustavu, kalendar, tablica
+- [Alati](utilities.md): okolina, podaci o sustavu, kalendar, tablica
   znakova, SmartPad, sistemski izbornik
 - [Igra](game.md): njezine tipke, deset najboljih, njezine postavke
 

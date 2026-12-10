@@ -1,0 +1,254 @@
+[meta]
+name = "Latgaļu volūda"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Pakolpuojumi"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~iltrs"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Ruodeit viņ vīneibys, kurim nūsaukumā voi aprakstā ir itys"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Nūteireit filtru"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~S~ovi"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Jiusu poša pakolpuojumu puorvaldnīka vīneibys (systemctl --user), a na sistemys"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~V~ysi"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Ari taimeri, ligzdys, montejumi i cyti, na viņ pakolpuojumi"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Pala~i~st"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~A~ptureit"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~Ž~urnals"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~L~obuot"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Pakolpuo~j~umi"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Palaist, aptureit, īslēgt sistemys pakolpuojumus i sekuot jim"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~P~uorlaseit"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Kuortuot piec ~n~ūsaukuma"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "K~u~ortuot piec stuovūkļa"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Kuortuot piec palai~š~onys vaida"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Kuortuot piec ~a~praksta"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Lī~t~uotuoja vīneibys"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Ruodeit viņ vīneibys, kurim nūsaukumā voi aprakstā ir īraksteitais"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Vīneibys žurnals skotuojā, sekojūt juo beigom"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Lobuot vīneibys failu"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Vīneibys fails redaktorā, pakotnis fails — ar papyldynuojumu override; piec saglobuošonys systemd puorlosa vīneibu failus"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Sī~k~uok..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Puorstartēt"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Puorluo~d~ēt"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Aptu~r~eit..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Īsl~ē~gt"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Palaists suoknejūt voi, lītuotuoja vīneibai, pīsasokūt"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Atslē~g~t"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Vairs nateik palaists suoknejūt"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~askēt..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Nikod nateik palaists, pat na nu cytys vīneibys"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Nū~j~imt masku"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Servisu puo~r~valdnīks"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "S~e~rvisi lasa ik"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "sekundis (0: viņ ar Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "~Ž~urnala rindys, kurys F3 ruoda"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Sistemys pakolpuojumi: palaist, aptureit, īslēgt, sekuot jūs žurnalam"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Pakolpuojumu rindys"
+# navigator_plugin_services/commands.py:29
+"Start" = "Suoks"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Aptureit"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Puorluodēt"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Īslēgt"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Atslēgt"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Maskēt"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Nūjimt masku"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Žurnals"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Lob."
+# navigator_plugin_services/commands.py:97
+"Details" = "Detaļys"
+# navigator_plugin_services/commands.py:103
+"User" = "Līt."
+# navigator_plugin_services/commands.py:109
+"All" = "Vysi"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filtrs"
+# navigator_plugin_services/commands.py:121
+"Name" = "Vuords"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Stuovūklis"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Palaišona"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Apraksts"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Vīneiba"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Pakolpuojums"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Žurnals: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Žurnals: {unit} (juo rindys failā {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Žurnals: {unit} ({path}, atrosts piec nūsaukuma)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Žurnals: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Vysu {unit} žurnalu lasa viņ root i grupa systemd-journal: jiusu vuordā radzamys viņ jiusu rindys."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Viņ root lasa {path}, kur ir {unit} žurnals."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} nu {count} vīneibys atbylst filtram", "{shown} nu {count} vīneibom atbylst filtram", "{shown} nu {count} vīneibom atbylst filtram"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} vīneiba, dorbojās {running}, klaidys {failed}", "{count} vīneibys, dorbojās {running}, klaidys {failed}", "{count} vīneibu, dorbojās {running}, klaidys {failed}"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} tū nadora"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Kursors nav iz vīneibys"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} pīdar pakotnei: jū papyldynoj mapē {path}, kū var izveiduot viņ root."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Puorstartēt {unit} tagad, kab tys nūlosa jaunūs īstatejumus?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Aptureit {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Maskēt {unit}? Jei natiks palaista vyspuor, kolīdz maska tiks nūjimta."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Naizadeve {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Pakolpuojumi ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; stuovūkļim vajag root: Ctrl+R jūs nūlosa kai root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Viņ root redz, voi {manager} īslāgtī pakolpuojumi dorbojās."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; stuovūkli nūlaseiti kai root plkst. {time}, Ctrl+R jūs nūlosa vēļreiz"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} fails ir saglobuots, a systemd navar lyka jū puorlaseit: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Ite nadorbojās nivīns Navigator zynoms pakolpuojumu puorvaldnīks: systemd, OpenRC, runit voi SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} navada žurnala vīneibai {unit}, i sistemys žurnala faila nav"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} naatbiļdēja laikā"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Nav rc-service: instalejit OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC nav sistemys pakolpuojumu puorvaldnīks"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator tū nadora ar servisim"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Tys nav servisa nūsaukums"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Stuovūklis: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Izpildleimeni: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skripts: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} īstatejumi, kurus {path} nūlasa kotrā palaišonā."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Ite īstateitais ir svareiguoks par poša skripta īstatejumim; puorstartejit {unit}, kab tys stuotūs spākā."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Īstatejumi, kurus nūsoka {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Nav sv: instalejit runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit nav sistemys pakolpuojumu puorvaldnīks"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit ite nav pakolpuojumu mapis"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: pīkļuve līgta"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Palaišona: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} nav īslāgts: pyrmuok īslēdzit jū"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Defināts mapē {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path}, kaids tys ir:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} nav pakolpuojuma mapis"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} nalasa īstatejumu failu, tuopēc teik lobuots juo run skripts: pakotnis atjaunynuojums var jū aizstuot."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} nav defināts mapē {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} nav saite, kū Navigator nūjem"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Žurnals mapē {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Nav systemctl: instalejit systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd nav sistemys pakolpuojumu puorvaldnīks"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator tū nadora ar vīneibom"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Tys nav vīneibys nūsaukums"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Saroksta īstatejumu, pīmāram, ExecStart=, pyrmuok iztukšoj ar atseviškū rindu ExecStart= bez vierteibys."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} ir maskāta: pyrmuok nūjemit masku"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} nav vīneibys faila, kū lobuot"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Papyldynuojums vīneibai {unit}: ite īstateitais ir svareiguoks par {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Nav /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit nav sistemys pakolpuojumu puorvaldnīks"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Tys nav servisa skripts"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} nav darbeibys status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} nalasa īstatejumu failu, tuopēc teik lobuots juo skripts: pakotnis atjaunynuojums var jū aizstuot voi par jū vaicuot."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automatiski (tys, kas dorbojās)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- lītoj nu nuokamuos Servisu attaiseišonys"

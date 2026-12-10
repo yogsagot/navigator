@@ -1,0 +1,200 @@
+[meta]
+name = "Latgaļu volūda"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Sistemys monitors"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Atmiņa"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Sensori"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~M~onitors"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Procesori, atmiņa i sensori"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~P~uorlaseit"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Procesu saroksts"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~iltrs"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Ruodeit viņ procesus, kurim komandā, nūsaukumā, lītuotuojā voi PID ir itys teksts"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Nūteireit filtru"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Viņ ~m~ani"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Viņ jiusu procesi"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "K~ū~ks"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Kotrs process zam sova vacuoka"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~ignals"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~D~zēst"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "D~e~taļys"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rocesi"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Kuortuot, meklēt i syuteit signalus struoduojūšim procesim"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Kuortuot piec P~I~D"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Kuortuot piec ~l~ītuotuoja"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Ku~o~rtuot piec stuovūkļa"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Kuortuot piec CP~U~ slūdzis"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Kuortuot piec ~a~tmiņys"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Kuortuot piec ~k~omandys"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "K~ū~ks"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Viņ ~m~ani"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Ruodeit viņ procesus, kurim komandā, nūsaukumā, lītuotuojā voi PID ir īvadeitais teksts"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "D~e~taļys..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "Si~g~nals..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~B~eigt..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rocesu saroksts lasa ik"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekundis (0: viņ ar Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Sistemys ~m~onitors lasa ik"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Nav /proc/stat, nu kuo nūlaseit procesorus"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Nav /proc, nu kuo nūlaseit procesus"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Procesu saroksta rindys"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~rocesu saroksts"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Struoduojūši procesi: kuortuot, apsavērt, nūsyuteit signalu"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Sistemys m~o~nitors"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Kotra procesora nūslūdze, atmiņa i temperaturys sensori, nūlaseiti tīšsaistē"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Procesi"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Līt."
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Stuovūklis"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Komanda"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Kūks"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Mani"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filtrs"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signals"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Beigt"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Detaļys"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtualuo"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Mejvīta"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} nu {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Vysi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Sasnāguse voi puorsnāguse kritiskū temperaturu"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Sasnāguse voi puorsnāguse augstū temperaturu"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Izlītuota: vysa, atskaitūt tū, kū vēļ var dabuot bez mejvītys"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Programom apsūleituo (Committed_AS) nu kūdula atļautuos (CommitLimit); puorsaistūt atmiņu, var puorsnēgt 100%"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Izlītuotuo mejvīta"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} apgr./min"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "augsta {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritiska {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "nav"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Stuovūklis {state}, {threads} pavadīni"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} process, {mine} jiusu", "{count} procesi, {mine} jiusu", "{count} procesu, {mine} jiusu"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["Filtram atbylst {shown} nu {count} procesa", "Filtram atbylst {shown} nu {count} procesim", "Filtram atbylst {shown} nu {count} procesim"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kursors nav iz procesa"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator itam procesam signalus nasyuta"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Lyugt procesam {pid} ({name}) beigt dorbu?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signals {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Navar nūsyuteit signalu procesam {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Process {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "dorbojās"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "guļ"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "gaida disku"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombejs"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "aptureits"
+# navigator_plugin_processes/processes.py:55
+"traced" = "izsekuots"
+# navigator_plugin_processes/processes.py:55
+"dead" = "nūmiers"
+# navigator_plugin_processes/processes.py:55
+"idle" = "dīkstuovē"
+# navigator_plugin_processes/processes.py:55
+"parked" = "nūlykts"
+# navigator_plugin_processes/processes.py:56
+"paging" = "lopoj"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Process ir beidzīs"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Process"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Vuords"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programa"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Vacuoks"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Suokts"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Pavadīni"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Prioritate"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Rezidentuo"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Attaiseitī faili"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Vide"

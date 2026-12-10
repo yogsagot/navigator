@@ -2,6 +2,13 @@
 name: navigator-monitor
 description: Utilities > System monitor, a departure from DN (DOS had one processor and nothing to measure it by) -- navigator/lib/system/monitor.py (cpu_times and CpuSampler's per-processor busy %, frequencies from cpufreq or cpuinfo, memory with the commit charge as Virtual, sensors from /sys/class/hwmon with the thermal-zone fallback, Snapshot.shape, Monitor, short_size), the meters (CpuMeters with cpu_layout's columns, MemoryMeters, SensorList), MonitorWindow (the natural size, refitting only while the rectangle is its own, the heights the boxes share), and [monitor] refresh. Use when changing the system monitor or reading another figure from /proc or /sys for it.
 ---
+## Now the `processes` plugin (2026-12-10)
+
+**The System monitor (with the Process list) moved out of Navigator into `plugins/processes/navigator_plugin_processes/`**: the paths below that name
+`navigator/lib/system/...` or `navigator/widgets/shell/...` for it are the plugin's `monitor.py, monitor_window/, monitor_meters/` now, and its
+settings are `[plugin_processes]` on its own Options > Settings page (Navigator's *Tools* page is gone). It is listed under
+Utilities > *Plugins* (a stand-alone departure window). Its interval is `[plugin_processes] monitor_refresh`.
+
 
 # System monitor
 

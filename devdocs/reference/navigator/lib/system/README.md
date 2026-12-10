@@ -22,14 +22,12 @@ The host system: the subshell, worker threads, disks, memory, printing.
 - [`kio`](kio.md) -- KDE's KIO and Solid, through their commands.
 - [`mediainfo`](mediainfo.md) -- What Ctrl+L's *Current file* says of a media file or a PDF: a departure, DOS Navigator's `TDiskInfo` described the directory alone.
 - [`memory`](memory.md) -- Whether a file fits in memory: DN's `MemAvail` check and `OutOfMemory`.
-- [`monitor`](monitor.md) -- Utilities > System monitor: the processors, the memory and the sensors, read live.
 - [`notify`](notify.md) -- Which way a desktop notification goes, as `[system] notifications` says.
 - [`printing`](printing.md) -- Printing: the system's spooler, where DOS Navigator had its own.
-- [`processes`](processes.md) -- Utilities > Process list's model: the running processes, read from `/proc`.
 - [`programinfo`](programinfo.md) -- What Ctrl+L's *Current file* says of a Linux program: a departure, DOS Navigator's `TDiskInfo` described the directory alone, and DOS had no ELF.
 - [`progress`](progress.md) -- Work on a thread, with a box that appears if it takes a while.
 - [`roothelper`](roothelper.md) -- The process that does a refused step as root: run under `sudo`/`pkexec`.
-- [`services`](services/README.md) -- Utilities > Services' model: the system's services, through its service manager.
+- [`rootservices`](rootservices/README.md) -- What the root helper does to services, as root: a closed list of managers, each with its closed list of verbs, on a name each checks -- Navigator's own copy of the services plugin's backends' root half ([`common`](rootservices/common.md), [`systemd`](rootservices/systemd.md), [`openrc`](rootservices/openrc.md), [`runit`](rootservices/runit.md), [`sysvinit`](rootservices/sysvinit.md)), so that the helper never imports a plugin's code.
 - [`subshell`](subshell.md) -- The shell behind the command line: one, long-lived, and its prompt held back.
 - [`sysinfo`](sysinfo.md) -- Utilities > System Information: DOS Navigator's `SystemInfo` (MEMINFO.PAS), read for Linux.
 - [`tempdir`](tempdir.md) -- Where Navigator puts its own temporary files: DN's `SwpDir`.

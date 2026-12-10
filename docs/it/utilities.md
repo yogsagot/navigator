@@ -1,54 +1,5 @@
 # Utilità
 
-## Elenco dei processi
-
-*Utilità > Elenco processi* mostra i processi in esecuzione.
-
-![La finestra Elenco processi: otto processi con il loro utente, stato, quota di CPU, memoria e comando](shots/process-list.svg)
-
-| Tasto | Cosa fa |
-|---|---|
-| Digitare, `F4` | Filtra l'elenco ai processi il cui comando, nome, utente o numero contiene il testo; `Esc` lo svuota |
-| `Ctrl+T` | Mostra i processi come albero di genitori e figli |
-| `Ctrl+H` | Mostra solo i tuoi processi |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Ordinano per numero, utente, stato, carico di CPU, memoria, comando |
-| `Left`, `Right` | Scorrono i comandi lunghi |
-| `F3` | Mostra i dettagli di un processo |
-| `F7` | Invia un segnale a tua scelta |
-| `F8`, `Del` | Terminano il processo, dopo averlo chiesto |
-| `Ctrl+R` | Rilegge l'elenco |
-
-Un clic sul titolo di una colonna ordina in base a essa. Quando un segnale viene rifiutato per mancanza di permessi
-ti viene offerto di inviarlo come root.
-
-## Servizi
-
-*Utilità > Servizi* elenca i servizi del sistema e li controlla, tramite systemd, OpenRC, runit o SysVinit.
-
-![La finestra Servizi: sette unità con il loro stato e se partono all'avvio](shots/services.svg)
-
-| Tasto | Cosa fa |
-|---|---|
-| `Enter` | Mostra i dettagli di un servizio |
-| `F3` | Mostra il suo log, e lo segue |
-| `F4` | Modifica la sua configurazione |
-| `F5`, `F6`, `F7` | Avviano, riavviano, ricaricano |
-| `F8`, `Del` | Arrestano, dopo averlo chiesto |
-| `Ctrl+E`, `Ctrl+D` | Abilitano e disabilitano l'avvio al boot |
-| `Ctrl+U` | Mostra i tuoi servizi |
-| `Ctrl+A` | Mostra le unità di ogni tipo |
-| `Ctrl+S` | Filtra l'elenco |
-| `Ctrl+R` | Rilegge l'elenco |
-
-Modificare un servizio di sistema di solito richiede root, che ti viene offerto.
-
-## Monitor di sistema
-
-*Utilità > Monitor di sistema* mostra il carico su ciascun processore, la memoria e lo swap in uso, e le
-temperature e le velocità delle ventole che la macchina riporta.
-
-![La finestra Monitor di sistema: una barra per ogni processore, memoria e swap, e due temperature](shots/system-monitor.svg)
-
 ## Modificare l'ambiente
 
 *Utilità > Modifica ambiente* mostra le variabili d'ambiente che ricevono i programmi avviati da Navigator, e ti

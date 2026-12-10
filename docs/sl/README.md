@@ -66,7 +66,7 @@ Delo z Navigatorjem:
 Orodja:
 
 - [Kalkulator](calculator.md): njegovi štirje obrazi, izrazi in tipke
-- [Orodja](utilities.md): seznam procesov, storitve, sistemski nadzornik, okolje, sistemski podatki, koledar,
+- [Orodja](utilities.md): okolje, sistemski podatki, koledar,
   tabela znakov, SmartPad, sistemski meni
 - [Igra](game.md): tipke, deset najboljših, nastavitev
 

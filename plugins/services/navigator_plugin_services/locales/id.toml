@@ -1,0 +1,254 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Layanan"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Tampilkan hanya unit yang nama atau deskripsinya memuat ini"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Kosongkan filter"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "Unit ~p~engguna"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Unit pengelola layanan Anda sendiri (systemctl --user), bukan milik sistem"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "Semua ~j~enis"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Timer, soket, mount dan lainnya juga, bukan hanya layanan"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~M~ulai"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~H~enti"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "Ju~r~nal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~E~dit"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~L~ayanan"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Mulai, hentikan, aktifkan dan ikuti layanan sistem"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~B~aca ulang"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Urutkan menurut ~n~ama"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Urutkan menurut ~s~tatus"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Urutkan menurut saat mu~l~ai"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Urutkan menurut ~d~eskripsi"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Unit p~e~ngguna"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Tampilkan hanya unit yang nama atau deskripsinya memuat yang diketik"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Jurnal unit di penampil, mengikuti ujungnya"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Edit berkas unit"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Berkas unit di editor, milik paket lewat drop-in override; setelah disimpan, systemd membaca ulang berkas unitnya"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "R~i~ncian..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Mulai ulang"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Muat ulan~g~"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Henti~k~an..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Ak~t~ifkan"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Dimulai saat boot, atau saat login untuk unit pengguna"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "N~o~naktifkan"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Tidak lagi dimulai saat boot"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "M~a~sk..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Tidak pernah dimulai, bahkan oleh unit lain"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "~U~nmask"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Pengelola ~l~ayanan"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "La~y~anan dibaca tiap"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "detik (0: hanya Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Baris ~j~urnal awal di F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Layanan sistem: mulai, hentikan, aktifkan, ikuti log-nya"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Baris layanan"
+# navigator_plugin_services/commands.py:29
+"Start" = "Mulai"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Henti"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Muat ulang"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Aktifkan"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Nonaktifkan"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Mask"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Unmask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Jurnal"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Edit"
+# navigator_plugin_services/commands.py:97
+"Details" = "Rincian"
+# navigator_plugin_services/commands.py:103
+"User" = "Pengguna"
+# navigator_plugin_services/commands.py:109
+"All" = "Semua"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filter"
+# navigator_plugin_services/commands.py:121
+"Name" = "Nama"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Status"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Saat mulai"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Deskripsi"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Unit"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Layanan"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Jurnal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Log: {unit} (barisnya di {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Log: {unit} ({path}, ditemukan dari namanya)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Log: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Hanya root dan grup systemd-journal yang membaca seluruh jurnal {unit}: sebagai Anda, hanya baris Anda sendiri yang tampil."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Hanya root yang membaca {path}, tempat log {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} dari {count} unit cocok dengan filter"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} unit, {running} berjalan, {failed} gagal"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Bukan hal yang dilakukan {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Kursor tidak di atas unit"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} milik paket: di-override di {path}, yang hanya boleh dibuat root."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Mulai ulang {unit} sekarang, agar membaca pengaturan barunya?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Hentikan {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Mask {unit}? Unit tidak akan mulai sama sekali sampai di-unmask."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Tidak dapat {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Layanan ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; status memerlukan root: Ctrl+R membacanya sebagai root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Hanya root yang membaca apakah layanan aktif {manager} berjalan."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; status dibaca sebagai root pada {time}, Ctrl+R membacanya lagi"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Berkas {unit} disimpan, tetapi systemd tidak dapat disuruh membacanya lagi: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Tidak ada pengelola layanan yang dikenal Navigator di sini: systemd, OpenRC, runit atau SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} tidak menyimpan log untuk {unit}, dan tidak ada berkas log sistem"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} tidak menjawab tepat waktu"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Tidak ada rc-service: pasang OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC bukan pengelola layanan sistem"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Bukan hal yang dilakukan Navigator pada layanan"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Bukan nama layanan"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Status: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Runlevel: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skrip: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Pengaturan untuk {unit}, dibaca oleh {path} setiap kali mulai."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Pengaturan di sini mengalahkan milik skrip; mulai ulang {unit} agar berlaku."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Pengaturan yang dibuat {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Tidak ada sv: pasang runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit bukan pengelola layanan sistem"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit tidak punya direktori layanan di sini"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: akses ditolak"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Saat mulai: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} tidak aktif: aktifkan dulu"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Didefinisikan di {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} apa adanya:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} tidak punya direktori layanan"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} tidak membaca berkas pengaturan, jadi skrip run-nya yang diedit: pembaruan paketnya bisa menggantinya."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} tidak didefinisikan di {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} bukan tautan yang dihapus Navigator"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Log ke {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Tidak ada systemctl: pasang systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd bukan pengelola layanan sistem"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Bukan hal yang dilakukan Navigator pada unit"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Bukan nama unit"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Pengaturan daftar seperti ExecStart= dikosongkan dulu dengan barisnya sendiri, ExecStart= saja."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} di-mask: unmask dulu"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} tidak punya berkas unit untuk diedit"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override untuk {unit}: yang diatur di sini mengalahkan {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Tidak ada /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit bukan pengelola layanan sistem"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Bukan skrip layanan"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} tidak punya aksi status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} tidak membaca berkas pengaturan, jadi skripnya yang diedit: pembaruan paketnya bisa menggantinya atau menanyakannya."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Otomatis (yang berjalan)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- dipakai mulai Layanan dibuka berikutnya"

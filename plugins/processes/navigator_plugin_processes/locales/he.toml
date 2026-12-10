@@ -1,0 +1,200 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "ניטור מערכת"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "מעבד"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "זיכרון"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "חיישנים"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~נ~יטור"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "המעבדים, הזיכרון והחיישנים"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "רענ~ן~"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "רשימת תהליכים"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "מס~נ~ן"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "הצג רק תהליכים שהפקודה, השם, המשתמש או ה-PID שלהם מכילים טקסט זה"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "נקה את המסנן"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "~ר~ק שלי"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "רק התהליכים שלך"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~ע~ץ"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "כל תהליך תחת ההורה שלו"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~א~ות"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~מ~חק"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~פ~רטים"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~ת~הליכים"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "מיון, חיפוש ושליחת אותות לתהליכים הרצים"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "מיין לפי ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "מיין לפי מ~ש~תמש"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "מיין לפי מ~צ~ב"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "מיין לפי ~ע~ומס מעבד"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "מיין לפי ~ז~יכרון"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "מיין לפי פ~ק~ודה"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "ע~ץ~"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~ר~ק שלי"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "הצג רק תהליכים שהפקודה, השם, המשתמש או ה-PID שלהם מכילים את מה שהוקלד"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~פ~רטים..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~א~ות..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~ה~רוג..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "רשימת ~ת~הליכים נקראת כל"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "שניות (0: רק ב־Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~צ~ג המערכת נקרא כל"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "אין /proc/stat שממנו אפשר לקרוא את המעבדים"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "אין /proc לקרוא ממנו תהליכים"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "שורות רשימת התהליכים"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~ר~שימת תהליכים"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "התהליכים הרצים: מיון, צפייה, שליחת אות"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "ניטור מער~כ~ת"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "העומס של כל מעבד, הזיכרון וחיישני הטמפרטורה, בזמן אמת"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "תהליכים"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "משתמש"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "מצב"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "פקודה"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "עץ"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "שלי"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "מסנן"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "אות"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "הרוג"
+# navigator_plugin_processes/commands.py:110
+"Details" = "פרטים"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "זיכרון וירטואלי"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "החלפה"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} מתוך {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "הכל"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "בטמפרטורה הקריטית שלו או מעליה"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "בטמפרטורה הגבוהה שלו או מעליה"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "בשימוש: הכול פחות מה שעוד אפשר לקבל בלי החלפה"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "מה שהובטח לתוכניות (Committed_AS) מתוך מה שהליבה מתירה (CommitLimit); יכול לעבור 100% כשהזיכרון בהתחייבות־יתר"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "החלפה בשימוש"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} סל\"ד"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "גבוהה {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "קריטית {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "אין"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "מעבד %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "מצב {state}, {threads} תהליכונים"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["תהליך {count}, {mine} שלך", "{count} תהליכים, {mine} שלך", "{count} תהליכים, {mine} שלך"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} מתוך תהליך {count} תואמים למסנן", "{shown} מתוך {count} תהליכים תואמים למסנן", "{shown} מתוך {count} תהליכים תואמים למסנן"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "הסמן אינו על תהליך"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator אינו שולח אותות לתהליך זה"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "לבקש מתהליך {pid} ({name}) להסתיים?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "אות {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "לא ניתן לשלוח אות לתהליך {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "תהליך {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "רץ"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "ישן"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "ממתין לדיסק"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "זומבי"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "עצור"
+# navigator_plugin_processes/processes.py:55
+"traced" = "במעקב"
+# navigator_plugin_processes/processes.py:55
+"dead" = "מת"
+# navigator_plugin_processes/processes.py:55
+"idle" = "בטל"
+# navigator_plugin_processes/processes.py:55
+"parked" = "חונה"
+# navigator_plugin_processes/processes.py:56
+"paging" = "מדפדף"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "התהליך הסתיים"
+# navigator_plugin_processes/processes.py:404
+"Process" = "תהליך"
+# navigator_plugin_processes/processes.py:405
+"Name" = "שם"
+# navigator_plugin_processes/processes.py:407
+"Program" = "תוכנית"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "הורה"
+# navigator_plugin_processes/processes.py:412
+"Started" = "התחיל"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "תהליכונים"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "עדיפות"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "זיכרון תושב"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "קבצים פתוחים"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "סביבה"

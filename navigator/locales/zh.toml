@@ -1867,8 +1867,6 @@ flag = "CN"
 "Which files the panels show in which colour" = "面板用什么颜色显示哪些文件"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "远程连接：保活、超时、空闲连接和已更改的文件"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "加密的身份文件,以及实用工具窗口重新读取的频率"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "系统"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "CN"
 "Highlight" = "高亮"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "通信"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "工具"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "启动选项"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "CN"
 "Keep root open ~w~hile idle" = "闲置时保持 root(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "分钟(0：每次)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "进程列表读取间隔(~P~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "秒 (0: 仅在按 Ctrl+R 时)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "服务管理器(~M~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "服务读取间隔(~E~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3 首先显示的日志行数(~J~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "系统监视器读取间隔(~Y~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 渲染"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "CN"
 "Calculator, calendar, remote links, the user menu and histories" = "计算器、日历、远程链接、用户菜单和历史"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "系统信息(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "进程列表(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "正在运行的进程：排序、查看、发送信号"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "服务(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "系统服务: 启动、停止、启用, 跟踪其日志"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "系统监视器(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "每个处理器的负载、内存和温度传感器，实时读取"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "日历(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "CN"
 "Bring back the progress box of a copy or an erase running in the background" = "恢复在后台运行的复制或删除的进度框"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "菜单参数"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "系统监视器"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "内存"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "传感器"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "监视器(~N~)"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "处理器、内存和传感器"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "进程列表"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "仅显示命令、名称、用户或 PID 包含此文本的进程"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "仅我的(~M~)"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "仅显示您自己的进程"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "每个进程显示在其父进程之下"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "信号(~S~)"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "详情(~D~)"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "进程(~P~)"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "对正在运行的进程排序、搜索和发送信号"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "按 PID 排序(~P~)"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "按用户排序(~U~)"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "按状态排序(~T~)"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "按 CPU 负载排序(~L~)"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "按内存排序(~M~)"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "按命令排序(~N~)"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "树(~E~)"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "仅我的(~I~)"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "仅显示命令、名称、用户或 PID 包含所输入文本的进程"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "详情(~D~)..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "信号(~S~)..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "终止(~K~)..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "服务"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "只显示名称或描述中包含此内容的单元"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "用户(~U~)"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "你自己的服务管理器的单元 (systemctl --user), 而非系统的"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "全部(~A~)"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "也包括定时器、套接字、挂载等, 不只是服务"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "启动(~T~)"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "停止(~O~)"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "日志(~J~)"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "启动、停止、启用并跟踪系统服务"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "按名称排序(~N~)"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "按状态排序(~S~)"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "按自启动排序(~U~)"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "按描述排序(~D~)"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "用户单元(~E~)"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "只显示名称或描述中包含所输入内容的单元"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "在查看器中显示单元的日志, 跟随其末尾"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "编辑单元文件"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "在编辑器中打开单元的文件, 软件包的文件则通过 drop-in 覆盖文件; 保存后 systemd 重新读取单元文件"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "详细信息(~L~)..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "重启"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "重新加载(~O~)"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "停止(~P~)..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "启用(~B~)"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "开机时启动, 用户单元则在登录时启动"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "禁用(~I~)"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "不再开机启动"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "屏蔽(~M~)..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "永不启动, 即使被其他单元请求"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "取消屏蔽(~K~)"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "系统信息"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "CN"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "内存不足，无法完成操作。"
-# navigator/lib/system/processes.py:54
-"running" = "运行"
-# navigator/lib/system/processes.py:54
-"sleeping" = "睡眠"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "等待磁盘"
-# navigator/lib/system/processes.py:54
-"zombie" = "僵尸"
-# navigator/lib/system/processes.py:55
-"stopped" = "已停止"
-# navigator/lib/system/processes.py:55
-"traced" = "被跟踪"
-# navigator/lib/system/processes.py:55
-"dead" = "已死"
-# navigator/lib/system/processes.py:55
-"idle" = "空闲"
-# navigator/lib/system/processes.py:55
-"parked" = "已驻留"
-# navigator/lib/system/processes.py:56
-"paging" = "换页"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "进程已结束"
-# navigator/lib/system/processes.py:401
-"Process" = "进程"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "名称"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "命令"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "程序"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "状态"
-# navigator/lib/system/processes.py:408
-"Parent" = "父进程"
-# navigator/lib/system/processes.py:409
-"Started" = "启动于"
-# navigator/lib/system/processes.py:410
-"Threads" = "线程"
-# navigator/lib/system/processes.py:411
-"Nice" = "优先级"
-# navigator/lib/system/processes.py:412
-"Resident" = "常驻内存"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "虚拟内存"
-# navigator/lib/system/processes.py:414
-"Open files" = "打开的文件"
-# navigator/lib/system/processes.py:415
-"Environment" = "环境变量"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "未知类型"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "CN"
 "none, statically linked" = "无，静态链接"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "无"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "这里没有运行 Navigator 认识的服务管理器: systemd、OpenRC、runit 或 SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} 没有为 {unit} 保留日志, 也没有系统日志文件"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} 没有及时响应"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "没有 rc-service: 请安装 OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC 不是系统的服务管理器"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "状态: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "运行级别: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "脚本: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "{unit} 的设置, {path} 每次启动时读取。"
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "这里的设置优先于脚本自身的设置; 重启 {unit} 后生效。"
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "{path} 所做的设置:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "没有 sv: 请安装 runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit 不是系统的服务管理器"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "这里没有 runit 的服务目录"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: 访问被拒绝"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "自启动: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} 未启用: 请先启用"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "定义于 {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} 原样内容:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} 没有服务目录"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} 不读取设置文件, 因此编辑其 run 脚本: 软件包更新可能会替换它。"
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} 未在 {path} 中定义"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} 不是 Navigator 会删除的链接"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "日志写入 {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "没有 systemctl: 请安装 systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd 不是系统的服务管理器"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "这不是 Navigator 对单元执行的操作"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "不是单元名"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "像 ExecStart= 这样的列表设置, 先用单独一行 ExecStart= 清空。"
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} 已被屏蔽: 请先取消屏蔽"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} 没有可编辑的单元文件"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "{unit} 的覆盖: 这里的设置优先于 {path}。"
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "没有 /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit 不是系统的服务管理器"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "不是服务脚本"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} 没有 status 操作"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} 不读取设置文件, 因此编辑其脚本: 软件包更新可能会替换它或就此询问。"
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "机器类型"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "CN"
 "File > Encoding > Convert text (not DN's)" = "文件 > 编码与加密 > 转换文本（DN 没有）"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "面板 > 比较目录 > 同步（非 DN 原有）"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "工具 > 进程列表（非 DN 原有）"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "实用工具 > 服务 (非 DN 原有)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "工具 > 系统监视器 (DN 没有)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "选项 > 配置 > 通信（DN 的 cmSetupModem）"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "CN"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "屏幕休息时轮流显示的屏幕保护；“删除”移除光标处的一项"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "所有屏幕保护；“添加”将光标处的一项加入已选列表"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "自动 (正在运行的那个)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- 从下次打开服务时起使用"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "字符: {char} 十进制: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "CN"
 "Unmount" = "卸载"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "弹出"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "进程"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "我的"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "信号"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "终止"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "详情"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "停止"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "重新加载"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "启用"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "禁用"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "屏蔽"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "取消屏蔽"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "自启动"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "描述"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "CN"
 "The same keys again stop it" = "再按同样的键停止"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "正在把按键录制到宏 {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} / {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "已达到或超过临界温度"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "已达到或超过高温阈值"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "已用：总量减去无需交换仍可获得的部分"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "已承诺给程序的 (Committed_AS) 占内核允许的 (CommitLimit)；内存超额分配时可超过 100%"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "已用交换区"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} 转/分"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "高温 {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "临界 {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "状态 {state}，{threads} 个线程"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} 个进程，其中我的 {mine} 个"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{count} 个进程中有 {shown} 个符合过滤条件"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "光标不在进程上"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "要请求进程 {pid} ({name}) 结束吗？"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "信号 {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "无法向进程 {pid} ({name}) 发送信号：{error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "进程 {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "CN"
 "Click, or {menu}, to close it now" = "单击或 {menu} 可立即关闭"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "关闭 root 权限(~R~)"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "单元"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "服务"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "日志: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "日志: {unit} ({path} 中它的行)"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "日志: {unit} ({path}, 按名称找到)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "日志: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "只有 root 和 systemd-journal 组能读取 {unit} 的全部日志: 以你的身份只能看到你自己的行。"
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "只有 root 能读取 {path}, {unit} 的日志在其中。"
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{count} 个单元中有 {shown} 个符合筛选条件"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} 个单元，{running} 个运行中，{failed} 个失败"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "{manager} 不做这件事"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "光标不在单元上"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} 属于软件包: 它在 {path} 中被覆盖, 而只有 root 能创建该目录。"
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "现在重启 {unit}, 让它读取新设置吗?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "停止 {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "屏蔽 {unit}? 在取消屏蔽之前它将完全不会启动。"
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "无法对 {unit} 执行 {verb}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "服务 ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; 状态需要 root: Ctrl+R 以 root 读取"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "只有 root 能看到 {manager} 已启用的服务是否在运行。"
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; 状态于 {time} 以 root 读取, Ctrl+R 重新读取"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} 的文件已保存, 但无法让 systemd 重新读取: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "输入以筛选"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "CN"
 "A command is still running" = "命令仍在运行"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "只有编辑器才有视图"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "没有可读取进程的 /proc"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "没有可读取处理器信息的 /proc/stat"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "未开启 root 权限"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "CN"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "卷窗口"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "进程列表行"
-# navigator/lib/config/keybindings.py
-"Services rows" = "服务行"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "同步窗口"
 # navigator/lib/config/keybindings.py
 "Trees" = "树"
@@ -6757,16 +6381,6 @@ flag = "CN"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "恰好相差一小时的时间视为相同，如夏令时所致"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "右侧成为左侧的副本：仅右侧有的项将被删除"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "进程列表打开时两次读取之间的秒数；0 表示仅在 Ctrl+R 时读取"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "服务窗口使用的服务管理器: auto (正在运行的)、systemd、openrc、runit 或 sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "服务窗口打开时读取单元的间隔秒数; 0 表示只在 Ctrl+R 时读取"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3 开始跟踪前显示的单元日志末尾行数"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "系统监视器打开时两次读取之间的秒数；0 表示仅在 Ctrl+R 时读取"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "向服务器发送保活消息的间隔秒数；0 表示不发送"
 # navigator/settings.py

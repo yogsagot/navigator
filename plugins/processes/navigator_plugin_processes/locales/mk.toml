@@ -1,0 +1,200 @@
+[meta]
+name = "Македонски"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Монитор на системот"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Меморија"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Сензори"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~М~онитор"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Процесорите, меморијата и сензорите"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~О~свежи"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Листа на процеси"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~Ф~илтер"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Прикажи ги само процесите чија команда, име, корисник или PID го содржат ова"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Исчисти го филтерот"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Само ~м~ои"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Само вашите процеси"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~Д~рво"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Секој процес под неговиот родител"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~С~игнал"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "У~б~иј"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "Д~е~тали"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~П~роцеси"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Сортирај, барај и испраќај сигнали на процесите што работат"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Сортирај по ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Сортирај по ~к~орисник"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Сортирај по ~с~остојба"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Сортирај по оптоварување на ~C~PU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Сортирај по ~м~еморија"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Сортирај ~п~о команда"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~Д~рво"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "С~а~мо мои"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Прикажи ги само процесите чија команда, име, корисник или PID го содржат напишаното"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "Д~е~тали..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "С~и~гнал..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "Листа на ~п~роцеси на секои"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "секунди (0: само со Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~М~онитор на системот на секои"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Нема /proc/stat од каде да се читаат процесорите"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Нема /proc од каде да се читаат процесите"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Редови на листата процеси"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~Л~иста на процеси"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Процесите што работат: сортирај ги, погледни еден, испрати му сигнал"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "~М~онитор на системот"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Оптоварувањето на секој процесор, меморијата и сензорите за температура, во живо"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Процеси"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Корисник"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Состојба"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Команда"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Дрво"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Мои"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Филтер"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Сигнал"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Убиј"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Детали"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Виртуелна"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} од {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Сè"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "На или над критичната температура"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "На или над високата температура"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Во употреба: сè освен она што уште може да се добие без swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Ветено на програмите (Committed_AS) од она што јадрото го дозволува (CommitLimit); може да помине 100% кога меморијата е преветена"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap во употреба"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "висока {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "критична {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "нема"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Состојба {state}, {threads} нишки"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} процес, {mine} ваши", "{count} процеси, {mine} ваши"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} од {count} процес одговара на филтерот", "{shown} од {count} процеси одговараат на филтерот"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Курсорот не е на ниеден процес"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator не му праќа сигнал на тој процес"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Да се побара процесот {pid} ({name}) да заврши?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Сигнал {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Не може да се прати сигнал на процесот {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Процес {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "работи"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "спие"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "чека диск"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "зомби"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "запрен"
+# navigator_plugin_processes/processes.py:55
+"traced" = "следен"
+# navigator_plugin_processes/processes.py:55
+"dead" = "мртов"
+# navigator_plugin_processes/processes.py:55
+"idle" = "неактивен"
+# navigator_plugin_processes/processes.py:55
+"parked" = "паркиран"
+# navigator_plugin_processes/processes.py:56
+"paging" = "страничење"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Процесот заврши"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Процес"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Име"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Програма"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Родител"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Почнат"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Нишки"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Резидентна"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Отворени датотеки"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Околина"

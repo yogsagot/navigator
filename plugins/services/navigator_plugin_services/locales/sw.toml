@@ -1,0 +1,254 @@
+[meta]
+name = "Kiswahili"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Huduma"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~C~huja"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Onyesha tu vipashio ambavyo jina au maelezo yake yana hiki"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Futa kichujio"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~M~tumiaji"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Vipashio vya kidhibiti huduma chako mwenyewe (systemctl --user), si vya mfumo"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~A~ina zote"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Vipima muda, soketi, viwekaji na vingine pia, si huduma tu"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "A~n~zisha"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~S~imamisha"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "Ja~r~ida"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~H~ariri"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Hu~d~uma"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Anzisha, simamisha, wezesha na fuatilia huduma za mfumo"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "S~o~ma upya"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Panga kwa ~j~ina"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Panga kwa ~h~ali"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Panga kwa ~u~anzishaji"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Panga kwa ~m~aelezo"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "M~t~umiaji"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Onyesha tu vipashio ambavyo jina au maelezo yake yana kilichoandikwa"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Jarida la kipashio katika kitazamaji, likifuatilia mwisho wake"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Hariri faili ya kipashio"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Faili ya kipashio katika kihariri, ya kifurushi kupitia drop-in override; ikihifadhiwa, systemd husoma upya faili zake za vipashio"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Mae~l~ezo..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Anzisha upya"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "~P~akia upya"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "S~i~mamisha..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "~W~ezesha"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Huanzishwa wakati wa kuwasha, au wakati wa kuingia kwa kipashio cha mtumiaji"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "~Z~ima"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Hakianzishwi tena wakati wa kuwasha"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~F~icha..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Hakianzishwi kamwe, hata na kipashio kingine"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "On~d~oa ficho"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "~K~idhibiti huduma"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~H~uduma husoma kila"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "sekunde (0: kwa Ctrl+R pekee)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Mistari ya ~j~arida F3 kwanza"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Huduma za mfumo: zianzishe, zisimamishe, ziwezeshe, fuatilia kumbukumbu zao"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Safu za huduma"
+# navigator_plugin_services/commands.py:29
+"Start" = "Mwanzo"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Simama"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Pakia"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Wezesha"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Zima"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Ficha"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Fichua"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Jarida"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Hariri"
+# navigator_plugin_services/commands.py:97
+"Details" = "Undani"
+# navigator_plugin_services/commands.py:103
+"User" = "Mtumiaji"
+# navigator_plugin_services/commands.py:109
+"All" = "Zote"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Chuja"
+# navigator_plugin_services/commands.py:121
+"Name" = "Jina"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Hali"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Kuanza"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Maelezo"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Kipashio"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Huduma"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Jarida: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Kumbukumbu: {unit} (mistari yake katika {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Kumbukumbu: {unit} ({path}, imepatikana kwa jina lake)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Kumbukumbu: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Ni root na kikundi cha systemd-journal pekee wanaosoma jarida lote la {unit}: kama wewe, mistari yako tu inaonyeshwa."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Ni root pekee anayesoma {path}, ambapo kumbukumbu ya {unit} iko."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} kati ya kipashio {count} vinalingana na kichujio", "{shown} kati ya vipashio {count} vinalingana na kichujio"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["kipashio {count}, {running} vinaendeshwa, {failed} vimeshindwa", "vipashio {count}, {running} vinaendeshwa, {failed} vimeshindwa"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Si kitu ambacho {manager} hufanya"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Kishale hakiko kwenye kipashio chochote"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} ni cha kifurushi: kinabatilishwa katika {path}, ambacho root pekee anaweza kuunda."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Anzisha upya {unit} sasa, ili kisome mipangilio yake mipya?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Simamisha {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Ficha {unit}? Hakitaanza kabisa hadi kifichuliwe."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Haiwezi {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Huduma ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; hali zinahitaji root: Ctrl+R huzisoma kama root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Ni root pekee anayesoma kama huduma zilizowezeshwa za {manager} zinaendeshwa."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; hali zimesomwa kama root saa {time}, Ctrl+R huzisoma tena"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Faili ya {unit} imehifadhiwa, lakini systemd haiwezi kuambiwa iisome tena: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Hakuna kidhibiti huduma ambacho Navigator inakijua kinachoendesha hapa: systemd, OpenRC, runit au SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} haihifadhi kumbukumbu kwa {unit}, na hakuna faili ya kumbukumbu ya mfumo"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} haikujibu kwa wakati"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Hakuna rc-service: sakinisha OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC si kidhibiti huduma cha mfumo"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Si kitu ambacho Navigator hufanya kwa huduma"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Si jina la huduma"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Hali: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Viwango vya uendeshaji: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Hati: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Mipangilio ya {unit}, inayosomwa na {path} kila inapoanza."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Mpangilio uliowekwa hapa unashinda ule wa hati yenyewe; anzisha upya {unit} ili utumike."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Mipangilio ambayo {path} huweka:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Hakuna sv: sakinisha runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit si kidhibiti huduma cha mfumo"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit haina folda ya huduma hapa"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: ufikiaji umekataliwa"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Kuanza: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} haijawezeshwa: iwezeshe kwanza"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Imefafanuliwa katika {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} jinsi ilivyo:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} haina folda ya huduma"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} haisomi faili ya mipangilio, kwa hivyo hati yake ya kuendesha inahaririwa: sasisho la kifurushi chake linaweza kuibadilisha."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} haijafafanuliwa katika {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} si kiungo ambacho Navigator huondoa"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Huandika kumbukumbu kwenye {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Hakuna systemctl: sakinisha systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd si kidhibiti huduma cha mfumo"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Si jambo ambalo Navigator hufanya kwa kitengo"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Si jina la kitengo"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Mpangilio wa orodha kama ExecStart= huondolewa kwanza kwa mstari wake mwenyewe, ExecStart= peke yake."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} imefichwa (masked): iondolee kwanza"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} haina faili ya kitengo ya kuhariri"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Ubatilishaji wa {unit}: kinachowekwa hapa kinashinda {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Hakuna /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit si kidhibiti huduma cha mfumo"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Si hati ya huduma"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} haina kitendo cha status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} haisomi faili ya mipangilio, kwa hivyo hati yake inahaririwa: sasisho la kifurushi chake linaweza kuibadilisha au kuuliza kuihusu."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Otomatiki (kinachoendeshwa)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- inatumika kuanzia Huduma zitakapofunguliwa tena"

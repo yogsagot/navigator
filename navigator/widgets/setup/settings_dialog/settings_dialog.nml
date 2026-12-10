@@ -13,7 +13,6 @@ from navigator.widgets.setup.interface_page import InterfacePage
 from navigator.widgets.setup.savers_page import SaversPage
 from navigator.widgets.setup.startup_page import StartupPage
 from navigator.widgets.setup.system_setup_page import SystemSetupPage
-from navigator.widgets.setup.tools_page import ToolsPage
 from navigator.widgets.setup.viewer_types_page import ViewerTypesPage
 
 #: Options > Settings: every ``navigator.ini`` section's setup in one box,
@@ -63,7 +62,6 @@ SettingsDialog(Dialog):
             "The columns a panel shows on the disk, in a Find: listing and in an archive",
             "Which files the panels show in which colour",
             "Remote connections: keep-alive, timeouts, idle links and changed files",
-            "Encryption's identity files, and how often Utilities' windows read again",
         ]
         x: 1 if self.side == "left" else 0
         y: 0 if self.side == "left" else 1
@@ -113,6 +111,3 @@ SettingsDialog(Dialog):
         CommunicationsPage:
             id: remote
             title: "Communications"
-        ToolsPage:
-            id: tools
-            title: "Tools"

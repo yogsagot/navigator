@@ -65,7 +65,7 @@ Að vinna með Navigator:
 Tól:
 
 - [Reiknivélin](calculator.md): fjögur andlit hennar, segðir og lyklar
-- [Tól](utilities.md): ferlalistinn, þjónustur, kerfisvaktin, umhverfið, kerfisupplýsingar, dagatalið,
+- [Tól](utilities.md): umhverfið, kerfisupplýsingar, dagatalið,
   stafataflan, SmartPad, kerfisvalmyndin
 - [Leikurinn](game.md): lyklar hans, tíu efstu, uppsetning hans
 

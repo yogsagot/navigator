@@ -1,0 +1,254 @@
+[meta]
+name = "Українська"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Служби"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~Ф~ільтр"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Показувати лише юніти, в імені чи описі яких є цей текст"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Очистити фільтр"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~М~ої"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Юніти вашого власного менеджера служб (systemctl --user), а не системного"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "У~с~і"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Таймери, сокети, точки монтування та інше, не лише служби"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Зап~у~ск"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "Зупини~т~и"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "Журна~л~"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "П~р~авка"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Слу~ж~би"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Запуск, зупинка, увімкнення й стеження за службами системи"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~О~новити"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Сортувати за ~і~м'ям"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Сортувати за ста~н~ом"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Сортувати за ~а~втозапуском"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Сортуват~и~ за описом"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "~К~ористувацькі юніти"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Показувати лише юніти, в імені чи описі яких є введений текст"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Журнал юніта в переглядачі, зі стеженням за кінцем"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Редагувати файл юніта"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Файл юніта в редакторі, файл пакета — через доповнення override; після збереження systemd перечитує файли юнітів"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "~Д~еталі..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Перезапустити"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "П~е~резавантажити"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Зу~п~инити..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Уві~м~кнути"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Запускається під час завантаження чи входу для юніта користувача"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Вимкну~т~и"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Більше не запускається під час завантаження"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "Маску~в~ати..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Ніколи не запускається, навіть іншим юнітом"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "~Р~озмаскувати"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "~М~енеджер служб"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~С~лужби: читати кожні"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "секунд (0: лише за Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Рядків ~ж~урналу в F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Служби системи: запуск, зупинка, увімкнення, стеження за журналом"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Рядки служб"
+# navigator_plugin_services/commands.py:29
+"Start" = "Старт"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Зупинити"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Перечитати"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Увімкнути"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Вимкнути"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Маскувати"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Розмаскувати"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Журнал"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Ред."
+# navigator_plugin_services/commands.py:97
+"Details" = "Деталі"
+# navigator_plugin_services/commands.py:103
+"User" = "Корист."
+# navigator_plugin_services/commands.py:109
+"All" = "Усі"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Фільтр"
+# navigator_plugin_services/commands.py:121
+"Name" = "Ім'я"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Стан"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Автозапуск"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Опис"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Юніт"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Служба"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Журнал: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Журнал: {unit} (його рядки в {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Журнал: {unit} ({path}, знайдено за іменем)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Журнал: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Увесь журнал {unit} читають лише root і група systemd-journal: від вашого імені видно лише ваші рядки."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Лише root читає {path}, де журнал {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["Фільтру відповідають {shown} з {count} юніта", "Фільтру відповідають {shown} з {count} юнітів", "Фільтру відповідають {shown} з {count} юнітів"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} юніт, запущено {running}, збоїв {failed}", "{count} юніти, запущено {running}, збоїв {failed}", "{count} юнітів, запущено {running}, збоїв {failed}"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} так не вміє"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Курсор не на юніті"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} належить пакету: його доповнює {path}, який може створити лише root."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Перезапустити {unit} зараз, щоб він прочитав нові налаштування?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Зупинити {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Замаскувати {unit}? Він не запускатиметься взагалі, доки його не розмасковано."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Не вдалося виконати {verb} для {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Служби ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; стани потребують root: Ctrl+R читає їх від імені root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Лише root бачить, чи працюють увімкнені служби {manager}."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; стани прочитано від імені root о {time}, Ctrl+R читає їх знову"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Файл {unit} збережено, але systemd не вдається наказати перечитати його: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Тут не працює жоден відомий Navigator менеджер служб: systemd, OpenRC, runit чи SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} не веде журналу для {unit}, а системного журналу немає"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} не відповів вчасно"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Немає rc-service: установіть OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC не є менеджером служб системи"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator не робить цього зі службами"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Це не ім'я служби"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Стан: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Рівні запуску: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Сценарій: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Налаштування {unit}, які {path} читає під час кожного запуску."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Задане тут переважає налаштування самого сценарію; перезапустіть {unit}, щоб воно набуло чинності."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Налаштування, які задає {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Немає sv: установіть runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit не є менеджером служб системи"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "У runit тут немає каталогу служб"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: доступ заборонено"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Автозапуск: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} не ввімкнено: спершу ввімкніть її"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Визначено в {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} як є:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "У {unit} немає каталогу служби"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} не читає файл налаштувань, тому редагується її сценарій run: оновлення пакета може його замінити."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} не визначено в {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} — не посилання, яке Navigator видаляє"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Журнал у {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Немає systemctl: установіть systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd не є менеджером служб системи"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator не робить цього з юнітами"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Це не ім'я юніта"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Списковий параметр, наприклад ExecStart=, спершу очищується окремим рядком ExecStart= без значення."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} замасковано: спершу розмаскуйте його"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "У {unit} немає файлу юніта для редагування"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Доповнення для {unit}: задане тут переважає {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Немає /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit не є менеджером служб системи"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Це не сценарій служби"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "У {path} немає дії status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} не читає файл налаштувань, тому редагується її сценарій: оновлення пакета може його замінити чи запитати про нього."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Автоматично (той, що працює)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- діє з наступного відкриття Служб"

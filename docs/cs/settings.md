@@ -232,12 +232,3 @@ v `highlight.ini` ([Zvýrazňování syntaxe](editor.md#zvýraznění-syntaxe)).
 - *Volby ssh pro vzdálený shell*: slova přidaná k příkazu `ssh` každého vzdáleného shellu.
 - *Oznámit, když dlouhá operace skončí bez dozoru*: jak se pracovní plocha dozví, že dlouhá operace skončila,
   zatímco byl terminál v pozadí.
-
-## Nástroje
-
-![Dialogové okno Nastavení na stránce Nástroje: soubory identit age a jak často načítají seznam procesů, služby a monitor systému](shots/settings-tools.svg)
-
-- *Procesy: načítat každých*, *Služby: načítat každých*, *Monitor systému: každých*: jak často se tato okna
-  obnovují.
-- *Správce služeb*: se kterým správcem služeb komunikuje okno Služby.
-- *Řádků žurnálu pro F3*: kolik záznamů protokolu služby `F3` zobrazí při otevření.

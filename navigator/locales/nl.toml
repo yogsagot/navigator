@@ -1867,8 +1867,6 @@ flag = "NL"
 "Which files the panels show in which colour" = "Welke bestanden de panelen in welke kleur tonen"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Externe verbindingen: keep-alive, time-outs, inactieve links en gewijzigde bestanden"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "De identiteitsbestanden van versleuteling, en hoe vaak de vensters van Hulpmiddelen opnieuw lezen"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Systeem"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "NL"
 "Highlight" = "Markering"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Communicatie"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Hulpmiddelen"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Opstartopties"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "NL"
 "Keep root open ~w~hile idle" = "Root open ~h~ouden"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuten (0: elke keer)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~P~roceslijst leest elke"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "seconden (0: alleen bij Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Service~b~eheerder"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "S~e~rvices leest elke"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "~J~ournaalregels voor F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "S~y~steemmonitor leest elke"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 geeft weer"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "NL"
 "Calculator, calendar, remote links, the user menu and histories" = "Rekenmachine, kalender, externe links, het gebruikersmenu en geschiedenissen"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "S~y~steeminformatie"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~P~roceslijst"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "De lopende processen: sorteren, er een bekijken, er een signaal naar sturen"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~S~ervices"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "De services van het systeem: starten, stoppen, inschakelen, hun log volgen"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Systeem~m~onitor"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "De belasting van elke processor, het geheugen en de temperatuursensoren, live gelezen"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~ender"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "NL"
 "Bring back the progress box of a copy or an erase running in the background" = "Het voortgangsvak terughalen van een kopie of wisactie die op de achtergrond loopt"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menuparameters"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Systeemmonitor"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Geheugen"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Sensoren"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Mo~n~itor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "De processors, het geheugen en de sensoren"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Proceslijst"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Alleen de processen tonen waarvan opdracht, naam, gebruiker of PID dit bevat"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Alleen ~e~igen"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Alleen uw eigen processen"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Elk proces onder zijn ouder"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~ignal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~D~etails"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~P~rocessen"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "De lopende processen sorteren, doorzoeken en signaleren"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Sorteren op ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Sorteren op ~g~ebruiker"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Sorteren op ~t~oestand"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Sorteren op CPU-~b~elasting"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "So~r~teren op geheugen"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Sorteren op ~o~pdracht"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "Boo~m~"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Alleen e~i~gen"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Alleen de processen tonen waarvan opdracht, naam, gebruiker of PID het getypte bevat"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~D~etails..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "Sig~n~aal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~K~ill..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Services"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Alleen de units tonen waarvan naam of beschrijving dit bevat"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~E~igen"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "De units van uw eigen servicebeheerder (systemctl --user), niet die van het systeem"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~A~lle"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Ook timers, sockets, mounts en de rest, niet alleen services"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "S~t~arten"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "St~o~ppen"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~J~ournal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "De services van het systeem starten, stoppen, inschakelen en volgen"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Sorteren op ~n~aam"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "So~r~teren op toestand"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Sorteren op ~o~pstart"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Sorteren op ~b~eschrijving"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "~G~ebruiker"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Alleen de units tonen waarvan naam of beschrijving het getypte bevat"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Het journaal van de unit in de viewer, het einde volgend"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Unitbestand bewerken"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Het bestand van de unit in de editor, dat van een pakket via een drop-in override; na opslaan leest systemd zijn unitbestanden opnieuw"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "~D~etails..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Herstarten"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Opnie~u~w laden"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Sto~p~pen..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~I~nschakelen"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Gestart bij het opstarten, of bij aanmelden voor een gebruikersunit"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Uitsc~h~akelen"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Niet meer gestart bij het opstarten"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~askeren..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Nooit gestart, zelfs niet door een andere unit"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Demas~k~eren"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Systeeminformatie"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "NL"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Niet genoeg geheugen om de bewerking te voltooien."
-# navigator/lib/system/processes.py:54
-"running" = "actief"
-# navigator/lib/system/processes.py:54
-"sleeping" = "slapend"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "wacht op schijf"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombie"
-# navigator/lib/system/processes.py:55
-"stopped" = "gestopt"
-# navigator/lib/system/processes.py:55
-"traced" = "gevolgd"
-# navigator/lib/system/processes.py:55
-"dead" = "dood"
-# navigator/lib/system/processes.py:55
-"idle" = "inactief"
-# navigator/lib/system/processes.py:55
-"parked" = "geparkeerd"
-# navigator/lib/system/processes.py:56
-"paging" = "paging"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Het proces is beëindigd"
-# navigator/lib/system/processes.py:401
-"Process" = "Proces"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Naam"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Opdracht"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Programma"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Toestand"
-# navigator/lib/system/processes.py:408
-"Parent" = "Ouder"
-# navigator/lib/system/processes.py:409
-"Started" = "Gestart"
-# navigator/lib/system/processes.py:410
-"Threads" = "Threads"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Resident"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtueel"
-# navigator/lib/system/processes.py:414
-"Open files" = "Open bestanden"
-# navigator/lib/system/processes.py:415
-"Environment" = "Omgeving"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "onbekend type"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "NL"
 "none, statically linked" = "geen, statisch gelinkt"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "geen"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Hier draait geen servicebeheerder die Navigator kent: systemd, OpenRC, runit of SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} houdt geen log bij voor {unit}, en er is geen systeemlogbestand"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} antwoordde niet op tijd"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Er is geen rc-service: installeer OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC is niet de servicebeheerder van het systeem"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Status: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Runlevels: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Script: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Instellingen voor {unit}, gelezen door {path} bij elke start."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Een instelling hier wint van die van het script zelf; herstart {unit} om haar te laten gelden."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "De instellingen die {path} maakt:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Er is geen sv: installeer runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit is niet de servicebeheerder van het systeem"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit heeft hier geen servicemap"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: toegang geweigerd"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Opstarten: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} is niet ingeschakeld: schakel het eerst in"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Gedefinieerd in {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} zoals het is:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} heeft geen servicemap"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} leest geen instellingenbestand, dus wordt zijn runscript bewerkt: een update van het pakket kan het vervangen."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} is niet gedefinieerd in {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} is geen link die Navigator verwijdert"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Logt naar {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Er is geen systemctl: installeer systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd is niet de servicebeheerder van het systeem"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Niet iets wat Navigator met een unit doet"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Geen naam van een unit"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Een lijstinstelling zoals ExecStart= wordt eerst geleegd door een eigen regel, alleen ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} is gemaskeerd: demaskeer het eerst"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} heeft geen unitbestand om te bewerken"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override voor {unit}: wat hier staat wint van {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Er is geen /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit is niet de servicebeheerder van het systeem"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Geen script van een service"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} heeft geen status-actie"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} leest geen instellingenbestand, dus wordt zijn script bewerkt: een update van het pakket kan het vervangen of ernaar vragen."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Machinetype"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "NL"
 "File > Encoding > Convert text (not DN's)" = "Bestand > Codering > Tekst converteren (niet van DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneel > Mappen vergelijken > Synchroniseren (niet van DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Hulpmiddelen > Proceslijst (niet van DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Hulpmiddelen > Services (niet van DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Hulpmiddelen > Systeemmonitor (niet van DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opties > Configuratie > Communicatie (DN's cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "NL"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "De beveiligers die elkaar afwisselen als het scherm rust; Weghalen haalt die onder de cursor eruit"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Elke beveiliger die er is; Toevoegen zet die onder de cursor bij de gekozen"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automatisch (de draaiende)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- gebruikt vanaf de volgende keer dat Services opent"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Teken: {char} Decimaal: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "NL"
 "Unmount" = "Ontkop"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Uitwerp"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Processen"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Eigen"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Signal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Kill"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Details"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Stop"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Herlaad"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Inschak"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Uitschak"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Masker"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Demask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Opstart"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Beschrijving"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "NL"
 "The same keys again stop it" = "Dezelfde toetsen weer stoppen het"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Toetsen opnemen in macro {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} van {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Op of voorbij zijn kritieke temperatuur"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Op of voorbij zijn hoge temperatuur"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "In gebruik: alles min wat nog zonder swappen te krijgen is"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Beloofd aan de programma's (Committed_AS) van wat de kernel toestaat (CommitLimit); het kan 100% passeren als geheugen wordt overgecommit"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Swap in gebruik"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "hoog {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritiek {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Toestand {state}, {threads} threads"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proces, {mine} van u", "{count} processen, {mine} van u"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} van {count} proces passen bij het filter", "{shown} van {count} processen passen bij het filter"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "De cursor staat op geen proces"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Proces {pid} ({name}) vragen te stoppen?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Signaal naar {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Kan proces {pid} ({name}) geen signaal sturen: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Proces {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "NL"
 "Click, or {menu}, to close it now" = "Klik, of {menu}, om het nu te sluiten"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "~R~oottoegang sluiten"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Unit"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Service"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Journaal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Log: {unit} (zijn regels in {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Log: {unit} ({path}, gevonden op naam)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Log: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Alleen root en de groep systemd-journal lezen het hele journaal van {unit}: als uzelf ziet u alleen uw eigen regels."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Alleen root leest {path}, waar de log van {unit} staat."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} van {count} unit passen bij het filter", "{shown} van {count} units passen bij het filter"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} unit, {running} actief, {failed} mislukt", "{count} units, {running} actief, {failed} mislukt"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Niet iets wat {manager} doet"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "De cursor staat op geen unit"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} is van het pakket: het wordt overschreven in {path}, dat alleen root mag maken."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "{unit} nu herstarten, zodat het zijn nieuwe instellingen leest?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit} stoppen?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit} maskeren? Het start helemaal niet meer tot het wordt gedemaskeerd."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Kan {unit} niet {verb}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Services ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; toestanden vereisen root: Ctrl+R leest ze als root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Alleen root leest of de ingeschakelde services van {manager} draaien."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; toestanden als root gelezen om {time}, Ctrl+R leest ze opnieuw"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Het bestand van {unit} is opgeslagen, maar systemd kan niet worden gevraagd het opnieuw te lezen: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Typ om te filteren"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "NL"
 "A command is still running" = "Er draait nog een opdracht"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Alleen een editor heeft weergaven"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Er is geen /proc om processen uit te lezen"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Er is geen /proc/stat om de processors uit te lezen"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Er is geen roottoegang open"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "NL"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Volumesvenster"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Rijen proceslijst"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Rijen services"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Synchronisatievenster"
 # navigator/lib/config/keybindings.py
 "Trees" = "Bomen"
@@ -6757,16 +6381,6 @@ flag = "NL"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Tijden precies een uur uit elkaar zijn gelijk, zoals zomertijd ze laat"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "De rechterkant wordt een kopie van de linker: wat alleen hij heeft wordt verwijderd"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Seconden tussen lezingen van de proceslijst zolang die open is; 0 leest alleen bij Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "De servicebeheerder waarmee Services werkt: auto (de draaiende), systemd, openrc, runit of sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Seconden tussen lezingen van de units zolang Services open is; 0 leest alleen bij Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Hoeveel van de laatste journaalregels van een unit F3 toont voordat het die volgt"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Seconden tussen lezingen van de systeemmonitor zolang die open is; 0 leest alleen bij Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Seconden tussen keep-alive-berichten aan een server; 0 stuurt er geen"
 # navigator/settings.py

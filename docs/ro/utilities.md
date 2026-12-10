@@ -1,54 +1,5 @@
 # Utilitare
 
-## Listă de procese
-
-*Utilitare > Listă de procese* afișează procesele care rulează.
-
-![Fereastra Listă de procese: opt procese cu utilizatorul, starea, cota de CPU, memoria și comanda lor](shots/process-list.svg)
-
-| Tastă | Ce face |
-|---|---|
-| Tastare, `F4` | Filtrează lista la procesele a căror comandă, nume, utilizator sau număr conține textul; `Esc` îl golește |
-| `Ctrl+T` | Afișează procesele ca arbore de părinți și copii |
-| `Ctrl+H` | Afișează doar procesele dumneavoastră |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sortează după număr, utilizator, stare, încărcare CPU, memorie, comandă |
-| `Left`, `Right` | Derulează comenzile lungi |
-| `F3` | Afișează detaliile unui proces |
-| `F7` | Trimite un semnal pe care îl alegeți |
-| `F8`, `Del` | Încheie procesul, după confirmare |
-| `Ctrl+R` | Citește lista din nou |
-
-Un clic pe titlul unei coloane sortează după ea. Când un semnal este refuzat din lipsă de permisiune, vi se oferă
-posibilitatea de a-l trimite ca root.
-
-## Servicii
-
-*Utilitare > Servicii* listează serviciile sistemului și le controlează, prin systemd, OpenRC, runit sau SysVinit.
-
-![Fereastra Servicii: șapte unități cu starea lor și dacă pornesc la boot](shots/services.svg)
-
-| Tastă | Ce face |
-|---|---|
-| `Enter` | Afișează detaliile unui serviciu |
-| `F3` | Afișează jurnalul lui și îl urmărește |
-| `F4` | Editează configurația lui |
-| `F5`, `F6`, `F7` | Pornire, repornire, reîncărcare |
-| `F8`, `Del` | Oprire, după confirmare |
-| `Ctrl+E`, `Ctrl+D` | Activează și dezactivează pornirea la boot |
-| `Ctrl+U` | Afișează serviciile dumneavoastră proprii |
-| `Ctrl+A` | Afișează unitățile de toate tipurile |
-| `Ctrl+S` | Filtrează lista |
-| `Ctrl+R` | Citește lista din nou |
-
-Modificarea unui serviciu de sistem necesită de obicei root, ceea ce vi se oferă.
-
-## Monitor de sistem
-
-*Utilitare > Monitor de sistem* afișează încărcarea fiecărui procesor, memoria și swap-ul folosite, precum și
-temperaturile și turațiile ventilatoarelor raportate de mașină.
-
-![Fereastra Monitor de sistem: o bară pentru fiecare procesor, memoria și swap-ul, și două temperaturi](shots/system-monitor.svg)
-
 ## Editarea mediului
 
 *Utilitare > Editare mediu* afișează variabilele de mediu primite de programele pornite din Navigator și vă permite

@@ -66,7 +66,7 @@ Bekerja dengan Navigator:
 Alat:
 
 - [Kalkulator](calculator.md): empat wajahnya, ungkapan dan kekunci
-- [Utiliti](utilities.md): senarai proses, perkhidmatan, pemantau sistem, persekitaran, maklumat
+- [Utiliti](utilities.md): persekitaran, maklumat
   sistem, kalendar, jadual aksara, SmartPad, menu sistem
 - [Permainan](game.md): kekuncinya, Sepuluh Teratas, tetapannya
 

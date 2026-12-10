@@ -2,6 +2,13 @@
 name: navigator-processes
 description: Utilities > Process list, FAR Manager's process panel and a departure from DN (DOS ran one program at a time) -- navigator/lib/system/processes.py (read/gather from /proc with no psutil, parse_stat's last-")" split, Process and Row, Sampler's top-style CPU %, ordered/tree, details, SIGNALS, protected/send/still/signal_process), the root helper's kill op, ProcessList (columns, tree glyphs, header-click SortChosen, the Filter line ProcessFilter), ProcessWindow (refresh timer, cursor kept by PID, sorts Ctrl+P/U/E/L/Z/N, Ctrl+T tree, Ctrl+H mine only, F3 details, F7 signal box, F8/Del SIGTERM, As root), and [processes] refresh. Use when changing the process list or anything that signals a process.
 ---
+## Now the `processes` plugin (2026-12-10)
+
+**The Process list moved out of Navigator into `plugins/processes/navigator_plugin_processes/`**: the paths below that name
+`navigator/lib/system/...` or `navigator/widgets/shell/...` for it are the plugin's `processes.py, process_list.py (ProcessList), process_window/` now, and its
+settings are `[plugin_processes]` on its own Options > Settings page (Navigator's *Tools* page is gone). It is listed under
+Utilities > *Plugins* (a stand-alone departure window). What stays in the base: `ColumnList`, `SortChosen` and `ProcessFilter` in `navigator/widgets/shell/process_list/` (git's, cron's and the plugin catalogue's lists are built on them), and the root helper's `kill` op.
+
 
 # Process list
 

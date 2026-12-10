@@ -67,7 +67,7 @@ Navigatorrekin lan egitea:
 Tresnak:
 
 - [Kalkulagailua](calculator.md): bere lau aurpegiak, adierazpenak eta teklak
-- [Tresnak](utilities.md): prozesu-zerrenda, zerbitzuak, sistema-monitorea, ingurunea, sistemaren informazioa,
+- [Tresnak](utilities.md): ingurunea, sistemaren informazioa,
   egutegia, karaktere-taula, SmartPad, sistema-menua
 - [Jokoa](game.md): bere teklak, Top Ten, bere ezarpenak
 

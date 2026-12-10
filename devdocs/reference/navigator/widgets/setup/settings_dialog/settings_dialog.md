@@ -35,7 +35,6 @@ Markup: [`settings_dialog.nml`](https://github.com/yogsagot/navigator/blob/maste
 - `column_defaults`: `ColumnDefaultsPage`
 - `highlight_groups`: `HighlightPage`
 - `remote`: `CommunicationsPage`
-- `tools`: `ToolsPage`
 
 #### `SettingsDialog.__init__()`
 

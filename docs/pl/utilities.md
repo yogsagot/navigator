@@ -1,54 +1,5 @@
 # Narzędzia
 
-## Lista procesów
-
-*Narzędzia > Lista procesów* pokazuje działające procesy.
-
-![Okno Lista procesów: osiem procesów z użytkownikiem, stanem, udziałem w CPU, pamięcią i poleceniem](shots/process-list.svg)
-
-| Klawisz | Działanie |
-|---|---|
-| Pisanie, `F4` | Zawężenie listy do procesów, których polecenie, nazwa, użytkownik lub numer zawiera tekst; `Esc` czyści filtr |
-| `Ctrl+T` | Pokazanie procesów jako drzewa rodziców i potomków |
-| `Ctrl+H` | Pokazanie tylko własnych procesów |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sortowanie według numeru, użytkownika, stanu, obciążenia CPU, pamięci, polecenia |
-| `Left`, `Right` | Przewijanie długich poleceń |
-| `F3` | Pokazanie szczegółów procesu |
-| `F7` | Wysłanie wybranego sygnału |
-| `F8`, `Del` | Zakończenie procesu, po pytaniu |
-| `Ctrl+R` | Ponowne odczytanie listy |
-
-Kliknięcie tytułu kolumny sortuje według niej. Gdy wysłanie sygnału zostanie odrzucone z braku uprawnień,
-Navigator proponuje wysłanie go jako root.
-
-## Usługi
-
-*Narzędzia > Usługi* wyświetla usługi systemu i steruje nimi przez systemd, OpenRC, runit lub SysVinit.
-
-![Okno Usługi: siedem jednostek z ich stanem i informacją, czy uruchamiają się przy starcie systemu](shots/services.svg)
-
-| Klawisz | Działanie |
-|---|---|
-| `Enter` | Pokazanie szczegółów usługi |
-| `F3` | Pokazanie jej dziennika i śledzenie go |
-| `F4` | Edycja jej konfiguracji |
-| `F5`, `F6`, `F7` | Uruchomienie, ponowne uruchomienie, przeładowanie |
-| `F8`, `Del` | Zatrzymanie, po pytaniu |
-| `Ctrl+E`, `Ctrl+D` | Włączenie i wyłączenie uruchamiania przy starcie systemu |
-| `Ctrl+U` | Pokazanie własnych usług użytkownika |
-| `Ctrl+A` | Pokazanie jednostek wszystkich typów |
-| `Ctrl+S` | Filtrowanie listy |
-| `Ctrl+R` | Ponowne odczytanie listy |
-
-Zmiana usługi systemowej zwykle wymaga uprawnień roota, które Navigator proponuje.
-
-## Monitor systemu
-
-*Narzędzia > Monitor systemu* pokazuje obciążenie każdego procesora, używaną pamięć i przestrzeń wymiany oraz
-temperatury i prędkości wentylatorów zgłaszane przez komputer.
-
-![Okno Monitor systemu: pasek dla każdego procesora, pamięci i przestrzeni wymiany oraz dwie temperatury](shots/system-monitor.svg)
-
 ## Edycja środowiska
 
 *Narzędzia > Edytuj środowisko* pokazuje zmienne środowiskowe przekazywane programom uruchamianym z Navigatora i

@@ -231,11 +231,3 @@ Các nhóm này tô màu tên trong các bảng; còn màu của văn bản bên
 - *Tùy chọn ssh của shell từ xa*: các từ được thêm vào lệnh `ssh` của mọi shell từ xa.
 - *Báo khi thao tác dài kết thúc mà không ai xem*: cách báo cho màn hình nền biết một thao tác dài đã kết thúc trong
   khi terminal đang ở chế độ nền.
-
-## Công cụ
-
-![Hộp thoại Cài đặt ở trang Công cụ: các tệp định danh của age, và tần suất đọc của danh sách tiến trình, dịch vụ và giám sát hệ thống](shots/settings-tools.svg)
-
-- *Đọc tiến trình mỗi*, *Dịch vụ đọc mỗi*, *Giám sát hệ thống đọc mỗi*: tần suất các cửa sổ đó làm mới.
-- *Trình quản lý dịch vụ*: trình quản lý dịch vụ mà cửa sổ Dịch vụ làm việc cùng.
-- *Dòng nhật ký F3 hiện*: lượng nhật ký của một dịch vụ mà `F3` mở ra lúc đầu.

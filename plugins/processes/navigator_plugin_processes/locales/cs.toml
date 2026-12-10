@@ -1,0 +1,200 @@
+[meta]
+name = "Čeština"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Monitor systému"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Paměť"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Čidla"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~M~onitor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Procesory, paměť a čidla"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Obnov~i~t"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Seznam procesů"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~iltr"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Zobrazit jen procesy, jejichž příkaz, název, uživatel nebo PID obsahuje tento text"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Vymazat filtr"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Jen ~m~oje"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Jen vaše vlastní procesy"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "Str~o~m"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Každý proces pod svým rodičem"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~ignál"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "Odst~r~anit"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~D~etaily"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rocesy"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Řazení, hledání a signály běžícím procesům"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Řadit podle ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Řadit podle ~u~živatele"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Řadit podle ~s~tavu"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Řadit podle zatížení ~C~PU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Řadit podle pa~m~ěti"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Řadit podle pří~k~azu"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "S~t~rom"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~J~en moje"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Zobrazit jen procesy, jejichž příkaz, název, uživatel nebo PID obsahuje zadaný text"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~D~etaily..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "Si~g~nál..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "Uk~o~nčit..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rocesy: načítat každých"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekund (0: jen při Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~M~onitor systému: každých"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Neexistuje /proc/stat, odkud číst procesory"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Neexistuje /proc, odkud číst procesy"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Řádky seznamu procesů"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "Seznam ~p~rocesů"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Běžící procesy: řadit je, prohlédnout jeden, poslat mu signál"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Mo~n~itor systému"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Zatížení každého procesoru, paměť a teplotní čidla, živě"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Procesy"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Uživatel"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Stav"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Příkaz"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Strom"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Moje"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filtr"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signál"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Ukončit"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Detaily"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtuální"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} z {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Vše"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Na kritické teplotě nebo nad ní"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Na vysoké teplotě nebo nad ní"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Použito: vše kromě toho, co lze ještě získat bez swapování"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Přislíbeno programům (Committed_AS) z toho, co jádro dovolí (CommitLimit); při overcommitu paměti může přesáhnout 100 %"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Použitý swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} ot/min"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "vysoká {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritická {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "žádné"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Stav {state}, vláken: {threads}"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} proces, vašich {mine}", "{count} procesy, vašich {mine}", "{count} procesů, vašich {mine}"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["Filtru odpovídá {shown} z {count} procesu", "Filtru odpovídá {shown} z {count} procesů", "Filtru odpovídá {shown} z {count} procesů"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kurzor není na žádném procesu"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator tomuto procesu signály neposílá"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Požádat proces {pid} ({name}) o ukončení?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signál {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Nelze poslat signál procesu {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Proces {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "běží"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "spí"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "čeká na disk"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombie"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "zastaven"
+# navigator_plugin_processes/processes.py:55
+"traced" = "trasován"
+# navigator_plugin_processes/processes.py:55
+"dead" = "mrtvý"
+# navigator_plugin_processes/processes.py:55
+"idle" = "nečinný"
+# navigator_plugin_processes/processes.py:55
+"parked" = "odstaven"
+# navigator_plugin_processes/processes.py:56
+"paging" = "stránkuje"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Proces skončil"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Proces"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Název"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Program"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Rodič"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Spuštěn"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Vlákna"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Rezidentní"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Otevřené soubory"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Prostředí"

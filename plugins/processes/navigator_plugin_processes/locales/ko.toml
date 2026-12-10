@@ -1,0 +1,200 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "시스템 모니터"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "메모리"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "센서"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "모니터(~N~)"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "프로세서, 메모리, 센서"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "다시 읽기(~R~)"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "프로세스 목록"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "필터(~F~)"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "명령, 이름, 사용자, PID에 이것이 있는 프로세스만 표시"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "필터 지우기"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "내 것만(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "내 프로세스만"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "트리(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "각 프로세스를 부모 아래에"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "시그널(~S~)"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "삭제(~K~)"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "자세히(~D~)"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "프로세스(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "실행 중인 프로세스 정렬, 검색, 시그널"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "PID순(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "사용자순(~U~)"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "상태순(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "CPU 부하순(~L~)"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "메모리순(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "명령순(~N~)"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "트리(~E~)"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "내 것만(~I~)"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "명령, 이름, 사용자, PID에 입력한 것이 있는 프로세스만 표시"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "자세히(~D~)..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "시그널(~S~)..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "종료(~K~)..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "프로세스 목록 읽기 간격(~P~)"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "초 (0: Ctrl+R 때만)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "시스템 모니터 읽기 간격(~Y~)"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "프로세서를 읽을 /proc/stat가 없습니다"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "프로세스를 읽을 /proc가 없습니다"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "프로세스 목록 행"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "프로세스 목록(~P~)"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "실행 중인 프로세스: 정렬, 보기, 시그널 보내기"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "시스템 모니터(~N~)"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "프로세서별 부하, 메모리, 온도 센서를 실시간으로"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "프로세스"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "사용자"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "상태"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "명령"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "트리"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "내것"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "필터"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "시그널"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "종료"
+# navigator_plugin_processes/commands.py:110
+"Details" = "자세히"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "가상"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "스왑"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{total} 중 {used}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "모두"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "임계 온도에 이르렀거나 넘었습니다"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "높은 온도에 이르렀거나 넘었습니다"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "사용 중: 전체에서 스왑 없이 아직 쓸 수 있는 양을 뺀 것"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "프로그램에 약속한 양(Committed_AS) / 커널 허용량(CommitLimit). 메모리 오버커밋 시 100%를 넘을 수 있습니다"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "사용 중인 스왑"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "높음 {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "임계 {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "없음"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "상태 {state}, 스레드 {threads}개"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["프로세스 {count}개, 내 것 {mine}개"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["프로세스 {count}개 중 {shown}개가 필터와 일치"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "커서가 프로세스 위에 없습니다"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator는 그 프로세스에 시그널을 보내지 않습니다"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "프로세스 {pid} ({name})에 종료를 요청하시겠습니까?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "시그널 {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "프로세스 {pid} ({name})에 시그널을 보낼 수 없습니다: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "프로세스 {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "실행 중"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "대기"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "디스크 대기"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "좀비"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "정지"
+# navigator_plugin_processes/processes.py:55
+"traced" = "추적됨"
+# navigator_plugin_processes/processes.py:55
+"dead" = "죽음"
+# navigator_plugin_processes/processes.py:55
+"idle" = "유휴"
+# navigator_plugin_processes/processes.py:55
+"parked" = "파킹"
+# navigator_plugin_processes/processes.py:56
+"paging" = "페이징"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "프로세스가 끝났습니다"
+# navigator_plugin_processes/processes.py:404
+"Process" = "프로세스"
+# navigator_plugin_processes/processes.py:405
+"Name" = "이름"
+# navigator_plugin_processes/processes.py:407
+"Program" = "프로그램"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "부모"
+# navigator_plugin_processes/processes.py:412
+"Started" = "시작"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "스레드"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "상주"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "열린 파일"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "환경"

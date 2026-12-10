@@ -1,0 +1,200 @@
+[meta]
+name = "繁體中文"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "系統監視器"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "記憶體"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "感測器"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "監視器(~N~)"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "處理器、記憶體和感測器"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "重新整理(~R~)"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "行程清單"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "篩選(~F~)"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "僅顯示命令、名稱、使用者或 PID 包含此文字的行程"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "清除篩選"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "僅我的(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "僅顯示您自己的行程"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "樹(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "每個行程顯示在其父行程之下"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "訊號(~S~)"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "終止(~K~)"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "詳情(~D~)"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "行程(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "對正在執行的行程排序、搜尋和傳送訊號"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "按 PID 排序(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "按使用者排序(~U~)"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "按狀態排序(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "按 CPU 負載排序(~L~)"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "按記憶體排序(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "按命令排序(~N~)"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "樹(~E~)"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "僅我的(~I~)"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "僅顯示命令、名稱、使用者或 PID 包含所輸入文字的行程"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "詳情(~D~)..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "訊號(~S~)..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "終止(~K~)..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "行程清單讀取間隔(~P~)"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "秒 (0: 僅在按 Ctrl+R 時)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "系統監視器讀取間隔(~Y~)"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "沒有可讀取處理器資訊的 /proc/stat"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "沒有可讀取行程的 /proc"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "行程清單列"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "行程清單(~P~)"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "正在執行的行程：排序、檢視、傳送訊號"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "系統監視器(~N~)"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "每個處理器的負載、記憶體和溫度感測器，即時讀取"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "行程"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "使用者"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "狀態"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "命令"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "樹"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "我的"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "篩選"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "訊號"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "終止"
+# navigator_plugin_processes/commands.py:110
+"Details" = "詳情"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "虛擬記憶體"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "交換區"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} / {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "全部"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "已達到或超過臨界溫度"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "已達到或超過高溫門檻"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "已用：總量減去無需交換仍可獲得的部分"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "已承諾給程式的 (Committed_AS) 佔核心允許的 (CommitLimit)；記憶體超額分配時可超過 100%"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "已用交換區"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} 轉/分"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "高溫 {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "臨界 {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "無"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "狀態 {state}，{threads} 個執行緒"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} 個行程，其中我的 {mine} 個"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} 個行程中有 {shown} 個符合篩選條件"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "游標不在行程上"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator 不向該行程傳送訊號"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "要請求行程 {pid} ({name}) 結束嗎？"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "訊號 {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "無法向行程 {pid} ({name}) 傳送訊號：{error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "行程 {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "執行中"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "睡眠"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "等待磁碟"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "殭屍"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "已停止"
+# navigator_plugin_processes/processes.py:55
+"traced" = "被追蹤"
+# navigator_plugin_processes/processes.py:55
+"dead" = "已死"
+# navigator_plugin_processes/processes.py:55
+"idle" = "閒置"
+# navigator_plugin_processes/processes.py:55
+"parked" = "已駐留"
+# navigator_plugin_processes/processes.py:56
+"paging" = "換頁"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "行程已結束"
+# navigator_plugin_processes/processes.py:404
+"Process" = "行程"
+# navigator_plugin_processes/processes.py:405
+"Name" = "名稱"
+# navigator_plugin_processes/processes.py:407
+"Program" = "程式"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "父行程"
+# navigator_plugin_processes/processes.py:412
+"Started" = "啟動於"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "執行緒"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "優先順序"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "常駐記憶體"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "開啟的檔案"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "環境變數"

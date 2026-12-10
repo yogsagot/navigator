@@ -1,6 +1,6 @@
 from navigator.commands import AsciiTable, NewView, OpenSmartpad, PrintFile, Quit, Refresh, ScreenGrab, ShowUserScreen, ToggleConsole
 from navigator.widgets.manager.commands import RestoreTrash, AlternateEdit, AlternateView, ArchiveFiles, Calculator, ChangeAttributes, ChangeLeft, ChangeRight, Copy, Delete, DeleteSingle, DiffFiles, Edit, EditNamed, ExtractArchive, ExtractTo, ArcTest, OpenArchive, MultiRename, Undo, FindFile, ReplaceInFiles, OpenWith, HideInactive, HideLeft, HideRight, MakeDirectory, MakeLink, EditLinkTarget, LinkAbsolute, LinkRelative, SelectBrokenLinks, SelectBadNames, ShowHardLinks, QuickRename, RenameMove, SwapPanels, ToggleMiller, UserMenu, UuDecode, UuEncode, SplitCombine, CalculateChecksums, VerifyChecksums, ConvertText, View, ViewAsDataBase, ViewAsHex, ViewAsSpreadsheet, ViewAsText, MountImage, UnmountImage
-from navigator.widgets.shell.commands import OpenEdit, OpenProject, OpenView, ProjectList, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, GvfsLink, Game, HangUp, NavyLink, Terminal, SetupLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenVolumesWindow, OpenProcessWindow, OpenServiceWindow, OpenMonitorWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory
+from navigator.widgets.shell.commands import OpenEdit, OpenProject, OpenView, ProjectList, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, GvfsLink, Game, HangUp, NavyLink, Terminal, SetupLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenVolumesWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory
 from navml.commands import CascadeWindows, CloseAllWindows, CloseWindow, NextWindow, PreviousWindow, SizeMoveWindow, TileWindows, WindowManager, ZoomWindow
 from navml.widgets.menu.menu_bar import MenuBar
 from navml.widgets.menu.menu_item import MenuItem
@@ -340,24 +340,6 @@ MainMenu(MenuBar):
         tooltip: "Calculator, calendar, remote links, the user menu and histories"
         MenuItem: text='S~y~stem Information', command=SystemInfo
             help_topic: "utilities.md#system-information"
-        #: Not in ``dlgMainMenu``: DOS ran one program at a time and DN had
-        #: no processes to list.  A departure, asked for -- FAR Manager's
-        #: process panel (``navigator/lib/system/processes.py``).
-        MenuItem: text='~P~rocess list', command=OpenProcessWindow
-            help_topic: "utilities.md#process-list"
-            tooltip: "The running processes: sort them, see one, send it a signal"
-        #: Not in ``dlgMainMenu``: DOS had no service manager.  A departure,
-        #: asked for -- Process list's sibling for the system's services, systemd's,
-        #: OpenRC's, runit's or SysVinit's (``navigator/lib/system/services/``).
-        MenuItem: text='~S~ervices', command=OpenServiceWindow
-            help_topic: "utilities.md#services"
-            tooltip: "The system's services: start, stop, enable them, follow their log"
-        #: Not in ``dlgMainMenu``: DOS had one processor and nothing to
-        #: measure it by.  A departure, asked for -- beside Process list
-        #: (``navigator/lib/system/monitor.py``).
-        MenuItem: text='System mo~n~itor', command=OpenMonitorWindow
-            help_topic: "utilities.md#system-monitor"
-            tooltip: "Each processor's load, the memory and the temperature sensors, read live"
         MenuLine:
         MenuItem: text='~C~alculator', command=Calculator, key='Ctrl-F6'
             help_topic: "calculator.md"

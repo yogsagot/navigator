@@ -1,0 +1,200 @@
+[meta]
+name = "Íslenska"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Kerfisvaki"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Minni"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Nemar"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~V~aki"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Örgjörvarnir, minnið og nemarnir"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~E~ndurlesa"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Ferlalisti"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~S~ía"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Sýna aðeins ferla þar sem skipun, nafn, notandi eða PID inniheldur þetta"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Hreinsa síuna"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Aðeins ~m~ínir"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Aðeins eigin ferlar"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~T~ré"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Hver ferill undir foreldri sínu"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "M~e~rki"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~D~repa"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~N~ánar"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~F~erlar"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Raða, leita og senda merki til keyrandi ferla"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Raða eftir ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Raða eft~i~r notanda"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Raða e~f~tir stöðu"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Raða eftir ~C~PU-álagi"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ra~ð~a eftir minni"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "~R~aða eftir skipun"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~T~ré"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~A~ðeins mínir"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Sýna aðeins ferla þar sem skipun, nafn, notandi eða PID inniheldur það sem slegið er"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~N~ánar..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~M~erki..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "Ki~l~l..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~F~erlalisti les á"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekúndna fresti (0: aðeins Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~K~erfisvaki les á"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Ekkert /proc/stat til að lesa örgjörva úr"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Ekkert /proc til að lesa ferla úr"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Línur ferlalista"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~F~erlalisti"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Keyrandi ferlar: raða þeim, skoða einn, senda honum merki"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Kerfis~v~aki"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Álag hvers örgjörva, minnið og hitanemarnir, í rauntíma"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Ferlar"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Notandi"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Staða"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Skipun"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Tré"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Mínir"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Sía"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Merki"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Drepa"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Nánar"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Sýndarminni"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} af {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Allt"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Við eða yfir hættumörkum hita"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Við eða yfir háum hita"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Í notkun: allt nema það sem enn fæst án swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Lofað forritum (Committed_AS) af því sem kjarninn leyfir (CommitLimit); getur farið yfir 100% þegar minni er yfirlofað"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap í notkun"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "hátt {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "hættumark {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "engin"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Staða {state}, {threads} þræðir"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} ferill, {mine} þínir", "{count} ferlar, {mine} þínir"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} af {count} ferli passa við síuna", "{shown} af {count} ferlum passa við síuna"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Bendillinn er á engum ferli"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator sendir ekki þeim ferli merki"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Biðja ferilinn {pid} ({name}) að hætta?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Merki {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Ekki hægt að senda ferlinum {pid} ({name}) merki: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Ferill {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "keyrir"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "sefur"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "bíður eftir diski"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "uppvakningur"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "stöðvaður"
+# navigator_plugin_processes/processes.py:55
+"traced" = "rakinn"
+# navigator_plugin_processes/processes.py:55
+"dead" = "dauður"
+# navigator_plugin_processes/processes.py:55
+"idle" = "aðgerðalaus"
+# navigator_plugin_processes/processes.py:55
+"parked" = "lagður"
+# navigator_plugin_processes/processes.py:56
+"paging" = "síðuskipti"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Ferlinum er lokið"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Ferill"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Nafn"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Forrit"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Foreldri"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Ræstur"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Þræðir"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Raunminni"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Opnar skrár"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Umhverfi"

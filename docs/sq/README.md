@@ -68,7 +68,7 @@ Puna me Navigator:
 Mjetet:
 
 - [Kalkulatori](calculator.md): katër pamjet e tij, shprehjet dhe tastet
-- [Mjetet](utilities.md): lista e proceseve, shërbimet, monitori i sistemit, mjedisi, informacioni i sistemit,
+- [Mjetet](utilities.md): mjedisi, informacioni i sistemit,
   kalendari, tabela e shkronjave, SmartPad, menyja e sistemit
 - [Loja](game.md): tastet e saj, Dhjetëshja më e mirë, cilësimi i saj
 

@@ -1,0 +1,254 @@
+[meta]
+name = "हिन्दी"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "सेवाएँ"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "फ़िल्टर(~F~)"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "केवल वे यूनिट दिखाएँ जिनके नाम या विवरण में यह हो"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "फ़िल्टर साफ़ करें"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "यूज़र(~U~)"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "आपके अपने सेवा प्रबंधक के यूनिट (systemctl --user), सिस्टम के नहीं"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "सभी(~A~)"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "टाइमर, सॉकेट, माउंट और बाकी भी, केवल सेवाएँ नहीं"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "शुरू(~T~)"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "बंद(~O~)"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "जर्नल(~J~)"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "संपादन(~E~)"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "सेवाएँ(~S~)"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "सिस्टम की सेवाएँ शुरू, बंद, सक्षम करें और देखें"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "फिर पढ़ें(~R~)"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "नाम से क्रम(~N~)"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "स्थिति से क्रम(~S~)"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "स्टार्ट-अप से क्रम(~U~)"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "विवरण से क्रम(~D~)"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "उपयोगकर्ता यूनिट(~E~)"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "केवल वे यूनिट दिखाएँ जिनके नाम या विवरण में लिखा हुआ हो"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "व्यूअर में यूनिट का जर्नल, उसके अंत का अनुसरण"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "यूनिट फ़ाइल संपादित करें"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "संपादक में यूनिट की फ़ाइल, पैकेज की drop-in override के ज़रिए; सहेजने पर systemd यूनिट फ़ाइलें फिर पढ़ता है"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "विवरण(~L~)..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "फिर शुरू करें"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "फिर लोड करें(~O~)"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "बंद करें(~P~)..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "सक्षम करें(~B~)"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "बूट पर शुरू, या उपयोगकर्ता यूनिट के लिए लॉग-इन पर"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "अक्षम करें(~I~)"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "अब बूट पर शुरू नहीं होगा"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ask..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "कभी शुरू नहीं, किसी अन्य यूनिट से भी नहीं"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Unmas~k~"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "सेवा प्रबंधक(~M~)"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "सेवाएँ पढ़ती हैं हर(~E~)"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "सेकंड (0: केवल Ctrl+R पर)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 पहले दिखाता जर्नल पंक्तियाँ(~J~)"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "सिस्टम की सेवाएँ: शुरू, बंद, सक्षम करें, उनका लॉग देखें"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "सेवा पंक्तियाँ"
+# navigator_plugin_services/commands.py:29
+"Start" = "शुरू"
+# navigator_plugin_services/commands.py:36
+"Stop" = "रोकें"
+# navigator_plugin_services/commands.py:50
+"Reload" = "फिर लोड"
+# navigator_plugin_services/commands.py:57
+"Enable" = "सक्षम"
+# navigator_plugin_services/commands.py:64
+"Disable" = "अक्षम"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Mask"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Unmask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "जर्नल"
+# navigator_plugin_services/commands.py:91
+"Edit" = "संपादित करें"
+# navigator_plugin_services/commands.py:97
+"Details" = "विवरण"
+# navigator_plugin_services/commands.py:103
+"User" = "उपयोगकर्ता"
+# navigator_plugin_services/commands.py:109
+"All" = "सब"
+# navigator_plugin_services/commands.py:115
+"Filter" = "फ़िल्टर"
+# navigator_plugin_services/commands.py:121
+"Name" = "नाम"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "स्थिति"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "स्टार्ट-अप"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "विवरण"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Unit"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "सेवा"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "जर्नल: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "लॉग: {unit} (उसकी पंक्तियाँ {path} में)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "लॉग: {unit} ({path}, नाम से मिला)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "लॉग: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "केवल root और systemd-journal समूह {unit} का पूरा जर्नल पढ़ते हैं: आपके रूप में केवल आपकी पंक्तियाँ दिखती हैं।"
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "केवल root {path} पढ़ता है, जहाँ {unit} का लॉग है।"
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{count} में से {shown} यूनिट फ़िल्टर से मेल खाता", "{count} में से {shown} यूनिट फ़िल्टर से मेल खाते"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} यूनिट, {running} चल रहे, {failed} विफल", "{count} यूनिट, {running} चल रहे, {failed} विफल"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "यह {manager} नहीं करता"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "कर्सर किसी यूनिट पर नहीं"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} पैकेज का है: उसे {path} में override किया जाता है, जिसे केवल root बना सकता है।"
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "{unit} अभी फिर शुरू करें, ताकि वह नई सेटिंग पढ़े?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit} रोकें?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit} मास्क करें? unmask होने तक यह बिल्कुल शुरू नहीं होगा।"
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit} पर {verb} नहीं हो सका: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "सेवाएँ ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; स्थितियों को root चाहिए: Ctrl+R उन्हें root के रूप में पढ़ता है"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "केवल root पढ़ता है कि {manager} की सक्षम सेवाएँ चल रही हैं या नहीं।"
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; {time} पर root के रूप में पढ़ी स्थितियाँ, Ctrl+R फिर पढ़ता है"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} की फ़ाइल सहेजी गई, पर systemd को उसे फिर पढ़ने को नहीं कहा जा सका: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "यहाँ Navigator का ज्ञात कोई सेवा प्रबंधक नहीं चलता: systemd, OpenRC, runit या SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} {unit} का लॉग नहीं रखता, और कोई सिस्टम लॉग फ़ाइल नहीं"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} ने समय पर उत्तर नहीं दिया"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service नहीं है: OpenRC इंस्टॉल करें"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC सिस्टम का सेवा प्रबंधक नहीं"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "यह Navigator किसी सेवा के साथ नहीं करता"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "सेवा का नाम नहीं"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "स्थिति: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Runlevels: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "स्क्रिप्ट: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} की सेटिंग्स, हर शुरुआत पर {path} द्वारा पढ़ी जाती हैं।"
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "यहाँ की सेटिंग स्क्रिप्ट की अपनी पर भारी है; लागू होने को {unit} फिर शुरू करें।"
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path} की बनाई सेटिंग्स:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv नहीं है: runit इंस्टॉल करें"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit सिस्टम का सेवा प्रबंधक नहीं"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit की यहाँ कोई सेवा निर्देशिका नहीं"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: अभिगम अस्वीकृत"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "स्टार्ट-अप: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} सक्षम नहीं: पहले सक्षम करें"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "{path} में परिभाषित"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} जैसा है:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} की कोई सेवा निर्देशिका नहीं"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} कोई सेटिंग फ़ाइल नहीं पढ़ता, इसलिए उसकी run स्क्रिप्ट संपादित होती है: पैकेज अद्यतन उसे बदल सकता है।"
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} {path} में परिभाषित नहीं"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} ऐसा लिंक नहीं जिसे Navigator हटाता है"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "{path} में लॉग करता है"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl नहीं है: systemd इंस्टॉल करें"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd सिस्टम का सेवा प्रबंधक नहीं"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "यह Navigator किसी यूनिट के साथ नहीं करता"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "यूनिट का नाम नहीं"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= जैसी सूची सेटिंग पहले अपनी पंक्ति, केवल ExecStart=, से खाली की जाती है।"
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} मास्क है: पहले unmask करें"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} की संपादन योग्य यूनिट फ़ाइल नहीं"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit} का override: यहाँ सेट किया {path} पर भारी है।"
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d नहीं है"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit सिस्टम का सेवा प्रबंधक नहीं"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "सेवा की स्क्रिप्ट नहीं"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} में status क्रिया नहीं"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} कोई सेटिंग फ़ाइल नहीं पढ़ता, इसलिए उसकी स्क्रिप्ट संपादित होती है: पैकेज अद्यतन उसे बदल या उसके बारे में पूछ सकता है।"
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "स्वचालित (जो चल रहा है)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- सेवाएँ अगली बार खुलने से लागू"

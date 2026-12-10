@@ -1,54 +1,5 @@
 # Tól
 
-## Ferlalisti
-
-*Tól > Ferlalisti* sýnir ferlin sem eru í gangi.
-
-![Glugginn Ferlalisti: átta ferli með notanda, stöðu, CPU-hlut, minni og skipun](shots/process-list.svg)
-
-| Lykill | Hvað hann gerir |
-|---|---|
-| Innsláttur, `F4` | Sía listann í ferlin þar sem skipun, nafn, notandi eða númer inniheldur textann; `Esc` hreinsar hann |
-| `Ctrl+T` | Sýna ferlin sem tré af foreldrum og börnum |
-| `Ctrl+H` | Sýna aðeins þín eigin ferli |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Raða eftir númeri, notanda, stöðu, CPU-álagi, minni, skipun |
-| `Left`, `Right` | Fletta löngum skipunum |
-| `F3` | Sýna upplýsingar um ferli |
-| `F7` | Senda merki sem þú velur |
-| `F8`, `Del` | Enda ferlið, eftir að hafa spurt |
-| `Ctrl+R` | Lesa listann aftur |
-
-Smellur á titil dálks raðar eftir honum. Þegar merki er hafnað vegna skorts á heimild býðst þér að senda
-það sem root.
-
-## Þjónustur
-
-*Tól > Þjónustur* birtir þjónustur kerfisins og stjórnar þeim, í gegnum systemd, OpenRC, runit eða SysVinit.
-
-![Glugginn Þjónustur: sjö einingar með stöðu sinni og hvort þær ræsast við ræsingu](shots/services.svg)
-
-| Lykill | Hvað hann gerir |
-|---|---|
-| `Enter` | Sýna upplýsingar um þjónustu |
-| `F3` | Sýna annál hennar og fylgja honum |
-| `F4` | Breyta stillingum hennar |
-| `F5`, `F6`, `F7` | Ræsa, endurræsa, endurhlaða |
-| `F8`, `Del` | Stöðva, eftir að hafa spurt |
-| `Ctrl+E`, `Ctrl+D` | Virkja og afvirkja ræsingu við ræsingu kerfis |
-| `Ctrl+U` | Sýna þínar eigin þjónustur |
-| `Ctrl+A` | Sýna einingar af öllum gerðum |
-| `Ctrl+S` | Sía listann |
-| `Ctrl+R` | Lesa listann aftur |
-
-Að breyta kerfisþjónustu krefst yfirleitt root, sem þér býðst.
-
-## Kerfisvaki
-
-*Tól > Kerfisvaki* sýnir álagið á hvern örgjörva, minnið og skiptiminnið í notkun, og hitastigið og
-viftuhraðann sem vélin tilkynnir.
-
-![Glugginn Kerfisvaki: stika fyrir hvern örgjörva, minni og skiptiminni, og tvö hitastig](shots/system-monitor.svg)
-
 ## Umhverfi breytt
 
 *Tól > Breyta umhverfi* sýnir umhverfisbreyturnar sem forrit ræst úr Navigator fá og leyfir þér að

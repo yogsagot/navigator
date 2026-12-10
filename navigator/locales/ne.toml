@@ -1867,8 +1867,6 @@ flag = "NP"
 "Which files the panels show in which colour" = "प्यानलले कुन फाइल कुन रङमा देखाउँछ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "रिमोट जडान: जीवित राख्ने, समयसीमा, निष्क्रिय लिङ्क र बदलिएका फाइल"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "इन्क्रिप्सनका पहिचान फाइल, र उपकरणहरूका विन्डो कति पटक फेरि पढ्छन्"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "प्रणाली"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "NP"
 "Highlight" = "हाइलाइट"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "सञ्चार"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "उपकरणहरू"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "सुरुआत विकल्प"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "NP"
 "Keep root open ~w~hile idle" = "निष्क्रियमा पनि root खुला(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "मिनेट (0: हरेक पटक)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "प्रक्रिया सूची पढ्छ, हरेक(~P~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "सेकेन्ड (0: Ctrl+R मा मात्र)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "सेवा व्यवस्थापक(~M~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "सेवाहरू पढ्छ, हरेक(~E~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3 ले पहिले देखाउने जर्नल लाइन(~J~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "प्रणाली मनिटर पढ्छ, हरेक(~Y~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 ले रेन्डर गर्छ"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "NP"
 "Calculator, calendar, remote links, the user menu and histories" = "क्यालकुलेटर, पात्रो, रिमोट लिङ्क, प्रयोगकर्ता मेनु र इतिहास"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "प्रणाली जानकारी(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "प्रक्रिया सूची(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "चलिरहेका प्रक्रिया: क्रमबद्ध, एउटा हेर्ने, सिग्नल पठाउने"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "सेवाहरू(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "प्रणालीका सेवा: सुरु, रोक, सक्षम, लग पछ्याउने"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "प्रणाली मनिटर(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "हरेक प्रोसेसरको भार, मेमोरी र तापक्रम सेन्सर, प्रत्यक्ष पढिएको"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "पात्रो(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "NP"
 "Bring back the progress box of a copy or an erase running in the background" = "पृष्ठभूमिमा चलिरहेको प्रतिलिपि वा मेटाइको प्रगति बाकस फर्काउनुहोस्"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "मेनु प्यारामिटर"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "प्रणाली मनिटर"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "मेमोरी"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "सेन्सर"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "मनिटर(~N~)"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "प्रोसेसर, मेमोरी र सेन्सर"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "प्रक्रिया सूची"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "आदेश, नाम, प्रयोगकर्ता वा PID मा यो भएका प्रक्रिया मात्र देखाउनुहोस्"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "मेरा मात्र(~M~)"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "तपाईंका आफ्नै प्रक्रिया मात्र"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "हरेक प्रक्रिया अभिभावकमुनि"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "सिग्नल(~S~)"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "विवरण(~D~)"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "प्रक्रियाहरू(~P~)"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "चलिरहेका प्रक्रिया क्रमबद्ध, खोज्ने र सिग्नल पठाउने"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "PID अनुसार क्रम(~P~)"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "प्रयोगकर्ताअनुसार क्रम(~U~)"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "स्थितिअनुसार क्रम(~T~)"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "CPU भारअनुसार क्रम(~L~)"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "मेमोरीअनुसार क्रम(~M~)"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "आदेशअनुसार क्रम(~N~)"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "रूख(~E~)"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "मेरा मात्र(~I~)"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "आदेश, नाम, प्रयोगकर्ता वा PID मा टाइप गरिएको भएका प्रक्रिया मात्र देखाउनुहोस्"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "विवरण(~D~)..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "सिग्नल(~S~)..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "मार्नुहोस्(~K~)..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "सेवाहरू"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "नाम वा विवरणमा यो भएका युनिट मात्र देखाउनुहोस्"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "मेरा(~U~)"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "प्रणालीका होइन, तपाईंकै सेवा व्यवस्थापकका युनिट (systemctl --user)"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "सबै(~A~)"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "सेवा मात्र होइन, टाइमर, सकेट, माउन्ट र बाँकी पनि"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "सुरु(~T~)"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "रोक(~O~)"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "जर्नल(~J~)"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "प्रणालीका सेवा सुरु, रोक्ने, सक्षम र पछ्याउने"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "नामअनुसार क्रम(~N~)"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "स्थितिअनुसार क्रम(~S~)"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "सुरुआतअनुसार क्रम(~U~)"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "विवरणअनुसार क्रम(~D~)"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "प्रयोगकर्ता युनिट(~E~)"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "नाम वा विवरणमा टाइप गरिएको भएका युनिट मात्र देखाउनुहोस्"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "युनिटको जर्नल दर्शकमा, अन्त्य पछ्याउँदै"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "युनिट फाइल सम्पादन"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "युनिटको फाइल सम्पादकमा, प्याकेजको drop-in override मार्फत; सुरक्षित गरेपछि systemd ले युनिट फाइल फेरि पढ्छ"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "विवरण(~L~)..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "पुन: सुरु"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "पुन: लोड(~O~)"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "रोक(~P~)..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "सक्षम(~B~)"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "बुटमा, वा प्रयोगकर्ता युनिटका लागि लगइनमा सुरु हुन्छ"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "असक्षम(~I~)"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "अब बुटमा सुरु हुँदैन"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "मास्क(~M~)..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "कहिल्यै सुरु हुँदैन, अर्को युनिटले पनि गर्दैन"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "मास्क हटाउनुहोस्(~K~)"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "प्रणाली जानकारी"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "NP"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "कार्य पूरा गर्न पर्याप्त मेमोरी छैन।"
-# navigator/lib/system/processes.py:54
-"running" = "चलिरहेको"
-# navigator/lib/system/processes.py:54
-"sleeping" = "सुतिरहेको"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "डिस्क पर्खिरहेको"
-# navigator/lib/system/processes.py:54
-"zombie" = "जोम्बी"
-# navigator/lib/system/processes.py:55
-"stopped" = "रोकिएको"
-# navigator/lib/system/processes.py:55
-"traced" = "ट्रेस गरिएको"
-# navigator/lib/system/processes.py:55
-"dead" = "मृत"
-# navigator/lib/system/processes.py:55
-"idle" = "निष्क्रिय"
-# navigator/lib/system/processes.py:55
-"parked" = "पार्क गरिएको"
-# navigator/lib/system/processes.py:56
-"paging" = "पेजिङ"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "प्रक्रिया सकियो"
-# navigator/lib/system/processes.py:401
-"Process" = "Process"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "नाम"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "आदेश"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "प्रोग्राम"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "स्थिति"
-# navigator/lib/system/processes.py:408
-"Parent" = "अभिभावक"
-# navigator/lib/system/processes.py:409
-"Started" = "सुरु"
-# navigator/lib/system/processes.py:410
-"Threads" = "थ्रेड"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "रेसिडेन्ट"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "भर्चुअल"
-# navigator/lib/system/processes.py:414
-"Open files" = "खुला फाइल"
-# navigator/lib/system/processes.py:415
-"Environment" = "वातावरण"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "अज्ञात प्रकार"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "NP"
 "none, statically linked" = "छैन, स्थिर रूपमा लिङ्क"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "छैन"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "यहाँ Navigator ले चिनेको कुनै सेवा व्यवस्थापक चल्दैन: systemd, OpenRC, runit वा SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} ले {unit} को लग राख्दैन, र प्रणाली लग फाइल पनि छैन"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} ले समयमै जवाफ दिएन"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service छैन: OpenRC स्थापना गर्नुहोस्"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC प्रणालीको सेवा व्यवस्थापक होइन"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "स्थिति: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "रनलेभल: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "स्क्रिप्ट: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "{unit} का सेटिङ, जुन {path} ले हरेक सुरुमा पढ्छ।"
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "यहाँ गरिएको सेटिङ स्क्रिप्टकैभन्दा प्रभावी हुन्छ; लागू गर्न {unit} पुन: सुरु गर्नुहोस्।"
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "{path} ले गर्ने सेटिङहरू:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv छैन: runit स्थापना गर्नुहोस्"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit प्रणालीको सेवा व्यवस्थापक होइन"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit को यहाँ सेवा फोल्डर छैन"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: पहुँच अस्वीकृत"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "सुरुआत: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} सक्षम छैन: पहिले सक्षम गर्नुहोस्"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "{path} मा परिभाषित"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} जस्तो छ:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} को सेवा फोल्डर छैन"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} ले सेटिङ फाइल पढ्दैन, त्यसैले यसको run स्क्रिप्ट सम्पादन हुन्छ: प्याकेजको अपडेटले यसलाई बदल्न सक्छ।"
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} {path} मा परिभाषित छैन"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} Navigator ले हटाउने लिङ्क होइन"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "{path} मा लग"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl छैन: systemd स्थापना गर्नुहोस्"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd प्रणालीको सेवा व्यवस्थापक होइन"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Navigator ले युनिटमा यस्तो गर्दैन"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "युनिटको नाम होइन"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= जस्तो सूची सेटिङ पहिले आफ्नै लाइनले, एक्लो ExecStart= ले खाली हुन्छ।"
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} मास्क गरिएको छ: पहिले मास्क हटाउनुहोस्"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} को सम्पादन गर्ने युनिट फाइल छैन"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "{unit} को override: यहाँ राखिएको {path} भन्दा प्रभावी हुन्छ।"
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d छैन"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit प्रणालीको सेवा व्यवस्थापक होइन"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "सेवाको स्क्रिप्ट होइन"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} मा status कार्य छैन"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} ले सेटिङ फाइल पढ्दैन, त्यसैले यसको स्क्रिप्ट सम्पादन हुन्छ: प्याकेजको अपडेटले बदल्न वा सोध्न सक्छ।"
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "मेसिन प्रकार"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "NP"
 "File > Encoding > Convert text (not DN's)" = "फाइल > इन्कोडिङ > पाठ रूपान्तरण (DN को होइन)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "प्यानल > फोल्डर तुलना > सिङ्क्रोनाइज (DN को होइन)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "उपकरण > प्रक्रिया सूची (DN को होइन)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "उपकरण > सेवाहरू (DN को होइन)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "उपकरण > प्रणाली मनिटर (DN को होइन)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "विकल्प > कन्फिगरेसन > सञ्चार (DN को cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "NP"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "स्क्रिन विश्राम गर्दा पालैपालो आउने सेभर; हटाउनुहोस् ले कर्सरको निकाल्छ"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "उपलब्ध सबै सेभर; थप्नुहोस् ले कर्सरको छानिएकामा राख्छ"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "स्वत: (चलिरहेको)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- सेवाहरू अर्को पटक खुल्दादेखि लागू"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "अक्षर: {char} दशमलव: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "NP"
 "Unmount" = "अनमाउन्ट"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "इजेक्ट"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "प्रक्रियाहरू"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "मेरा"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "सिग्नल"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "मार"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "विवरण"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "रोक"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "पुन: लोड"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "सक्षम"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "असक्षम"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "मास्क"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "मास्क हटा"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "सुरुआत"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "विवरण"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "NP"
 "The same keys again stop it" = "उही कुञ्जीले फेरि यसलाई रोक्छ"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "म्याक्रो {slot} मा कुञ्जी रेकर्ड हुँदैछन्"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{total} मध्ये {used}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "आफ्नो चरम तापक्रममा वा माथि"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "आफ्नो उच्च तापक्रममा वा माथि"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "प्रयोगमा: जम्माबाट स्वाप नगरी अझै पाउन सकिने घटाएर"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "प्रोग्रामहरूलाई वाचा गरिएको (Committed_AS), कर्नेलले दिने (CommitLimit) मध्ये; मेमोरी overcommit हुँदा 100% नाघ्न सक्छ"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "प्रयोगमा स्वाप"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "उच्च {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "चरम {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "स्थिति {state}, {threads} थ्रेड"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} प्रक्रिया, {mine} तपाईंका", "{count} प्रक्रिया, {mine} तपाईंका"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{count} मध्ये {shown} प्रक्रिया फिल्टरसँग मिल्छ", "{count} मध्ये {shown} प्रक्रिया फिल्टरसँग मिल्छन्"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "कर्सर कुनै प्रक्रियामा छैन"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "प्रक्रिया {pid} ({name}) लाई बन्द हुन भन्ने?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "सिग्नल {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "प्रक्रिया {pid} ({name}) लाई सिग्नल पठाउन सकिएन: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "प्रक्रिया {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "NP"
 "Click, or {menu}, to close it now" = "अहिले बन्द गर्न क्लिक गर्नुहोस्, वा {menu}"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "root पहुँच बन्द(~R~)"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "युनिट"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "सेवा"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "जर्नल: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "लग: {unit} ({path} मा यसका लाइन)"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "लग: {unit} ({path}, नामबाट भेटिएको)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "लग: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "root र systemd-journal समूहले मात्र {unit} को सम्पूर्ण जर्नल पढ्छन्: तपाईंको रूपमा तपाईंकै लाइन मात्र देखिन्छन्।"
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "root ले मात्र {path} पढ्छ, जहाँ {unit} को लग छ।"
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{count} मध्ये {shown} युनिट फिल्टरसँग मिल्छ", "{count} मध्ये {shown} युनिट फिल्टरसँग मिल्छन्"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} युनिट, {running} चलिरहेका, {failed} असफल", "{count} युनिट, {running} चलिरहेका, {failed} असफल"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "{manager} ले गर्ने कुरा होइन"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "कर्सर कुनै युनिटमा छैन"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} प्याकेजको हो: यसलाई {path} मा override गरिन्छ, जुन root ले मात्र बनाउन सक्छ।"
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "{unit} अहिले पुन: सुरु गर्ने, ताकि यसले नयाँ सेटिङ पढोस्?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit} रोक्ने?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit} मास्क गर्ने? मास्क नहटाएसम्म यो सुरु नै हुँदैन।"
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{unit} मा {verb} गर्न सकिएन: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "सेवाहरू ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; स्थितिलाई root चाहिन्छ: Ctrl+R ले root को रूपमा पढ्छ"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "{manager} का सक्षम सेवा चल्छन् कि चल्दैनन्, root ले मात्र पढ्छ।"
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; {time} मा root को रूपमा पढिएका स्थिति, Ctrl+R ले फेरि पढ्छ"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} को फाइल सुरक्षित भयो, तर systemd लाई फेरि पढ्न भन्न सकिएन: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "फिल्टर गर्न टाइप गर्नुहोस्"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "NP"
 "A command is still running" = "एउटा आदेश अझै चलिरहेको छ"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "सम्पादकका मात्र दृश्य हुन्छन्"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "प्रक्रिया पढ्ने /proc छैन"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "प्रोसेसर पढ्ने /proc/stat छैन"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "कुनै root पहुँच खुला छैन"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "NP"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "भोल्युम विन्डो"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "प्रक्रिया सूचीका पङ्क्ति"
-# navigator/lib/config/keybindings.py
-"Services rows" = "सेवाका पङ्क्ति"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "सिङ्क्रोनाइज विन्डो"
 # navigator/lib/config/keybindings.py
 "Trees" = "रूखहरू"
@@ -6757,16 +6381,6 @@ flag = "NP"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "ठ्याक्कै एक घण्टा फरकका समय उस्तै हुन्, डेलाइट सेभिङले छोडेझैं"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "दायाँ पक्ष बायाँको प्रतिलिपि बन्छ: त्यसमा मात्र भएको मेटिन्छ"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "खुला हुँदा प्रक्रिया सूची पढ्ने बीचका सेकेन्ड; 0 ले Ctrl+R मा मात्र पढ्छ"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "सेवाहरूले काम गर्ने सेवा व्यवस्थापक: auto (चलिरहेको), systemd, openrc, runit वा sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "सेवाहरू खुला हुँदा युनिट पढ्ने बीचका सेकेन्ड; 0 ले Ctrl+R मा मात्र पढ्छ"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "पछ्याउनुअघि F3 ले युनिटका कति अन्तिम जर्नल लाइन देखाउँछ"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "खुला हुँदा प्रणाली मनिटर पढ्ने बीचका सेकेन्ड; 0 ले Ctrl+R मा मात्र पढ्छ"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "सर्भरलाई keep-alive सन्देशबीचका सेकेन्ड; 0 ले कुनै पठाउँदैन"
 # navigator/settings.py

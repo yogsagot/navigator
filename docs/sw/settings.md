@@ -232,12 +232,3 @@ huwekwa katika `highlight.ini` ([Kuangazia sintaksia](editor.md#uangaziaji-wa-si
 - *Chaguo za ssh za ganda la mbali*: maneno yanayoongezwa kwenye amri ya `ssh` ya kila ganda la mbali.
 - *Arifu operesheni ndefu inapoisha bila kutazamwa*: jinsi eneo-kazi linavyoarifiwa kuwa operesheni ndefu imeisha
   wakati terminali ilikuwa chinichini.
-
-## Zana
-
-![Kisanduku cha Mipangilio kwenye ukurasa wa Zana: faili za utambulisho za age, na mara ngapi orodha ya michakato, huduma na kifuatiliaji cha mfumo husoma](shots/settings-tools.svg)
-
-- *Michakato husomwa kila*, *Huduma husoma kila*, *Kifuatiliaji husoma kila*: ni mara ngapi madirisha hayo
-  husasishwa.
-- *Kidhibiti huduma*: kidhibiti huduma kipi dirisha la Huduma huzungumza nacho.
-- *Mistari ya jarida F3 kwanza*: kiasi cha kumbukumbu ya huduma ambacho `F3` hufungua.

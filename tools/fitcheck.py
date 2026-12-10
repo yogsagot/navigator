@@ -59,7 +59,7 @@ NOT_BOXES = frozenset({
 #: scenes open on made-up rows.
 NOT_BARE = frozenset({
     "Dialog", "Window", "Manager", "JournalWindow",
-    "ProcessWindow", "ServiceWindow", "MonitorWindow", "VolumesWindow",
+    "VolumesWindow",
 })
 
 

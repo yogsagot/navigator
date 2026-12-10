@@ -1,0 +1,200 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "システムモニタ"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "メモリ"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "センサー"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "モニタ(~N~)"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "プロセッサ、メモリ、センサー"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "再読込(~R~)"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "プロセス一覧"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "フィルタ(~F~)"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "コマンド、名前、ユーザ、PID にこの文字列を含むプロセスのみ表示"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "フィルタを消去"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "自分のみ(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "自分のプロセスのみ"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "ツリー(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "各プロセスを親の下に表示"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "シグナル(~S~)"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "終了(~K~)"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "詳細(~D~)"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "プロセス(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "実行中のプロセスの並べ替え、検索、シグナル送信"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "PID で並べ替え(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "ユーザで並べ替え(~U~)"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "状態で並べ替え(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "CPU 負荷で並べ替え(~L~)"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "メモリで並べ替え(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "コマンドで並べ替え(~N~)"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "ツリー(~E~)"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "自分のみ(~I~)"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "コマンド、名前、ユーザ、PID に入力した文字列を含むプロセスのみ表示"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "詳細(~D~)..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "シグナル(~S~)..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "終了(~K~)..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "プロセス一覧の読み込み間隔(~P~)"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "秒 (0: Ctrl+R のときだけ)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "システムモニターの読込間隔(~Y~)"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "プロセッサを読み取る /proc/stat がありません"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "プロセスを読み取る /proc がありません"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "プロセス一覧の行"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "プロセス一覧(~P~)"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "実行中のプロセス: 並べ替え、詳細表示、シグナル送信"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "システムモニタ(~N~)"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "各プロセッサの負荷、メモリ、温度センサーをリアルタイムで表示"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "プロセス"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "ユーザ"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "状態"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "コマンド"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "ツリー"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "自分"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "フィルタ"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "シグナル"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "終了"
+# navigator_plugin_processes/commands.py:110
+"Details" = "詳細"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "仮想"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "スワップ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} / {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "全部"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "臨界温度に達しているか超えています"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "高温しきい値に達しているか超えています"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "使用中: 全体からスワップせずに確保できる分を引いた量"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "プログラムに約束された量 (Committed_AS) / カーネルが許す量 (CommitLimit)。オーバーコミット時は 100% を超えることがあります"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "使用中のスワップ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "高温 {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "臨界 {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "なし"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "状態 {state}、スレッド {threads}"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} プロセス、うち自分 {mine}"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} プロセス中 {shown} 件がフィルタに一致"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "カーソルがプロセス上にありません"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator はこのプロセスにシグナルを送りません"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "プロセス {pid} ({name}) に終了を求めますか?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "シグナル {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "プロセス {pid} ({name}) にシグナルを送れません: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "プロセス {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "実行中"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "スリープ"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "ディスク待ち"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "ゾンビ"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "停止"
+# navigator_plugin_processes/processes.py:55
+"traced" = "トレース中"
+# navigator_plugin_processes/processes.py:55
+"dead" = "終了済み"
+# navigator_plugin_processes/processes.py:55
+"idle" = "アイドル"
+# navigator_plugin_processes/processes.py:55
+"parked" = "パーク"
+# navigator_plugin_processes/processes.py:56
+"paging" = "ページング"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "プロセスは終了しました"
+# navigator_plugin_processes/processes.py:404
+"Process" = "プロセス"
+# navigator_plugin_processes/processes.py:405
+"Name" = "名前"
+# navigator_plugin_processes/processes.py:407
+"Program" = "プログラム"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "親"
+# navigator_plugin_processes/processes.py:412
+"Started" = "開始"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "スレッド"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "ナイス値"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "常駐"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "開いているファイル"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "環境変数"

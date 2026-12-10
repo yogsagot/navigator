@@ -1,54 +1,5 @@
 # Verktøy
 
-## Prosessliste
-
-*Verktøy > Prosessliste* viser prosessene som kjører.
-
-![Vinduet Prosessliste: åtte prosesser med bruker, tilstand, CPU-andel, minne og kommando](shots/process-list.svg)
-
-| Tast | Hva den gjør |
-|---|---|
-| Skriving, `F4` | Filtrerer listen til prosessene der kommandoen, navnet, brukeren eller nummeret inneholder teksten; `Esc` tømmer det |
-| `Ctrl+T` | Viser prosessene som et tre av foreldre og barn |
-| `Ctrl+H` | Viser bare dine egne prosesser |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sorterer etter nummer, bruker, tilstand, CPU-belastning, minne, kommando |
-| `Left`, `Right` | Ruller lange kommandoer |
-| `F3` | Viser detaljene om en prosess |
-| `F7` | Sender et signal du velger |
-| `F8`, `Del` | Avslutter prosessen, etter å ha spurt |
-| `Ctrl+R` | Leser listen på nytt |
-
-Et klikk på en kolonnes tittel sorterer etter den. Når et signal nektes på grunn av manglende tillatelse, får du
-tilbud om å sende det som root.
-
-## Tjenester
-
-*Verktøy > Tjenester* lister systemets tjenester og styrer dem, gjennom systemd, OpenRC, runit eller SysVinit.
-
-![Vinduet Tjenester: sju enheter med tilstand og om de starter ved oppstart](shots/services.svg)
-
-| Tast | Hva den gjør |
-|---|---|
-| `Enter` | Viser detaljene om en tjeneste |
-| `F3` | Viser loggen og følger den |
-| `F4` | Redigerer oppsettet |
-| `F5`, `F6`, `F7` | Starter, starter på nytt, laster på nytt |
-| `F8`, `Del` | Stopper, etter å ha spurt |
-| `Ctrl+E`, `Ctrl+D` | Slår start ved oppstart på og av |
-| `Ctrl+U` | Viser dine egne tjenester |
-| `Ctrl+A` | Viser enheter av alle typer |
-| `Ctrl+S` | Filtrerer listen |
-| `Ctrl+R` | Leser listen på nytt |
-
-Å endre en systemtjeneste krever vanligvis root, som du får tilbud om.
-
-## Systemmonitor
-
-*Verktøy > Systemmonitor* viser belastningen på hver prosessor, minnet og vekselminnet som er i bruk, og
-temperaturene og viftehastighetene maskinen melder.
-
-![Vinduet Systemmonitor: en søyle for hver prosessor, minne og vekselminne, og to temperaturer](shots/system-monitor.svg)
-
 ## Rediger miljø
 
 *Verktøy > Rediger miljø* viser miljøvariablene programmer som startes fra Navigator får, og lar deg endre dem.

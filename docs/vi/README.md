@@ -63,7 +63,7 @@ Làm việc với Navigator:
 Công cụ:
 
 - [Máy tính](calculator.md): bốn giao diện của nó, biểu thức và phím
-- [Tiện ích](utilities.md): danh sách tiến trình, dịch vụ, theo dõi hệ thống, môi trường, thông tin hệ thống,
+- [Tiện ích](utilities.md): môi trường, thông tin hệ thống,
   lịch, bảng ký tự, SmartPad, menu hệ thống
 - [Trò chơi](game.md): các phím, Top Ten, thiết lập của nó
 

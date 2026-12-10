@@ -1,55 +1,5 @@
 # Tiện ích
 
-## Danh sách tiến trình
-
-*Tiện ích > Danh sách tiến trình* hiển thị các tiến trình đang chạy.
-
-![Cửa sổ Danh sách tiến trình: tám tiến trình cùng người dùng, trạng thái, tỷ lệ CPU, bộ nhớ và lệnh của chúng](shots/process-list.svg)
-
-| Phím | Chức năng |
-|---|---|
-| Gõ phím, `F4` | Lọc danh sách, chỉ giữ các tiến trình có lệnh, tên, người dùng hoặc số chứa đoạn văn bản; `Esc` xóa bộ lọc |
-| `Ctrl+T` | Hiển thị các tiến trình dưới dạng cây cha và con |
-| `Ctrl+H` | Chỉ hiển thị các tiến trình của riêng bạn |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sắp xếp theo số, người dùng, trạng thái, tải CPU, bộ nhớ, lệnh |
-| `Left`, `Right` | Cuộn các lệnh dài |
-| `F3` | Hiển thị chi tiết của một tiến trình |
-| `F7` | Gửi một tín hiệu bạn chọn |
-| `F8`, `Del` | Kết thúc tiến trình, sau khi hỏi |
-| `Ctrl+R` | Đọc lại danh sách |
-
-Nhấp chuột vào tiêu đề của một cột sẽ sắp xếp theo cột đó. Khi một tín hiệu bị từ chối vì thiếu quyền, bạn được đề
-nghị gửi nó với quyền root.
-
-## Dịch vụ
-
-*Tiện ích > Dịch vụ* liệt kê các dịch vụ của hệ thống và điều khiển chúng, thông qua systemd, OpenRC, runit hoặc
-SysVinit.
-
-![Cửa sổ Dịch vụ: bảy unit cùng trạng thái của chúng và việc chúng có khởi động cùng hệ thống hay không](shots/services.svg)
-
-| Phím | Chức năng |
-|---|---|
-| `Enter` | Hiển thị chi tiết của một dịch vụ |
-| `F3` | Hiển thị nhật ký của nó, và theo dõi nhật ký |
-| `F4` | Sửa cấu hình của nó |
-| `F5`, `F6`, `F7` | Khởi động, khởi động lại, nạp lại |
-| `F8`, `Del` | Dừng, sau khi hỏi |
-| `Ctrl+E`, `Ctrl+D` | Bật và tắt việc khởi động cùng hệ thống |
-| `Ctrl+U` | Hiển thị các dịch vụ của riêng bạn |
-| `Ctrl+A` | Hiển thị unit thuộc mọi loại |
-| `Ctrl+S` | Lọc danh sách |
-| `Ctrl+R` | Đọc lại danh sách |
-
-Thay đổi một dịch vụ hệ thống thường cần quyền root, và bạn sẽ được đề nghị dùng quyền đó.
-
-## Giám sát hệ thống
-
-*Tiện ích > Giám sát hệ thống* hiển thị tải trên từng bộ xử lý, bộ nhớ và swap đang dùng, cùng nhiệt độ và tốc độ
-quạt mà máy báo cáo.
-
-![Cửa sổ Giám sát hệ thống: một thanh cho mỗi bộ xử lý, bộ nhớ và swap, cùng hai nhiệt độ](shots/system-monitor.svg)
-
 ## Sửa môi trường
 
 *Tiện ích > Sửa môi trường* hiển thị các biến môi trường được truyền cho những chương trình khởi chạy từ Navigator,

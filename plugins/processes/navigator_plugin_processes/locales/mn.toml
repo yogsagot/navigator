@@ -1,0 +1,200 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Системийн хяналт"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Санах ой"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Мэдрэгч"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~Х~яналт"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Процессор, санах ой ба мэдрэгч"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~Д~ахин унших"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Процессын жагсаалт"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~Ш~үүлтүүр"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Тушаал, нэр, хэрэглэгч эсвэл PID-д үүнийг агуулсан процессыг л харуулах"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Шүүлтүүр цэвэрлэх"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Зөвхөн ~м~иний"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Зөвхөн таны процесс"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "М~о~д"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Процесс бүр эцгийнхээ доор"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~Д~охио"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~У~стгах"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "Д~э~лгэрэнгүй"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~П~роцесс"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Ажиллаж буй процессыг эрэмбэлэх, хайх, дохио илгээх"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "PID-ээр ~э~рэмбэлэх"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Хэ~р~эглэгчээр эрэмбэлэх"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "~Т~өлвөөр эрэмбэлэх"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "~C~PU ачааллаар эрэмбэлэх"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "~С~анах ойгоор эрэмбэлэх"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Т~у~шаалаар эрэмбэлэх"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~М~од"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~З~өвхөн миний"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Тушаал, нэр, хэрэглэгч эсвэл PID-д бичсэнийг агуулсан процессыг л харуулах"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "Дэ~л~гэрэнгүй..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "Д~о~хио..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~А~лах..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~П~роцесс унших, тутам"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "секунд (0: зөвхөн Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~С~истемийн хяналт унших, тутам"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Процессор унших /proc/stat алга"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Процесс унших /proc алга"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Процессын жагсаалтын мөр"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~П~роцессын жагсаалт"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Ажиллаж буй процесс: эрэмбэлэх, нэгийг харах, дохио илгээх"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Системийн ~х~яналт"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Процессор бүрийн ачаалал, санах ой ба температурын мэдрэгч, шууд уншина"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Процесс"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Хэрэг."
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Төлөв"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Тушаал"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Мод"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Миний"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Шүүлтүүр"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Дохио"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Алах"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Дэлгэрэнгүй"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Виртуал"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Своп"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{total}-аас {used}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Бүгд"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Эгзэгтэй температурт хүрсэн эсвэл давсан"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Өндөр температурт хүрсэн эсвэл давсан"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Ашиглаж буй: бүгд, своп ашиглахгүйгээр авч болохыг хасаад"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Програмд амласан (Committed_AS) цөмийн зөвшөөрөхөөс (CommitLimit); санах ой хэтрүүлэн олгоход 100%-иас давж болно"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Ашиглаж буй своп"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} эрг/мин"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "өндөр {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "эгзэгтэй {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "үгүй"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Төлөв {state}, {threads} урсгал"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} процесс, таных {mine}", "{count} процесс, таных {mine}"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} процессоос {shown} шүүлтүүрт тохирно", "{count} процессоос {shown} шүүлтүүрт тохирно"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Курсор процесс дээр биш"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator тэр процесст дохио илгээдэггүй"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "{pid} ({name}) процессоос дуусахыг хүсэх үү?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Дохио {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "{pid} ({name}) процесст дохио илгээх боломжгүй: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Process {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "ажиллаж байна"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "унтаж байна"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "диск хүлээж байна"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "зомби"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "зогсоосон"
+# navigator_plugin_processes/processes.py:55
+"traced" = "мөшгиж байна"
+# navigator_plugin_processes/processes.py:55
+"dead" = "үхсэн"
+# navigator_plugin_processes/processes.py:55
+"idle" = "сул"
+# navigator_plugin_processes/processes.py:55
+"parked" = "түр зогссон"
+# navigator_plugin_processes/processes.py:56
+"paging" = "хуудаслаж байна"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Процесс дууссан"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Process"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Нэр"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Програм"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Эцэг"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Эхэлсэн"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Урсгал"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Резидент"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Нээлттэй файл"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Орчин"

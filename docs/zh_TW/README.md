@@ -57,7 +57,7 @@ Navigator 是為現代終端機重新打造的 DOS Navigator 雙面板檔案管�
 工具：
 
 - [計算機](calculator.md)：四種外觀、運算式與按鍵
-- [公用程式](utilities.md)：處理程序清單、服務、系統監視器、環境、系統資訊、日曆、字元表、SmartPad、系統選單
+- [公用程式](utilities.md)：環境、系統資訊、日曆、字元表、SmartPad、系統選單
 - [遊戲](game.md)：按鍵、前十名、遊戲設定
 
 - [說明的說明](help.md)：所在之處的說明，以及此視窗的按鍵

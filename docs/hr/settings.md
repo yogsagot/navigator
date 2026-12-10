@@ -225,12 +225,3 @@ Te skupine boje nazive u pločama; koje boje dobiva tekst unutar datoteke u preg
 - *ssh mogućnosti udaljene ljuske*: riječi dodane naredbi `ssh` svake udaljene ljuske.
 - *Obavijesti kad dugi postupak završi bez nadzora*: kako se radnoj površini javlja da je dugi postupak završio dok je
   terminal bio u pozadini.
-
-## Alati
-
-![Okvir Postavke na stranici Alati: datoteke identiteta age te koliko često čitaju popis procesa, usluge i nadzor sustava](shots/settings-tools.svg)
-
-- *Popis procesa čita svakih*, *Usluge čitaju svakih*, *Nadzor sustava čita svakih*: koliko se često ti prozori
-  osvježavaju.
-- *Upravitelj usluga*: s kojim upraviteljem usluga razgovara prozor Usluge.
-- *Retci žurnala za F3*: koliko dnevnika neke usluge `F3` otvara.

@@ -1,0 +1,200 @@
+[meta]
+name = "Kiswahili"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Kifuatiliaji cha mfumo"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Kumbukumbu"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Vihisi"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~K~ifuatiliaji"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Prosesa, kumbukumbu na vihisi"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "S~o~ma upya"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Orodha ya michakato"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~C~huja"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Onyesha tu michakato ambayo amri, jina, mtumiaji au PID yake ina hiki"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Futa kichujio"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "~Y~angu tu"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Michakato yako mwenyewe tu"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~M~ti"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Kila mchakato chini ya mzazi wake"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~I~shara"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~F~uta"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "M~a~elezo"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "Mic~h~akato"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Panga, tafuta na tuma ishara kwa michakato inayoendeshwa"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Panga kwa ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Panga kwa ~m~tumiaji"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Panga kwa ~h~ali"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Panga kwa mzigo ~w~a CPU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Panga kwa ~k~umbukumbu"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Panga kwa ~a~mri"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "M~t~i"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~Y~angu tu"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Onyesha tu michakato ambayo amri, jina, mtumiaji au PID yake ina kilichoandikwa"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "Ma~e~lezo..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~I~shara..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~U~a..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~M~ichakato husomwa kila"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekunde (0: kwa Ctrl+R pekee)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "K~i~fuatiliaji husoma kila"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Hakuna /proc/stat ya kusoma vichakataji"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Hakuna /proc ya kusoma michakato"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Safu za orodha ya michakato"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~O~rodha ya michakato"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Michakato inayoendeshwa: ipange, tazama mmoja, utumie ishara"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "~K~ifuatiliaji cha mfumo"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Mzigo wa kila prosesa, kumbukumbu na vihisi joto, vikisomwa moja kwa moja"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Michakato"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Mtumiaji"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Hali"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Amri"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Mti"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Zangu"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Chuja"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Ishara"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Ua"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Undani"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Pepe"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} kati ya {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Zote"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Imefikia au imepita joto lake hatari"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Imefikia au imepita joto lake la juu"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Inatumika: yote ukiondoa kinachoweza kupatikana bila kubadilishana (swap)"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Iliyoahidiwa kwa programu (Committed_AS) kati ya kile kerneli inaruhusu (CommitLimit); inaweza kupita 100% kumbukumbu ikiahidiwa kupita kiasi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap inayotumika"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "RPM {rpm}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "juu {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "hatari {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "hakuna"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Hali {state}, nyuzi {threads}"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["mchakato {count}, {mine} yako", "michakato {count}, {mine} yako"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} kati ya mchakato {count} zinalingana na kichujio", "{shown} kati ya michakato {count} zinalingana na kichujio"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kishale hakiko kwenye mchakato wowote"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator haitumi ishara kwa mchakato huo"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Uombe mchakato {pid} ({name}) uishe?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Ishara kwa {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Haiwezi kutuma ishara kwa mchakato {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Mchakato {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "inaendeshwa"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "imelala"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "inasubiri diski"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "imesimamishwa"
+# navigator_plugin_processes/processes.py:55
+"traced" = "inafuatiliwa"
+# navigator_plugin_processes/processes.py:55
+"dead" = "imekufa"
+# navigator_plugin_processes/processes.py:55
+"idle" = "haifanyi kazi"
+# navigator_plugin_processes/processes.py:55
+"parked" = "imeegeshwa"
+# navigator_plugin_processes/processes.py:56
+"paging" = "inapeleka kurasa"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Mchakato umeisha"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Mchakato"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Jina"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programu"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Mzazi"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Ulianza"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Nyuzi"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Mkazi"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Faili zilizo wazi"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Mazingira"

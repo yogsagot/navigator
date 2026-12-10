@@ -1,0 +1,200 @@
+[meta]
+name = "اردو"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "سسٹم مانیٹر"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "میموری"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "سینسر"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~م~انیٹر"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "پروسیسر، میموری اور سینسر"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "دوبار~ہ~ پڑھیں"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "پروسیس فہرست"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~ف~لٹر"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "صرف وہ پروسیس دکھائیں جن کی کمانڈ، نام، صارف یا PID میں یہ ہو"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "فلٹر صاف کریں"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "صرف ~م~یرے"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "صرف آپ کے اپنے پروسیس"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~د~رخت"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "ہر پروسیس اپنے والد کے نیچے"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~س~گنل"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "خ~ت~م"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "تفص~ی~ل"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~پ~روسیس"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "چلتے پروسیس ترتیب دیں، تلاش کریں اور سگنل بھیجیں"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "~P~ID سے ترتیب"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "صارف ~س~ے ترتیب"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "~ح~الت سے ترتیب"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "~C~PU بوجھ سے ترتیب"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "~م~یموری سے ترتیب"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "~ک~مانڈ سے ترتیب"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~د~رخت"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "ص~ر~ف میرے"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "صرف وہ پروسیس دکھائیں جن کی کمانڈ، نام، صارف یا PID میں لکھا ہوا ہو"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~ت~فصیل..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "س~گ~نل..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~پ~روسیس فہرست ہر"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "سیکنڈ (0: صرف Ctrl+R پر)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "سسٹم مانیٹر پڑھے ~ہ~ر"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "پروسیسر پڑھنے کو /proc/stat نہیں"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "پروسیس پڑھنے کو /proc نہیں"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "پروسیس فہرست قطاریں"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~پ~روسیس فہرست"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "چلتے پروسیس: ترتیب دیں، ایک دیکھیں، اسے سگنل بھیجیں"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "سسٹم ~م~انیٹر"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "ہر پروسیسر کا بوجھ، میموری اور درجہ حرارت سینسر، براہ راست"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "پروسیس"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "صارف"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "حالت"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "کمانڈ"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "درخت"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "میرے"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "فلٹر"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "سگنل"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "تفصیل"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "مجازی"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "سواپ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{total} میں سے {used}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "سب"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "اپنے نازک درجہ حرارت پر یا اس سے اوپر"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "اپنے بلند درجہ حرارت پر یا اس سے اوپر"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "استعمال میں: کل میں سے وہ منہا جو سواپ کے بغیر اب بھی مل سکے"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "پروگراموں سے وعدہ شدہ (Committed_AS) اس میں سے جو کرنل اجازت دے (CommitLimit)؛ میموری زیادہ وعدہ ہو تو 100% سے بڑھ سکتا ہے"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "استعمال میں سواپ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "بلند {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "نازک {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "کوئی نہیں"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "حالت {state}، {threads} تھریڈ"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} پروسیس، {mine} آپ کے", "{count} پروسیس، {mine} آپ کے"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} میں سے {shown} پروسیس فلٹر سے ملتا ہے", "{count} میں سے {shown} پروسیس فلٹر سے ملتے ہیں"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "کرسر کسی پروسیس پر نہیں"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator اس پروسیس کو سگنل نہیں دیتا"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "پروسیس {pid} ({name}) کو ختم ہونے کا کہیں؟"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "سگنل {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "پروسیس {pid} ({name}) کو سگنل نہیں دیا جا سکا: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "پروسیس {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "چل رہا"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "سو رہا"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "ڈسک کے انتظار میں"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "زومبی"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "رکا ہوا"
+# navigator_plugin_processes/processes.py:55
+"traced" = "زیر نگرانی"
+# navigator_plugin_processes/processes.py:55
+"dead" = "مردہ"
+# navigator_plugin_processes/processes.py:55
+"idle" = "بیکار"
+# navigator_plugin_processes/processes.py:55
+"parked" = "معطل"
+# navigator_plugin_processes/processes.py:56
+"paging" = "پیجنگ"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "پروسیس ختم ہو چکا"
+# navigator_plugin_processes/processes.py:404
+"Process" = "پروسیس"
+# navigator_plugin_processes/processes.py:405
+"Name" = "نام"
+# navigator_plugin_processes/processes.py:407
+"Program" = "پروگرام"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "والد"
+# navigator_plugin_processes/processes.py:412
+"Started" = "شروع"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "تھریڈ"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "مقیم"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "کھلی فائلیں"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "ماحول"

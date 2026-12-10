@@ -42,14 +42,9 @@ or through its own directory:
 - [`macro_mark`](macro_mark.md) -- The menu bar's `>MACRO<`, before *ROOT* and the clock, while keys are recorded.
 - [`main_menu`](main_menu/README.md) -- DOS Navigator's main menu, as markup over the library's `MenuBar`.
 - [`menu_params_dialog`](menu_params_dialog/README.md) -- F2's user menu: the *Menu Parameters* box.
-- [`monitor_meters`](monitor_meters/README.md) -- The meters inside Utilities > System monitor: the processors, the memory and the sensors.
-- [`monitor_window`](monitor_window/README.md) -- Utilities > System monitor: the processors, the memory and the sensors in a window of their own.
-- [`process_list`](process_list/README.md) -- The `ProcessList` component: the running processes, one per row, under column titles.
-- [`process_window`](process_window/README.md) -- Utilities > Process list: the running processes in a window of their own.
+- [`process_list`](process_list/README.md) -- Lists under column titles (`ColumnList`) and the *Filter* line beside one (`ProcessFilter`): what the processes plugin's Process list, git's and cron's lists and the plugin catalogue are built on.
 - [`root_mark`](root_mark.md) -- The menu bar's *ROOT*, before the clock, while root access is open.
 - [`screen_saver`](screen_saver.md) -- DOS Navigator's four built-in screen savers (IDLERS.PAS): `TStarSkySaver` (*Star flight*), `TProjector` (*Flash-light*), `TClockSaver` (*Clock*) and `TSSaver` itself (*Blackness*).
-- [`service_list`](service_list/README.md) -- The `ServiceList` component: the system's services, one per row, under column titles.
-- [`service_window`](service_window/README.md) -- Utilities > Services: the system's services in a window of their own.
 - [`shell`](shell/README.md) -- The Navigator screen: menu bar, console, desktop and key bar.
 - [`system_info_dialog`](system_info_dialog/README.md) -- Utilities > System Information.
 - [`terminal_view`](terminal_view/README.md) -- A command on a pty of its own: the screen a terminal window shows.

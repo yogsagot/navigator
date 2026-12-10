@@ -1,0 +1,200 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Sistema-monitorea"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Memoria"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Sentsoreak"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Mo~n~itor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Prozesadoreak, memoria eta sentsoreak"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~F~reskatu"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Prozesu-zerrenda"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "I~r~agazkia"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Erakutsi komandoan, izenean, erabiltzailean edo PIDean hau duten prozesuak soilik"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Garbitu iragazkia"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "~N~ireak soilik"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Zure prozesuak soilik"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~Z~uhaitza"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Prozesu bakoitza bere gurasoaren azpian"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~einalea"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~H~il"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~X~ehetasunak"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rozesuak"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Ordenatu, bilatu eta bidali seinaleak exekutatzen ari diren prozesuei"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Ordenatu ~P~IDaren arabera"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Ordenatu ~e~rabiltzailearen arabera"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Ordenatu e~g~oeraren arabera"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Ordenatu CPU ~k~argaren arabera"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ordenatu ~m~emoriaren arabera"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "~O~rdenatu komandoaren arabera"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~Z~uhaitza"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~N~ireak soilik"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Erakutsi komandoan, izenean, erabiltzailean edo PIDean idatzitakoa duten prozesuak soilik"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~X~ehetasunak..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~S~einalea..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "Ki~l~l..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rozesu-zerrenda irakurri"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "segundoro (0: Ctrl+R-rekin soilik)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Sistema-~m~onitorea irakurri"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Ez dago /proc/stat-ik prozesadoreak irakurtzeko"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Ez dago /proc-ik prozesuak irakurtzeko"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Prozesu-zerrendaren errenkadak"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~rozesu-zerrenda"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Exekutatzen ari diren prozesuak: ordenatu, ikusi bat, bidali seinale bat"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Sistema-~m~onitorea"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Prozesadore bakoitzaren karga, memoria eta tenperatura-sentsoreak, zuzenean"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Prozesuak"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Erab."
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Egoera"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Komandoa"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Zuhaitza"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Nireak"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Iragazkia"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Seinalea"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Hil"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Xehetasunak"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Birtuala"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} / {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Denak"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Bere tenperatura kritikoan edo haratago"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Bere tenperatura altuan edo haratago"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Erabilita: dena, swap egin gabe oraindik eskura daitekeena kenduta"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Programei agindutakoa (Committed_AS) nukleoak onartzen duenetik (CommitLimit); %100 gaindi dezake memoria gehiegi agintzen denean"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Erabilitako swap-a"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "altua {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritikoa {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "bat ere ez"
+# navigator_plugin_processes/process_list.py:78
+"S" = "E"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Egoera {state}, {threads} hari"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["Prozesu {count}, {mine} zureak", "{count} prozesu, {mine} zureak"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} prozesutik {shown} iragazkiarekin bat datoz", "{count} prozesutik {shown} iragazkiarekin bat datoz"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kurtsorea ez dago prozesu batean"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigatorrek ez dio prozesu horri seinalerik bidaltzen"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "{pid} ({name}) prozesuari amaitzeko eskatu?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Seinalea {pid}(e)ri"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Ezin zaio {pid} ({name}) prozesuari seinalerik bidali: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "{pid} prozesua"
+# navigator_plugin_processes/processes.py:54
+"running" = "exekutatzen"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "lotan"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "diskoaren zain"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zonbia"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "geldituta"
+# navigator_plugin_processes/processes.py:55
+"traced" = "trazatua"
+# navigator_plugin_processes/processes.py:55
+"dead" = "hila"
+# navigator_plugin_processes/processes.py:55
+"idle" = "inaktiboa"
+# navigator_plugin_processes/processes.py:55
+"parked" = "aparkatua"
+# navigator_plugin_processes/processes.py:56
+"paging" = "orrikatzen"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Prozesua amaitu da"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Prozesua"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Izena"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programa"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Gurasoa"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Abiarazia"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Hariak"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Lehentasuna"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Egoiliarra"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Fitxategi irekiak"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Ingurunea"

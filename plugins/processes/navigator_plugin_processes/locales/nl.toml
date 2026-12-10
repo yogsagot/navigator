@@ -1,0 +1,200 @@
+[meta]
+name = "Nederlands"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Systeemmonitor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Geheugen"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Sensoren"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Mo~n~itor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "De processors, het geheugen en de sensoren"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Opnieuw ~l~ezen"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Proceslijst"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Alleen de processen tonen waarvan opdracht, naam, gebruiker of PID dit bevat"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Het filter wissen"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Alleen ~e~igen"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Alleen uw eigen processen"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~B~oom"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Elk proces onder zijn ouder"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~ignal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~W~eghalen"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~D~etails"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rocessen"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "De lopende processen sorteren, doorzoeken en signaleren"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Sorteren op ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Sorteren op ~g~ebruiker"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Sorteren op ~t~oestand"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Sorteren op CPU-~b~elasting"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "So~r~teren op geheugen"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Sorteren op ~o~pdracht"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "Boo~m~"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "Alleen e~i~gen"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Alleen de processen tonen waarvan opdracht, naam, gebruiker of PID het getypte bevat"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~D~etails..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "Sig~n~aal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~roceslijst leest elke"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "seconden (0: alleen bij Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "S~y~steemmonitor leest elke"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Er is geen /proc/stat om de processors uit te lezen"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Er is geen /proc om processen uit te lezen"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Rijen proceslijst"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~roceslijst"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "De lopende processen: sorteren, er een bekijken, er een signaal naar sturen"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Systeem~m~onitor"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "De belasting van elke processor, het geheugen en de temperatuursensoren, live gelezen"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Processen"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Gebruiker"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Toestand"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Opdracht"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Boom"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Eigen"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filter"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Details"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtueel"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} van {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Alle"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Op of voorbij zijn kritieke temperatuur"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Op of voorbij zijn hoge temperatuur"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "In gebruik: alles min wat nog zonder swappen te krijgen is"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Beloofd aan de programma's (Committed_AS) van wat de kernel toestaat (CommitLimit); het kan 100% passeren als geheugen wordt overgecommit"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap in gebruik"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "hoog {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritiek {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "geen"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Toestand {state}, {threads} threads"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} proces, {mine} van u", "{count} processen, {mine} van u"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} van {count} proces passen bij het filter", "{shown} van {count} processen passen bij het filter"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "De cursor staat op geen proces"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator stuurt dat proces geen signaal"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Proces {pid} ({name}) vragen te stoppen?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signaal naar {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Kan proces {pid} ({name}) geen signaal sturen: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Proces {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "actief"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "slapend"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "wacht op schijf"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombie"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "gestopt"
+# navigator_plugin_processes/processes.py:55
+"traced" = "gevolgd"
+# navigator_plugin_processes/processes.py:55
+"dead" = "dood"
+# navigator_plugin_processes/processes.py:55
+"idle" = "inactief"
+# navigator_plugin_processes/processes.py:55
+"parked" = "geparkeerd"
+# navigator_plugin_processes/processes.py:56
+"paging" = "paging"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Het proces is beëindigd"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Proces"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Naam"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programma"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Ouder"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Gestart"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Threads"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Resident"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Open bestanden"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Omgeving"

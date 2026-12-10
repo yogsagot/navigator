@@ -1867,8 +1867,6 @@ flag = "RO"
 "Which files the panels show in which colour" = "Ce fișiere arată panourile în ce culoare"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Conexiuni la distanță: keep-alive, timpi de așteptare, legături inactive și fișiere modificate"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Fișierele de identitate ale criptării, și cât de des recitesc ferestrele Utilitarelor"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Sistem"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "RO"
 "Highlight" = "Evidențiere"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Comunicații"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Unelte"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Opțiuni la pornire"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "RO"
 "Keep root open ~w~hile idle" = "Root deschis în ~r~epaus"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minute (0: de fiecare dată)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "Lista de ~p~rocese citește la"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "secunde (0: doar la Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "~M~anager de servicii"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "S~e~rviciile citesc la"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "~J~urnal: linii arătate de F3"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "Monitorul de ~s~istem citește la"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 randează"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "RO"
 "Calculator, calendar, remote links, the user menu and histories" = "Calculator, calendar, legături la distanță, meniul utilizatorului și istoricele"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Informații ~s~istem"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "Listă de ~p~rocese"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Procesele care rulează: sortare, vedere unul, trimitere semnal"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "Serv~i~cii"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Serviciile sistemului: pornire, oprire, activare, urmărirea jurnalului"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "~M~onitor de sistem"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Încărcarea fiecărui procesor, memoria și senzorii de temperatură, citite în direct"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ca~l~endar"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "RO"
 "Bring back the progress box of a copy or an erase running in the background" = "Readucerea casetei de progres a unei copieri sau ștergeri care rulează în fundal"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametri meniu"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Monitor de sistem"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Memorie"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Senzori"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Mo~n~itor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Procesoarele, memoria și senzorii"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Listă de procese"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Afișarea doar a proceselor a căror comandă, nume, utilizator sau PID conține asta"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Doar ale ~m~ele"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Doar procesele dumneavoastră"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Fiecare proces sub părintele său"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~emnal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~D~etalii"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~P~rocese"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Sortarea, căutarea și semnalarea proceselor care rulează"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Sortare după ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Sortare după ~u~tilizator"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Sortare după s~t~are"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Sortare după încărcare ~C~PU"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Sortare după ~m~emorie"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Sortare după coma~n~dă"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "Arbor~e~"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Doar ~a~le mele"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Afișarea doar a proceselor a căror comandă, nume, utilizator sau PID conține ce se tastează"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~D~etalii..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~S~emnal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~O~morâre..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Servicii"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Afișarea doar a unităților al căror nume sau descriere conține asta"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "P~r~oprii"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Unitățile propriului manager de servicii (systemctl --user), nu ale sistemului"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~T~oate"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Și cronometre, socketuri, montări și restul, nu doar servicii"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "~P~ornire"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~O~prire"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~J~urnal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Pornirea, oprirea, activarea și urmărirea serviciilor sistemului"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Sortare după ~n~ume"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Sortare după ~s~tare"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Sortare după p~o~rnire"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Sortare după ~d~escriere"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Unități ~u~tilizator"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Afișarea doar a unităților al căror nume sau descriere conține ce se tastează"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Jurnalul unității în vizualizator, urmărindu-i sfârșitul"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Editare fișier unitate"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Fișierul unității în editor, al unui pachet printr-o suprascriere drop-in; la salvare, systemd recitește fișierele unităților"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Deta~l~ii..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Repornire"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Reîncăr~c~are"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Opr~i~re..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "Acti~v~are"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Pornit la boot, sau la autentificare pentru o unitate utilizator"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "D~e~zactivare"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Nu mai e pornit la boot"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~ascare..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Niciodată pornit, nici măcar de altă unitate"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Dem~a~scare"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Informații sistem"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "RO"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Memorie insuficientă pentru a termina operația."
-# navigator/lib/system/processes.py:54
-"running" = "rulează"
-# navigator/lib/system/processes.py:54
-"sleeping" = "doarme"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "așteaptă discul"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombi"
-# navigator/lib/system/processes.py:55
-"stopped" = "oprit"
-# navigator/lib/system/processes.py:55
-"traced" = "urmărit"
-# navigator/lib/system/processes.py:55
-"dead" = "mort"
-# navigator/lib/system/processes.py:55
-"idle" = "inactiv"
-# navigator/lib/system/processes.py:55
-"parked" = "parcat"
-# navigator/lib/system/processes.py:56
-"paging" = "paginare"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Procesul s-a încheiat"
-# navigator/lib/system/processes.py:401
-"Process" = "Proces"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nume"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Comandă"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Program"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Stare"
-# navigator/lib/system/processes.py:408
-"Parent" = "Părinte"
-# navigator/lib/system/processes.py:409
-"Started" = "Pornit"
-# navigator/lib/system/processes.py:410
-"Threads" = "Fire"
-# navigator/lib/system/processes.py:411
-"Nice" = "Prioritate"
-# navigator/lib/system/processes.py:412
-"Resident" = "Rezidentă"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtuală"
-# navigator/lib/system/processes.py:414
-"Open files" = "Fișiere deschise"
-# navigator/lib/system/processes.py:415
-"Environment" = "Mediu"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "tip necunoscut"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "RO"
 "none, statically linked" = "niciuna, legat static"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "niciuna"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Aici nu rulează niciun manager de servicii cunoscut de Navigator: systemd, OpenRC, runit sau SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} nu ține jurnal pentru {unit}, și nu există fișier de jurnal al sistemului"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} nu a răspuns la timp"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Nu există rc-service: instalați OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC nu este managerul de servicii al sistemului"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Stare: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Niveluri de rulare: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Script: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Setări pentru {unit}, citite de {path} la fiecare pornire."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "O setare făcută aici are prioritate față de cea a scriptului; reporniți {unit} ca să conteze."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Setările făcute de {path}:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Nu există sv: instalați runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit nu este managerul de servicii al sistemului"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit nu are director de servicii aici"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: acces refuzat"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Pornire: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} nu este activat: activați-l mai întâi"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Definit în {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} așa cum este:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} nu are director de serviciu"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} nu citește niciun fișier de setări, așa că se editează scriptul lui de rulare: o actualizare a pachetului îl poate înlocui."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} nu este definit în {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} nu e o legătură pe care Navigator o elimină"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Jurnal în {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Nu există systemctl: instalați systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd nu este managerul de servicii al sistemului"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Nu e ceva ce face Navigator unei unități"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Nu este numele unei unități"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "O setare listă ca ExecStart= e golită întâi printr-o linie proprie, doar ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} e mascată: demascați-o mai întâi"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} nu are fișier de unitate de editat"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Suprascriere pentru {unit}: ce e setat aici are prioritate față de {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Nu există /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit nu este managerul de servicii al sistemului"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Nu este scriptul unui serviciu"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} nu are acțiunea status"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} nu citește niciun fișier de setări, așa că se editează scriptul lui: o actualizare a pachetului îl poate înlocui sau poate întreba despre el."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Tip mașină"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "RO"
 "File > Encoding > Convert text (not DN's)" = "Fișier > Codificare > Conversie text (nu din DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panou > Comparare directoare > Sincronizare (nu din DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Utilitare > Listă de procese (nu din DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Utilitare > Servicii (nu din DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Utilitare > Monitor de sistem (nu din DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opțiuni > Configurare > Comunicații (cmSetupModem din DN)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "RO"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Protecțiile care se alternează când ecranul se odihnește; Eliminare scoate pe cea de la cursor"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Fiecare protecție existentă; Adăugare o pune pe cea de la cursor printre cele selectate"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automat (cel care rulează)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- folosit de la următoarea deschidere a Serviciilor"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Car.: {char} Zec.: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "RO"
 "Unmount" = "Demont"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Eject"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Procese"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Ale mele"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Semnal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Omoară"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Detalii"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Oprire"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Reîncărc"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Activ"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Dezact"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Masc"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Demasc"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Pornire"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Descriere"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "RO"
 "The same keys again stop it" = "Aceleași taste din nou o opresc"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Înregistrare taste în macroul {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} din {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "La sau peste temperatura critică"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "La sau peste temperatura ridicată"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Folosită: toată, minus ce se mai poate obține fără swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Promisă programelor (Committed_AS) din ce permite nucleul (CommitLimit); poate depăși 100% când memoria e supraalocată"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Swap folosit"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "ridicată {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "critică {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Stare {state}, {threads} fire"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} proces, {mine} ale dumneavoastră", "{count} procese, {mine} ale dumneavoastră", "{count} de procese, {mine} ale dumneavoastră"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} din {count} proces se potrivesc cu filtrul", "{shown} din {count} procese se potrivesc cu filtrul", "{shown} din {count} de procese se potrivesc cu filtrul"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Cursorul nu e pe niciun proces"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Cereți procesului {pid} ({name}) să se termine?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Semnal pentru {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Procesului {pid} ({name}) nu i se poate trimite semnal: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Procesul {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "RO"
 "Click, or {menu}, to close it now" = "Clic, sau {menu}, pentru a-l închide acum"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Închidere acces ~r~oot"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Unitate"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Serviciu"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Jurnal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Jurnal: {unit} (liniile lui din {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Jurnal: {unit} ({path}, găsit după nume)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Jurnal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Doar root și grupul systemd-journal citesc tot jurnalul lui {unit}: ca dumneavoastră, se văd doar liniile proprii."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Doar root citește {path}, unde e jurnalul lui {unit}."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} din {count} unitate se potrivesc cu filtrul", "{shown} din {count} unități se potrivesc cu filtrul", "{shown} din {count} de unități se potrivesc cu filtrul"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} unitate, {running} rulează, {failed} eșuate", "{count} unități, {running} rulează, {failed} eșuate", "{count} de unități, {running} rulează, {failed} eșuate"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Nu e ceva ce face {manager}"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Cursorul nu e pe nicio unitate"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} e a pachetului: e suprascrisă în {path}, pe care doar root îl poate crea."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Reporniți {unit} acum, ca să-și citească noile setări?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Opriți {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Mascați {unit}? Nu va mai porni deloc până nu e demascată."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Nu se poate {verb} {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Servicii ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; stările cer root: Ctrl+R le citește ca root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Doar root citește dacă serviciile activate ale lui {manager} rulează."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; stări citite ca root la {time}, Ctrl+R le recitește"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Fișierul lui {unit} a fost salvat, dar systemd nu poate fi anunțat să-l recitească: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Tastați pentru filtrare"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "RO"
 "A command is still running" = "O comandă încă rulează"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Doar un editor are vederi"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Nu există /proc din care să se citească procesele"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Nu există /proc/stat din care să se citească procesoarele"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Niciun acces root nu e deschis"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "RO"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Fereastra volumelor"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Rânduri listă de procese"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Rânduri servicii"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Fereastra de sincronizare"
 # navigator/lib/config/keybindings.py
 "Trees" = "Arbori"
@@ -6757,16 +6381,6 @@ flag = "RO"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Momentele la exact o oră distanță sunt aceleași, cum le lasă ora de vară"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Partea dreaptă devine o copie a celei stângi: ce are doar ea se șterge"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Secundele dintre citirile listei de procese cât e deschisă; 0 citește doar la Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Managerul de servicii cu care lucrează Serviciile: auto (cel care rulează), systemd, openrc, runit sau sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Secundele dintre citirile unităților cât Serviciile sunt deschise; 0 citește doar la Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Câte dintre ultimele linii de jurnal ale unei unități arată F3 înainte de a-l urmări"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Secundele dintre citirile monitorului de sistem cât e deschis; 0 citește doar la Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Secundele dintre mesajele keep-alive către un server; 0 nu trimite niciunul"
 # navigator/settings.py

@@ -1,0 +1,254 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "サービス"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "フィルタ(~F~)"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "名前か説明にこれを含むユニットだけを表示"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "フィルタを消去"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "自分(~U~)"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "システムではなく、あなた自身のサービスマネージャーのユニット (systemctl --user)"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "全て(~A~)"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "サービスだけでなく、タイマー、ソケット、マウントなども"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "起動(~T~)"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "停止(~O~)"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "ログ(~J~)"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "編集(~E~)"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "サービス(~S~)"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "システムのサービスを起動、停止、有効化、追跡"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "再読込(~R~)"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "名前順(~N~)"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "状態で並べ替え(~S~)"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "自動起動で並べ替え(~U~)"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "説明で並べ替え(~D~)"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "ユーザーユニット(~E~)"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "名前か説明に入力した文字を含むユニットだけを表示"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "ユニットのジャーナルをビューアーで末尾を追って表示"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "ユニットファイルを編集"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "ユニットのファイルをエディターで開く (パッケージのものはドロップインの override で)。保存すると systemd がユニットファイルを読み直す"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "詳細(~L~)..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "再起動"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "再読み込み(~O~)"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "停止(~P~)..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "有効化(~B~)"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "起動時に、ユーザーユニットならログイン時に起動される"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "無効化(~I~)"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "起動時に起動されなくなる"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "マスク(~M~)..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "他のユニットからも決して起動されない"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "マスク解除(~K~)"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "サービスマネージャー(~M~)"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "サービスの読み込み間隔(~E~)"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "秒 (0: Ctrl+R のときだけ)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 で表示するジャーナル行数(~J~)"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "システムのサービス: 起動、停止、有効化、ログの追跡"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "サービスの行"
+# navigator_plugin_services/commands.py:29
+"Start" = "開始"
+# navigator_plugin_services/commands.py:36
+"Stop" = "停止"
+# navigator_plugin_services/commands.py:50
+"Reload" = "再読み込み"
+# navigator_plugin_services/commands.py:57
+"Enable" = "有効化"
+# navigator_plugin_services/commands.py:64
+"Disable" = "無効化"
+# navigator_plugin_services/commands.py:71
+"Mask" = "マスク"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "マスク解除"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "ジャーナル"
+# navigator_plugin_services/commands.py:91
+"Edit" = "編集"
+# navigator_plugin_services/commands.py:97
+"Details" = "詳細"
+# navigator_plugin_services/commands.py:103
+"User" = "ユーザ"
+# navigator_plugin_services/commands.py:109
+"All" = "全部"
+# navigator_plugin_services/commands.py:115
+"Filter" = "フィルタ"
+# navigator_plugin_services/commands.py:121
+"Name" = "名前"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "状態"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "自動起動"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "説明"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "ユニット"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "サービス"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "ジャーナル: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "ログ: {unit} ({path} 内のその行)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "ログ: {unit} ({path}、名前で見つけたもの)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "ログ: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} のジャーナル全体を読めるのは root と systemd-journal グループだけです: あなたとしては自分の行しか表示されません。"
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "{unit} のログがある {path} を読めるのは root だけです。"
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{count} 個中 {shown} 個のユニットがフィルターに一致"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} 個のユニット、実行中 {running}、失敗 {failed}"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} にはできないことです"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "カーソルがユニット上にありません"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} はパッケージのものです: {path} でオーバーライドされますが、これを作れるのは root だけです。"
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "新しい設定を読ませるために、今 {unit} を再起動しますか?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit} を停止しますか?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit} をマスクしますか? マスクを解除するまでまったく起動されません。"
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit} を {verb} できません: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "サービス ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; 状態の読み取りには root が必要: Ctrl+R で root として読む"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "{manager} の有効なサービスが動いているかを見られるのは root だけです。"
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; 状態は {time} に root として読んだもの、Ctrl+R で読み直す"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} のファイルは保存されましたが、systemd に読み直させられません: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Navigator が知っているサービスマネージャーがここでは動いていません: systemd、OpenRC、runit、SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} は {unit} のログを持たず、システムログのファイルもありません"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} が時間内に応答しませんでした"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service がありません: OpenRC をインストールしてください"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC がシステムのサービスマネージャーではありません"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator がサービスに行う操作ではありません"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "サービス名ではありません"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "状態: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "ランレベル: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "スクリプト: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} の設定。{path} が起動のたびに読む。"
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "ここでの設定はスクリプト自身のものより優先される。反映するには {unit} を再起動する。"
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path} が行う設定:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv がありません: runit をインストールしてください"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit がシステムのサービスマネージャーではありません"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit のサービスディレクトリがここにありません"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: アクセスが拒否されました"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "自動起動: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} は有効ではありません: 先に有効化してください"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "{path} で定義"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "現在の {path}:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} にはサービスディレクトリがありません"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} は設定ファイルを読まないので、run スクリプトを編集します: パッケージの更新で置き換えられることがあります。"
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} は {path} で定義されていません"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} は Navigator が削除するリンクではありません"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "ログの出力先 {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl がありません: systemd をインストールしてください"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd がシステムのサービスマネージャーではありません"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator がユニットに行う操作ではありません"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "ユニット名ではありません"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= のようなリスト設定は、まず ExecStart= だけの行で空にする。"
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} はマスクされています: 先にマスクを解除してください"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} には編集するユニットファイルがありません"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit} のオーバーライド: ここでの設定が {path} より優先される。"
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d がありません"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit がシステムのサービスマネージャーではありません"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "サービスのスクリプトではありません"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} には status アクションがありません"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} は設定ファイルを読まないので、スクリプトを編集します: パッケージの更新で置き換えられるか、確認を求められることがあります。"
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "自動 (動作中のもの)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- 次にサービスを開いたときから使われます"

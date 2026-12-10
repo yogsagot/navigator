@@ -239,12 +239,3 @@ szöveg milyen színeket kap, azt a `highlight.ini` határozza meg ([Szintaxiski
 - *A távoli héj ssh-beállításai*: szavak, amelyek minden távoli héj `ssh` parancsához hozzáadódnak.
 - *Értesítés, ha egy hosszú művelet felügyelet nélkül ér véget*: hogyan kap értesítést az asztal arról, hogy egy
   hosszú művelet véget ért, miközben a terminál a háttérben volt.
-
-## Eszközök
-
-![A Beállítások párbeszédablak az Eszközök lapon: az age azonosítófájljai, valamint hogy a folyamatlista, a szolgáltatások és a rendszerfigyelő milyen gyakran olvas](shots/settings-tools.svg)
-
-- *Folyamatlista frissítése*, *Szolgáltatások frissítése*, *Rendszerfigyelő frissítése*: milyen gyakran
-  frissülnek ezek az ablakok.
-- *Szolgáltatáskezelő*: melyik szolgáltatáskezelővel kommunikál a Szolgáltatások ablak.
-- *F3 által mutatott naplósorok*: egy szolgáltatás naplójából mennyit nyit meg az `F3`.

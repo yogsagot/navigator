@@ -9,7 +9,7 @@ when the window opens, on Ctrl+R and after the user's crontab is written.
   it; a system file opens as it is (the editor's own *As root* saves it); a
   timer is a systemd unit, edited in Utilities > Services.
 * **Ins** adds a job: the user's crontab, with a line saying how one is written.
-* **F3** follows a timer's service's journal (Services' viewer).
+* **F3** follows a timer's service's journal in the viewer (:mod:`navigator_plugin_cron.timers`).
 * **F5** starts a timer's service now; a cron job's command is put on the
   command line, to read and run.
 """
@@ -133,12 +133,12 @@ class CronWindow(Window):
     # -- timers -------------------------------------------------------------------------------
 
     def _unit(self, row: Any) -> Any:
-        from navigator.lib.system.services.common import Unit
+        from navigator_plugin_cron.timers import Unit
 
         return Unit(row.command or row.source, user=row.user_unit)
 
     async def log(self) -> None:
-        from navigator.widgets.shell.service_window.journal_window import open_log
+        from navigator_plugin_cron.timers import open_journal
 
         row = self.selected
         if row is None:
@@ -146,10 +146,10 @@ class CronWindow(Window):
         if not row.is_timer:
             await self._say(tr("cron writes what its jobs do to the system log, or mails it to their user"))
             return
-        await open_log(self, self._unit(row))
+        await open_journal(self, self._unit(row))
 
     async def run_now(self) -> None:
-        from navigator.lib.system import services
+        from navigator_plugin_cron import timers
 
         row = self.selected
         if row is None:
@@ -162,7 +162,7 @@ class CronWindow(Window):
             return
         unit = self._unit(row)
         try:
-            await asyncio.to_thread(services.act, unit, "start")
+            await asyncio.to_thread(timers.start, unit)
         except OSError as error:
             await self._say(tr("{unit} could not be started: {reason}").format(
                 unit=unit.name, reason=error.strerror or error))

@@ -1,0 +1,254 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Xizmet"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "Par~z~ûn"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Tenê yekeyên ku di nav an danasîna wan de ev heye nîşan bide"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Parzûnê paqij bike"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~M~in"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Yekeyên rêveberê xizmetên te (systemctl --user), ne yên pergalê"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~H~emû"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Ne tenê xizmet, demjimêr, soket, girêdan û yên din jî"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "De~s~tpêk"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~R~awestîne"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "R~o~jname"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~G~uhertin"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~X~izmet"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Xizmetên pergalê dest pê bike, rawestîne, çalak bike û bişopîne"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Dîsa bix~w~îne"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Li gorî ~n~av rêz bike"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Li gorî ~r~ewşê rêz bike"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Li gorî ~d~estpêkê rêz bike"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Li gorî d~a~nasînê rêz bike"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Yekeyên ~b~ikarhêner"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Tenê yekeyên ku di nav an danasîna wan de nivîsa te heye nîşan bide"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Rojnameya yekeyê di nîşanderê de, dawiya wê dişopîne"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Pelê yekeyê biguherîne"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Pelê yekeyê di edîtorê de, yê pakêtê bi drop-in override; piştî tomarkirinê systemd pelên yekeyan dîsa dixwîne"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Hûr~g~ilî..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Ji nû ve dest pê bike"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "~J~i nû ve bar bike"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Rawes~t~îne..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "~Ç~alak bike"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Di destpêkirinê de, an ji bo yekeya bikarhêner di têketinê de dest pê dike"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Neça~l~ak bike"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Êdî di destpêkirinê de dest pê nake"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ask bike..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Qet dest pê nake, ne jî ji aliyê yekeyeke din"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Mas~k~ê rake"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Rêveberê ~x~izmetan"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "Xizmet ~d~ixwînin, her"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "saniye (0: tenê bi Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Rêzên ~r~ojnameyê yên F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Xizmetên pergalê: dest pê bike, rawestîne, çalak bike, rojnameyê bişopîne"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Rêzên xizmetan"
+# navigator_plugin_services/commands.py:29
+"Start" = "Dest."
+# navigator_plugin_services/commands.py:36
+"Stop" = "Rawestîne"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Ji nû ve bar bike"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Çalak bike"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Neçalak bike"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Mask bike"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Maskê rake"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Rojname"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Guher."
+# navigator_plugin_services/commands.py:97
+"Details" = "Hûrgilî"
+# navigator_plugin_services/commands.py:103
+"User" = "Bikar"
+# navigator_plugin_services/commands.py:109
+"All" = "Hemû"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Parzûn"
+# navigator_plugin_services/commands.py:121
+"Name" = "Nav"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Rewş"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Destpêk"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Danasîn"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Yeke"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Xizmet"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Rojname: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Têketin: {unit} (rêzên wê di {path} de)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Têketin: {unit} ({path}, bi navê wê hat dîtin)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Têketin: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Tenê root û koma systemd-journal tevahiya rojnameya {unit} dixwînin: wek te, tenê rêzên te xuya dibin."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Tenê root {path} dixwîne, ku têketina {unit} lê ye."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} ji {count} yekeyê li parzûnê tê", "{shown} ji {count} yekeyan li parzûnê tên"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} yeke, {running} dixebitin, {failed} bi ser neket", "{count} yeke, {running} dixebitin, {failed} bi ser neketin"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Ne tiştekî ku {manager} dike ye"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Nîşanker ne li ser yekeyekê ye"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} yê pakêtê ye: di {path} de tê override kirin, ku tenê root dikare biafirîne."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "{unit} niha ji nû ve dest pê bike, da ku mîhengên xwe yên nû bixwîne?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit} rawestîne?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit} mask bike? Heta mask neyê rakirin qet dest pê nake."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{verb} ya {unit} bi ser neket: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Xizmet ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; rewş root dixwazin: Ctrl+R wan wek root dixwîne"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Tenê root dixwîne ka xizmetên çalak ên {manager} dixebitin."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; rewş di {time} de wek root hatin xwendin, Ctrl+R dîsa dixwîne"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Pelê {unit} hat tomarkirin, lê nayê gotin systemd ku dîsa bixwîne: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Li vir tu rêveberê xizmetan ê ku Navigator nas dike naxebite: systemd, OpenRC, runit an SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} ji bo {unit} rojname nagire, û pelê rojnameya pergalê jî tune"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} di wextê de bersiv neda"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service tune: OpenRC saz bike"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC ne rêveberê xizmetan ê pergalê ye"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator vê bi xizmetekê nake"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Ne navê xizmetekê ye"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Rewş: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Astên xebatê: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skrîpt: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Mîhengên {unit}, ku {path} her car di destpêkê de dixwîne."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Mîhenga li vir ji ya skrîptê bi serdikeve; ji bo ku bi bandor be {unit} ji nû ve dest pê bike."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Mîhengên ku {path} datîne:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv tune: runit saz bike"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit ne rêveberê xizmetan ê pergalê ye"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit li vir peldanka xizmetan tune"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: gihîştin hat redkirin"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Destpêk: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} ne çalak e: pêşî wê çalak bike"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Di {path} de hatiye diyarkirin"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} wekî xwe:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} peldanka xizmetê tune"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} pelê mîhengan naxwîne, ji ber vê skrîpta run a wê tê guhertin: nûkirina pakêta wê dikare wê biguherîne."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} di {path} de nehatiye diyarkirin"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} ne girêdaneke ku Navigator radike ye"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Rojname li {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl tune: systemd saz bike"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd ne rêveberê xizmetan ê pergalê ye"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator vê bi yekeyekê nake"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Ne navê yekeyekê ye"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Mîhengeke lîsteyê wek ExecStart= pêşî bi rêzeke xwe, tenê ExecStart=, tê valakirin."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} maskkirî ye: pêşî maskê rake"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} pelê yekeyê yê ji bo guhertinê tune"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override ji bo {unit}: tiştê li vir tê danîn ji {path} bi serdikeve."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d tune"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit ne rêveberê xizmetan ê pergalê ye"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Ne skrîpta xizmetekê ye"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} kara status tune"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} pelê mîhengan naxwîne, ji ber vê skrîpta wê tê guhertin: nûkirina pakêtê dikare wê biguherîne an li ser bipirse."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Xweber (ya dixebite)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- ji vekirina pêş a Xizmetan ve tê bikaranîn"

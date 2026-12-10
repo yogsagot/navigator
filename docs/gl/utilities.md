@@ -1,54 +1,5 @@
 # Utilidades
 
-## Lista de procesos
-
-*Utilidades > Lista de procesos* mostra os procesos en execución.
-
-![A xanela Lista de procesos: oito procesos co seu usuario, estado, uso da CPU, memoria e orde](shots/process-list.svg)
-
-| Tecla | Que fai |
-|---|---|
-| Escribir, `F4` | Filtrar a lista aos procesos cuxa orde, nome, usuario ou número conteña o texto; `Esc` bórrao |
-| `Ctrl+T` | Mostrar os procesos como unha árbore de pais e fillos |
-| `Ctrl+H` | Mostrar só os seus propios procesos |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Ordenar por número, usuario, estado, carga da CPU, memoria, orde |
-| `Left`, `Right` | Desprazar as ordes longas |
-| `F3` | Mostrar os detalles dun proceso |
-| `F7` | Enviar un sinal que escolla |
-| `F8`, `Del` | Rematar o proceso, despois de preguntar |
-| `Ctrl+R` | Ler a lista de novo |
-
-Un clic no título dunha columna ordena por ela. Cando se rexeita un sinal por falta de permiso, ofrécese enviala
-como root.
-
-## Servizos
-
-*Utilidades > Servizos* lista os servizos do sistema e contrólaos, mediante systemd, OpenRC, runit ou SysVinit.
-
-![A xanela Servizos: sete unidades co seu estado e se se inician co arranque](shots/services.svg)
-
-| Tecla | Que fai |
-|---|---|
-| `Enter` | Mostrar os detalles dun servizo |
-| `F3` | Mostrar o seu rexistro e seguilo |
-| `F4` | Editar a súa configuración |
-| `F5`, `F6`, `F7` | Iniciar, reiniciar, recargar |
-| `F8`, `Del` | Parar, despois de preguntar |
-| `Ctrl+E`, `Ctrl+D` | Activar e desactivar o inicio co arranque |
-| `Ctrl+U` | Mostrar os seus propios servizos |
-| `Ctrl+A` | Mostrar unidades de todos os tipos |
-| `Ctrl+S` | Filtrar a lista |
-| `Ctrl+R` | Ler a lista de novo |
-
-Cambiar un servizo do sistema adoita precisar root, que se lle ofrece.
-
-## Monitor do sistema
-
-*Utilidades > Monitor do sistema* mostra a carga de cada procesador, a memoria e o swap en uso, e as temperaturas
-e as velocidades dos ventiladores que informa a máquina.
-
-![A xanela Monitor do sistema: unha barra por procesador, a memoria e o swap, e dúas temperaturas](shots/system-monitor.svg)
-
 ## Editar o contorno
 
 *Utilidades > Editar o contorno* mostra as variables de contorno que se lles dan aos programas iniciados desde

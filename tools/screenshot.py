@@ -1275,78 +1275,6 @@ async def _character_table(app: Any) -> Any:
 # replaces (``tests/test_processes.py`` and so on).
 
 
-async def _process_list(app: Any) -> Any:
-    from navigator.lib.system import processes
-    from navigator.lib.system.processes import Process
-    from navigator.widgets.shell.process_window import ProcessWindow
-
-    mib = 1 << 20
-    rows = [
-        Process(1, 0, 0, "root", "S", 1, 12 * mib, 0, 0, 1, "systemd", "/sbin/init", cpu=0.0),
-        Process(412, 1, 0, "root", "S", 1, 6 * mib, 0, 0, 2, "cron", "/usr/sbin/cron -f", cpu=0.0),
-        Process(655, 1, 0, "root", "S", 3, 9 * mib, 0, 0, 3, "sshd", "sshd: /usr/sbin/sshd -D", cpu=0.0),
-        Process(1204, 1, 1000, "user", "S", 1, 8 * mib, 0, 0, 4, "bash", "-bash", cpu=0.0),
-        Process(1377, 1204, 1000, "user", "R", 4, 64 * mib, 0, 0, 5, "nav", "python -m navigator", cpu=3.1),
-        Process(1502, 1204, 1000, "user", "S", 12, 310 * mib, 0, 0, 6, "make", "make -j4 test", cpu=41.5),
-        Process(1519, 1502, 1000, "user", "R", 1, 122 * mib, 0, 0, 7, "pytest", "python -m pytest -q", cpu=97.8),
-        Process(1620, 1, 33, "www-data", "S", 8, 48 * mib, 0, 0, 8, "nginx", "nginx: worker process", cpu=0.4),
-    ]
-    processes.Sampler.__call__ = lambda self: list(rows)
-    window = app.shell.desktop.open(ProcessWindow())
-    # Whose they are: the rows of user 1000 are *yours*.
-    window.uid = window.processes.uid = 1000
-    window.take_keyboard()
-    await _until(lambda: window.processes.items)
-    window.reload()
-    await asyncio.sleep(0.1)
-    return _placed(app, window, 76, 16)
-
-
-async def _services(app: Any) -> Any:
-    from navigator.lib.system import services
-    from navigator.lib.system.services.common import Unit
-    from navigator.settings import SETTINGS
-    from navigator.widgets.shell.service_window import ServiceWindow
-
-    units = [
-        Unit("cron.service", "loaded", "active", "running", "enabled", "Regular background program processing"),
-        Unit("cups.service", "loaded", "inactive", "dead", "disabled", "CUPS Scheduler"),
-        Unit("nginx.service", "loaded", "active", "running", "enabled", "A high performance web server"),
-        Unit("postgresql.service", "loaded", "failed", "failed", "enabled", "PostgreSQL RDBMS"),
-        Unit("ssh.service", "loaded", "active", "running", "enabled", "OpenBSD Secure Shell server"),
-        Unit("systemd-timesyncd.service", "loaded", "active", "running", "enabled", "Network Time Synchronization"),
-        Unit("ufw.service", "loaded", "active", "exited", "enabled", "Uncomplicated firewall"),
-    ]
-    # The manager too, before the window asks which it is: the machine's otherwise.
-    SETTINGS.services.manager = "systemd"
-    services.gather = lambda user=False, all_types=False: list(units)
-    window = app.shell.desktop.open(ServiceWindow())
-    window.take_keyboard()
-    await _until(lambda: window.units.items)
-    return _placed(app, window, 76, 16)
-
-
-async def _system_monitor(app: Any) -> Any:
-    from navigator.lib.system import monitor
-    from navigator.lib.system.monitor import Chip, Cpu, Memory, Snapshot, Temperature
-    from navigator.widgets.shell.monitor_window import MonitorWindow, monitor_window
-
-    gib = 1 << 30
-    shown = Snapshot(
-        Cpu(-1, 37.0),
-        (Cpu(0, 62.0, 3400.0), Cpu(1, 18.0, 2200.0), Cpu(2, 55.0, 3400.0), Cpu(3, 13.0, 1800.0)),
-        Memory(16 * gib, 9 * gib, 4 * gib, 4 * gib, 3 * gib, 11 * gib, 12 * gib),
-        (Chip("k10temp", "", (Temperature("Tctl", 48.0), Temperature("Tccd1", 52.0, 70.0, 90.0))),),
-    )
-    monitor.Monitor.__call__ = lambda self: shown
-    monitor_window.processors = lambda: 4
-    window = app.shell.desktop.open(MonitorWindow())
-    window.take_keyboard()
-    await _until(lambda: window._shape is not None and not app.busy)
-    await asyncio.sleep(0.1)
-    return window
-
-
 async def _system_information(app: Any) -> Any:
     from navigator.lib.system.sysinfo import SystemFacts
     from navigator.widgets.shell.system_info_dialog import SystemInfoDialog
@@ -1554,7 +1482,6 @@ SCENES: tuple[Scene, ...] = (
     Scene("settings-column-defaults", _settings_page("column_defaults"), size=WIDE),
     Scene("settings-highlight-groups", _settings_page("highlight_groups"), size=WIDE),
     Scene("settings-remote", _settings_page("remote"), size=WIDE),
-    Scene("settings-tools", _settings_page("tools"), size=WIDE),
     Scene("key-bindings", _key_bindings, size=WIDE),
     Scene("panel", _panel),
     Scene("panel-detailed", _panel_detailed, size=(120, 24)),
@@ -1582,9 +1509,6 @@ SCENES: tuple[Scene, ...] = (
     Scene("columns-setup", _columns_setup),
     Scene("make-list", _make_list),
     Scene("character-table", _character_table),
-    Scene("process-list", _process_list),
-    Scene("services", _services),
-    Scene("system-monitor", _system_monitor, size=(80, 34)),
     Scene("system-information", _system_information),
     Scene("environment", _environment),
     Scene("volumes", _volumes),
@@ -1757,9 +1681,6 @@ def paint(
     SETTINGS.interface.store_editor_position = False
     file_history.LAST_EDIT = None
     # The lists that read the machine are read once, by what a scene fakes.
-    SETTINGS.processes.refresh = 0
-    SETTINGS.services.refresh = 0
-    SETTINGS.monitor.refresh = 0
     _pin_today()
     Console.start = lambda self, argv=None: None
     listing_module.free_space_of = lambda path: (412_316_860_416, "/")

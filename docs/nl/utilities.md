@@ -1,55 +1,5 @@
 # Hulpmiddelen
 
-## Proceslijst
-
-*Hulpmiddelen > Proceslijst* toont de lopende processen.
-
-![Het venster Proceslijst: acht processen met hun gebruiker, toestand, CPU-aandeel, geheugen en opdracht](shots/process-list.svg)
-
-| Toets | Wat hij doet |
-|---|---|
-| Typen, `F4` | De lijst filteren op de processen waarvan de opdracht, naam, gebruiker of het nummer de tekst bevat; `Esc` wist het filter |
-| `Ctrl+T` | De processen tonen als een boom van ouders en kinderen |
-| `Ctrl+H` | Alleen uw eigen processen tonen |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sorteren op nummer, gebruiker, toestand, CPU-belasting, geheugen, opdracht |
-| `Left`, `Right` | Lange opdrachten verschuiven |
-| `F3` | De details van een proces tonen |
-| `F7` | Een signaal naar keuze sturen |
-| `F8`, `Del` | Het proces beëindigen, na een vraag |
-| `Ctrl+R` | De lijst opnieuw inlezen |
-
-Een klik op de titel van een kolom sorteert daarop. Wordt een signaal geweigerd bij gebrek aan rechten, dan wordt
-u aangeboden het als root te sturen.
-
-## Services
-
-*Hulpmiddelen > Services* somt de services van het systeem op en bestuurt ze, via systemd, OpenRC, runit of
-SysVinit.
-
-![Het venster Services: zeven units met hun toestand en of ze bij het opstarten starten](shots/services.svg)
-
-| Toets | Wat hij doet |
-|---|---|
-| `Enter` | De details van een service tonen |
-| `F3` | Het logboek ervan tonen, en volgen |
-| `F4` | De configuratie ervan bewerken |
-| `F5`, `F6`, `F7` | Starten, herstarten, herladen |
-| `F8`, `Del` | Stoppen, na een vraag |
-| `Ctrl+E`, `Ctrl+D` | Starten bij het opstarten inschakelen en uitschakelen |
-| `Ctrl+U` | Uw eigen services tonen |
-| `Ctrl+A` | Units van elk type tonen |
-| `Ctrl+S` | De lijst filteren |
-| `Ctrl+R` | De lijst opnieuw inlezen |
-
-Een systeemservice wijzigen vraagt meestal om root, wat u wordt aangeboden.
-
-## Systeemmonitor
-
-*Hulpmiddelen > Systeemmonitor* toont de belasting van elke processor, het geheugen en de swap die in gebruik
-zijn, en de temperaturen en ventilatorsnelheden die de machine meldt.
-
-![Het venster Systeemmonitor: een balk voor elke processor, geheugen en swap, en twee temperaturen](shots/system-monitor.svg)
-
 ## De omgeving bewerken
 
 *Hulpmiddelen > Omgeving bewerken* toont de omgevingsvariabelen die programma's meekrijgen die vanuit Navigator

@@ -1,0 +1,200 @@
+[meta]
+name = "Suomi"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Järjestelmänvalvonta"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Muisti"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Anturit"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~V~alvonta"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Suorittimet, muisti ja anturit"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Vi~r~kistä"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Prosessiluettelo"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "Suo~d~atin"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Näytä vain prosessit, joiden komento, nimi, käyttäjä tai PID sisältää tämän"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Tyhjennä suodatin"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Vain ~o~mat"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Vain omat prosessisi"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~P~uu"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Jokainen prosessi isäntänsä alla"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~ignaali"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "Po~i~sta"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~T~iedot"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "P~r~osessit"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Lajittele, hae ja lähetä signaaleja käynnissä oleville prosesseille"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Lajittele ~P~ID:n mukaan"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Lajittele ~k~äyttäjän mukaan"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "La~j~ittele tilan mukaan"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "~L~ajittele CPU-kuorman mukaan"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Lajittele ~m~uistin mukaan"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "L~a~jittele komennon mukaan"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "P~u~u"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~V~ain omat"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Näytä vain prosessit, joiden komento, nimi, käyttäjä tai PID sisältää kirjoitetun"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "T~i~edot..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "Si~g~naali..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~T~apa..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~P~rosessiluettelo lukee joka"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "sekunti (0: vain Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "Järj.~v~alvonta lukee joka"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Ei /proc/stat-tiedostoa suorittimien lukemiseen"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Ei /proc-hakemistoa prosessien lukemiseen"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Prosessiluettelon rivit"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~P~rosessiluettelo"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Käynnissä olevat prosessit: lajittele, katso yhtä, lähetä signaali"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Järjestelmän~v~alvonta"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Jokaisen suorittimen kuorma, muisti ja lämpötila-anturit reaaliajassa"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Prosessit"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Käyttäjä"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Tila"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Komento"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Puu"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Omat"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Suodatin"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Signaali"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Tapa"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Tiedot"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtuaalinen"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used}/{total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Kaikki"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Kriittisessä lämpötilassa tai yli"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Korkeassa lämpötilassa tai yli"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Käytössä: kaikki paitsi se, mitä voi vielä saada ilman sivutusta"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Ohjelmille luvattu (Committed_AS) siitä, mitä ydin sallii (CommitLimit); voi ylittää 100 %, kun muistia on ylivarattu"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Sivutustila käytössä"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "korkea {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kriittinen {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "ei mitään"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Tila {state}, {threads} säiettä"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} prosessi, {mine} omaa", "{count} prosessia, {mine} omaa"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown}/{count} prosessista täsmää suodattimeen", "{shown}/{count} prosessista täsmää suodattimeen"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kohdistin ei ole prosessin kohdalla"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator ei lähetä signaaleja tuolle prosessille"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Pyydetäänkö prosessia {pid} ({name}) lopettamaan?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Signaali prosessille {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Prosessille {pid} ({name}) ei voi lähettää signaalia: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Prosessi {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "käynnissä"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "nukkuu"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "odottaa levyä"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "pysäytetty"
+# navigator_plugin_processes/processes.py:55
+"traced" = "jäljitetty"
+# navigator_plugin_processes/processes.py:55
+"dead" = "kuollut"
+# navigator_plugin_processes/processes.py:55
+"idle" = "jouten"
+# navigator_plugin_processes/processes.py:55
+"parked" = "pysäköity"
+# navigator_plugin_processes/processes.py:56
+"paging" = "sivutus"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Prosessi on päättynyt"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Prosessi"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Nimi"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Ohjelma"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Isäntä"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Käynnistetty"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Säikeet"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Prioriteetti"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Muistissa"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Avoimet tiedostot"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Ympäristö"

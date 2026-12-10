@@ -1867,8 +1867,6 @@ flag = "BG"
 "Which files the panels show in which colour" = "Кои файлове панелите показват в кой цвят"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Отдалечени връзки: keep-alive, изчаквания, неактивни връзки и променени файлове"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Файловете за идентичност на шифрирането и колко често прозорците на Инструменти четат отново"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Система"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "BG"
 "Highlight" = "Оцветяване"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Комуникации"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Инструменти"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Опции при стартиране"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "BG"
 "Keep root open ~w~hile idle" = "R~o~ot отворен при покой"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "минути (0: всеки път)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~С~писък процеси чете на всеки"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "секунди (0: само с Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Диспечер на ~у~слуги"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "Услуги ~ч~етат на всеки"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3 показва редове от ~ж~урнала"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "Системен ~м~онитор чете на всеки"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 изобразява"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "BG"
 "Calculator, calendar, remote links, the user menu and histories" = "Калкулатор, календар, отдалечени връзки, потребителското меню и истории"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~С~истемна информация"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "Списък на ~п~роцесите"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Работещите процеси: сортиране, преглед на един, пращане на сигнал"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~У~слуги"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Услугите на системата: стартиране, спиране, включване, следене на журнала им"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Системен ~м~онитор"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Натоварването на всеки процесор, паметта и температурните сензори, четени на живо"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "К~а~лендар"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "BG"
 "Bring back the progress box of a copy or an erase running in the background" = "Връщане на прозореца за напредъка на копиране или изтриване, работещо във фон"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Параметри на менюто"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Системен монитор"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Памет"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Сензори"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~М~онитор"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Процесорите, паметта и сензорите"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Списък на процесите"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Показване само на процесите, чиито команда, име, потребител или PID съдържат това"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Само ~м~оите"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Само вашите собствени процеси"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Всеки процес под родителя си"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~С~игнал"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~П~одробности"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "П~р~оцеси"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Сортиране, търсене и сигнали на работещите процеси"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Сортиране по ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Сортиране по ~п~отребител"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Сортиране по ~с~ъстояние"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Сортиране по ~н~атоварване на CPU"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Со~р~тиране по памет"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Сортиране по ~к~оманда"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "~Д~ърво"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Само ~м~оите"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Показване само на процесите, чиито команда, име, потребител или PID съдържат въведеното"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "Подро~б~ности..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "С~и~гнал..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~У~биване..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Услуги"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Показване само на единиците, чието име или описание съдържа това"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~С~вои"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Единиците на собствения ви диспечер на услуги (systemctl --user), не на системата"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~В~сички"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Таймери, сокети, монтирания и останалите, не само услуги"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "Ст~а~рт"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "С~т~оп"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~Ж~урнал"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Стартиране, спиране, включване и следене на услугите на системата"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Сортиране по ~и~ме"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Сортиране по ~с~ъстояние"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Со~р~тиране по стартиране"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Сор~т~иране по описание"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "~П~отребителски единици"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Показване само на единиците, чието име или описание съдържа въведеното"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Журналът на единицата в прегледа, следейки края му"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Редакция на файла на единицата"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Файлът на единицата в редактора, на пакет чрез drop-in презапис; след запис systemd чете файловете на единиците отново"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Подро~б~ности..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Рестарт"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Пр~е~зареждане"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Спира~н~е..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "В~к~лючване"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Стартира се при зареждане, или при вход за потребителска единица"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Изк~л~ючване"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Вече не се стартира при зареждане"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~М~аскиране..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Никога не се стартира, дори от друга единица"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "~Д~емаскиране"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Системна информация"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "BG"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Няма достатъчно памет за завършване на операцията."
-# navigator/lib/system/processes.py:54
-"running" = "работи"
-# navigator/lib/system/processes.py:54
-"sleeping" = "спи"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "чака диска"
-# navigator/lib/system/processes.py:54
-"zombie" = "зомби"
-# navigator/lib/system/processes.py:55
-"stopped" = "спрян"
-# navigator/lib/system/processes.py:55
-"traced" = "проследяван"
-# navigator/lib/system/processes.py:55
-"dead" = "мъртъв"
-# navigator/lib/system/processes.py:55
-"idle" = "бездейства"
-# navigator/lib/system/processes.py:55
-"parked" = "паркиран"
-# navigator/lib/system/processes.py:56
-"paging" = "странициране"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Процесът е завършил"
-# navigator/lib/system/processes.py:401
-"Process" = "Процес"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Име"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Команда"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Програма"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Състояние"
-# navigator/lib/system/processes.py:408
-"Parent" = "Родител"
-# navigator/lib/system/processes.py:409
-"Started" = "Стартиран"
-# navigator/lib/system/processes.py:410
-"Threads" = "Нишки"
-# navigator/lib/system/processes.py:411
-"Nice" = "Приоритет"
-# navigator/lib/system/processes.py:412
-"Resident" = "Резидентна"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Виртуална"
-# navigator/lib/system/processes.py:414
-"Open files" = "Отворени файлове"
-# navigator/lib/system/processes.py:415
-"Environment" = "Среда"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "неизвестен вид"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "BG"
 "none, statically linked" = "няма, статично свързан"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "няма"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Тук не работи диспечер на услуги, познат на Навигатор: systemd, OpenRC, runit или SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} не пази журнал за {unit}, и няма системен журнален файл"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} не отговори навреме"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Няма rc-service: инсталирайте OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC не е диспечерът на услуги на системата"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Състояние: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Нива на изпълнение: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Скрипт: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Настройки за {unit}, четени от {path} при всяко стартиране."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Настройка, направена тук, надделява над тази на скрипта; рестартирайте {unit}, за да важи."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Настройките, които прави {path}:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Няма sv: инсталирайте runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit не е диспечерът на услуги на системата"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit няма папка за услуги тук"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: достъпът е отказан"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Стартиране: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} не е включен: първо го включете"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Дефиниран в {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} както е:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} няма папка за услуга"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} не чете файл с настройки, затова се редактира скриптът му за изпълнение: обновяване на пакета му може да го замени."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} не е дефиниран в {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} не е връзка, която Навигатор премахва"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Журнал в {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Няма systemctl: инсталирайте systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd не е диспечерът на услуги на системата"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Не е нещо, което Навигатор прави на единица"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Не е име на единица"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Настройка-списък като ExecStart= първо се изпразва със собствен ред, само ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} е маскирана: първо я демаскирайте"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} няма файл на единица за редакция"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Презапис за {unit}: зададеното тук надделява над {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Няма /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit не е диспечерът на услуги на системата"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Не е скрипт на услуга"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} няма действие status"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} не чете файл с настройки, затова се редактира скриптът му: обновяване на пакета му може да го замени или да пита за него."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Вид машина"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "BG"
 "File > Encoding > Convert text (not DN's)" = "Файл > Кодиране > Преобразуване на текст (не от DN)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Панел > Сравняване на папки > Синхронизиране (не от DN)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Инструменти > Списък на процесите (не от DN)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Инструменти > Услуги (не от DN)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Инструменти > Системен монитор (не от DN)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Опции > Конфигурация > Комуникации (cmSetupModem на DN)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "BG"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Скрийнсейвърите, които се редуват, когато екранът почива; Премахване вади този при курсора"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Всеки наличен скрийнсейвър; Добавяне слага този при курсора сред избраните"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Автоматично (работещият)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- ползва се от следващото отваряне на Услуги"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Знак: {char} Десет.: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "BG"
 "Unmount" = "Демонт"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Извади"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Процеси"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Мои"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Сигнал"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Убий"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Подроб"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Стоп"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Презар"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Вкл"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Изкл"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Маск"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Демаск"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Стартиране"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Описание"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "BG"
 "The same keys again stop it" = "Същите клавиши отново го спират"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Запис на клавиши в макрос {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} от {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "На или над критичната си температура"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "На или над високата си температура"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "В употреба: всичко без това, което още може да се получи без swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Обещано на програмите (Committed_AS) от позволеното от ядрото (CommitLimit); може да надхвърли 100% при претоварена памет"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Използван swap"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} об/мин"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "висока {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "критична {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Състояние {state}, {threads} нишки"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} процес, {mine} ваши", "{count} процеса, {mine} ваши"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} от {count} процес съвпадат с филтъра", "{shown} от {count} процеса съвпадат с филтъра"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Курсорът не е на процес"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Да се поиска от процес {pid} ({name}) да завърши?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Сигнал към {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Не може да се прати сигнал на процес {pid} ({name}): {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Процес {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "BG"
 "Click, or {menu}, to close it now" = "Щракнете, или {menu}, за да го затворите сега"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Затваряне на ~r~oot достъпа"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Единица"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Услуга"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Журнал: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Журнал: {unit} (редовете му в {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Журнал: {unit} ({path}, намерен по името му)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Журнал: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Само root и групата systemd-journal четат целия журнал на {unit}: като вас се виждат само вашите редове."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Само root чете {path}, където е журналът на {unit}."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} от {count} единица съвпадат с филтъра", "{shown} от {count} единици съвпадат с филтъра"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} единица, {running} работят, {failed} неуспешни", "{count} единици, {running} работят, {failed} неуспешни"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Не е нещо, което {manager} прави"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Курсорът не е на единица"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} е на пакета: презаписва се в {path}, който само root може да създаде."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Да се рестартира {unit} сега, за да прочете новите си настройки?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Да се спре {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Да се маскира {unit}? Няма да стартира изобщо, докато не се демаскира."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Не може да се {verb} {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Услуги ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; състоянията изискват root: Ctrl+R ги чете като root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Само root чете дали включените услуги на {manager} работят."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; състоянията са прочетени като root в {time}, Ctrl+R ги чете отново"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Файлът на {unit} е записан, но не може да се каже на systemd да го прочете отново: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Пишете за филтриране"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "BG"
 "A command is still running" = "Команда още работи"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Само редакторът има изгледи"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Няма /proc за четене на процесите"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Няма /proc/stat за четене на процесорите"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Няма отворен root достъп"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "BG"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Прозорец на томовете"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Редове на списъка с процеси"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Редове на услугите"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Прозорец за синхронизиране"
 # navigator/lib/config/keybindings.py
 "Trees" = "Дървета"
@@ -6757,16 +6381,6 @@ flag = "BG"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Времена с точно час разлика са еднакви, както ги оставя лятното часово време"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Дясната страна става копие на лявата: това, което има само тя, се изтрива"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Секунди между четенията на списъка с процеси, докато е отворен; 0 чете само при Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Диспечерът на услуги, с който работят Услуги: auto (работещият), systemd, openrc, runit или sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Секунди между четенията на единиците, докато Услуги е отворен; 0 чете само при Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Колко от последните редове на журнала на единица показва F3, преди да го следи"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Секунди между четенията на системния монитор, докато е отворен; 0 чете само при Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Секунди между съобщенията keep-alive към сървър; 0 не праща никакви"
 # navigator/settings.py

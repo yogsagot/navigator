@@ -103,10 +103,6 @@ _WIDGETS = {
     "SystemSetupPage": "setup.system_setup_page",
     "TreeWindow": "tree.tree_window",
     "VolumesWindow": "shell.volumes_window",
-    "ProcessWindow": "shell.process_window",
-    "ProcessList": "shell.process_list",
-    "ServiceWindow": "shell.service_window",
-    "ServiceList": "shell.service_list",
     "SyncList": "manager.sync_list",
     "SyncWindow": "manager.sync_window",
     "ViewerFindDialog": "viewer.viewer_find_dialog",
@@ -181,10 +177,6 @@ if TYPE_CHECKING:
     from navigator.widgets.shell.shell import Shell
     from navigator.widgets.tree.tree_window import TreeWindow
     from navigator.widgets.shell.volumes_window import VolumesWindow
-    from navigator.widgets.shell.process_window import ProcessWindow
-    from navigator.widgets.shell.process_list import ProcessList
-    from navigator.widgets.shell.service_window import ServiceWindow
-    from navigator.widgets.shell.service_list import ServiceList
     from navigator.widgets.manager.sync_list import SyncList
     from navigator.widgets.manager.sync_window import SyncWindow
     from navigator.widgets.viewer.viewer_find_dialog import ViewerFindDialog

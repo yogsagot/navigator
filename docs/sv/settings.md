@@ -232,11 +232,3 @@ i `highlight.ini` ([Syntaxfärgning](editor.md#syntaxfärgning)).
 - *Fjärrskalets ssh-alternativ*: ord som läggs till `ssh`-kommandot för varje fjärrskal.
 - *Meddela när en lång åtgärd slutar obevakad*: hur skrivbordet får veta att en lång åtgärd har avslutats medan
   terminalen låg i bakgrunden.
-
-## Verktyg
-
-![Dialogrutan Inställningar på sidan Verktyg: age-identitetsfilerna, och hur ofta processlistan, tjänsterna och systemmonitorn läser](shots/settings-tools.svg)
-
-- *Processlistan läser var*, *Tjänster läser var*, *Systemmonitorn läser var*: hur ofta de fönstren uppdateras.
-- *Tjänsthanterare*: vilken tjänsthanterare fönstret Tjänster talar med.
-- *Journalrader F3 visar först*: hur mycket av en tjänsts logg `F3` öppnar med.

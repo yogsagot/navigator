@@ -54,9 +54,6 @@ from navigator.widgets.shell.commands import (
     FuzzyHistory,
     InsertName,
     InsertPath,
-    OpenProcessWindow,
-    OpenServiceWindow,
-    OpenMonitorWindow,
     ToggleMarkBySpace,
 )
 
@@ -308,18 +305,6 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
             return "" if isinstance(self.desktop.active_window, EditWindow) else tr("Only an editor has views")
         hidden = tr("Interface Setup hides the command line")
         no_manager = tr("No file panels are open")
-        if isinstance(command, OpenProcessWindow):
-            from navigator.lib.system import processes
-
-            return "" if processes.available() else tr("There is no /proc to read processes from")
-        if isinstance(command, OpenServiceWindow):
-            from navigator.lib.system import services
-
-            return services.refusal_reason()
-        if isinstance(command, OpenMonitorWindow):
-            from navigator.lib.system import monitor
-
-            return "" if monitor.available() else tr("There is no /proc/stat to read the processors from")
         if isinstance(command, AsciiTable):
             # ``ouiHideCmdline``: a hidden line takes no character either.
             return hidden if SETTINGS.interface.hide_command_line else ""

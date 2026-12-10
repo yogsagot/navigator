@@ -1867,8 +1867,6 @@ flag = "MN"
 "Which files the panels show in which colour" = "Самбар аль файлыг ямар өнгөөр харуулах"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Алсын холболт: хадгалах, хүлээх хугацаа, сул холболт ба өөрчлөгдсөн файл"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Шифрлэлтийн таних файлууд, Хэрэгслүүдийн цонх хэр олон удаа дахин унших"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Систем"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "MN"
 "Highlight" = "Тодруулга"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Холболт"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Хэрэгсэл"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Эхлэхэд"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "MN"
 "Keep root open ~w~hile idle" = "Сул үед r~o~ot нээлттэй байх"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "минут (0: удаа бүр)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~П~роцесс унших, тутам"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "секунд (0: зөвхөн Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Үйлчилгээний ~м~енежер"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "Ү~й~лчилгээ унших, тутам"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3-ын ~ж~урналын мөр"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~С~истемийн хяналт унших, тутам"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 харуулах"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "MN"
 "Calculator, calendar, remote links, the user menu and histories" = "Тооны машин, хуанли, алсын холболт, хэрэглэгчийн цэс ба түүх"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~С~истемийн мэдээлэл"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~П~роцессын жагсаалт"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Ажиллаж буй процесс: эрэмбэлэх, нэгийг харах, дохио илгээх"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~Ү~йлчилгээ"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Системийн үйлчилгээ: эхлүүлэх, зогсоох, идэвхжүүлэх, журналыг дагах"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Системийн ~х~яналт"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Процессор бүрийн ачаалал, санах ой ба температурын мэдрэгч, шууд уншина"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Х~у~анли"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "MN"
 "Bring back the progress box of a copy or an erase running in the background" = "Ард ажиллаж буй хуулалт эсвэл устгалын явцын хайрцгийг буцаах"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Цэсийн параметр"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Системийн хяналт"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Санах ой"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Мэдрэгч"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~Х~яналт"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Процессор, санах ой ба мэдрэгч"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Процессын жагсаалт"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Тушаал, нэр, хэрэглэгч эсвэл PID-д үүнийг агуулсан процессыг л харуулах"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Зөвхөн ~м~иний"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Зөвхөн таны процесс"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Процесс бүр эцгийнхээ доор"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~Д~охио"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "Д~э~лгэрэнгүй"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~П~роцесс"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Ажиллаж буй процессыг эрэмбэлэх, хайх, дохио илгээх"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "PID-ээр ~э~рэмбэлэх"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Хэ~р~эглэгчээр эрэмбэлэх"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "~Т~өлвөөр эрэмбэлэх"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "~C~PU ачааллаар эрэмбэлэх"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "~С~анах ойгоор эрэмбэлэх"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Т~у~шаалаар эрэмбэлэх"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "~М~од"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "~З~өвхөн миний"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Тушаал, нэр, хэрэглэгч эсвэл PID-д бичсэнийг агуулсан процессыг л харуулах"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "Дэ~л~гэрэнгүй..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "Д~о~хио..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~А~лах..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Үйлчилгээ"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Нэр эсвэл тайлбарт үүнийг агуулсан нэгжийг л харуулах"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~М~иний"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Системийнх биш, таны үйлчилгээний менежерийн нэгж (systemctl --user)"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~Б~үгд"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Зөвхөн үйлчилгээ биш, таймер, сокет, холболт болон бусад"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "~Э~хлүүлэх"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "З~о~гсоох"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~Ж~урнал"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Системийн үйлчилгээг эхлүүлэх, зогсоох, идэвхжүүлэх, дагах"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "~Н~эрээр эрэмбэлэх"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "~Т~өлвөөр эрэмбэлэх"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Эхлэлээ~р~ эрэмбэлэх"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Т~а~йлбараар эрэмбэлэх"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Хэрэ~г~лэгчийн нэгж"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Нэр эсвэл тайлбарт бичсэнийг агуулсан нэгжийг л харуулах"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Нэгжийн журнал харагчид, төгсгөлийг нь дагаж"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Нэгжийн файл засах"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Нэгжийн файл засварлагчид, багцынхыг drop-in override-аар; хадгалахад systemd нэгжийн файлыг дахин уншина"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Дэ~л~гэрэнгүй..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Дахин эхлүүлэх"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Дахин а~ч~аалах"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "~З~огсоох..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "~И~дэвхжүүлэх"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Ачаалахад, эсвэл хэрэглэгчийн нэгж бол нэвтрэхэд эхэлнэ"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Идэвх ~у~нтраах"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Цаашид ачаалахад эхлэхгүй"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~М~асклах..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Хэзээ ч эхлэхгүй, өөр нэгжээр ч"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Ма~с~к авах"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Системийн мэдээлэл"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "MN"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Үйлдлийг дуусгахад санах ой хүрэлцэхгүй."
-# navigator/lib/system/processes.py:54
-"running" = "ажиллаж байна"
-# navigator/lib/system/processes.py:54
-"sleeping" = "унтаж байна"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "диск хүлээж байна"
-# navigator/lib/system/processes.py:54
-"zombie" = "зомби"
-# navigator/lib/system/processes.py:55
-"stopped" = "зогсоосон"
-# navigator/lib/system/processes.py:55
-"traced" = "мөшгиж байна"
-# navigator/lib/system/processes.py:55
-"dead" = "үхсэн"
-# navigator/lib/system/processes.py:55
-"idle" = "сул"
-# navigator/lib/system/processes.py:55
-"parked" = "түр зогссон"
-# navigator/lib/system/processes.py:56
-"paging" = "хуудаслаж байна"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Процесс дууссан"
-# navigator/lib/system/processes.py:401
-"Process" = "Process"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Нэр"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Тушаал"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Програм"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Төлөв"
-# navigator/lib/system/processes.py:408
-"Parent" = "Эцэг"
-# navigator/lib/system/processes.py:409
-"Started" = "Эхэлсэн"
-# navigator/lib/system/processes.py:410
-"Threads" = "Урсгал"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Резидент"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Виртуал"
-# navigator/lib/system/processes.py:414
-"Open files" = "Нээлттэй файл"
-# navigator/lib/system/processes.py:415
-"Environment" = "Орчин"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "үл мэдэгдэх төрөл"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "MN"
 "none, statically linked" = "үгүй, статик холбосон"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "үгүй"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Энд Navigator-ын мэдэх үйлчилгээний менежер ажиллахгүй байна: systemd, OpenRC, runit эсвэл SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} {unit}-д журнал хөтөлдөггүй, системийн журнал файл ч алга"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} цагтаа хариу өгсөнгүй"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service алга: OpenRC суулгана уу"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC системийн үйлчилгээний менежер биш"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Төлөв: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Ажиллах түвшин: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Скрипт: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "{unit}-ийн тохиргоо, {path} эхлэх бүрд уншина."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Энд тохируулсан нь скриптийнхээс давамгайлна; хүчинтэй болгохын тулд {unit}-г дахин эхлүүлнэ үү."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "{path}-ийн тогтоох тохиргоо:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv алга: runit суулгана уу"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit системийн үйлчилгээний менежер биш"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit-д энд үйлчилгээний хавтас алга"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: хандалт хориглогдсон"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Эхлэл: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} идэвхжээгүй: эхлээд идэвхжүүлнэ үү"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "{path}-д тодорхойлсон"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} байгаагаараа:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit}-д үйлчилгээний хавтас алга"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} тохиргооны файл уншдаггүй тул run скриптийг нь засна: багцын шинэчлэл үүнийг сольж болно."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} {path}-д тодорхойлогдоогүй"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} Navigator-ын авдаг холбоос биш"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Журнал {path}-д"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl алга: systemd суулгана уу"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd системийн үйлчилгээний менежер биш"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Navigator нэгжид ингэдэггүй"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Нэгжийн нэр биш"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= гэх мэт жагсаалтын тохиргоог эхлээд дангаараа ExecStart= мөрөөр хоосолно."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} масклагдсан: эхлээд маскийг авна уу"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit}-д засах нэгжийн файл алга"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "{unit}-ийн override: энд тохируулсан нь {path}-ээс давамгайлна."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d алга"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit системийн үйлчилгээний менежер биш"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Үйлчилгээний скрипт биш"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path}-д status үйлдэл алга"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} тохиргооны файл уншдаггүй тул скриптийг нь засна: багцын шинэчлэл үүнийг сольж эсвэл асууж болно."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Машины төрөл"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "MN"
 "File > Encoding > Convert text (not DN's)" = "Файл > Кодчлол > Текст хөрвүүлэх (DN-д байгаагүй)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Самбар > Хавтас харьцуулах > Синк (DN-д байгаагүй)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Хэрэгсэл > Процессын жагсаалт (DN-д байгаагүй)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Хэрэгсэл > Үйлчилгээ (DN-д байгаагүй)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Хэрэгсэл > Системийн хяналт (DN-д байгаагүй)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Сонголтууд > Тохиргооны файл > Холболт (DN-ийн cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "MN"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Дэлгэц амрах үед ээлжилдэг хамгаалагч; Авах курсор дээрхийг гаргана"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Бүх хамгаалагч; Нэмэх курсор дээрхийг сонгосонд оруулна"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Автомат (ажиллаж буй)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- Үйлчилгээг дараа нээхэд хэрэглэгдэнэ"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Тэмдэгт: {char} Аравт: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "MN"
 "Unmount" = "Салгах"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Гаргах"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Процесс"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Миний"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Дохио"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Алах"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Дэлгэрэнгүй"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Зогсоох"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Дахин ачаалах"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Идэвхжүүлэх"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Идэвх унтраах"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Масклах"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Маск авах"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Эхлэл"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Тайлбар"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "MN"
 "The same keys again stop it" = "Мөн адил товчнууд үүнийг зогсооно"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Товчнуудыг {slot} макро руу бичиж байна"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{total}-аас {used}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Эгзэгтэй температурт хүрсэн эсвэл давсан"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Өндөр температурт хүрсэн эсвэл давсан"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Ашиглаж буй: бүгд, своп ашиглахгүйгээр авч болохыг хасаад"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Програмд амласан (Committed_AS) цөмийн зөвшөөрөхөөс (CommitLimit); санах ой хэтрүүлэн олгоход 100%-иас давж болно"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Ашиглаж буй своп"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} эрг/мин"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "өндөр {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "эгзэгтэй {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Төлөв {state}, {threads} урсгал"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} процесс, таных {mine}", "{count} процесс, таных {mine}"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{count} процессоос {shown} шүүлтүүрт тохирно", "{count} процессоос {shown} шүүлтүүрт тохирно"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Курсор процесс дээр биш"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "{pid} ({name}) процессоос дуусахыг хүсэх үү?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Дохио {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "{pid} ({name}) процесст дохио илгээх боломжгүй: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Process {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "MN"
 "Click, or {menu}, to close it now" = "Одоо хаахын тулд дарах эсвэл {menu}"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Root ~х~андалт хаах"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Нэгж"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Үйлчилгээ"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Журнал: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Лог: {unit} (мөрүүд нь {path}-д)"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Лог: {unit} ({path}, нэрээр нь олсон)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Лог: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}-ийн бүх журналыг зөвхөн root ба systemd-journal бүлэг уншина: таны нэрээр зөвхөн өөрийн мөр харагдана."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "{unit}-ийн лог байгаа {path}-г зөвхөн root уншина."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{count} нэгжээс {shown} шүүлтүүрт тохирно", "{count} нэгжээс {shown} шүүлтүүрт тохирно"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} нэгж, {running} ажиллаж буй, {failed} амжилтгүй", "{count} нэгж, {running} ажиллаж буй, {failed} амжилтгүй"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "{manager} ингэдэггүй"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Курсор нэгж дээр биш"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} багцынх: үүнийг {path}-д override хийнэ, зөвхөн root үүсгэж чадна."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "{unit}-г шинэ тохиргоог уншуулахаар одоо дахин эхлүүлэх үү?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit}-г зогсоох уу?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit}-г масклах уу? Маскийг авах хүртэл огт эхлэхгүй."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{unit}-г {verb} боломжгүй: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Үйлчилгээ ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; төлөвт root хэрэгтэй: Ctrl+R root-ээр уншина"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "{manager}-ийн идэвхжүүлсэн үйлчилгээ ажиллаж байгаа эсэхийг зөвхөн root уншина."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; төлөвийг {time}-д root-ээр уншсан, Ctrl+R дахин уншина"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit}-ийн файлыг хадгалсан, гэхдээ systemd-д дахин уншуулах боломжгүй: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Шүүхийн тулд бичнэ үү"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "MN"
 "A command is still running" = "Тушаал ажиллаж байна"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Зөвхөн засварлагч харагдацтай"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Процесс унших /proc алга"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Процессор унших /proc/stat алга"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Root хандалт нээлттэй биш"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "MN"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Ботийн цонх"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Процессын жагсаалтын мөр"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Үйлчилгээний мөр"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Синкийн цонх"
 # navigator/lib/config/keybindings.py
 "Trees" = "Мод"
@@ -6757,16 +6381,6 @@ flag = "MN"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Яг нэг цагийн зөрүүтэй хугацаа ижил, зуны цагийн үлдээсэн шиг"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Баруун тал зүүний хуулбар болно: зөвхөн түүнд байгаа нь устна"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Процессын жагсаалт нээлттэй үеийн уншилт хоорондын секунд; 0 зөвхөн Ctrl+R-аар уншина"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Үйлчилгээ-ийн ажиллах менежер: auto (ажиллаж буй), systemd, openrc, runit эсвэл sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Үйлчилгээ нээлттэй үеийн нэгж унших хоорондын секунд; 0 зөвхөн Ctrl+R-аар уншина"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3 дагахаас өмнө нэгжийн журналын хэдэн сүүлийн мөр харуулах"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Системийн хяналт нээлттэй үеийн уншилт хоорондын секунд; 0 зөвхөн Ctrl+R-аар уншина"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Сервер рүү хадгалах мэдэгдэл хоорондын секунд; 0 илгээхгүй"
 # navigator/settings.py

@@ -245,12 +245,3 @@ erhält, wird in `highlight.ini` festgelegt ([Syntaxhervorhebung](editor.md#synt
 - *ssh-Optionen der Remote-Shell*: Wörter, die an den `ssh`-Befehl jeder Remote-Shell angehängt werden.
 - *Bei unbeobachtetem Ende langer Vorgänge benachrichtigen*: wie dem Desktop mitgeteilt wird, dass ein langer
   Vorgang beendet ist, während das Terminal im Hintergrund war.
-
-## Werkzeuge
-
-![Das Dialogfeld Einstellungen auf seiner Seite Werkzeuge: die Identitätsdateien von age und wie oft Prozessliste, Dienste und Systemmonitor lesen](shots/settings-tools.svg)
-
-- *Prozessliste liest alle*, *Dienste lesen alle*, *Systemmonitor liest alle*: wie oft sich diese Fenster
-  auffrischen.
-- *Dienstverwaltung*: mit welcher Dienstverwaltung das Fenster Dienste spricht.
-- *Journalzeilen in F3*: wie viel vom Protokoll eines Dienstes `F3` zuerst öffnet.

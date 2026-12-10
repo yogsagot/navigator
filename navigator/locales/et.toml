@@ -1867,8 +1867,6 @@ flag = "EE"
 "Which files the panels show in which colour" = "Milliseid faile paneelid millise värviga näitavad"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Kaugühendused: keep-alive, ajapiirangud, jõude ühendused ja muudetud failid"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Krüpteerimise identiteedifailid ja kui tihti Tööriistade aknad uuesti loevad"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Süsteem"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "EE"
 "Highlight" = "Esiletõst"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Side"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Tööriistad"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Käivituse valikud"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "EE"
 "Keep root open ~w~hile idle" = "Root avatud j~õ~udeolekus"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minutit (0: iga kord)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~P~rotsesside loend loeb iga"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "sekundi järel (0: ainult Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "~T~eenuste haldur"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "T~e~enused loevad iga"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "~Ž~urnaali read, mida F3 näitab"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "~S~üsteemimonitor loeb iga"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 renderdab"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "EE"
 "Calculator, calendar, remote links, the user menu and histories" = "Kalkulaator, kalender, kaugühendused, kasutajamenüü ja ajalood"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~S~üsteemiteave"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "Protsess~i~de loend"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "Töötavad protsessid: sorteeri, vaata ühte, saada signaal"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "T~e~enused"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Süsteemi teenused: käivita, peata, luba, jälgi logi"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "Süsteemi~m~onitor"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Iga protsessori koormus, mälu ja temperatuuriandurid, reaalajas"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~ender"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "EE"
 "Bring back the progress box of a copy or an erase running in the background" = "Too tagasi taustal töötava kopeerimise või kustutamise edenemiskast"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menüü parameetrid"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Süsteemimonitor"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Mälu"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Andurid"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "~M~onitor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Protsessorid, mälu ja andurid"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Protsesside loend"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Näita ainult protsesse, mille käsk, nimi, kasutaja või PID sisaldab seda"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Ainult ~m~inu"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Ainult teie protsessid"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Iga protsess oma vanema all"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~ignaal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~Ü~ksikasjad"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "P~r~otsessid"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Sorteeri, otsi ja saada signaale töötavatele protsessidele"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Sorteeri ~P~ID järgi"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Sorteeri ~k~asutaja järgi"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Sorteeri ~o~leku järgi"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Sorteeri ~C~PU koormuse järgi"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Sorteeri ~m~älu järgi"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Sorteeri kä~s~u järgi"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "P~u~u"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Ainult m~i~nu"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Näita ainult protsesse, mille käsk, nimi, kasutaja või PID sisaldab tipitut"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~Ü~ksikasjad..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "Sig~n~aal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~T~apa..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Teenused"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Näita ainult üksusi, mille nimi või kirjeldus sisaldab seda"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~K~asutaja üksused"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Teie oma teenusehalduri üksused (systemctl --user), mitte süsteemi omad"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "Kõik ~t~üübid"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Ka taimerid, soklid, haakepunktid ja muu, mitte ainult teenused"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "Käi~v~ita"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "~P~eata"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~L~ogi"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Käivita, peata, luba ja jälgi süsteemi teenuseid"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Sorteeri ~n~ime järgi"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Sorteeri ~o~leku järgi"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Sorteeri ~k~äivituse järgi"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "~S~orteeri kirjelduse järgi"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "K~a~sutaja üksused"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Näita ainult üksusi, mille nimi või kirjeldus sisaldab tipitut"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Üksuse logi vaaturis, selle lõppu jälgides"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Muuda üksuse faili"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Üksuse fail redaktoris, paketi oma drop-in ülekirjutusena; salvestamisel loeb systemd üksuste failid uuesti"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Üks~i~kasjad..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Taaskäivita"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Laadi ~u~uesti"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "~P~eata..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "Lu~b~a"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Käivitatakse alglaadimisel või kasutaja üksuse puhul sisselogimisel"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "K~e~ela"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Enam ei käivitata alglaadimisel"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~askeeri..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Ei käivitata kunagi, isegi mitte teise üksuse poolt"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Eemal~d~a mask"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Süsteemiteave"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "EE"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Toimingu lõpetamiseks pole piisavalt mälu."
-# navigator/lib/system/processes.py:54
-"running" = "töötab"
-# navigator/lib/system/processes.py:54
-"sleeping" = "magab"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "ootab ketast"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombi"
-# navigator/lib/system/processes.py:55
-"stopped" = "peatatud"
-# navigator/lib/system/processes.py:55
-"traced" = "jälitatud"
-# navigator/lib/system/processes.py:55
-"dead" = "surnud"
-# navigator/lib/system/processes.py:55
-"idle" = "jõude"
-# navigator/lib/system/processes.py:55
-"parked" = "pargitud"
-# navigator/lib/system/processes.py:56
-"paging" = "lehitsemine"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Protsess on lõppenud"
-# navigator/lib/system/processes.py:401
-"Process" = "Protsess"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nimi"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Käsk"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Programm"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Olek"
-# navigator/lib/system/processes.py:408
-"Parent" = "Vanem"
-# navigator/lib/system/processes.py:409
-"Started" = "Käivitatud"
-# navigator/lib/system/processes.py:410
-"Threads" = "Lõimed"
-# navigator/lib/system/processes.py:411
-"Nice" = "Prioriteet"
-# navigator/lib/system/processes.py:412
-"Resident" = "Resident"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtuaalne"
-# navigator/lib/system/processes.py:414
-"Open files" = "Avatud failid"
-# navigator/lib/system/processes.py:415
-"Environment" = "Keskkond"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "tundmatu tüüp"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "EE"
 "none, statically linked" = "puudub, staatiliselt lingitud"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "puudub"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Siin ei tööta ükski Navigatorile tuntud teenusehaldur: systemd, OpenRC, runit või SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} ei pea üksuse {unit} logi ja süsteemi logifaili pole"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} ei vastanud õigel ajal"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service puudub: paigaldage OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC pole süsteemi teenusehaldur"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Olek: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Käitustasemed: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Skript: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Üksuse {unit} seaded, mida {path} iga käivitusega loeb."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "Siin tehtud seade võidab skripti oma; taaskäivitage {unit}, et see kehtiks."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Seaded, mida {path} teeb:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv puudub: paigaldage runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit pole süsteemi teenusehaldur"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit'il pole siin teenuste kataloogi"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: juurdepääs keelatud"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Käivitus: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} pole lubatud: lubage see kõigepealt"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Määratud failis {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} nii nagu on:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} teenusekataloog puudub"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} ei loe seadefaili, seega muudetakse selle käivitusskripti: paketi uuendus võib selle asendada."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} pole failis {path} määratud"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} pole link, mida Navigator eemaldab"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Logib faili {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl puudub: paigaldage systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd pole süsteemi teenusehaldur"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Pole midagi, mida Navigator üksusele teeb"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Pole üksuse nimi"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Loendseade nagu ExecStart= tühjendatakse esmalt omaette reaga, ainult ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} on maskeeritud: eemaldage mask kõigepealt"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} pole muudetavat üksuse faili"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Üksuse {unit} ülekirjutus: siin määratu võidab faili {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d puudub"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit pole süsteemi teenusehaldur"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Pole teenuse skript"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} pole toimingut status"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} ei loe seadefaili, seega muudetakse selle skripti: paketi uuendus võib selle asendada või selle kohta küsida."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Masina tüüp"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "EE"
 "File > Encoding > Convert text (not DN's)" = "Fail > Kodeerimine > Teisenda tekst (pole DN-ist)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneel > Võrdle katalooge > Sünkrooni (pole DN-ist)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Tööriistad > Protsesside loend (pole DN-ist)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Tööriistad > Teenused (pole DN-ist)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Tööriistad > Süsteemimonitor (pole DN-ist)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Valikud > Konfiguratsioon > Side (DN-i cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "EE"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Säästjad, mis vahelduvad, kui ekraan puhkab; Eemalda võtab kursori all oleva välja"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Kõik olemasolevad säästjad; Lisa paneb kursori all oleva valitute hulka"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automaatne (töötav)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- kasutatakse alates Teenuste järgmisest avamisest"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Märk: {char} Kümnend: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "EE"
 "Unmount" = "Lahuta"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Väljasta"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Protsessid"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Minu"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Signaal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Tapa"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Üksik."
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Peata"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Laadi"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Luba"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Keela"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Mask"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Maskita"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Käivitus"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Kirjeldus"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "EE"
 "The same keys again stop it" = "Samad klahvid peatavad selle uuesti"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Klahvide salvestamine makrosse {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} / {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Kriitilisel temperatuuril või üle selle"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Kõrgel temperatuuril või üle selle"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Kasutusel: kõik peale selle, mida saab veel ilma saalimiseta"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Programmidele lubatud (Committed_AS) sellest, mida kernel lubab (CommitLimit); võib ületada 100%, kui mälu on üle jaotatud"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Kasutusel saaleala"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} p/min"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "kõrge {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kriitiline {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Olek {state}, {threads} lõime"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} protsess, {mine} teie oma", "{count} protsessi, {mine} teie omad"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} / {count} protsessist sobib filtriga", "{shown} / {count} protsessist sobib filtriga"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Kursor pole ühelgi protsessil"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Kas paluda protsessil {pid} ({name}) lõpetada?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Signaal protsessile {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Protsessile {pid} ({name}) ei saa signaali saata: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Protsess {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "EE"
 "Click, or {menu}, to close it now" = "Klõpsa või {menu}, et see kohe sulgeda"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Sulge ~r~oot-juurdepääs"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Üksus"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Teenus"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Logi: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Logi: {unit} (selle read failis {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Logi: {unit} ({path}, leitud nime järgi)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Logi: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Üksuse {unit} kogu logi loevad ainult root ja rühm systemd-journal: teie nimel on näha ainult teie read."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Ainult root loeb faili {path}, kus on üksuse {unit} logi."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} / {count} üksusest sobib filtriga", "{shown} / {count} üksusest sobib filtriga"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} üksus, {running} töötab, {failed} ebaõnnestus", "{count} üksust, {running} töötab, {failed} ebaõnnestus"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Pole midagi, mida {manager} teeb"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Kursor pole ühelgi üksusel"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} kuulub paketile: see kirjutatakse üle failis {path}, mida saab luua ainult root."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Kas taaskäivitada {unit} kohe, et see loeks uued seaded?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Kas peatada {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Kas maskeerida {unit}? See ei käivitu üldse, kuni maskist vabastatakse."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Ei saa {verb} {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Teenused ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; olekud vajavad rooti: Ctrl+R loeb need rootina"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Ainult root loeb, kas {manager} lubatud teenused töötavad."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; olekud loetud rootina kell {time}, Ctrl+R loeb uuesti"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Üksuse {unit} fail salvestati, aga systemd-le ei saa öelda, et see uuesti loeks: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Tippige filtreerimiseks"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "EE"
 "A command is still running" = "Käsk alles töötab"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Vaateid on ainult redaktoril"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Protsesside lugemiseks pole /proc-i"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Protsessorite lugemiseks pole /proc/stat-i"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Ükski root-juurdepääs pole avatud"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "EE"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Köidete aken"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Protsesside loendi read"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Teenuste read"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Sünkroonimise aken"
 # navigator/lib/config/keybindings.py
 "Trees" = "Puud"
@@ -6757,16 +6381,6 @@ flag = "EE"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Täpselt tunni vahega ajad on samad, nagu suveaeg need jätab"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Parem pool saab vasaku koopiaks: mis on ainult seal, kustutatakse"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Sekundid protsesside loendi lugemiste vahel, kuni see on avatud; 0 loeb ainult Ctrl+R-iga"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Teenusehaldur, millega Teenused töötab: auto (töötav), systemd, openrc, runit või sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Sekundid üksuste lugemiste vahel, kuni Teenused on avatud; 0 loeb ainult Ctrl+R-iga"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Mitu üksuse viimast logirida F3 näitab enne jälgimist"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Sekundid süsteemimonitori lugemiste vahel, kuni see on avatud; 0 loeb ainult Ctrl+R-iga"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Sekundid keep-alive sõnumite vahel serverile; 0 ei saada ühtki"
 # navigator/settings.py

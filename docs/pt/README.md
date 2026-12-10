@@ -69,7 +69,7 @@ Trabalhar com o Navigator:
 Ferramentas:
 
 - [A calculadora](calculator.md): as suas quatro faces, expressões e teclas
-- [Utilitários](utilities.md): a lista de processos, serviços, o monitor do sistema, o ambiente, informações do
+- [Utilitários](utilities.md): o ambiente, informações do
   sistema, o calendário, a tabela de caracteres, o SmartPad, o menu do sistema
 - [O jogo](game.md): as suas teclas, o Top Ten, a sua configuração
 

@@ -66,7 +66,7 @@ Treballar amb Navigator:
 Eines:
 
 - [La calculadora](calculator.md): les seves quatre cares, expressions i tecles
-- [Utilitats](utilities.md): la llista de processos, serveis, el monitor del sistema, l'entorn, la informació del
+- [Utilitats](utilities.md): l'entorn, la informació del
   sistema, el calendari, la taula de caràcters, SmartPad, el menú del sistema
 - [El joc](game.md): les seves tecles, els deu millors, la seva configuració
 

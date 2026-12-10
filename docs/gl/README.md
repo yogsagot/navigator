@@ -57,7 +57,7 @@ Traballar con Navigator:
 Ferramentas:
 
 - [A calculadora](calculator.md): as súas catro caras, expresións e teclas
-- [Utilidades](utilities.md): a lista de procesos, servizos, o monitor do sistema, o contorno, a información do sistema, o calendario, a táboa de caracteres, SmartPad, o menú do sistema
+- [Utilidades](utilities.md): o contorno, a información do sistema, o calendario, a táboa de caracteres, SmartPad, o menú do sistema
 - [O xogo](game.md): as súas teclas, as Dez Mellores, a súa configuración
 
 - [Axuda sobre a axuda](help.md): a axuda onde estea, e as teclas desta xanela

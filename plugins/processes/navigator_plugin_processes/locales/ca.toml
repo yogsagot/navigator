@@ -1,0 +1,200 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Monitor del sistema"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Memòria"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Sensors"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Mo~n~itor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Els processadors, la memòria i els sensors"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "Relle~g~eix"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Llista de processos"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~iltre"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Mostra només els processos l'ordre, el nom, l'usuari o el PID dels quals contingui això"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Neteja el filtre"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "Només els ~m~eus"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Només els vostres processos"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "A~r~bre"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Cada procés sota el seu pare"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~enyal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "M~a~ta"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~D~etalls"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~P~rocessos"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Ordena, cerca i envia senyals als processos en execució"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "Ordena per ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Ordena per ~u~suari"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Ordena per ~e~stat"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Ordena per càrrega de CPU (~l~)"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Ordena per ~m~emòria"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Ordena per ~o~rdre"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~A~rbre"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "~N~omés els meus"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Mostra només els processos l'ordre, el nom, l'usuari o el PID dels quals contingui el que s'escriu"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~D~etalls..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "~S~enyal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "~K~ill..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "Llista de ~p~rocessos cada"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "segons (0: només amb Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~M~onitor sistema cada"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "No hi ha /proc/stat d'on llegir els processadors"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "No hi ha /proc d'on llegir els processos"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Files de la llista de processos"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "Llista de ~p~rocessos"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Els processos en execució: ordena'ls, mira'n un, envia-li un senyal"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Mo~n~itor del sistema"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "La càrrega de cada processador, la memòria i els sensors de temperatura, en directe"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Processos"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Usuari"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Estat"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Ordre"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Arbre"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Meus"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filtre"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Senyal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Kill"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Detalls"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtual"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Intercanvi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} de {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Tot"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "A la seva temperatura crítica o per sobre"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "A la seva temperatura alta o per sobre"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "En ús: tot menys el que encara es pot tenir sense intercanvi"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Promès als programes (Committed_AS) del que permet el nucli (CommitLimit); pot passar del 100% quan la memòria està sobrecompromesa"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Intercanvi en ús"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "alta {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "crítica {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "cap"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Estat {state}, {threads} fils"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} procés, {mine} vostres", "{count} processos, {mine} vostres"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} de {count} procés coincideix amb el filtre", "{shown} de {count} processos coincideixen amb el filtre"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "El cursor no és en cap procés"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "El Navigator no envia senyals a aquest procés"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Demanar al procés {pid} ({name}) que acabi?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Senyal {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "No es pot enviar un senyal al procés {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Procés {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "en execució"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "dormint"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "esperant el disc"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "aturat"
+# navigator_plugin_processes/processes.py:55
+"traced" = "traçat"
+# navigator_plugin_processes/processes.py:55
+"dead" = "mort"
+# navigator_plugin_processes/processes.py:55
+"idle" = "inactiu"
+# navigator_plugin_processes/processes.py:55
+"parked" = "aparcat"
+# navigator_plugin_processes/processes.py:56
+"paging" = "paginant"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "El procés ha acabat"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Procés"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Nom"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Programa"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Pare"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Iniciat"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Fils"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Resident"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Fitxers oberts"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Entorn"

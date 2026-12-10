@@ -230,11 +230,3 @@ atzīmēta *Failu izcelšana*. Pašas krāsas ir tēmas krāsas, ko maina *Iesta
 - *Attālās čaulas ssh parametri*: vārdi, ko pievieno katras attālās čaulas `ssh` komandai.
 - *Paziņot, ja ilga darbība beidzas nepamanīta*: kā darbvirsmai paziņo, ka ilga darbība ir beigusies, kamēr
   terminālis bija fonā.
-
-## Rīki
-
-![Logs Uzstādījumi lapā Rīki: age identitātes faili un tas, cik bieži lasa procesu saraksts, servisi un sistēmas monitors](shots/settings-tools.svg)
-
-- *Procesu saraksts lasa ik*, *Servisi lasa ik*, *Sistēmas monitors lasa ik*: cik bieži šie logi atsvaidzinās.
-- *Servisu pārvaldnieks*: ar kuru servisu pārvaldnieku runā logs Servisi.
-- *Žurnāla rindas, ko F3 rāda*: cik daudz no servisa žurnāla `F3` atver.

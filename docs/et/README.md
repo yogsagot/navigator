@@ -66,7 +66,7 @@ Navigatoriga töötamine:
 Tööriistad:
 
 - [Kalkulaator](calculator.md): selle neli nägu, avaldised ja klahvid
-- [Tööriistad](utilities.md): protsesside loend, teenused, süsteemimonitor, keskkond, süsteemiteave, kalender,
+- [Tööriistad](utilities.md): keskkond, süsteemiteave, kalender,
   märgitabel, SmartPad, süsteemimenüü
 - [Mäng](game.md): selle klahvid, Top Ten, seadistus
 

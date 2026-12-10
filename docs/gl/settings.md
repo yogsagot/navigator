@@ -236,12 +236,3 @@ establécense en `highlight.ini` ([Realce da sintaxe](editor.md#realce-de-sintax
 - *Opcións de ssh do shell remoto*: palabras engadidas á orde `ssh` de cada shell remoto.
 - *Notificar cando remate unha operación longa*: como se avisa ao escritorio de que unha operación longa rematou
   mentres o terminal estaba en segundo plano.
-
-## Ferramentas
-
-![A caixa Configuración na súa páxina Ferramentas: os ficheiros de identidade de age, e cada canto len a lista de procesos, os servizos e o monitor do sistema](shots/settings-tools.svg)
-
-- *A lista de procesos le cada*, *Servizos le cada*, *O monitor do sistema le cada*: cada canto se actualizan esas
-  xanelas.
-- *Xestor de servizos*: con que xestor de servizos fala a xanela Servizos.
-- *Liñas do xornal en F3*: canto do rexistro dun servizo mostra `F3` ao abrilo.

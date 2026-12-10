@@ -68,7 +68,7 @@ Praca z programem Navigator:
 Narzędzia:
 
 - [Kalkulator](calculator.md): jego cztery oblicza, wyrażenia i klawisze
-- [Narzędzia](utilities.md): lista procesów, usługi, monitor systemu, środowisko, informacje o systemie,
+- [Narzędzia](utilities.md): środowisko, informacje o systemie,
   kalendarz, tablica znaków, SmartPad, menu systemowe
 - [Gra](game.md): jej klawisze, Najlepsza dziesiątka, jej ustawienia
 

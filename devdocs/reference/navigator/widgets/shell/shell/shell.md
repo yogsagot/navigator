@@ -213,9 +213,6 @@ Markup: [`shell.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`on_edit_named()`](utilities.md#utilitieson_edit_named) | [`Utilities`](utilities.md#utilities) | Shift+F4 outside the panels -- in a viewer, the sheet or the data tree: DN's `cmXEditFile`, on every status line. |
 | [`open_chosen()`](utilities.md#utilitiesopen_chosen) | [`Utilities`](utilities.md#utilities) | A file chosen in a file box, viewed or edited -- not DN's. |
 | [`on_open_tree_window()`](utilities.md#utilitieson_open_tree_window) | [`Utilities`](utilities.md#utilities) | Disk > Directory tree: a tree window, opened on the active panel's directory. |
-| [`on_open_process_window()`](utilities.md#utilitieson_open_process_window) | [`Utilities`](utilities.md#utilities) | Utilities > Process list: a new [`ProcessWindow`](../process_window/process_window.md#processwindow) on the desktop. |
-| [`on_open_service_window()`](utilities.md#utilitieson_open_service_window) | [`Utilities`](utilities.md#utilities) | Utilities > Services: the system's services in a window. |
-| [`on_open_monitor_window()`](utilities.md#utilitieson_open_monitor_window) | [`Utilities`](utilities.md#utilities) | Utilities > System monitor: the processors, the memory and the sensors in a window. |
 | [`on_open_volumes_window()`](utilities.md#utilitieson_open_volumes_window) | [`Utilities`](utilities.md#utilities) | Disk > Volumes: the mounted volumes in a window. |
 
 #### `Shell.console_visible`

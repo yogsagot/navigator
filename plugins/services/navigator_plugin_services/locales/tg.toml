@@ -1,0 +1,254 @@
+[meta]
+name = "Тоҷикӣ"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Хидматҳо"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "Ф~и~лтр"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Танҳо воҳидҳоеро нишон додан, ки дар ном ё тавсифашон ин ҳаст"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Тоза кардани филтр"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~Х~удӣ"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Воҳидҳои мудири хидматҳои худатон (systemctl --user), на аз они система"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "Ҳ~а~ма"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "На танҳо хидматҳо, инчунин таймерҳо, сокетҳо, васлҳо ва дигарон"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Оғо~з~"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~Қ~атъ"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~Ж~урнал"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "~Т~аҳрир"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Хидматҳ~о~"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Оғоз, қатъ, фаъол кардан ва пайгирии хидматҳои система"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Аз нав ~х~ондан"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Тартиб аз рӯи ~н~ом"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Тартиб аз рӯи ~ҳ~олат"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Тартиб аз рӯи ~о~ғозёбӣ"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Тартиб аз рӯи ~т~авсиф"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Воҳидҳои ~к~орбар"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Танҳо воҳидҳоеро нишон додан, ки дар ном ё тавсифашон навиштаи шумо ҳаст"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Журнали воҳид дар намоишгар, бо пайгирии охираш"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Таҳрири файли воҳид"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Файли воҳид дар муҳаррир, аз они баста тавассути drop-in override; пас аз захира systemd файлҳои воҳидро аз нав мехонад"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Таф~с~илот..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Аз нав оғоз"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Аз нав ~б~ор кардан"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "~Қ~атъ..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "~Ф~аъол кардан"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Ҳангоми боркунӣ, ё барои воҳиди корбар ҳангоми воридшавӣ оғоз мешавад"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "~Ғ~айрифаъол кардан"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Дигар ҳангоми боркунӣ оғоз намешавад"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "Ниқоб ка~р~дан..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Ҳеҷ гоҳ оғоз намешавад, ҳатто аз ҷониби воҳиди дигар"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Б~е~кори ниқоб"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Мудири ~х~идматҳо"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "Хид~м~атҳо мехонанд, ҳар"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "сония (0: танҳо бо Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Сатрҳои ~ж~урнал барои F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Хидматҳои система: оғоз, қатъ, фаъол кардан, пайгирии журнал"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Сатрҳои хидматҳо"
+# navigator_plugin_services/commands.py:29
+"Start" = "Оғоз"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Қатъ"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Аз нав бор"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Фаъол"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Ғайрифаъол"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Ниқоб"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Бекори ниқоб"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Журнал"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Таҳрир"
+# navigator_plugin_services/commands.py:97
+"Details" = "Тафсилот"
+# navigator_plugin_services/commands.py:103
+"User" = "Корб."
+# navigator_plugin_services/commands.py:109
+"All" = "Ҳама"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Филтр"
+# navigator_plugin_services/commands.py:121
+"Name" = "Ном"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Ҳолат"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Оғозёбӣ"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Тавсиф"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Воҳид"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Хидмат"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Журнал: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Сабт: {unit} (сатрҳояш дар {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Сабт: {unit} ({path}, аз рӯи ном ёфт шуд)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Сабт: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Тамоми журнали {unit}-ро танҳо root ва гурӯҳи systemd-journal мехонанд: ҳамчун шумо танҳо сатрҳои худатон намоён мешаванд."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "{path}-ро, ки сабти {unit} дар он аст, танҳо root мехонад."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} аз {count} воҳид ба филтр мувофиқ аст", "{shown} аз {count} воҳид ба филтр мувофиқанд"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} воҳид, {running} фаъол, {failed} ноком", "{count} воҳид, {running} фаъол, {failed} ноком"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} чунин намекунад"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Курсор дар ягон воҳид нест"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} аз они баста аст: он дар {path} override мешавад, ки онро танҳо root сохта метавонад."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "{unit}-ро ҳозир аз нав оғоз кунед, то танзимоти навашро хонад?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit}-ро қатъ кунед?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit}-ро ниқоб кунед? То бекори ниқоб тамоман оғоз намешавад."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{verb} кардани {unit} мумкин нест: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Хидматҳо ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; ҳолатҳо ба root ниёз доранд: Ctrl+R онҳоро ҳамчун root мехонад"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Фаъол будани хидматҳои фаъолкардаи {manager}-ро танҳо root мехонад."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; ҳолатҳо дар {time} ҳамчун root хонда шуданд, Ctrl+R боз мехонад"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Файли {unit} захира шуд, вале ба systemd гуфтан мумкин нест, ки онро боз хонад: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Дар ин ҷо ягон мудири хидматҳое, ки Navigator медонад, кор намекунад: systemd, OpenRC, runit ё SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} барои {unit} журнал намебарад, файли журнали система ҳам нест"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} саривақт ҷавоб надод"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service нест: OpenRC насб кунед"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC мудири хидматҳои система нест"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator бо хидмат чунин намекунад"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Номи хидмат нест"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Ҳолат: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Сатҳҳои иҷро: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Скрипт: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Танзимоти {unit}, ки {path} ҳар бор ҳангоми оғоз мехонад."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Танзими ин ҷо аз танзими худи скрипт болотар аст; барои эътибор {unit}-ро аз нав оғоз кунед."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Танзимоте, ки {path} мегузорад:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv нест: runit насб кунед"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit мудири хидматҳои система нест"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit дар ин ҷо ҷузвдони хидматҳо надорад"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: дастрасӣ рад шуд"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Оғозёбӣ: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} фаъол нест: аввал онро фаъол кунед"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Дар {path} муайян шудааст"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} ҳамон тавр:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} ҷузвдони хидмат надорад"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} файли танзимот намехонад, бинобар ин скрипти run-и он таҳрир мешавад: навсозии бастааш метавонад онро иваз кунад."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} дар {path} муайян нашудааст"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} пайванде нест, ки Navigator хориҷ мекунад"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Журнал дар {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl нест: systemd насб кунед"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd мудири хидматҳои система нест"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator бо воҳид чунин намекунад"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Номи воҳид нест"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Танзими рӯйхатӣ, масалан ExecStart=, аввал бо сатри алоҳида, танҳо ExecStart=, холӣ мешавад."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} ниқоб шудааст: аввал ниқобро бекор кунед"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} файли воҳид барои таҳрир надорад"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override барои {unit}: он чи дар ин ҷо гузошта мешавад, аз {path} болотар аст."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d нест"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit мудири хидматҳои система нест"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Скрипти хидмат нест"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} амали status надорад"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} файли танзимот намехонад, бинобар ин скрипташ таҳрир мешавад: навсозии бастааш метавонад онро иваз кунад ё дар борааш пурсад."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Худкор (ҳамон ки кор мекунад)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- аз кушодани навбатии Хидматҳо истифода мешавад"

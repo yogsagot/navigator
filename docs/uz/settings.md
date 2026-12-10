@@ -240,12 +240,3 @@ olishi `highlight.ini` da belgilanadi ([Sintaksisni ajratish](editor.md#sintaksi
 - *Masofaviy shell ssh parametrlari*: har bir masofaviy shellning `ssh` buyrugʻiga qoʻshiladigan soʻzlar.
 - *Uzoq amal kuzatilmay tugaganda xabar berish*: terminal fonda boʻlganda uzoq amal tugagani ish stoliga
   qanday bildiriladi.
-
-## Vositalar
-
-![Sozlamalar oynasi Vositalar sahifasida: age identifikatsiya fayllari hamda jarayonlar roʻyxati, xizmatlar va tizim monitori qanchalik tez-tez oʻqiydi](shots/settings-tools.svg)
-
-- *Jarayonlar oʻqiladi har*, *Xizmatlar oʻqiladi har*, *Tizim monitori oʻqiydi har*: bu oynalar qanchalik
-  tez-tez yangilanadi.
-- *Xizmatlar menejeri*: Xizmatlar oynasi qaysi xizmatlar menejeri bilan gaplashadi.
-- *F3 jurnal satrlari*: `F3` xizmat jurnalining qancha qismini ochadi.

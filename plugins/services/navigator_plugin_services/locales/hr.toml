@@ -1,0 +1,254 @@
+[meta]
+name = "Hrvatski"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Usluge"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~F~iltar"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Prikaži samo jedinice čiji naziv ili opis sadrži ovo"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Očisti filtar"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~M~oje"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Jedinice vašeg vlastitog upravitelja usluga (systemctl --user), ne sustavske"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "S~v~e"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "I mjerači vremena, utičnice, montiranja i ostalo, ne samo usluge"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Po~k~reni"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~Z~austavi"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~Ž~urnal"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "Ur~e~di"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Uslu~g~e"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Pokreći, zaustavljaj, omogućuj i prati usluge sustava"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Osvjež~i~"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "Razvrstaj po ~n~azivu"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Razvrstaj po ~s~tanju"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Razvrstaj po ~p~okretanju"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Razvrstaj po ~o~pisu"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Korisničke ~j~edinice"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Prikaži samo jedinice čiji naziv ili opis sadrži upisano"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Žurnal jedinice u pregledniku, prateći njegov kraj"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Uredi datoteku jedinice"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Datoteka jedinice u uređivaču, paketna preko drop-in override; nakon spremanja systemd ponovno čita svoje datoteke jedinica"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "De~t~alji..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Ponovno pokreni"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "~R~eload"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "~Z~austavi..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Omog~u~ći"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Pokreće se pri podizanju, ili pri prijavi za korisničku jedinicu"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Onemo~g~ući"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Više se ne pokreće pri podizanju"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~askiraj..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Nikad se ne pokreće, ni putem druge jedinice"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "~D~emaskiraj"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Upravitelj ~u~sluga"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "U~s~luge čitaju svakih"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "sekundi (0: samo na Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Retci ~ž~urnala za F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Usluge sustava: pokreni, zaustavi, omogući ih, prati njihov zapisnik"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Retci usluga"
+# navigator_plugin_services/commands.py:29
+"Start" = "Start"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Stop"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Reload"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Omogući"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Onemog"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Maskiraj"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Demask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Journal"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Uredi"
+# navigator_plugin_services/commands.py:97
+"Details" = "Detalji"
+# navigator_plugin_services/commands.py:103
+"User" = "Korisnik"
+# navigator_plugin_services/commands.py:109
+"All" = "Sve"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Filter"
+# navigator_plugin_services/commands.py:121
+"Name" = "Naziv"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Stanje"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Pokret."
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Opis"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Jedinica"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Usluga"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Žurnal: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Zapisnik: {unit} (njegovi retci u {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Zapisnik: {unit} ({path}, pronađen po nazivu)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Zapisnik: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Cijeli žurnal od {unit} čitaju samo root i grupa systemd-journal: kao vi vidite samo svoje retke."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Samo root čita {path}, gdje je zapisnik od {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} od {count} jedinice odgovara filtru", "{shown} od {count} jedinice odgovara filtru", "{shown} od {count} jedinica odgovara filtru"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} jedinica, {running} pokrenuto, {failed} neuspjelo", "{count} jedinice, {running} pokrenuto, {failed} neuspjelo", "{count} jedinica, {running} pokrenuto, {failed} neuspjelo"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Nije nešto što {manager} radi"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Pokazivač nije ni na jednoj jedinici"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} pripada paketu: nadjačava se u {path}, koji smije stvoriti samo root."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Ponovno pokrenuti {unit} sada, da pročita nove postavke?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Zaustaviti {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Maskirati {unit}? Uopće se neće pokretati dok se ne demaskira."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Ne može se {verb} {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Usluge ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; stanja traže root: Ctrl+R ih čita kao root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Samo root čita rade li omogućene usluge upravitelja {manager}."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; stanja pročitana kao root u {time}, Ctrl+R ih ponovno čita"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Datoteka od {unit} je spremljena, ali systemd se ne može uputiti da je ponovno pročita: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Ovdje ne radi nijedan upravitelj usluga koji Navigator poznaje: systemd, OpenRC, runit ili SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} ne vodi zapisnik za {unit}, i nema datoteke sustavskog zapisnika"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} nije odgovorio na vrijeme"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Nema rc-service: instalirajte OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC nije upravitelj usluga sustava"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Nije nešto što Navigator radi s uslugom"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Nije naziv usluge"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Stanje: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Razine izvođenja: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Skripta: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Postavke za {unit}, koje {path} čita pri svakom pokretanju."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Postavka ovdje ima prednost pred postavkom skripte; ponovno pokrenite {unit} da vrijedi."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Postavke koje {path} radi:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Nema sv: instalirajte runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit nije upravitelj usluga sustava"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit ovdje nema mapu usluga"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: pristup odbijen"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Pokretanje: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} nije omogućena: prvo je omogućite"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Definirano u {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} kakav jest:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} nema mapu usluge"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} ne čita datoteku postavki, pa se uređuje njezina run skripta: nadogradnja paketa može je zamijeniti."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} nije definirana u {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} nije veza koju Navigator uklanja"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Zapisuje u {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Nema systemctl: instalirajte systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd nije upravitelj usluga sustava"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Nije nešto što Navigator radi s jedinicom"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Nije naziv jedinice"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Popisna postavka poput ExecStart= prvo se prazni vlastitim retkom, samo ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} je maskirana: prvo je demaskirajte"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} nema datoteku jedinice za uređivanje"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Override za {unit}: ono što se ovdje postavi ima prednost pred {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Nema /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit nije upravitelj usluga sustava"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Nije skripta usluge"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} nema radnju status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} ne čita datoteku postavki, pa se uređuje njezina skripta: nadogradnja paketa može je zamijeniti ili pitati za nju."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Automatski (pokrenuti)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- koristi se od sljedećeg otvaranja Usluga"

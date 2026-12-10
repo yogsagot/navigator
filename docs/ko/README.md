@@ -61,7 +61,7 @@ Navigator로 작업하기:
 도구:
 
 - [계산기](calculator.md): 네 가지 모양, 수식과 키
-- [도구](utilities.md): 프로세스 목록, 서비스, 시스템 모니터, 환경, 시스템 정보, 달력, 문자표, SmartPad,
+- [도구](utilities.md): 환경, 시스템 정보, 달력, 문자표, SmartPad,
   시스템 메뉴
 - [게임](game.md): 키, Top Ten, 설정
 

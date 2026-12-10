@@ -1,0 +1,254 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Υπηρεσίες"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "~Φ~ίλτρο"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Εμφάνιση μόνο των μονάδων των οποίων το όνομα ή η περιγραφή περιέχει αυτό"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Καθαρισμός του φίλτρου"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~Δ~ικές"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Οι μονάδες του δικού σας διαχειριστή υπηρεσιών (systemctl --user), όχι του συστήματος"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "Ό~λ~α"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Χρονόμετρα, υποδοχές, προσαρτήσεις και τα υπόλοιπα, όχι μόνο υπηρεσίες"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "Έν~α~ρξη"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~Σ~τοπ"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~Η~μερολ."
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "Επεξε~ρ~γ."
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "Υ~π~ηρεσίες"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Έναρξη, διακοπή, ενεργοποίηση και παρακολούθηση των υπηρεσιών του συστήματος"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "Α~ν~ανέωση"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "~Τ~αξινόμηση κατά όνομα"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "Τα~ξ~ινόμηση κατά κατάσταση"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Ταξινόμηση κατά ~ε~κκίνηση"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "Ταξινόμηση κατά ~π~εριγραφή"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "Μονάδες ~χ~ρήστη"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Εμφάνιση μόνο των μονάδων των οποίων το όνομα ή η περιγραφή περιέχει ό,τι πληκτρολογείται"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Το ημερολόγιο της μονάδας στον προβολέα, παρακολουθώντας το τέλος του"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Επεξεργασία αρχείου μονάδας"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Το αρχείο της μονάδας στον επεξεργαστή, ενός πακέτου μέσω παράκαμψης drop-in· με την αποθήκευση το systemd ξαναδιαβάζει τα αρχεία μονάδων"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Λεπτο~μ~έρειες..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Επανεκκίνηση"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Επαναφόρτ~ω~ση"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "~Δ~ιακοπή..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Ενερ~γ~οποίηση"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Ξεκινά στην εκκίνηση, ή στη σύνδεση για μονάδα χρήστη"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "Απενεργ~ο~ποίηση"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Δεν ξεκινά πια στην εκκίνηση"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "Μά~σ~κα..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Δεν ξεκινά ποτέ, ούτε από άλλη μονάδα"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Ά~ρ~ση μάσκας"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Διαχειριστής ~υ~πηρεσιών"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "Οι υ~π~ηρεσίες διαβάζουν κάθε"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "δευτερόλεπτα (0: μόνο με Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "Γραμμές ~η~μερολογίου στο F3"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Οι υπηρεσίες του συστήματος: έναρξη, διακοπή, ενεργοποίηση, παρακολούθηση ημερολογίου"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Γραμμές υπηρεσιών"
+# navigator_plugin_services/commands.py:29
+"Start" = "Αρχή"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Διακοπή"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Επαναφ"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Ενεργ"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Απενεργ"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Μάσκα"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Άρση"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Ημερολόγιο"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Επεξ."
+# navigator_plugin_services/commands.py:97
+"Details" = "Λεπτομ."
+# navigator_plugin_services/commands.py:103
+"User" = "Χρήστης"
+# navigator_plugin_services/commands.py:109
+"All" = "Όλα"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Φίλτρο"
+# navigator_plugin_services/commands.py:121
+"Name" = "Όνομα"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Κατάσταση"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Εκκίνηση"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Περιγραφή"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Μονάδα"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Υπηρεσία"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Ημερολόγιο: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Ημερολόγιο: {unit} (οι γραμμές του στο {path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Ημερολόγιο: {unit} ({path}, βρέθηκε από το όνομα)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Ημερολόγιο: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Μόνο ο root και η ομάδα systemd-journal διαβάζουν όλο το ημερολόγιο του {unit}: ως εσείς, φαίνονται μόνο οι δικές σας γραμμές."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "Μόνο ο root διαβάζει το {path}, όπου είναι το ημερολόγιο του {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} από {count} μονάδα ταιριάζουν με το φίλτρο", "{shown} από {count} μονάδες ταιριάζουν με το φίλτρο"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} μονάδα, {running} τρέχουν, {failed} απέτυχαν", "{count} μονάδες, {running} τρέχουν, {failed} απέτυχαν"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "Δεν είναι κάτι που κάνει το {manager}"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Ο δρομέας δεν είναι σε καμία μονάδα"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "Το {unit} ανήκει στο πακέτο: παρακάμπτεται στο {path}, που μόνο ο root μπορεί να δημιουργήσει."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "Επανεκκίνηση του {unit} τώρα, ώστε να διαβάσει τις νέες ρυθμίσεις;"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "Διακοπή του {unit};"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "Μάσκα στο {unit}; Δεν θα ξεκινά καθόλου ως την άρση της μάσκας."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "Δεν είναι δυνατό το {verb} του {unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Υπηρεσίες ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}· οι καταστάσεις χρειάζονται root: το Ctrl+R τις διαβάζει ως root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "Μόνο ο root διαβάζει αν τρέχουν οι ενεργοποιημένες υπηρεσίες του {manager}."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}· καταστάσεις που διαβάστηκαν ως root στις {time}, το Ctrl+R τις ξαναδιαβάζει"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "Το αρχείο του {unit} αποθηκεύτηκε, αλλά το systemd δεν μπορεί να ειδοποιηθεί να το ξαναδιαβάσει: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Κανένας διαχειριστής υπηρεσιών που γνωρίζει ο Navigator δεν τρέχει εδώ: systemd, OpenRC, runit ή SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "Το {manager} δεν κρατά ημερολόγιο για το {unit}, και δεν υπάρχει αρχείο ημερολογίου συστήματος"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "Το {name} δεν απάντησε εγκαίρως"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "Δεν υπάρχει rc-service: εγκαταστήστε το OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "Το OpenRC δεν είναι ο διαχειριστής υπηρεσιών του συστήματος"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Δεν είναι κάτι που κάνει ο Navigator σε υπηρεσία"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Δεν είναι όνομα υπηρεσίας"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Κατάσταση: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Επίπεδα εκτέλεσης: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Σενάριο: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "Ρυθμίσεις για το {unit}, που διαβάζει το {path} σε κάθε εκκίνηση."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Μια ρύθμιση εδώ υπερισχύει της ρύθμισης του σεναρίου· επανεκκινήστε το {unit} για να ισχύσει."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "Οι ρυθμίσεις που κάνει το {path}:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "Δεν υπάρχει sv: εγκαταστήστε το runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "Το runit δεν είναι ο διαχειριστής υπηρεσιών του συστήματος"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "Το runit δεν έχει κατάλογο υπηρεσιών εδώ"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: άρνηση πρόσβασης"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Εκκίνηση: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "Το {unit} δεν είναι ενεργοποιημένο: ενεργοποιήστε το πρώτα"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "Ορίζεται στο {path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "Το {path} όπως είναι:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "Το {unit} δεν έχει κατάλογο υπηρεσίας"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "Το {unit} δεν διαβάζει αρχείο ρυθμίσεων, οπότε επεξεργάζεται το σενάριο εκτέλεσής του: μια ενημέρωση του πακέτου του μπορεί να το αντικαταστήσει."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "Το {unit} δεν ορίζεται στο {path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "Το {path} δεν είναι σύνδεσμος που αφαιρεί ο Navigator"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "Καταγράφει στο {path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "Δεν υπάρχει systemctl: εγκαταστήστε το systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "Το systemd δεν είναι ο διαχειριστής υπηρεσιών του συστήματος"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Δεν είναι κάτι που κάνει ο Navigator σε μονάδα"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Δεν είναι όνομα μονάδας"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "Μια ρύθμιση λίστας όπως η ExecStart= αδειάζει πρώτα με δική της γραμμή, μόνο ExecStart=."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "Το {unit} έχει μάσκα: άρετε πρώτα τη μάσκα"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "Το {unit} δεν έχει αρχείο μονάδας για επεξεργασία"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "Παράκαμψη για το {unit}: ό,τι ορίζεται εδώ υπερισχύει του {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "Δεν υπάρχει /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "Το SysVinit δεν είναι ο διαχειριστής υπηρεσιών του συστήματος"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Δεν είναι σενάριο υπηρεσίας"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "Το {path} δεν έχει ενέργεια status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "Το {unit} δεν διαβάζει αρχείο ρυθμίσεων, οπότε επεξεργάζεται το σενάριό του: μια ενημέρωση του πακέτου του μπορεί να το αντικαταστήσει ή να ρωτήσει γι' αυτό."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Αυτόματα (αυτός που τρέχει)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- χρησιμοποιείται από το επόμενο άνοιγμα των Υπηρεσιών"

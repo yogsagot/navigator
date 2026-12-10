@@ -89,7 +89,10 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   Podman containers and Android devices over adb as `docker://`/`podman://`/`adb://`, each with a live link manager
   and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`), `ftp` (`ftp://`/`ftps://`, ftplib), `smb` (`smb://`, smbprotocol; once the
   `[smb]` extra), `rclone` (`rclone://REMOTE/path`, one `rclone rcd` a connection, *Configure...* through
-  `LinkForm.button`) -- the three Navigator's own until 2026-12-10 --, `dirsizes` (Disk > Directory
+  `LinkForm.button`) -- the three Navigator's own until 2026-12-10 --, `services` (Utilities > Plugins > Services;
+  its root half stays in the base as `navigator/lib/system/rootservices/`, so the root helper runs no plugin code)
+  and `processes` (Process list and System monitor) -- both Navigator's own until 2026-12-10, the Options > Settings >
+  Tools page gone with them --, `dirsizes` (Disk > Directory
   sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place), `encryption` (File >
   Encoding > Encryption over gpg/age; Navigator's own until 2026-12-10, through the Manager's public operation
   helpers -- `run_in_box`, `ask_over_targets`, `writes_allowed`, `again_as_root`, `untag_done`, `say_errors`...),
@@ -324,9 +327,9 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `navigator-trees` | TreeView, DirectoryTree, Alt+T, the tree window, Disk > Volumes (Directory sizes is the `dirsizes` plugin) |
 | `navigator-desktop` | Options > Save/Load desktop, `desktop_state`, Startup's *Autosave desktop* |
 | `navigator-user-menu` | F2's `menu.ini` user menu, its macros, running an item, `tempdir`/`system.temp_dir`; the `.ini` associations (Enter, F3/F4, Quick run) |
-| `navigator-processes` | Utilities > Process list (FAR's process panel, a departure): `/proc` model, CPU sampling, tree, signals and the root helper's `kill`, `[processes] refresh` |
-| `navigator-services` | Utilities > Services (a departure): the service-manager `Backend` interface with systemd, OpenRC, runit and SysVinit, the `ColumnList` it shares with Process list, start/stop/enable as root (the helper's `service`/`service_states`/`after_edit`/`journal_follow` ops), F3 following the journal or log in the viewer, F4's drop-in or `/etc/conf.d` file, `[services]` |
-| `navigator-monitor` | Utilities > System monitor (a departure): per-processor load and clocks, memory/commit/swap, hwmon temperatures and fans, the window that sizes itself to them, `[monitor] refresh` |
+| `navigator-processes` | The `processes` plugin's Utilities > Plugins > Process list (FAR's process panel, a departure): `/proc` model, CPU sampling, tree, signals and the base root helper's `kill`, `[plugin_processes] refresh`; the base keeps `ColumnList`/`ProcessFilter` (`navigator/widgets/shell/process_list/`) |
+| `navigator-services` | The `services` plugin's Utilities > Plugins > Services (a departure): the service-manager `Backend` interface with systemd, OpenRC, runit and SysVinit, start/stop/enable as root through the base's own root copy `navigator/lib/system/rootservices/` (no plugin code runs as root), F3's journal, F4's unit file, `[plugin_services]` |
+| `navigator-monitor` | The `processes` plugin's Utilities > Plugins > System monitor (a departure): per-processor load and clocks, memory/commit/swap, hwmon temperatures and fans, the window that sizes itself to them, `[plugin_processes] monitor_refresh` |
 | `navigator-calculator` | Ctrl+F6's calculator: DN's Classic and the Simple/Scientific/Programming faces, the parser's `Context`, the pads, `[calculator]` |
 | `navigator-macros` | Key macros (Ctrl+J R N records anywhere, Ctrl+J N plays; `KeyMacro`, `>MACRO<`) and the editor's `macros.ini` (Ctrl+J 0) |
 | `navigator-game` | ≡ > Game (Alt+F9): DN's Tetris and Pentix, the Top Ten, *Setup game* |

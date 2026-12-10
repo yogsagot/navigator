@@ -1867,8 +1867,6 @@ flag = "KR"
 "Which files the panels show in which colour" = "패널이 어떤 파일을 어떤 색으로 보여 줄지"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "원격 연결: 연결 유지, 시간 제한, 유휴 연결, 바뀐 파일"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "암호화 신원 파일과 유틸리티 창의 다시 읽기 간격"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "시스템"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "KR"
 "Highlight" = "강조"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "통신"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "도구"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "시작 옵션"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "KR"
 "Keep root open ~w~hile idle" = "유휴 중 root 유지(~W~)"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "분 (0: 매번)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "프로세스 목록 읽기 간격(~P~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "초 (0: Ctrl+R 때만)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "서비스 관리자(~M~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "서비스 읽기 간격(~E~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "F3 먼저 보일 저널 줄 수(~J~)"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "시스템 모니터 읽기 간격(~Y~)"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 렌더링"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "KR"
 "Calculator, calendar, remote links, the user menu and histories" = "계산기, 달력, 원격 링크, 사용자 메뉴, 기록"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "시스템 정보(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "프로세스 목록(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "실행 중인 프로세스: 정렬, 보기, 시그널 보내기"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "서비스(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "시스템 서비스: 시작, 중지, 활성화, 로그 따라가기"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "시스템 모니터(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "프로세서별 부하, 메모리, 온도 센서를 실시간으로"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "달력(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "KR"
 "Bring back the progress box of a copy or an erase running in the background" = "백그라운드에서 실행 중인 복사나 삭제의 진행 상자를 다시 불러옵니다"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "메뉴 매개변수"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "시스템 모니터"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "메모리"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "센서"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "모니터(~N~)"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "프로세서, 메모리, 센서"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "프로세스 목록"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "명령, 이름, 사용자, PID에 이것이 있는 프로세스만 표시"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "내 것만(~M~)"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "내 프로세스만"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "각 프로세스를 부모 아래에"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "시그널(~S~)"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "자세히(~D~)"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "프로세스(~P~)"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "실행 중인 프로세스 정렬, 검색, 시그널"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "PID순(~P~)"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "사용자순(~U~)"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "상태순(~T~)"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "CPU 부하순(~L~)"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "메모리순(~M~)"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "명령순(~N~)"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "트리(~E~)"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "내 것만(~I~)"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "명령, 이름, 사용자, PID에 입력한 것이 있는 프로세스만 표시"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "자세히(~D~)..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "시그널(~S~)..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "종료(~K~)..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "서비스"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "이름이나 설명에 이것이 있는 유닛만 표시"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "사용자(~U~)"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "시스템이 아닌 내 서비스 관리자의 유닛 (systemctl --user)"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "전체(~A~)"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "서비스뿐 아니라 타이머, 소켓, 마운트 등도"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "시작(~T~)"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "중지(~O~)"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "저널(~J~)"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "시스템 서비스 시작, 중지, 활성화, 따라가기"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "이름순(~N~)"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "상태순(~S~)"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "시작 방식순(~U~)"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "설명순(~D~)"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "사용자 유닛(~E~)"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "이름이나 설명에 입력한 것이 있는 유닛만 표시"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "유닛의 저널을 뷰어에서 끝을 따라가며 표시"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "유닛 파일 편집"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "유닛 파일을 편집기에서 (패키지 것은 drop-in override로). 저장하면 systemd가 유닛 파일을 다시 읽음"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "자세히(~L~)..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "다시 시작"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "다시 읽기(~O~)"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "중지(~P~)..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "활성화(~B~)"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "부팅 시, 사용자 유닛은 로그인 시 시작"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "비활성화(~I~)"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "더 이상 부팅 시 시작 안 함"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "마스크(~M~)..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "다른 유닛으로도 절대 시작 안 함"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "마스크 해제(~K~)"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "시스템 정보"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "KR"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "작업을 마칠 메모리가 부족합니다."
-# navigator/lib/system/processes.py:54
-"running" = "실행 중"
-# navigator/lib/system/processes.py:54
-"sleeping" = "대기"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "디스크 대기"
-# navigator/lib/system/processes.py:54
-"zombie" = "좀비"
-# navigator/lib/system/processes.py:55
-"stopped" = "정지"
-# navigator/lib/system/processes.py:55
-"traced" = "추적됨"
-# navigator/lib/system/processes.py:55
-"dead" = "죽음"
-# navigator/lib/system/processes.py:55
-"idle" = "유휴"
-# navigator/lib/system/processes.py:55
-"parked" = "파킹"
-# navigator/lib/system/processes.py:56
-"paging" = "페이징"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "프로세스가 끝났습니다"
-# navigator/lib/system/processes.py:401
-"Process" = "프로세스"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "이름"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "명령"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "프로그램"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "상태"
-# navigator/lib/system/processes.py:408
-"Parent" = "부모"
-# navigator/lib/system/processes.py:409
-"Started" = "시작"
-# navigator/lib/system/processes.py:410
-"Threads" = "스레드"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "상주"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "가상"
-# navigator/lib/system/processes.py:414
-"Open files" = "열린 파일"
-# navigator/lib/system/processes.py:415
-"Environment" = "환경"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "알 수 없는 형식"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "KR"
 "none, statically linked" = "없음, 정적 링크"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "없음"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Navigator가 아는 서비스 관리자(systemd, OpenRC, runit, SysVinit)가 여기서 실행 중이지 않습니다"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager}은(는) {unit}의 로그를 두지 않고, 시스템 로그 파일도 없습니다"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name}이(가) 제시간에 응답하지 않았습니다"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "rc-service가 없습니다: OpenRC를 설치하십시오"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC가 시스템의 서비스 관리자가 아닙니다"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "상태: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "런레벨: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "스크립트: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "{unit}의 설정. {path}이(가) 시작할 때마다 읽습니다."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "여기서 한 설정이 스크립트 자체 설정보다 우선합니다. 적용하려면 {unit}을(를) 다시 시작하십시오."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "{path}이(가) 하는 설정:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "sv가 없습니다: runit을 설치하십시오"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit이 시스템의 서비스 관리자가 아닙니다"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit의 서비스 디렉터리가 여기에 없습니다"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: 접근 거부"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "시작 방식: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit}이(가) 활성화되어 있지 않습니다: 먼저 활성화하십시오"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "{path}에 정의됨"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "현재 {path}:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit}에 서비스 디렉터리가 없습니다"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit}은(는) 설정 파일을 읽지 않으므로 run 스크립트를 편집합니다: 패키지 업데이트가 이를 바꿀 수 있습니다."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit}이(가) {path}에 정의되어 있지 않습니다"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path}은(는) Navigator가 제거하는 링크가 아닙니다"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "로그 위치: {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "systemctl이 없습니다: systemd를 설치하십시오"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd가 시스템의 서비스 관리자가 아닙니다"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Navigator가 유닛에 하는 일이 아닙니다"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "유닛 이름이 아닙니다"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= 같은 목록 설정은 먼저 ExecStart=만 있는 줄로 비웁니다."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit}이(가) 마스크되어 있습니다: 먼저 마스크를 해제하십시오"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit}에 편집할 유닛 파일이 없습니다"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "{unit}의 재정의: 여기 설정이 {path}보다 우선합니다."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "/etc/init.d가 없습니다"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit가 시스템의 서비스 관리자가 아닙니다"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "서비스 스크립트가 아닙니다"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path}에 status 동작이 없습니다"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit}은(는) 설정 파일을 읽지 않으므로 스크립트를 편집합니다: 패키지 업데이트가 이를 바꾸거나 물어볼 수 있습니다."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "머신 종류"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "KR"
 "File > Encoding > Convert text (not DN's)" = "파일 > 인코딩 > 텍스트 변환 (DN에 없음)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "패널 > 디렉터리 비교 > 동기화 (DN에 없음)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "도구 > 프로세스 목록 (DN에 없음)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "도구 > 서비스 (DN에 없음)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "도구 > 시스템 모니터 (DN에 없음)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "옵션 > 구성 > 통신 (DN의 cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "KR"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "화면 휴식 때 번갈아 나오는 보호기. 제거는 커서의 것을 뺍니다"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "모든 보호기. 추가는 커서의 것을 선택 목록에 넣습니다"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "자동 (실행 중인 것)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- 다음에 서비스를 열 때부터 사용"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "문자: {char} 10진: {decimal:3d} 16진: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "KR"
 "Unmount" = "해제"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "꺼내기"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "프로세스"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "내것"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "시그널"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "종료"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "자세히"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "중지"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "리로드"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "활성"
-# navigator/widgets/shell/commands.py:423
-"Disable" = "비활성"
-# navigator/widgets/shell/commands.py:430
-"Mask" = "마스크"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "언마스크"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "자동시작"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "설명"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "KR"
 "The same keys again stop it" = "같은 키를 다시 누르면 멈춥니다"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "매크로 {slot}에 키 녹화 중"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{total} 중 {used}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "임계 온도에 이르렀거나 넘었습니다"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "높은 온도에 이르렀거나 넘었습니다"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "사용 중: 전체에서 스왑 없이 아직 쓸 수 있는 양을 뺀 것"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "프로그램에 약속한 양(Committed_AS) / 커널 허용량(CommitLimit). 메모리 오버커밋 시 100%를 넘을 수 있습니다"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "사용 중인 스왑"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} RPM"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "높음 {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "임계 {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "상태 {state}, 스레드 {threads}개"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["프로세스 {count}개, 내 것 {mine}개"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["프로세스 {count}개 중 {shown}개가 필터와 일치"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "커서가 프로세스 위에 없습니다"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "프로세스 {pid} ({name})에 종료를 요청하시겠습니까?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "시그널 {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "프로세스 {pid} ({name})에 시그널을 보낼 수 없습니다: {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "프로세스 {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "KR"
 "Click, or {menu}, to close it now" = "클릭하거나 {menu}(으)로 지금 닫습니다"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "root 권한 닫기(~R~)"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "유닛"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "서비스"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "저널: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "로그: {unit} ({path} 안의 해당 줄)"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "로그: {unit} ({path}, 이름으로 찾음)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "로그: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit}의 저널 전체는 root와 systemd-journal 그룹만 읽습니다: 현재 사용자로는 자신의 줄만 보입니다."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "{unit}의 로그가 있는 {path}은(는) root만 읽습니다."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["유닛 {count}개 중 {shown}개가 필터와 일치"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["유닛 {count}개, 실행 중 {running}, 실패 {failed}"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "{manager}이(가) 하는 일이 아닙니다"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "커서가 유닛 위에 없습니다"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit}은(는) 패키지의 것입니다: {path}에서 재정의되며, 이는 root만 만들 수 있습니다."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "새 설정을 읽도록 지금 {unit}을(를) 다시 시작하시겠습니까?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "{unit}을(를) 중지하시겠습니까?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "{unit}을(를) 마스크하시겠습니까? 마스크를 해제할 때까지 전혀 시작되지 않습니다."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "{unit}을(를) {verb}할 수 없습니다: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "서비스 ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}. 상태는 root가 필요: Ctrl+R로 root로 읽음"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "{manager}의 활성화된 서비스가 실행 중인지는 root만 읽습니다."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}. 상태는 {time}에 root로 읽음, Ctrl+R로 다시 읽음"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit}의 파일은 저장했지만 systemd에 다시 읽으라고 알릴 수 없습니다: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "입력하여 거르기"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "KR"
 "A command is still running" = "명령이 아직 실행 중입니다"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "편집기만 보기를 가집니다"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "프로세스를 읽을 /proc가 없습니다"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "프로세서를 읽을 /proc/stat가 없습니다"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "열린 root 권한이 없습니다"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "KR"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "볼륨 창"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "프로세스 목록 행"
-# navigator/lib/config/keybindings.py
-"Services rows" = "서비스 행"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "동기화 창"
 # navigator/lib/config/keybindings.py
 "Trees" = "트리"
@@ -6757,16 +6381,6 @@ flag = "KR"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "일광 절약 시간처럼 정확히 1시간 차이 나는 시각도 같음"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "오른쪽이 왼쪽의 사본이 됨: 오른쪽에만 있는 것은 삭제"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "프로세스 목록이 열려 있는 동안 다시 읽는 초 간격. 0은 Ctrl+R 때만"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "서비스가 쓰는 서비스 관리자: auto (실행 중인 것), systemd, openrc, runit, sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "서비스가 열려 있는 동안 유닛을 다시 읽는 초 간격. 0은 Ctrl+R 때만"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "F3이 따라가기 전에 보여 줄 유닛 저널의 마지막 줄 수"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "시스템 모니터가 열려 있는 동안 다시 읽는 초 간격. 0은 Ctrl+R 때만"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "서버에 연결 유지 메시지를 보내는 초 간격. 0은 안 보냄"
 # navigator/settings.py

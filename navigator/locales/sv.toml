@@ -1867,8 +1867,6 @@ flag = "SE"
 "Which files the panels show in which colour" = "Vilka filer panelerna visar i vilken färg"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Fjärranslutningar: keep-alive, tidsgränser, inaktiva länkar och ändrade filer"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
-"Encryption's identity files, and how often Utilities' windows read again" = "Krypteringens identitetsfiler, och hur ofta Verktygens fönster läser om"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "System"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
@@ -1897,8 +1895,6 @@ flag = "SE"
 "Highlight" = "Färgning"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:115
 "Communications" = "Kommunikation"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:118
-"Tools" = "Verktyg"
 # navigator/widgets/setup/startup_page/startup_page.nml:24
 "Startup options" = "Startalternativ"
 # navigator/widgets/setup/startup_page/startup_page.nml:35
@@ -1953,18 +1949,6 @@ flag = "SE"
 "Keep root open ~w~hile idle" = "Håll root ~ö~ppet"
 # navigator/widgets/setup/system_setup_page/system_setup_page.nml:163
 "minutes (0: each time)" = "minuter (0: varje gång)"
-# navigator/widgets/setup/tools_page/tools_page.nml:36
-"~P~rocess list reads every" = "~P~rocesslistan läser var"
-# navigator/widgets/setup/tools_page/tools_page.nml:47, navigator/widgets/setup/tools_page/tools_page.nml:75, navigator/widgets/setup/tools_page/tools_page.nml:105
-"seconds (0: on Ctrl+R alone)" = "sekund (0: bara vid Ctrl+R)"
-# navigator/widgets/setup/tools_page/tools_page.nml:55
-"Service ~m~anager" = "Tjänst~h~anterare"
-# navigator/widgets/setup/tools_page/tools_page.nml:64
-"S~e~rvices read every" = "T~j~änster läser var"
-# navigator/widgets/setup/tools_page/tools_page.nml:83
-"~J~ournal lines F3 shows first" = "Journalrader ~F~3 visar först"
-# navigator/widgets/setup/tools_page/tools_page.nml:94
-"S~y~stem monitor reads every" = "S~y~stemmonitorn läser var"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:26
 "F3 renders" = "F3 renderar"
 # navigator/widgets/setup/viewer_types_page/viewer_types_page.nml:34
@@ -2407,18 +2391,6 @@ flag = "SE"
 "Calculator, calendar, remote links, the user menu and histories" = "Kalkylator, kalender, fjärrlänkar, användarmenyn och historik"
 # navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "S~y~steminformation"
-# navigator/widgets/shell/main_menu/main_menu.nml:355
-"~P~rocess list" = "~P~rocesslista"
-# navigator/widgets/shell/main_menu/main_menu.nml:357
-"The running processes: sort them, see one, send it a signal" = "De körande processerna: sortera dem, se en, skicka den en signal"
-# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~T~jänster"
-# navigator/widgets/shell/main_menu/main_menu.nml:363
-"The system's services: start, stop, enable them, follow their log" = "Systemets tjänster: starta, stoppa, aktivera dem, följ deras logg"
-# navigator/widgets/shell/main_menu/main_menu.nml:367
-"System mo~n~itor" = "System~m~onitor"
-# navigator/widgets/shell/main_menu/main_menu.nml:369
-"Each processor's load, the memory and the temperature sensors, read live" = "Varje processors last, minnet och temperatursensorerna, lästa live"
 # navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~ender"
 # navigator/widgets/shell/main_menu/main_menu.nml:379
@@ -2629,120 +2601,10 @@ flag = "SE"
 "Bring back the progress box of a copy or an erase running in the background" = "Ta tillbaka förloppsrutan för en kopiering eller radering som körs i bakgrunden"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menyparametrar"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
-"System monitor" = "Systemmonitor"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Minne"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:93
-"Sensors" = "Sensorer"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:105
-"Mo~n~itor" = "Mo~n~itor"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:107
-"The processors, the memory and the sensors" = "Processorerna, minnet och sensorerna"
-# navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
-"Process list" = "Processlista"
-# navigator/widgets/shell/process_window/process_window.nml:106
-"Show only the processes whose command, name, user or PID holds this" = "Visa bara processerna vars kommando, namn, användare eller PID innehåller detta"
-# navigator/widgets/shell/process_window/process_window.nml:162
-"~M~ine only" = "Bara ~m~ina"
-# navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
-"Only your own processes" = "Bara dina egna processer"
-# navigator/widgets/shell/process_window/process_window.nml:173, navigator/widgets/shell/process_window/process_window.nml:235
-"Each process under its parent" = "Varje process under sin förälder"
-# navigator/widgets/shell/process_window/process_window.nml:177
-"~S~ignal" = "~S~ignal"
-# navigator/widgets/shell/process_window/process_window.nml:199
-"~D~etails" = "~D~etails"
-# navigator/widgets/shell/process_window/process_window.nml:222
-"~P~rocesses" = "~P~rocesser"
-# navigator/widgets/shell/process_window/process_window.nml:224
-"Sort, search and signal the running processes" = "Sortera, sök och signalera de körande processerna"
-# navigator/widgets/shell/process_window/process_window.nml:227
-"Sort by ~P~ID" = "Sortera efter ~P~ID"
-# navigator/widgets/shell/process_window/process_window.nml:228
-"Sort by ~u~ser" = "Sortera efter ~a~nvändare"
-# navigator/widgets/shell/process_window/process_window.nml:229
-"Sort by s~t~ate" = "Sortera efter tillstå~n~d"
-# navigator/widgets/shell/process_window/process_window.nml:230
-"Sort by CPU ~l~oad" = "Sortera efter CPU-~l~ast"
-# navigator/widgets/shell/process_window/process_window.nml:231
-"Sort by ~m~emory" = "Sortera efter ~m~inne"
-# navigator/widgets/shell/process_window/process_window.nml:232
-"Sort by comma~n~d" = "Sortera ~e~fter kommando"
-# navigator/widgets/shell/process_window/process_window.nml:234, navigator/widgets/shell/process_window/process_window.py:413
-"Tr~e~e" = "T~r~äd"
-# navigator/widgets/shell/process_window/process_window.nml:236, navigator/widgets/shell/process_window/process_window.py:414
-"M~i~ne only" = "Bara m~i~na"
-# navigator/widgets/shell/process_window/process_window.nml:239
-"Show only the processes whose command, name, user or PID holds what is typed" = "Visa bara processerna vars kommando, namn, användare eller PID innehåller det skrivna"
-# navigator/widgets/shell/process_window/process_window.nml:241, navigator/widgets/shell/process_window/process_window.py:417
-"~D~etails..." = "~D~etails..."
-# navigator/widgets/shell/process_window/process_window.nml:242, navigator/widgets/shell/process_window/process_window.py:418
-"~S~ignal..." = "~S~ignal..."
-# navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
-"~K~ill..." = "~K~ill..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
-"Services" = "Tjänster"
-# navigator/widgets/shell/service_window/service_window.nml:98
-"Show only the units whose name or description holds this" = "Visa bara enheterna vars namn eller beskrivning innehåller detta"
-# navigator/widgets/shell/service_window/service_window.nml:140
-"~U~ser units" = "~E~gna"
-# navigator/widgets/shell/service_window/service_window.nml:141, navigator/widgets/shell/service_window/service_window.nml:225
-"Your own service manager's units (systemctl --user), not the system's" = "Din egen tjänsthanterares enheter (systemctl --user), inte systemets"
-# navigator/widgets/shell/service_window/service_window.nml:153, navigator/widgets/shell/service_window/service_window.nml:226
-"~A~ll types" = "~A~lla typer"
-# navigator/widgets/shell/service_window/service_window.nml:154, navigator/widgets/shell/service_window/service_window.nml:227
-"Timers, sockets, mounts and the rest too, not only services" = "Även timers, sockets, monteringar och resten, inte bara tjänster"
-# navigator/widgets/shell/service_window/service_window.nml:158, navigator/widgets/shell/service_window/service_window.nml:237, navigator/widgets/shell/service_window/service_window.py:627
-"S~t~art" = "~S~tarta"
-# navigator/widgets/shell/service_window/service_window.nml:169
-"St~o~p" = "St~o~ppa"
-# navigator/widgets/shell/service_window/service_window.nml:180, navigator/widgets/shell/service_window/service_window.nml:231, navigator/widgets/shell/service_window/service_window.py:623
-"~J~ournal" = "~J~ournal"
-# navigator/widgets/shell/service_window/service_window.nml:216
-"Start, stop, enable and follow the system's services" = "Starta, stoppa, aktivera och följ systemets tjänster"
-# navigator/widgets/shell/service_window/service_window.nml:219, navigator/widgets/shell/usage_window/usage_window.nml:139
-"Sort by ~n~ame" = "Sortera efter ~n~amn"
-# navigator/widgets/shell/service_window/service_window.nml:220
-"Sort by ~s~tate" = "Sortera ~e~fter tillstånd"
-# navigator/widgets/shell/service_window/service_window.nml:221
-"Sort by start-~u~p" = "Sortera efter ~u~ppstart"
-# navigator/widgets/shell/service_window/service_window.nml:222
-"Sort by ~d~escription" = "Sortera efter ~b~eskrivning"
-# navigator/widgets/shell/service_window/service_window.nml:224
-"Us~e~r units" = "Anv~ä~ndarenheter"
-# navigator/widgets/shell/service_window/service_window.nml:229
-"Show only the units whose name or description holds what is typed" = "Visa bara enheterna vars namn eller beskrivning innehåller det skrivna"
-# navigator/widgets/shell/service_window/service_window.nml:232
-"The unit's journal in the viewer, following its end" = "Enhetens journal i visaren, följande dess slut"
-# navigator/widgets/shell/service_window/service_window.nml:233, navigator/widgets/shell/service_window/service_window.py:624
-"Edit unit file" = "Redigera enhetsfil"
-# navigator/widgets/shell/service_window/service_window.nml:234
-"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Enhetens fil i redigeraren, ett pakets via en drop-in override; när den sparas läser systemd om sina enhetsfiler"
-# navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
-"Detai~l~s..." = "Detai~l~s..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
-"Restart" = "Starta om"
-# navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
-"Rel~o~ad" = "Läs ~o~m"
-# navigator/widgets/shell/service_window/service_window.nml:240, navigator/widgets/shell/service_window/service_window.py:630
-"Sto~p~..." = "Sto~p~pa..."
-# navigator/widgets/shell/service_window/service_window.nml:242, navigator/widgets/shell/service_window/service_window.py:632
-"Ena~b~le" = "Akt~i~vera"
-# navigator/widgets/shell/service_window/service_window.nml:243
-"Started at boot, or at log-in for a user unit" = "Startas vid uppstart, eller vid inloggning för en användarenhet"
-# navigator/widgets/shell/service_window/service_window.nml:244, navigator/widgets/shell/service_window/service_window.py:633
-"D~i~sable" = "Inakti~v~era"
-# navigator/widgets/shell/service_window/service_window.nml:245
-"Not started at boot any more" = "Startas inte längre vid uppstart"
-# navigator/widgets/shell/service_window/service_window.nml:246, navigator/widgets/shell/service_window/service_window.py:634
-"~M~ask..." = "~M~askera..."
-# navigator/widgets/shell/service_window/service_window.nml:247
-"Never started, not even by another unit" = "Startas aldrig, inte ens av en annan enhet"
-# navigator/widgets/shell/service_window/service_window.nml:248, navigator/widgets/shell/service_window/service_window.py:635
-"Unmas~k~" = "Avmas~k~era"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:14
 "System Information" = "Systeminformation"
 # navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:24
@@ -3421,54 +3283,10 @@ flag = "SE"
 "{n} kbit/s" = "{n} kbit/s"
 # navigator/lib/system/memory.py:84
 "Not enough memory to complete operation." = "Inte tillräckligt med minne för att slutföra åtgärden."
-# navigator/lib/system/processes.py:54
-"running" = "körs"
-# navigator/lib/system/processes.py:54
-"sleeping" = "sover"
-# navigator/lib/system/processes.py:54
-"waiting for disk" = "väntar på disk"
-# navigator/lib/system/processes.py:54
-"zombie" = "zombie"
-# navigator/lib/system/processes.py:55
-"stopped" = "stoppad"
-# navigator/lib/system/processes.py:55
-"traced" = "spårad"
-# navigator/lib/system/processes.py:55
-"dead" = "död"
-# navigator/lib/system/processes.py:55
-"idle" = "inaktiv"
-# navigator/lib/system/processes.py:55
-"parked" = "parkerad"
-# navigator/lib/system/processes.py:56
-"paging" = "växlar"
-# navigator/lib/system/processes.py:377, navigator/lib/system/processes.py:455
-"The process has ended" = "Processen har avslutats"
-# navigator/lib/system/processes.py:401
-"Process" = "Process"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Namn"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
-"Command" = "Kommando"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Program"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
-"State" = "Tillstånd"
-# navigator/lib/system/processes.py:408
-"Parent" = "Förälder"
-# navigator/lib/system/processes.py:409
-"Started" = "Startad"
-# navigator/lib/system/processes.py:410
-"Threads" = "Threads"
-# navigator/lib/system/processes.py:411
-"Nice" = "Nice"
-# navigator/lib/system/processes.py:412
-"Resident" = "Resident"
-# navigator/lib/system/processes.py:413, navigator/widgets/shell/monitor_meters/monitor_meters.py:95
-"Virtual" = "Virtuellt"
-# navigator/lib/system/processes.py:414
-"Open files" = "Öppna filer"
-# navigator/lib/system/processes.py:415
-"Environment" = "Miljö"
 # navigator/lib/system/programinfo.py:420
 "unknown type" = "okänd typ"
 # navigator/lib/system/programinfo.py:435
@@ -3499,88 +3317,20 @@ flag = "SE"
 "none, statically linked" = "inga, statiskt länkad"
 # navigator/lib/system/programinfo.py:446, navigator/widgets/shell/monitor_meters/monitor_meters.py:240
 "none" = "inga"
-# navigator/lib/system/services/__init__.py:77
-"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Ingen tjänsthanterare Navigator känner till körs här: systemd, OpenRC, runit eller SysVinit"
-# navigator/lib/system/services/common.py:209
-"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} har ingen logg för {unit}, och det finns ingen systemloggfil"
 # navigator/lib/system/services/common.py:81
 "{name} did not answer in time" = "{name} svarade inte i tid"
-# navigator/lib/system/services/openrc.py:261
-"OpenRC" = "OpenRC"
-# navigator/lib/system/services/openrc.py:86
-"There is no rc-service: install OpenRC" = "Det finns ingen rc-service: installera OpenRC"
-# navigator/lib/system/services/openrc.py:88
-"OpenRC is not the system's service manager" = "OpenRC är inte systemets tjänsthanterare"
-# navigator/lib/system/services/openrc.py:193, navigator/lib/system/services/runit.py:262, navigator/lib/system/services/sysvinit.py:334 ...
-"Status: {state}" = "Status: {state}"
-# navigator/lib/system/services/openrc.py:195
-"Runlevels: {levels}" = "Körnivåer: {levels}"
-# navigator/lib/system/services/openrc.py:195, navigator/lib/system/services/sysvinit.py:343
-"Script: {path}" = "Skript: {path}"
-# navigator/lib/system/services/openrc.py:236, navigator/lib/system/services/runit.py:314
-"Settings for {unit}, read by {path} each time it starts." = "Inställningar för {unit}, lästa av {path} varje gång den startar."
-# navigator/lib/system/services/openrc.py:237, navigator/lib/system/services/runit.py:315
-"A setting made here wins over the script's own; restart {unit} for it to count." = "En inställning här vinner över skriptets egen; starta om {unit} för att den ska gälla."
-# navigator/lib/system/services/openrc.py:241
-"The settings {path} makes:" = "Inställningarna {path} gör:"
-# navigator/lib/system/services/runit.py:346
-"runit" = "runit"
-# navigator/lib/system/services/runit.py:93
-"There is no sv: install runit" = "Det finns ingen sv: installera runit"
-# navigator/lib/system/services/runit.py:95
-"runit is not the system's service manager" = "runit är inte systemets tjänsthanterare"
 # navigator/lib/system/services/runit.py:97, navigator/lib/system/services/runit.py:226
 "runit has no service directory here" = "runit har ingen tjänstkatalog här"
 # navigator/lib/system/services/runit.py:180
 "sv: access denied" = "sv: åtkomst nekad"
-# navigator/lib/system/services/runit.py:263, navigator/lib/system/services/sysvinit.py:339
-"Start-up: {state}" = "Uppstart: {state}"
 # navigator/lib/system/services/runit.py:244
 "{unit} is not enabled: enable it first" = "{unit} är inte aktiverad: aktivera den först"
-# navigator/lib/system/services/runit.py:265
-"Defined in {path}" = "Definierad i {path}"
-# navigator/lib/system/services/runit.py:319, navigator/lib/system/services/systemd.py:241
-"{path} as it is:" = "{path} som den är:"
-# navigator/lib/system/services/runit.py:330
-"{unit} has no service directory" = "{unit} har ingen tjänstkatalog"
-# navigator/lib/system/services/runit.py:338
-"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} läser ingen inställningsfil, så dess run-skript redigeras: en uppdatering av dess paket kan ersätta det."
 # navigator/lib/system/services/runit.py:231
 "{unit} is not defined in {path}" = "{unit} är inte definierad i {path}"
 # navigator/lib/system/services/runit.py:240
 "{path} is not a link Navigator removes" = "{path} är inte en länk Navigator tar bort"
-# navigator/lib/system/services/runit.py:268
-"Logs to {path}" = "Loggar till {path}"
-# navigator/lib/system/services/systemd.py:286
-"systemd" = "systemd"
-# navigator/lib/system/services/systemd.py:65
-"There is no systemctl: install systemd" = "Det finns ingen systemctl: installera systemd"
-# navigator/lib/system/services/systemd.py:67
-"systemd is not the system's service manager" = "systemd är inte systemets tjänsthanterare"
 # navigator/lib/system/services/systemd.py:159
 "Not something Navigator does to a unit" = "Inte något Navigator gör med en enhet"
-# navigator/lib/system/services/systemd.py:168, navigator/lib/system/services/systemd.py:205
-"Not a unit's name" = "Inte namnet på en enhet"
-# navigator/lib/system/services/systemd.py:238
-"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "En listinställning som ExecStart= töms först av en egen rad, bara ExecStart=."
-# navigator/lib/system/services/systemd.py:207
-"{unit} is masked: unmask it first" = "{unit} är maskerad: avmaskera den först"
-# navigator/lib/system/services/systemd.py:213
-"{unit} has no unit file to edit" = "{unit} har ingen enhetsfil att redigera"
-# navigator/lib/system/services/systemd.py:237
-"Override for {unit}: what is set here wins over {path}." = "Override för {unit}: det som anges här vinner över {path}."
-# navigator/lib/system/services/sysvinit.py:389
-"SysVinit" = "SysVinit"
-# navigator/lib/system/services/sysvinit.py:114
-"There is no /etc/init.d" = "Det finns ingen /etc/init.d"
-# navigator/lib/system/services/sysvinit.py:116
-"SysVinit is not the system's service manager" = "SysVinit är inte systemets tjänsthanterare"
-# navigator/lib/system/services/sysvinit.py:327, navigator/lib/system/services/sysvinit.py:373
-"Not a service's script" = "Inte en tjänsts skript"
-# navigator/lib/system/services/sysvinit.py:338
-"{path} has no status action" = "{path} har ingen status-åtgärd"
-# navigator/lib/system/services/sysvinit.py:380
-"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} läser ingen inställningsfil, så dess skript redigeras: en uppdatering av dess paket kan ersätta det eller fråga om det."
 # navigator/lib/system/sysinfo.py:144
 "Machine type" = "Maskintyp"
 # navigator/lib/system/sysinfo.py:146
@@ -3671,12 +3421,6 @@ flag = "SE"
 "File > Encoding > Convert text (not DN's)" = "Fil > Kodning > Konvertera text (inte DN:s)"
 # navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Jämför kataloger > Synkronisera (inte DN:s)"
-# navigator/settings.py:1216
-"Utilities > Process list (not DN's)" = "Verktyg > Processlista (inte DN:s)"
-# navigator/settings.py:1226
-"Utilities > Services (not DN's)" = "Verktyg > Tjänster (inte DN:s)"
-# navigator/settings.py:1244
-"Utilities > System monitor (not DN's)" = "Verktyg > Systemmonitor (inte DN:s)"
 # navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Alternativ > Konfiguration > Kommunikation (DN:s cmSetupModem)"
 # navigator/settings.py:1544
@@ -5262,10 +5006,6 @@ flag = "SE"
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Skärmsläckarna som turas om när skärmen vilar; Ta bort tar ut den vid markören"
 # navigator/widgets/setup/savers_page/savers_page.py:34
 "Every saver there is; Add puts the one at the cursor among the selected" = "Varje skärmsläckare som finns; Lägg till lägger den vid markören bland de valda"
-# navigator/widgets/setup/tools_page/tools_page.py:17
-"Automatic (the one running)" = "Automatisk (den som körs)"
-# navigator/widgets/setup/tools_page/tools_page.py:37
-"{doc} -- used from the next time Services opens" = "{doc} -- används från nästa gång Tjänster öppnas"
 # navigator/widgets/shell/ascii_chart/ascii_chart.py:56, navigator/widgets/shell/char_table/char_table.py:65
 "Char: {char} Decimal: {decimal:3d} Hex: {hex:02x}" = "Tecken: {char} Decimal: {decimal:3d} Hex: {hex:02x}"
 # navigator/widgets/shell/calculator_window/calculator_window.py:237
@@ -5322,32 +5062,6 @@ flag = "SE"
 "Unmount" = "Avmont"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Mata ut"
-# navigator/widgets/shell/commands.py:274
-"Processes" = "Processer"
-# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
-"PID" = "PID"
-# navigator/widgets/shell/commands.py:334
-"Mine" = "Mina"
-# navigator/widgets/shell/commands.py:346
-"Signal" = "Signal"
-# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
-"Kill" = "Kill"
-# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
-"Details" = "Details"
-# navigator/widgets/shell/commands.py:395
-"Stop" = "Stoppa"
-# navigator/widgets/shell/commands.py:409
-"Reload" = "Läs om"
-# navigator/widgets/shell/commands.py:416
-"Enable" = "Aktiv."
-# navigator/widgets/shell/commands.py:423
-"Disable" = "Inakt."
-# navigator/widgets/shell/commands.py:430
-"Mask" = "Maskera"
-# navigator/widgets/shell/commands.py:437
-"Unmask" = "Avmask"
-# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
-"Start-up" = "Uppstart"
 # navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Beskrivning"
 # navigator/widgets/shell/commands.py:633
@@ -5440,44 +5154,6 @@ flag = "SE"
 "The same keys again stop it" = "Samma tangenter igen stoppar det"
 # navigator/widgets/shell/macro_mark.py:49
 "Recording keys into macro {slot}" = "Spelar in tangenter i makro {slot}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:235, navigator/widgets/shell/monitor_meters/monitor_meters.py:101
-"{used} of {total}" = "{used} av {total}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:364
-"At or past its critical temperature" = "Vid eller över sin kritiska temperatur"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:366
-"At or past its high temperature" = "Vid eller över sin höga temperatur"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:251
-"In use: all of it less what can still be had without swapping" = "Använt: allt utom det som fortfarande kan fås utan växling"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:252
-"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Utlovat till programmen (Committed_AS) av vad kärnan tillåter (CommitLimit); det kan passera 100% när minnet överbokas"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:254
-"Swap in use" = "Använd växling"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:305
-"{rpm} RPM" = "{rpm} varv/min"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:308
-"high {degrees}" = "hög {degrees}"
-# navigator/widgets/shell/monitor_meters/monitor_meters.py:310
-"critical {degrees}" = "kritisk {degrees}"
-# navigator/widgets/shell/process_list/process_list.py:236
-"S" = "S"
-# navigator/widgets/shell/process_list/process_list.py:236
-"CPU %" = "CPU %"
-# navigator/widgets/shell/process_list/process_list.py:300
-"State {state}, {threads} threads" = "Tillstånd {state}, {threads} trådar"
-# navigator/widgets/shell/process_window/process_window.py:198
-"{count} process, {mine} yours" = ["{count} process, {mine} dina", "{count} processer, {mine} dina"]
-# navigator/widgets/shell/process_window/process_window.py:201
-"{shown} of {count} process match the filter" = ["{shown} av {count} process matchar filtret", "{shown} av {count} processer matchar filtret"]
-# navigator/widgets/shell/process_window/process_window.py:269
-"The cursor is on no process" = "Markören står inte på någon process"
-# navigator/widgets/shell/process_window/process_window.py:319
-"Ask process {pid} ({name}) to end?" = "Be process {pid} ({name}) att avsluta?"
-# navigator/widgets/shell/process_window/process_window.py:344
-"Signal {pid}" = "Signal till {pid}"
-# navigator/widgets/shell/process_window/process_window.py:376
-"Cannot signal process {pid} ({name}): {error}" = "Kan inte signalera process {pid} ({name}): {error}"
-# navigator/widgets/shell/process_window/process_window.py:305
-"Process {pid}" = "Process {pid}"
 # navigator/widgets/shell/root_mark.py:32
 "ROOT" = "ROOT"
 # navigator/widgets/shell/root_mark.py:53
@@ -5490,50 +5166,6 @@ flag = "SE"
 "Click, or {menu}, to close it now" = "Klicka, eller {menu}, för att stänga den nu"
 # navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Stäng ~r~oot-åtkomst"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Unit" = "Enhet"
-# navigator/widgets/shell/service_list/service_list.py:46
-"Service" = "Tjänst"
-# navigator/widgets/shell/service_window/journal_window.py:105
-"Journal: {unit}" = "Journal: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:194
-"Log: {unit} (its lines in {path})" = "Logg: {unit} (dess rader i {path})"
-# navigator/widgets/shell/service_window/journal_window.py:197
-"Log: {unit} ({path}, found by its name)" = "Logg: {unit} ({path}, hittad på namnet)"
-# navigator/widgets/shell/service_window/journal_window.py:199
-"Log: {unit}" = "Logg: {unit}"
-# navigator/widgets/shell/service_window/journal_window.py:222
-"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "Bara root och gruppen systemd-journal läser hela {unit}s journal: som du visas bara dina egna rader."
-# navigator/widgets/shell/service_window/journal_window.py:186
-"Only root reads {path}, where {unit}'s log is." = "Bara root läser {path}, där {unit}s logg finns."
-# navigator/widgets/shell/service_window/service_window.py:285
-"{shown} of {count} unit match the filter" = ["{shown} av {count} enhet matchar filtret", "{shown} av {count} enheter matchar filtret"]
-# navigator/widgets/shell/service_window/service_window.py:290
-"{count} unit, {running} running, {failed} failed" = ["{count} enhet, {running} körs, {failed} misslyckade", "{count} enheter, {running} körs, {failed} misslyckade"]
-# navigator/widgets/shell/service_window/service_window.py:375
-"Not something {manager} does" = "Inte något {manager} gör"
-# navigator/widgets/shell/service_window/service_window.py:383
-"The cursor is on no unit" = "Markören står inte på någon enhet"
-# navigator/widgets/shell/service_window/service_window.py:482
-"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} är paketets: den åsidosätts i {path}, som bara root får skapa."
-# navigator/widgets/shell/service_window/service_window.py:551
-"Restart {unit} now, so it reads its new settings?" = "Starta om {unit} nu, så att den läser sina nya inställningar?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Stop {unit}?" = "Stoppa {unit}?"
-# navigator/widgets/shell/service_window/service_window.py:572
-"Mask {unit}? It will not start at all until unmasked." = "Maskera {unit}? Den startar inte alls förrän den avmaskeras."
-# navigator/widgets/shell/service_window/service_window.py:589
-"Cannot {verb} {unit}: {error}" = "Kan inte {verb} {unit}: {error}"
-# navigator/widgets/shell/service_window/service_window.py:198
-"Services ({manager})" = "Tjänster ({manager})"
-# navigator/widgets/shell/service_window/service_window.py:294
-"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; tillstånd kräver root: Ctrl+R läser dem som root"
-# navigator/widgets/shell/service_window/service_window.py:347
-"Only root reads whether {manager}'s enabled services run." = "Bara root läser om {manager}s aktiverade tjänster körs."
-# navigator/widgets/shell/service_window/service_window.py:296
-"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; tillstånd lästa som root {time}, Ctrl+R läser dem igen"
-# navigator/widgets/shell/service_window/service_window.py:527
-"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit}s fil sparades, men systemd kan inte ombes läsa den igen: {error}"
 # navigator/widgets/shell/shell/associations.py:177
 "Type to filter" = "Skriv för att filtrera"
 # navigator/widgets/shell/shell/associations.py:117
@@ -5606,10 +5238,6 @@ flag = "SE"
 "A command is still running" = "Ett kommando körs fortfarande"
 # navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Bara en redigerare har vyer"
-# navigator/widgets/shell/shell/shell.py:324
-"There is no /proc to read processes from" = "Det finns ingen /proc att läsa processer från"
-# navigator/widgets/shell/shell/shell.py:332
-"There is no /proc/stat to read the processors from" = "Det finns ingen /proc/stat att läsa processorerna från"
 # navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Ingen root-åtkomst är öppen"
 # navigator/widgets/shell/shell/shell.py:380
@@ -6259,10 +5887,6 @@ flag = "SE"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Volymfönster"
 # navigator/lib/config/keybindings.py
-"Process list rows" = "Processlistans rader"
-# navigator/lib/config/keybindings.py
-"Services rows" = "Tjänsternas rader"
-# navigator/lib/config/keybindings.py
 "Synchronize window" = "Synkroniseringsfönster"
 # navigator/lib/config/keybindings.py
 "Trees" = "Träd"
@@ -6757,16 +6381,6 @@ flag = "SE"
 "Times exactly an hour apart are the same, as daylight saving leaves them" = "Tider exakt en timme isär är lika, som sommartid lämnar dem"
 # navigator/settings.py
 "The right side becomes a copy of the left: what only it has is deleted" = "Höger sida blir en kopia av vänster: det bara den har tas bort"
-# navigator/settings.py
-"Seconds between reads of the process list while it is open; 0 reads only on Ctrl+R" = "Sekunder mellan läsningar av processlistan medan den är öppen; 0 läser bara vid Ctrl+R"
-# navigator/settings.py
-"The service manager Services works: auto (the one running), systemd, openrc, runit or sysvinit" = "Tjänsthanteraren Tjänster arbetar med: auto (den som körs), systemd, openrc, runit eller sysvinit"
-# navigator/settings.py
-"Seconds between reads of the units while Services is open; 0 reads only on Ctrl+R" = "Sekunder mellan läsningar av enheterna medan Tjänster är öppen; 0 läser bara vid Ctrl+R"
-# navigator/settings.py
-"How many of a unit's last journal lines F3 shows before following it" = "Hur många av en enhets sista journalrader F3 visar innan den följer den"
-# navigator/settings.py
-"Seconds between reads of the system monitor while it is open; 0 reads only on Ctrl+R" = "Sekunder mellan läsningar av systemmonitorn medan den är öppen; 0 läser bara vid Ctrl+R"
 # navigator/settings.py
 "Seconds between keep-alive messages to a server; 0 sends none" = "Sekunder mellan keep-alive-meddelanden till en server; 0 skickar inga"
 # navigator/settings.py

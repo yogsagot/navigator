@@ -1,0 +1,254 @@
+[meta]
+name = "Қазақ тілі"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "Қызметтер"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "Сүз~г~і"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "Тек аты немесе сипаттамасында осы бар бірліктерді көрсету"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "Сүзгіні тазалау"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "~М~енікі"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "Жүйенікі емес, өз қызметтер басқарушыңыздың бірліктері (systemctl --user)"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "Б~ә~рі"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "Таймерлер, сокеттер, тіркеулер және қалғандары да, тек қызметтер емес"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~Б~астау"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~Т~оқтату"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~Ж~урнал"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "Тү~з~ету"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "~Қ~ызметтер"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "Жүйе қызметтерін іске қосу, тоқтату, қосу және бақылау"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "~Қ~айта оқу"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "~А~ты бойынша сұрыптау"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "~К~үйі бойынша сұрыптау"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "Іск~е~ қосу бойынша сұрыптау"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "~С~ипаттама бойынша сұрыптау"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "~П~айдаланушы бірліктері"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "Тек аты немесе сипаттамасында жазылған мәтін бар бірліктерді көрсету"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "Бірлік журналы қарау құралында, соңын бақылап"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "Бірлік файлын түзету"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Бірлік файлы редакторда, пакеттікі drop-in override арқылы; сақталғанда systemd бірлік файлдарын қайта оқиды"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "Толығы~р~ақ..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "Қайта іске қосу"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "Қа~й~та жүктеу"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "Тоқ~т~ату..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "Қ~о~су"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "Жүктелгенде, пайдаланушы бірлігі үшін кіргенде іске қосылады"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "~Ө~шіру"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "Енді жүктелгенде іске қосылмайды"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "~M~ask..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "Ешқашан, басқа бірлік арқылы да іске қосылмайды"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "Unmas~k~"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "Қызметтер ~б~асқарушысы"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~Қ~ызметтер оқылады әр"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "секунд (0: тек Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "F3 ~ж~урнал жолдары"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "Жүйе қызметтері: іске қосу, тоқтату, қосу, журналын бақылау"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "Қызметтер жолдары"
+# navigator_plugin_services/commands.py:29
+"Start" = "Басы"
+# navigator_plugin_services/commands.py:36
+"Stop" = "Тоқтат"
+# navigator_plugin_services/commands.py:50
+"Reload" = "Жаңарт"
+# navigator_plugin_services/commands.py:57
+"Enable" = "Қосу"
+# navigator_plugin_services/commands.py:64
+"Disable" = "Өшіру"
+# navigator_plugin_services/commands.py:71
+"Mask" = "Mask"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "Unmask"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "Журнал"
+# navigator_plugin_services/commands.py:91
+"Edit" = "Түзету"
+# navigator_plugin_services/commands.py:97
+"Details" = "Толығырақ"
+# navigator_plugin_services/commands.py:103
+"User" = "Пайдаланушы"
+# navigator_plugin_services/commands.py:109
+"All" = "Барлығы"
+# navigator_plugin_services/commands.py:115
+"Filter" = "Сүзгі"
+# navigator_plugin_services/commands.py:121
+"Name" = "Аты"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "Күйі"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "Іске қосу"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "Сипаттама"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "Бірлік"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "Қызмет"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "Журнал: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "Журнал: {unit} (жолдары {path} ішінде)"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "Журнал: {unit} ({path}, аты бойынша табылған)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "Журнал: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "{unit} бүкіл журналын тек root және systemd-journal тобы оқиды: сіздің атыңыздан тек өз жолдарыңыз көрінеді."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "{unit} журналы тұрған {path} файлын тек root оқиды."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{count} бірліктің {shown} сүзгіге сәйкес", "{count} бірліктің {shown} сүзгіге сәйкес"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["{count} бірлік, {running} жұмыс істеуде, {failed} қате", "{count} бірлік, {running} жұмыс істеуде, {failed} қате"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} мұны істемейді"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "Курсор ешбір бірлікте емес"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} пакеттікі: ол {path} ішінде override етіледі, оны тек root жасай алады."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "{unit} жаңа баптауларын оқуы үшін қазір қайта іске қосу керек пе?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "{unit} тоқтату керек пе?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "{unit} маскалау керек пе? Маска алынғанша мүлде іске қосылмайды."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "{unit}: {verb} мүмкін емес: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "Қызметтер ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; күйлер үшін root қажет: Ctrl+R оларды root ретінде оқиды"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "{manager} қосылған қызметтерінің жұмысын тек root оқиды."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; күйлер {time} кезінде root ретінде оқылды, Ctrl+R қайта оқиды"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "{unit} файлы сақталды, бірақ systemd-ге оны қайта оқуды айту мүмкін емес: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "Мұнда Navigator білетін қызметтер басқарушысы жұмыс істемейді: systemd, OpenRC, runit немесе SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} {unit} үшін журнал жүргізбейді және жүйелік журнал файлы жоқ"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} уақытында жауап бермеді"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "rc-service жоқ: OpenRC орнатыңыз"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC жүйенің қызметтер басқарушысы емес"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator қызметке мұны істемейді"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "Қызмет аты емес"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "Күйі: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "Runlevels: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "Скрипт: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "{unit} баптаулары, әр іске қосылғанда {path} оқиды."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "Мұнда жасалған баптау скрипттің өзінікінен басым; күшіне енуі үшін {unit} қайта іске қосыңыз."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "{path} жасайтын баптаулар:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "sv жоқ: runit орнатыңыз"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit жүйенің қызметтер басқарушысы емес"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "runit-тің мұнда қызметтер бумасы жоқ"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: қатынауға тыйым салынды"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "Іске қосу: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} қосылмаған: алдымен қосыңыз"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "{path} ішінде анықталған"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} сол күйінде:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "{unit} қызмет бумасы жоқ"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} баптау файлын оқымайды, сондықтан оның run скрипті түзетіледі: пакетін жаңарту оны ауыстыруы мүмкін."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} {path} ішінде анықталмаған"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} Navigator алатын сілтеме емес"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "{path} файлына журнал жазады"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "systemctl жоқ: systemd орнатыңыз"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd жүйенің қызметтер басқарушысы емес"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator бірлікке мұны істемейді"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "Бірлік аты емес"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "ExecStart= сияқты тізім баптауы алдымен жеке жолмен, тек ExecStart= арқылы босатылады."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} маскаланған: алдымен масканы алыңыз"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "{unit} түзетілетін бірлік файлы жоқ"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "{unit} үшін override: мұнда орнатылған {path} ішіндегіден басым."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "/etc/init.d жоқ"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit жүйенің қызметтер басқарушысы емес"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "Қызмет скрипті емес"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "{path} ішінде status әрекеті жоқ"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} баптау файлын оқымайды, сондықтан скрипті түзетіледі: пакетін жаңарту оны ауыстыруы немесе ол туралы сұрауы мүмкін."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "Автоматты (жұмыс істеп тұрғаны)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- Қызметтер келесі ашылғаннан бастап қолданылады"

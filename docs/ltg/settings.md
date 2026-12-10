@@ -230,11 +230,3 @@ Itys grupys kruosoj nūsaukumus panelī; kuras kruosys dabuj teksts faila vydā 
 - *Attuoluos čaulys ssh parametri*: vuordi, kuri tiek pīvīnuoti `ssh` komandai kotrā attuoluo čaulā.
 - *Paziņuot, ka ilga darbeiba beidzās napamaneita*: kai dorbavērsmai tiek paziņuots, ka ilga darbeiba ir
   beigusēs, kamēr terminals beja fonā.
-
-## Reiki
-
-![Īstatejumu lūgs Reiku lopā: age identitatis faili i cik bīži procesu saroksts, servisi i sistemys monitors lasa](shots/settings-tools.svg)
-
-- *Procesu saroksts lasa ik*, *Servisi lasa ik*, *Sistemys monitors lasa ik*: cik bīži itī lūgi atjaunuojās.
-- *Servisu puorvaldnīks*: ar kuru servisu puorvaldnīku sazinuojās lūgs Servisi.
-- *Žurnala rindys, kurys F3 ruoda*: cik daudz nu servisa žurnala `F3` ruoda sākumā.

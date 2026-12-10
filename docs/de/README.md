@@ -70,7 +70,7 @@ Mit Navigator arbeiten:
 Werkzeuge:
 
 - [Der Rechner](calculator.md): seine vier Gesichter, Ausdrücke und Tasten
-- [Extras](utilities.md): die Prozessliste, Dienste, der Systemmonitor, die Umgebung, Systeminformationen, der
+- [Extras](utilities.md): die Umgebung, Systeminformationen, der
   Kalender, die Zeichentabelle, SmartPad, das Systemmenü
 - [Das Spiel](game.md): seine Tasten, die Top Ten, seine Einrichtung
 

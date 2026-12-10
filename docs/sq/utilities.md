@@ -1,54 +1,5 @@
 # Mjetet
 
-## Lista e proceseve
-
-*Mjetet > Lista e proceseve* shfaq proceset që ekzekutohen.
-
-![Dritarja Lista e proceseve: tetë procese me përdoruesin, gjendjen, pjesën e CPU-së, kujtesën dhe komandën e tyre](shots/process-list.svg)
-
-| Tasti | Çfarë bën |
-|---|---|
-| Shkrimi, `F4` | Filtron listën te proceset komanda, emri, përdoruesi ose numri i të cilëve përmban tekstin; `Esc` e pastron |
-| `Ctrl+T` | Shfaq proceset si pemë prindërish dhe fëmijësh |
-| `Ctrl+H` | Shfaq vetëm proceset tuaja |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Rendit sipas numrit, përdoruesit, gjendjes, ngarkesës së CPU-së, kujtesës, komandës |
-| `Left`, `Right` | Lëviz komandat e gjata |
-| `F3` | Shfaq hollësitë e një procesi |
-| `F7` | Dërgon një sinjal që zgjidhni |
-| `F8`, `Del` | E përfundon procesin, pasi pyet |
-| `Ctrl+R` | Lexon listën përsëri |
-
-Një klikim mbi titullin e një kolone rendit sipas saj. Kur një sinjal refuzohet për mungesë leje, ju ofrohet ta
-dërgoni si root.
-
-## Shërbimet
-
-*Mjetet > Shërbimet* liston shërbimet e sistemit dhe i kontrollon, përmes systemd, OpenRC, runit ose SysVinit.
-
-![Dritarja Shërbimet: shtatë njësi me gjendjen e tyre dhe nëse nisen gjatë ndezjes](shots/services.svg)
-
-| Tasti | Çfarë bën |
-|---|---|
-| `Enter` | Shfaq hollësitë e një shërbimi |
-| `F3` | Shfaq regjistrin e tij, dhe e ndjek |
-| `F4` | Redakton konfigurimin e tij |
-| `F5`, `F6`, `F7` | Nis, rinis, ringarkon |
-| `F8`, `Del` | E ndal, pasi pyet |
-| `Ctrl+E`, `Ctrl+D` | Aktivizon dhe çaktivizon nisjen gjatë ndezjes |
-| `Ctrl+U` | Shfaq shërbimet tuaja |
-| `Ctrl+A` | Shfaq njësitë e çdo lloji |
-| `Ctrl+S` | Filtron listën |
-| `Ctrl+R` | Lexon listën përsëri |
-
-Ndryshimi i një shërbimi të sistemit zakonisht kërkon root, që ju ofrohet.
-
-## Monitori i sistemit
-
-*Mjetet > Monitori i sistemit* shfaq ngarkesën e çdo procesori, kujtesën dhe swap-in në përdorim, si dhe
-temperaturat dhe shpejtësitë e ventilatorëve që raporton makina.
-
-![Dritarja Monitori i sistemit: një shirit për çdo procesor, kujtesën dhe swap-in, dhe dy temperatura](shots/system-monitor.svg)
-
 ## Redaktimi i mjedisit
 
 *Mjetet > Redakto mjedisin* shfaq variablat e mjedisit që u jepen programeve të nisura nga Navigator-i, dhe

@@ -1,0 +1,200 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "Pemantau sistem"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "Memori"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "Sensor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "Pe~m~antau"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "Prosesor, memori dan sensor"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~B~aca ulang"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "Daftar proses"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "Tampilkan hanya proses yang perintah, nama, pengguna atau PID-nya memuat ini"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "Kosongkan filter"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "~M~ilik saya saja"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "Hanya proses Anda sendiri"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~P~ohon"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "Tiap proses di bawah induknya"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "~S~inyal"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~H~apus"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "~R~incian"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "Pr~o~ses"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "Urutkan, cari dan kirim sinyal ke proses yang berjalan"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "~U~rutkan menurut PID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "Uru~t~kan menurut pengguna"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "Urutkan menurut ~s~tatus"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "Urutkan menurut beban ~C~PU"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "Urutkan menurut ~m~emori"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "Urut~k~an menurut perintah"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "P~o~hon"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "M~i~lik saya saja"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "Tampilkan hanya proses yang perintah, nama, pengguna atau PID-nya memuat yang diketik"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "~R~incian..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "Si~n~yal..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "M~a~tikan..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~D~aftar proses dibaca tiap"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "detik (0: hanya Ctrl+R)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~P~emantau sistem dibaca tiap"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "Tidak ada /proc/stat untuk membaca prosesor"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "Tidak ada /proc untuk membaca proses"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "Baris daftar proses"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "~D~aftar proses"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "Proses yang berjalan: urutkan, lihat satu, kirimi sinyal"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "Pe~m~antau sistem"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "Beban tiap prosesor, memori dan sensor suhu, dibaca langsung"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "Proses"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "Pengguna"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "Status"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "Perintah"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "Pohon"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "Milikku"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "Filter"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "Sinyal"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "Matikan"
+# navigator_plugin_processes/commands.py:110
+"Details" = "Rincian"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "Virtual"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "Swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} dari {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "Semua"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "Pada atau melewati suhu kritisnya"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "Pada atau melewati suhu tingginya"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "Terpakai: seluruhnya dikurangi yang masih bisa didapat tanpa swap"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "Dijanjikan ke program (Committed_AS) dari yang diizinkan kernel (CommitLimit); bisa melewati 100% bila memori di-overcommit"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "Swap terpakai"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "tinggi {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "kritis {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "tidak ada"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "Status {state}, {threads} thread"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} proses, {mine} milik Anda"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{shown} dari {count} proses cocok dengan filter"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "Kursor tidak di atas proses"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator tidak mengirim sinyal ke proses itu"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "Minta proses {pid} ({name}) berakhir?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "Sinyal {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "Tidak dapat mengirim sinyal ke proses {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "Proses {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "berjalan"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "tidur"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "menunggu disk"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "zombi"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "berhenti"
+# navigator_plugin_processes/processes.py:55
+"traced" = "dilacak"
+# navigator_plugin_processes/processes.py:55
+"dead" = "mati"
+# navigator_plugin_processes/processes.py:55
+"idle" = "diam"
+# navigator_plugin_processes/processes.py:55
+"parked" = "diparkir"
+# navigator_plugin_processes/processes.py:56
+"paging" = "paging"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "Proses telah berakhir"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Proses"
+# navigator_plugin_processes/processes.py:405
+"Name" = "Nama"
+# navigator_plugin_processes/processes.py:407
+"Program" = "Program"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "Induk"
+# navigator_plugin_processes/processes.py:412
+"Started" = "Dimulai"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "Thread"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "Residen"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "Berkas terbuka"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "Lingkungan"

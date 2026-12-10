@@ -1,0 +1,254 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_services/service_window/service_window.nml:45, navigator_plugin_services/__init__.py:50, navigator_plugin_services/commands.py:17 ...
+"Services" = "שירותים"
+# navigator_plugin_services/service_window/service_window.nml:87, navigator_plugin_services/service_window/service_window.nml:228
+"~F~ilter" = "מס~נ~ן"
+# navigator_plugin_services/service_window/service_window.nml:98
+"Show only the units whose name or description holds this" = "הצג רק יחידות ששמן או תיאורן מכילים זאת"
+# navigator_plugin_services/service_window/service_window.nml:111
+"Clear the filter" = "נקה את המסנן"
+# navigator_plugin_services/service_window/service_window.nml:140
+"~U~ser units" = "יחידות ~מ~שתמש"
+# navigator_plugin_services/service_window/service_window.nml:141, navigator_plugin_services/service_window/service_window.nml:225
+"Your own service manager's units (systemctl --user), not the system's" = "היחידות של מנהל השירותים שלך (systemctl --user), לא של המערכת"
+# navigator_plugin_services/service_window/service_window.nml:153, navigator_plugin_services/service_window/service_window.nml:226
+"~A~ll types" = "~כ~ל הסוגים"
+# navigator_plugin_services/service_window/service_window.nml:154, navigator_plugin_services/service_window/service_window.nml:227
+"Timers, sockets, mounts and the rest too, not only services" = "גם טיימרים, שקעים, עיגונים וכל השאר, לא רק שירותים"
+# navigator_plugin_services/service_window/service_window.nml:158, navigator_plugin_services/service_window/service_window.nml:237, navigator_plugin_services/service_window/service_window.py:638
+"S~t~art" = "~ה~פעל"
+# navigator_plugin_services/service_window/service_window.nml:169
+"St~o~p" = "~ע~צור"
+# navigator_plugin_services/service_window/service_window.nml:180, navigator_plugin_services/service_window/service_window.nml:231, navigator_plugin_services/service_window/service_window.py:634
+"~J~ournal" = "~י~ומן"
+# navigator_plugin_services/service_window/service_window.nml:192
+"~E~dit" = "ער~ו~ך"
+# navigator_plugin_services/service_window/service_window.nml:214, navigator_plugin_services/__init__.py:55
+"~S~ervices" = "שירותי~ם~"
+# navigator_plugin_services/service_window/service_window.nml:216
+"Start, stop, enable and follow the system's services" = "הפעלה, עצירה, הפעלה באתחול ומעקב אחר שירותי המערכת"
+# navigator_plugin_services/service_window/service_window.nml:217, navigator_plugin_services/service_window/service_window.py:648
+"~R~e-read" = "רענ~ן~"
+# navigator_plugin_services/service_window/service_window.nml:219
+"Sort by ~n~ame" = "מיין לפי ~ש~ם"
+# navigator_plugin_services/service_window/service_window.nml:220
+"Sort by ~s~tate" = "מיין לפי ~מ~צב"
+# navigator_plugin_services/service_window/service_window.nml:221
+"Sort by start-~u~p" = "מיין לפי ~א~תחול"
+# navigator_plugin_services/service_window/service_window.nml:222
+"Sort by ~d~escription" = "מיין לפי ~ת~יאור"
+# navigator_plugin_services/service_window/service_window.nml:224
+"Us~e~r units" = "יחי~ד~ות משתמש"
+# navigator_plugin_services/service_window/service_window.nml:229
+"Show only the units whose name or description holds what is typed" = "הצג רק יחידות ששמן או תיאורן מכילים את מה שהוקלד"
+# navigator_plugin_services/service_window/service_window.nml:232
+"The unit's journal in the viewer, following its end" = "יומן היחידה במציג, במעקב אחר סופו"
+# navigator_plugin_services/service_window/service_window.nml:233, navigator_plugin_services/service_window/service_window.py:635
+"Edit unit file" = "ערוך את קובץ היחידה"
+# navigator_plugin_services/service_window/service_window.nml:234
+"The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "קובץ היחידה בעורך, ושל חבילה דרך קובץ דריסה; לאחר שמירה systemd קורא מחדש את קובצי היחידות"
+# navigator_plugin_services/service_window/service_window.nml:235, navigator_plugin_services/service_window/service_window.py:636
+"Detai~l~s..." = "~פ~רטים..."
+# navigator_plugin_services/service_window/service_window.nml:238, navigator_plugin_services/commands.py:43, navigator_plugin_services/service_window/service_window.py:639
+"Restart" = "הפעל מחדש"
+# navigator_plugin_services/service_window/service_window.nml:239, navigator_plugin_services/service_window/service_window.py:640
+"Rel~o~ad" = "טען מ~ח~דש"
+# navigator_plugin_services/service_window/service_window.nml:240, navigator_plugin_services/service_window/service_window.py:641
+"Sto~p~..." = "ע~צ~ור..."
+# navigator_plugin_services/service_window/service_window.nml:242, navigator_plugin_services/service_window/service_window.py:643
+"Ena~b~le" = "אפש~ר~"
+# navigator_plugin_services/service_window/service_window.nml:243
+"Started at boot, or at log-in for a user unit" = "מופעל באתחול, או בכניסה עבור יחידת משתמש"
+# navigator_plugin_services/service_window/service_window.nml:244, navigator_plugin_services/service_window/service_window.py:644
+"D~i~sable" = "~ב~טל"
+# navigator_plugin_services/service_window/service_window.nml:245
+"Not started at boot any more" = "לא מופעל עוד באתחול"
+# navigator_plugin_services/service_window/service_window.nml:246, navigator_plugin_services/service_window/service_window.py:645
+"~M~ask..." = "מס~ך~..."
+# navigator_plugin_services/service_window/service_window.nml:247
+"Never started, not even by another unit" = "לעולם לא מופעל, גם לא על ידי יחידה אחרת"
+# navigator_plugin_services/service_window/service_window.nml:248, navigator_plugin_services/service_window/service_window.py:646
+"Unmas~k~" = "הסר מס~ו~ך"
+# navigator_plugin_services/settings_page/settings_page.nml:23
+"Service ~m~anager" = "~מ~נהל שירותים"
+# navigator_plugin_services/settings_page/settings_page.nml:32
+"S~e~rvices read every" = "~ש~ירותים נקראים כל"
+# navigator_plugin_services/settings_page/settings_page.nml:43
+"seconds (0: on Ctrl+R alone)" = "שניות (0: רק ב־Ctrl+R)"
+# navigator_plugin_services/settings_page/settings_page.nml:51
+"~J~ournal lines F3 shows first" = "שורות ~י~ומן ש־F3 מציג"
+# navigator_plugin_services/__init__.py:57
+"The system's services: start, stop, enable them, follow their log" = "שירותי המערכת: הפעלה, עצירה, הפעלה באתחול, מעקב אחר היומן"
+# navigator_plugin_services/__init__.py:51
+"Services rows" = "שורות השירותים"
+# navigator_plugin_services/commands.py:29
+"Start" = "התחלה"
+# navigator_plugin_services/commands.py:36
+"Stop" = "עצור"
+# navigator_plugin_services/commands.py:50
+"Reload" = "טען מחדש"
+# navigator_plugin_services/commands.py:57
+"Enable" = "אפשר"
+# navigator_plugin_services/commands.py:64
+"Disable" = "בטל"
+# navigator_plugin_services/commands.py:71
+"Mask" = "מסך"
+# navigator_plugin_services/commands.py:78
+"Unmask" = "הסר מיסוך"
+# navigator_plugin_services/commands.py:85, navigator_plugin_services/service_window/journal_window.py:224, navigator_plugin_services/service_window/journal_window.py:260 ...
+"Journal" = "יומן"
+# navigator_plugin_services/commands.py:91
+"Edit" = "ערוך"
+# navigator_plugin_services/commands.py:97
+"Details" = "פרטים"
+# navigator_plugin_services/commands.py:103
+"User" = "משתמש"
+# navigator_plugin_services/commands.py:109
+"All" = "הכל"
+# navigator_plugin_services/commands.py:115
+"Filter" = "מסנן"
+# navigator_plugin_services/commands.py:121
+"Name" = "שם"
+# navigator_plugin_services/commands.py:127, navigator_plugin_services/service_list/service_list.py:48
+"State" = "מצב"
+# navigator_plugin_services/commands.py:133, navigator_plugin_services/service_list/service_list.py:48
+"Start-up" = "אתחול"
+# navigator_plugin_services/commands.py:139, navigator_plugin_services/service_list/service_list.py:48
+"Description" = "תיאור"
+# navigator_plugin_services/service_list/service_list.py:47
+"Unit" = "יחידה"
+# navigator_plugin_services/service_list/service_list.py:47
+"Service" = "שירות"
+# navigator_plugin_services/service_window/journal_window.py:105
+"Journal: {unit}" = "יומן: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:194
+"Log: {unit} (its lines in {path})" = "יומן: {unit} (השורות שלו ב-{path})"
+# navigator_plugin_services/service_window/journal_window.py:197
+"Log: {unit} ({path}, found by its name)" = "יומן: {unit} ({path}, נמצא לפי שמו)"
+# navigator_plugin_services/service_window/journal_window.py:199
+"Log: {unit}" = "יומן: {unit}"
+# navigator_plugin_services/service_window/journal_window.py:222
+"Only root and the systemd-journal group read all of {unit}'s journal: as you, only your own lines show." = "רק root וקבוצת systemd-journal קוראים את כל היומן של {unit}: בשמך מוצגות רק השורות שלך."
+# navigator_plugin_services/service_window/journal_window.py:186
+"Only root reads {path}, where {unit}'s log is." = "רק root קורא את {path}, שבו נמצא היומן של {unit}."
+# navigator_plugin_services/service_window/service_window.py:286
+"{shown} of {count} unit match the filter" = ["{shown} מתוך יחידה אחת תואמות למסנן", "{shown} מתוך שתי יחידות תואמות למסנן", "{shown} מתוך {count} יחידות תואמות למסנן"]
+# navigator_plugin_services/service_window/service_window.py:291
+"{count} unit, {running} running, {failed} failed" = ["יחידה אחת, {running} פועלות, {failed} נכשלו", "שתי יחידות, {running} פועלות, {failed} נכשלו", "{count} יחידות, {running} פועלות, {failed} נכשלו"]
+# navigator_plugin_services/service_window/service_window.py:383
+"Not something {manager} does" = "{manager} אינו עושה זאת"
+# navigator_plugin_services/service_window/service_window.py:391
+"The cursor is on no unit" = "הסמן אינו על יחידה"
+# navigator_plugin_services/service_window/service_window.py:493
+"{unit} is the package's: it is overridden in {path}, which only root may create." = "{unit} שייכת לחבילה: היא נדרסת ב-{path}, שרק root רשאי ליצור."
+# navigator_plugin_services/service_window/service_window.py:562
+"Restart {unit} now, so it reads its new settings?" = "להפעיל מחדש את {unit} עכשיו, כדי שיקרא את ההגדרות החדשות?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Stop {unit}?" = "לעצור את {unit}?"
+# navigator_plugin_services/service_window/service_window.py:583
+"Mask {unit}? It will not start at all until unmasked." = "למסך את {unit}? היא לא תופעל כלל עד שהמיסוך יוסר."
+# navigator_plugin_services/service_window/service_window.py:600
+"Cannot {verb} {unit}: {error}" = "לא ניתן לבצע {verb} ל-{unit}: {error}"
+# navigator_plugin_services/service_window/service_window.py:199
+"Services ({manager})" = "שירותים ({manager})"
+# navigator_plugin_services/service_window/service_window.py:295
+"{summary}; states need root: Ctrl+R reads them as root" = "{summary}; המצבים דורשים root: Ctrl+R קורא אותם כ-root"
+# navigator_plugin_services/service_window/service_window.py:354
+"Only root reads whether {manager}'s enabled services run." = "רק root רואה אם השירותים המאופשרים של {manager} פועלים."
+# navigator_plugin_services/service_window/service_window.py:297
+"{summary}; states read as root at {time}, Ctrl+R reads them again" = "{summary}; המצבים נקראו כ-root ב-{time}, Ctrl+R קורא אותם שוב"
+# navigator_plugin_services/service_window/service_window.py:538
+"{unit}'s file was saved, but systemd cannot be told to read it again: {error}" = "הקובץ של {unit} נשמר, אך לא ניתן לבקש מ-systemd לקרוא אותו מחדש: {error}"
+# navigator_plugin_services/services/__init__.py:78
+"No service manager Navigator knows runs here: systemd, OpenRC, runit or SysVinit" = "לא פועל כאן מנהל שירותים ש-Navigator מכיר: systemd,‏ OpenRC,‏ runit או SysVinit"
+# navigator_plugin_services/services/common.py:217
+"{manager} keeps no log for {unit}, and there is no system log file" = "{manager} אינו שומר יומן עבור {unit}, ואין קובץ יומן מערכת"
+# navigator_plugin_services/services/common.py:84
+"{name} did not answer in time" = "{name} לא ענה בזמן"
+# navigator_plugin_services/services/openrc.py:263
+"OpenRC" = "OpenRC"
+# navigator_plugin_services/services/openrc.py:86
+"There is no rc-service: install OpenRC" = "אין rc-service: התקן את OpenRC"
+# navigator_plugin_services/services/openrc.py:88
+"OpenRC is not the system's service manager" = "OpenRC אינו מנהל השירותים של המערכת"
+# navigator_plugin_services/services/openrc.py:157, navigator_plugin_services/services/runit.py:227, navigator_plugin_services/services/sysvinit.py:315
+"Not something Navigator does to a service" = "Navigator אינו עושה זאת לשירות"
+# navigator_plugin_services/services/openrc.py:190, navigator_plugin_services/services/openrc.py:251, navigator_plugin_services/services/runit.py:260
+"Not a service's name" = "זה אינו שם של שירות"
+# navigator_plugin_services/services/openrc.py:193, navigator_plugin_services/services/runit.py:268, navigator_plugin_services/services/sysvinit.py:344 ...
+"Status: {state}" = "מצב: {state}"
+# navigator_plugin_services/services/openrc.py:195
+"Runlevels: {levels}" = "רמות ריצה: {levels}"
+# navigator_plugin_services/services/openrc.py:195, navigator_plugin_services/services/sysvinit.py:353
+"Script: {path}" = "סקריפט: {path}"
+# navigator_plugin_services/services/openrc.py:236, navigator_plugin_services/services/runit.py:320
+"Settings for {unit}, read by {path} each time it starts." = "הגדרות עבור {unit}, ש-{path} קורא בכל הפעלה."
+# navigator_plugin_services/services/openrc.py:237, navigator_plugin_services/services/runit.py:321
+"A setting made here wins over the script's own; restart {unit} for it to count." = "מה שמוגדר כאן גובר על הגדרות הסקריפט; הפעל מחדש את {unit} כדי שייכנס לתוקף."
+# navigator_plugin_services/services/openrc.py:241
+"The settings {path} makes:" = "ההגדרות ש-{path} קובע:"
+# navigator_plugin_services/services/runit.py:354
+"runit" = "runit"
+# navigator_plugin_services/services/runit.py:95
+"There is no sv: install runit" = "אין sv: התקן את runit"
+# navigator_plugin_services/services/runit.py:97
+"runit is not the system's service manager" = "runit אינו מנהל השירותים של המערכת"
+# navigator_plugin_services/services/runit.py:99, navigator_plugin_services/services/runit.py:230
+"runit has no service directory here" = "ל-runit אין כאן תיקיית שירותים"
+# navigator_plugin_services/services/runit.py:184
+"sv: access denied" = "sv: הגישה נדחתה"
+# navigator_plugin_services/services/runit.py:269, navigator_plugin_services/services/sysvinit.py:349
+"Start-up: {state}" = "אתחול: {state}"
+# navigator_plugin_services/services/runit.py:248
+"{unit} is not enabled: enable it first" = "{unit} אינו מאופשר: אפשר אותו תחילה"
+# navigator_plugin_services/services/runit.py:271
+"Defined in {path}" = "מוגדר ב-{path}"
+# navigator_plugin_services/services/runit.py:325, navigator_plugin_services/services/systemd.py:241
+"{path} as it is:" = "{path} כפי שהוא:"
+# navigator_plugin_services/services/runit.py:338
+"{unit} has no service directory" = "ל-{unit} אין תיקיית שירות"
+# navigator_plugin_services/services/runit.py:346
+"{unit} reads no settings file, so its run script is edited: an update of its package may replace it." = "{unit} אינו קורא קובץ הגדרות, ולכן נערך סקריפט ה-run שלו: עדכון של החבילה עלול להחליף אותו."
+# navigator_plugin_services/services/runit.py:235
+"{unit} is not defined in {path}" = "{unit} אינו מוגדר ב-{path}"
+# navigator_plugin_services/services/runit.py:244
+"{path} is not a link Navigator removes" = "{path} אינו קישור ש-Navigator מסיר"
+# navigator_plugin_services/services/runit.py:274
+"Logs to {path}" = "כותב יומן ל-{path}"
+# navigator_plugin_services/services/systemd.py:286
+"systemd" = "systemd"
+# navigator_plugin_services/services/systemd.py:65
+"There is no systemctl: install systemd" = "אין systemctl: התקן את systemd"
+# navigator_plugin_services/services/systemd.py:67
+"systemd is not the system's service manager" = "systemd אינו מנהל השירותים של המערכת"
+# navigator_plugin_services/services/systemd.py:159
+"Not something Navigator does to a unit" = "Navigator אינו עושה זאת ליחידה"
+# navigator_plugin_services/services/systemd.py:168, navigator_plugin_services/services/systemd.py:205
+"Not a unit's name" = "זה אינו שם של יחידה"
+# navigator_plugin_services/services/systemd.py:238
+"A list setting such as ExecStart= is emptied first by a line of its own, ExecStart= alone." = "הגדרת רשימה כמו ExecStart= מרוקנת תחילה בשורה משלה, ExecStart= לבדה."
+# navigator_plugin_services/services/systemd.py:207
+"{unit} is masked: unmask it first" = "{unit} ממוסכת: הסר תחילה את המיסוך"
+# navigator_plugin_services/services/systemd.py:213
+"{unit} has no unit file to edit" = "ל-{unit} אין קובץ יחידה לעריכה"
+# navigator_plugin_services/services/systemd.py:237
+"Override for {unit}: what is set here wins over {path}." = "דריסה עבור {unit}: מה שמוגדר כאן גובר על {path}."
+# navigator_plugin_services/services/sysvinit.py:402
+"SysVinit" = "SysVinit"
+# navigator_plugin_services/services/sysvinit.py:118
+"There is no /etc/init.d" = "אין /etc/init.d"
+# navigator_plugin_services/services/sysvinit.py:120
+"SysVinit is not the system's service manager" = "SysVinit אינו מנהל השירותים של המערכת"
+# navigator_plugin_services/services/sysvinit.py:337, navigator_plugin_services/services/sysvinit.py:386
+"Not a service's script" = "זה אינו סקריפט של שירות"
+# navigator_plugin_services/services/sysvinit.py:348
+"{path} has no status action" = "ל-{path} אין פעולת status"
+# navigator_plugin_services/services/sysvinit.py:393
+"{unit} reads no settings file, so its script is edited: an update of its package may replace it or ask about it." = "{unit} אינו קורא קובץ הגדרות, ולכן נערך הסקריפט שלו: עדכון של החבילה עלול להחליף אותו או לשאול עליו."
+# navigator_plugin_services/settings_page/settings_page.py:16
+"Automatic (the one running)" = "אוטומטי (זה שפועל)"
+# navigator_plugin_services/settings_page/settings_page.py:32
+"{doc} -- used from the next time Services opens" = "{doc} -- בתוקף מהפעם הבאה שהשירותים נפתחים"

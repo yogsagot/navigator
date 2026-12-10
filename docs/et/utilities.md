@@ -1,54 +1,5 @@
 # Tööriistad
 
-## Protsesside loend
-
-*Tööriistad > Protsesside loend* näitab töötavaid protsesse.
-
-![Akna Protsesside loend: kaheksa protsessi koos kasutaja, oleku, protsessori osa, mälu ja käsuga](shots/process-list.svg)
-
-| Klahv | Mida see teeb |
-|---|---|
-| Tippimine, `F4` | Filtreerib loendi protsessideks, mille käsk, nimi, kasutaja või number sisaldab teksti; `Esc` tühjendab |
-| `Ctrl+T` | Näitab protsesse vanemate ja laste puuna |
-| `Ctrl+H` | Näitab ainult teie enda protsesse |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Sorteerib numbri, kasutaja, oleku, protsessorikoormuse, mälu ja käsu järgi |
-| `Left`, `Right` | Kerib pikki käske |
-| `F3` | Näitab protsessi üksikasju |
-| `F7` | Saadab teie valitud signaali |
-| `F8`, `Del` | Lõpetab protsessi pärast küsimist |
-| `Ctrl+R` | Loeb loendi uuesti |
-
-Klõps veeru pealkirjal sorteerib selle järgi. Kui signaal lükatakse õiguste puudumise tõttu tagasi, pakutakse
-selle saatmist rootina.
-
-## Teenused
-
-*Tööriistad > Teenused* loetleb süsteemi teenused ja juhib neid systemd, OpenRC, runit või SysVinit kaudu.
-
-![Aken Teenused: seitse üksust koos oleku ja sellega, kas need käivituvad algkäivitusel](shots/services.svg)
-
-| Klahv | Mida see teeb |
-|---|---|
-| `Enter` | Näitab teenuse üksikasju |
-| `F3` | Näitab selle logi ja jälgib seda |
-| `F4` | Muudab selle seadistust |
-| `F5`, `F6`, `F7` | Käivitab, taaskäivitab, laeb uuesti |
-| `F8`, `Del` | Peatab pärast küsimist |
-| `Ctrl+E`, `Ctrl+D` | Lubab ja keelab algkäivitusel käivitumise |
-| `Ctrl+U` | Näitab teie enda teenuseid |
-| `Ctrl+A` | Näitab igat tüüpi üksusi |
-| `Ctrl+S` | Filtreerib loendit |
-| `Ctrl+R` | Loeb loendi uuesti |
-
-Süsteemiteenuse muutmine vajab tavaliselt rooti õigusi, mida teile pakutakse.
-
-## Süsteemimonitor
-
-*Tööriistad > Süsteemimonitor* näitab iga protsessori koormust, kasutatavat mälu ja swapi ning temperatuure ja
-ventilaatorite kiirusi, mida masin teatab.
-
-![Aken Süsteemimonitor: tulp iga protsessori, mälu ja swapi kohta ning kaks temperatuuri](shots/system-monitor.svg)
-
 ## Keskkonna muutmine
 
 *Tööriistad > Muuda keskkonda* näitab keskkonnamuutujaid, mis antakse Navigatorist käivitatud programmidele, ja

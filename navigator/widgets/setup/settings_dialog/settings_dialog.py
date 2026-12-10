@@ -33,7 +33,6 @@ PAGES: dict[str, tuple[str, ...]] = {
     "column_defaults": ("column_defaults",),
     "highlight_groups": ("highlight_groups",),
     "remote": ("remote", "system"),
-    "tools": ("processes", "services", "monitor"),
 }
 
 #: The dialog's width with its tabs down the left.

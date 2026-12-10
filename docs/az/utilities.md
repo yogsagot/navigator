@@ -1,55 +1,5 @@
 # Utilitlər
 
-## Proses siyahısı
-
-*Utilitlər > Proses siyahısı* işləyən prosesləri göstərir.
-
-![Proses siyahısı pəncərəsi: səkkiz proses, onların istifadəçisi, vəziyyəti, CPU payı, yaddaşı və əmri](shots/process-list.svg)
-
-| Düymə | Nə edir |
-|---|---|
-| Yazı, `F4` | Siyahını əmri, adı, istifadəçisi və ya nömrəsi mətni ehtiva edən proseslərə süzür; `Esc` təmizləyir |
-| `Ctrl+T` | Prosesləri valideyn və uşaq ağacı kimi göstərir |
-| `Ctrl+H` | Yalnız öz proseslərinizi göstərir |
-| `Ctrl+P`, `Ctrl+U`, `Ctrl+E`, `Ctrl+L`, `Ctrl+Z`, `Ctrl+N` | Nömrə, istifadəçi, vəziyyət, CPU yükü, yaddaş, əmr üzrə sıralayır |
-| `Left`, `Right` | Uzun əmrləri sürüşdürür |
-| `F3` | Prosesin təfsilatlarını göstərir |
-| `F7` | Seçdiyiniz siqnalı göndərir |
-| `F8`, `Del` | Prosesi soruşduqdan sonra bitirir |
-| `Ctrl+R` | Siyahını yenidən oxuyur |
-
-Sütunun başlığına klik onu üzrə sıralayır. Siqnal icazə çatmadığından rədd edildikdə, onu root kimi göndərmək
-təklif olunur.
-
-## Xidmətlər
-
-*Utilitlər > Xidmətlər* sistemin xidmətlərini systemd, OpenRC, runit və ya SysVinit vasitəsilə siyahılayır və
-idarə edir.
-
-![Xidmətlər pəncərəsi: yeddi unit, onların vəziyyəti və açılışda başlayıb-başlamadığı](shots/services.svg)
-
-| Düymə | Nə edir |
-|---|---|
-| `Enter` | Xidmətin təfsilatlarını göstərir |
-| `F3` | Jurnalını göstərir və izləyir |
-| `F4` | Konfiqurasiyasını redaktə edir |
-| `F5`, `F6`, `F7` | Başladır, yenidən başladır, yenidən yükləyir |
-| `F8`, `Del` | Soruşduqdan sonra dayandırır |
-| `Ctrl+E`, `Ctrl+D` | Açılışda başlamağı qoşur və söndürür |
-| `Ctrl+U` | Öz xidmətlərinizi göstərir |
-| `Ctrl+A` | Hər növ unit-i göstərir |
-| `Ctrl+S` | Siyahını süzür |
-| `Ctrl+R` | Siyahını yenidən oxuyur |
-
-Sistem xidmətini dəyişmək adətən root tələb edir; bu, sizə təklif olunur.
-
-## Sistem monitoru
-
-*Utilitlər > Sistem monitoru* hər prosessorun yükünü, istifadə olunan yaddaşı və swap-ı, həmçinin maşının
-bildirdiyi temperaturları və ventilyator sürətlərini göstərir.
-
-![Sistem monitoru pəncərəsi: hər prosessor, yaddaş və swap üçün zolaq və iki temperatur](shots/system-monitor.svg)
-
 ## Mühitin redaktəsi
 
 *Utilitlər > Mühiti redaktə et* Navigator-dan başladılan proqramlara verilən mühit dəyişənlərini göstərir və

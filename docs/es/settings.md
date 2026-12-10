@@ -243,11 +243,3 @@ en el editor se establece en `highlight.ini` ([Resaltado de sintaxis](editor.md#
 - *Opciones ssh*: palabras que se añaden al comando `ssh` de cada shell remoto.
 - *Notificar cuando una operación larga termine desatendida*: cómo se avisa al escritorio de que ha terminado una
   operación larga mientras el terminal estaba en segundo plano.
-
-## Herramientas
-
-![El cuadro Ajustes en su página Herramientas: los archivos de identidad de age, y cada cuánto leen la lista de procesos, los servicios y el monitor del sistema](shots/settings-tools.svg)
-
-- *Procesos: leer cada*, *Servicios: leer cada*, *Monitor: leer cada*: cada cuánto se actualizan esas ventanas.
-- *Gestor de servicios*: con qué gestor de servicios habla la ventana Servicios.
-- *Líneas del journal en F3*: qué parte del registro de un servicio muestra `F3` al abrirlo.

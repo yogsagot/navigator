@@ -1,0 +1,200 @@
+[meta]
+name = "नेपाली"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "प्रणाली मनिटर"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "CPU"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "मेमोरी"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "सेन्सर"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "मनिटर(~N~)"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "प्रोसेसर, मेमोरी र सेन्सर"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "फेरि पढ्नुहोस्(~R~)"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "प्रक्रिया सूची"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "फिल्टर(~F~)"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "आदेश, नाम, प्रयोगकर्ता वा PID मा यो भएका प्रक्रिया मात्र देखाउनुहोस्"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "फिल्टर खाली"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "मेरा मात्र(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "तपाईंका आफ्नै प्रक्रिया मात्र"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "रूख(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "हरेक प्रक्रिया अभिभावकमुनि"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "सिग्नल(~S~)"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "मेटाउ(~K~)"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "विवरण(~D~)"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "प्रक्रियाहरू(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "चलिरहेका प्रक्रिया क्रमबद्ध, खोज्ने र सिग्नल पठाउने"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "PID अनुसार क्रम(~P~)"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "प्रयोगकर्ताअनुसार क्रम(~U~)"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "स्थितिअनुसार क्रम(~T~)"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "CPU भारअनुसार क्रम(~L~)"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "मेमोरीअनुसार क्रम(~M~)"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "आदेशअनुसार क्रम(~N~)"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "रूख(~E~)"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "मेरा मात्र(~I~)"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "आदेश, नाम, प्रयोगकर्ता वा PID मा टाइप गरिएको भएका प्रक्रिया मात्र देखाउनुहोस्"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "विवरण(~D~)..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "सिग्नल(~S~)..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "मार्नुहोस्(~K~)..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "प्रक्रिया सूची पढ्छ, हरेक(~P~)"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "सेकेन्ड (0: Ctrl+R मा मात्र)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "प्रणाली मनिटर पढ्छ, हरेक(~Y~)"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "प्रोसेसर पढ्ने /proc/stat छैन"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "प्रक्रिया पढ्ने /proc छैन"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "प्रक्रिया सूचीका पङ्क्ति"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "प्रक्रिया सूची(~P~)"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "चलिरहेका प्रक्रिया: क्रमबद्ध, एउटा हेर्ने, सिग्नल पठाउने"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "प्रणाली मनिटर(~N~)"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "हरेक प्रोसेसरको भार, मेमोरी र तापक्रम सेन्सर, प्रत्यक्ष पढिएको"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "प्रक्रियाहरू"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "प्रयोग."
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "स्थिति"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "आदेश"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "रूख"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "मेरा"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "फिल्टर"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "सिग्नल"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "मार"
+# navigator_plugin_processes/commands.py:110
+"Details" = "विवरण"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "भर्चुअल"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "स्वाप"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{total} मध्ये {used}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "सबै"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "आफ्नो चरम तापक्रममा वा माथि"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "आफ्नो उच्च तापक्रममा वा माथि"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "प्रयोगमा: जम्माबाट स्वाप नगरी अझै पाउन सकिने घटाएर"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "प्रोग्रामहरूलाई वाचा गरिएको (Committed_AS), कर्नेलले दिने (CommitLimit) मध्ये; मेमोरी overcommit हुँदा 100% नाघ्न सक्छ"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "प्रयोगमा स्वाप"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} RPM"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "उच्च {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "चरम {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "छैन"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "CPU %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "स्थिति {state}, {threads} थ्रेड"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} प्रक्रिया, {mine} तपाईंका", "{count} प्रक्रिया, {mine} तपाईंका"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["{count} मध्ये {shown} प्रक्रिया फिल्टरसँग मिल्छ", "{count} मध्ये {shown} प्रक्रिया फिल्टरसँग मिल्छन्"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "कर्सर कुनै प्रक्रियामा छैन"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "Navigator ले त्यो प्रक्रियालाई सिग्नल पठाउँदैन"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "प्रक्रिया {pid} ({name}) लाई बन्द हुन भन्ने?"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "सिग्नल {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "प्रक्रिया {pid} ({name}) लाई सिग्नल पठाउन सकिएन: {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "प्रक्रिया {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "चलिरहेको"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "सुतिरहेको"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "डिस्क पर्खिरहेको"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "जोम्बी"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "रोकिएको"
+# navigator_plugin_processes/processes.py:55
+"traced" = "ट्रेस गरिएको"
+# navigator_plugin_processes/processes.py:55
+"dead" = "मृत"
+# navigator_plugin_processes/processes.py:55
+"idle" = "निष्क्रिय"
+# navigator_plugin_processes/processes.py:55
+"parked" = "पार्क गरिएको"
+# navigator_plugin_processes/processes.py:56
+"paging" = "पेजिङ"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "प्रक्रिया सकियो"
+# navigator_plugin_processes/processes.py:404
+"Process" = "Process"
+# navigator_plugin_processes/processes.py:405
+"Name" = "नाम"
+# navigator_plugin_processes/processes.py:407
+"Program" = "प्रोग्राम"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "अभिभावक"
+# navigator_plugin_processes/processes.py:412
+"Started" = "सुरु"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "थ्रेड"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "Nice"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "रेसिडेन्ट"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "खुला फाइल"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "वातावरण"

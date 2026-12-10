@@ -1,0 +1,200 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_processes/monitor_window/monitor_window.nml:30, navigator_plugin_processes/__init__.py:64, navigator_plugin_processes/commands.py:31
+"System monitor" = "مراقب النظام"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:58, navigator_plugin_processes/commands.py:55
+"CPU" = "المعالج"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:75, navigator_plugin_processes/commands.py:61, navigator_plugin_processes/monitor_meters/monitor_meters.py:95 ...
+"Memory" = "الذاكرة"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:93
+"Sensors" = "المستشعرات"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:105
+"Mo~n~itor" = "~م~راقب"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:107
+"The processors, the memory and the sensors" = "المعالجات والذاكرة والمستشعرات"
+# navigator_plugin_processes/monitor_window/monitor_window.nml:108, navigator_plugin_processes/process_window/process_window.nml:226, navigator_plugin_processes/process_window/process_window.py:420
+"~R~e-read" = "~إ~عادة القراءة"
+# navigator_plugin_processes/process_window/process_window.nml:50, navigator_plugin_processes/__init__.py:62, navigator_plugin_processes/process_window/process_window.py:403
+"Process list" = "قائمة العمليات"
+# navigator_plugin_processes/process_window/process_window.nml:96, navigator_plugin_processes/process_window/process_window.nml:239, navigator_plugin_processes/process_window/process_window.py:424
+"~F~ilter" = "تصف~ي~ة"
+# navigator_plugin_processes/process_window/process_window.nml:107
+"Show only the processes whose command, name, user or PID holds this" = "اعرض فقط العمليات التي يحتوي أمرها أو اسمها أو مستخدمها أو PID الخاص بها على هذا النص"
+# navigator_plugin_processes/process_window/process_window.nml:120
+"Clear the filter" = "امسح التصفية"
+# navigator_plugin_processes/process_window/process_window.nml:163
+"~M~ine only" = "عملياتي ~ف~قط"
+# navigator_plugin_processes/process_window/process_window.nml:164, navigator_plugin_processes/process_window/process_window.nml:238
+"Only your own processes" = "عملياتك فقط"
+# navigator_plugin_processes/process_window/process_window.nml:173
+"~T~ree" = "~ش~جرة"
+# navigator_plugin_processes/process_window/process_window.nml:174, navigator_plugin_processes/process_window/process_window.nml:236
+"Each process under its parent" = "كل عملية تحت أصلها"
+# navigator_plugin_processes/process_window/process_window.nml:178
+"~S~ignal" = "إشا~ر~ة"
+# navigator_plugin_processes/process_window/process_window.nml:189
+"~K~ill" = "~ح~ذف"
+# navigator_plugin_processes/process_window/process_window.nml:200
+"~D~etails" = "تفا~ص~يل"
+# navigator_plugin_processes/process_window/process_window.nml:223
+"~P~rocesses" = "~ع~مليات"
+# navigator_plugin_processes/process_window/process_window.nml:225
+"Sort, search and signal the running processes" = "فرز العمليات الجارية والبحث فيها وإرسال الإشارات إليها"
+# navigator_plugin_processes/process_window/process_window.nml:228
+"Sort by ~P~ID" = "فرز حسب ~P~ID"
+# navigator_plugin_processes/process_window/process_window.nml:229
+"Sort by ~u~ser" = "فرز حسب ال~م~ستخدم"
+# navigator_plugin_processes/process_window/process_window.nml:230
+"Sort by s~t~ate" = "فرز حسب ال~ح~الة"
+# navigator_plugin_processes/process_window/process_window.nml:231
+"Sort by CPU ~l~oad" = "فرز حسب ~ت~حميل المعالج"
+# navigator_plugin_processes/process_window/process_window.nml:232
+"Sort by ~m~emory" = "فرز حسب ال~ذ~اكرة"
+# navigator_plugin_processes/process_window/process_window.nml:233
+"Sort by comma~n~d" = "فرز حسب ال~أ~مر"
+# navigator_plugin_processes/process_window/process_window.nml:235, navigator_plugin_processes/process_window/process_window.py:422
+"Tr~e~e" = "~ش~جرة"
+# navigator_plugin_processes/process_window/process_window.nml:237, navigator_plugin_processes/process_window/process_window.py:423
+"M~i~ne only" = "عملياتي ~ف~قط"
+# navigator_plugin_processes/process_window/process_window.nml:240
+"Show only the processes whose command, name, user or PID holds what is typed" = "اعرض فقط العمليات التي يحتوي أمرها أو اسمها أو مستخدمها أو PID الخاص بها على ما تمت كتابته"
+# navigator_plugin_processes/process_window/process_window.nml:242, navigator_plugin_processes/process_window/process_window.py:426
+"~D~etails..." = "تفا~ص~يل..."
+# navigator_plugin_processes/process_window/process_window.nml:243, navigator_plugin_processes/process_window/process_window.py:427
+"~S~ignal..." = "إشا~ر~ة..."
+# navigator_plugin_processes/process_window/process_window.nml:244, navigator_plugin_processes/process_window/process_window.py:428
+"~K~ill..." = "إ~ن~هاء..."
+# navigator_plugin_processes/settings_page/settings_page.nml:22
+"~P~rocess list reads every" = "~ق~ائمة العمليات تُقرأ كل"
+# navigator_plugin_processes/settings_page/settings_page.nml:33, navigator_plugin_processes/settings_page/settings_page.nml:52
+"seconds (0: on Ctrl+R alone)" = "ثانية (0: بـ Ctrl+R فقط)"
+# navigator_plugin_processes/settings_page/settings_page.nml:41
+"S~y~stem monitor reads every" = "~ر~اقب النظام يُقرأ كل"
+# navigator_plugin_processes/__init__.py:31
+"There is no /proc/stat to read the processors from" = "لا يوجد /proc/stat لقراءة المعالجات منه"
+# navigator_plugin_processes/__init__.py:28
+"There is no /proc to read processes from" = "لا يوجد /proc لقراءة العمليات منه"
+# navigator_plugin_processes/__init__.py:63
+"Process list rows" = "صفوف قائمة العمليات"
+# navigator_plugin_processes/__init__.py:71
+"~P~rocess list" = "قائمة ا~ل~عمليات"
+# navigator_plugin_processes/__init__.py:72
+"The running processes: sort them, see one, send it a signal" = "العمليات الجارية: فرزها، عرض إحداها، إرسال إشارة إليها"
+# navigator_plugin_processes/__init__.py:73
+"System mo~n~itor" = "مراقب الن~ظ~ام"
+# navigator_plugin_processes/__init__.py:74
+"Each processor's load, the memory and the temperature sensors, read live" = "حمل كل معالج والذاكرة ومستشعرات الحرارة، تُقرأ مباشرة"
+# navigator_plugin_processes/commands.py:19, navigator_plugin_processes/settings.py:16
+"Processes" = "العمليات"
+# navigator_plugin_processes/commands.py:37, navigator_plugin_processes/process_list.py:78
+"PID" = "PID"
+# navigator_plugin_processes/commands.py:43, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:409
+"User" = "مستخدم"
+# navigator_plugin_processes/commands.py:49, navigator_plugin_processes/processes.py:410
+"State" = "الحالة"
+# navigator_plugin_processes/commands.py:67, navigator_plugin_processes/process_list.py:78, navigator_plugin_processes/processes.py:406
+"Command" = "الأمر"
+# navigator_plugin_processes/commands.py:73
+"Tree" = "شجرة"
+# navigator_plugin_processes/commands.py:79
+"Mine" = "عملياتي"
+# navigator_plugin_processes/commands.py:85
+"Filter" = "مرشح"
+# navigator_plugin_processes/commands.py:91
+"Signal" = "إشارة"
+# navigator_plugin_processes/commands.py:97, navigator_plugin_processes/process_window/process_window.py:326
+"Kill" = "إنهاء"
+# navigator_plugin_processes/commands.py:110
+"Details" = "التفاصيل"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95, navigator_plugin_processes/processes.py:416
+"Virtual" = "الافتراضية"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:95
+"Swap" = "التبديل"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:235, navigator_plugin_processes/monitor_meters/monitor_meters.py:101
+"{used} of {total}" = "{used} من {total}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:56, navigator_plugin_processes/monitor_meters/monitor_meters.py:202
+"All" = "الكل"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:365
+"At or past its critical temperature" = "بلغ درجة حرارته الحرجة أو تجاوزها"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:367
+"At or past its high temperature" = "بلغ درجة حرارته العالية أو تجاوزها"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:251
+"In use: all of it less what can still be had without swapping" = "المستخدمة: الكل ناقص ما يمكن الحصول عليه دون تبديل"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:252
+"Promised to the programs (Committed_AS) of what the kernel allows (CommitLimit); it can pass 100% when memory is overcommitted" = "ما وُعدت به البرامج (Committed_AS) مما تسمح به النواة (CommitLimit)؛ قد يتجاوز 100% عند الإفراط في الالتزام بالذاكرة"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:254
+"Swap in use" = "التبديل المستخدم"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:305
+"{rpm} RPM" = "{rpm} د/د"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:308
+"high {degrees}" = "عالية {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:310
+"critical {degrees}" = "حرجة {degrees}"
+# navigator_plugin_processes/monitor_meters/monitor_meters.py:240
+"none" = "لا يوجد"
+# navigator_plugin_processes/process_list.py:78
+"S" = "S"
+# navigator_plugin_processes/process_list.py:78
+"CPU %" = "المعالج %"
+# navigator_plugin_processes/process_list.py:142
+"State {state}, {threads} threads" = "الحالة {state}، الخيوط {threads}"
+# navigator_plugin_processes/process_window/process_window.py:199
+"{count} process, {mine} yours" = ["{count} عملية، {mine} لك", "عملية واحدة، {mine} لك", "عمليتان، {mine} لك", "{count} عمليات، {mine} لك", "{count} عملية، {mine} لك", "{count} عملية، {mine} لك"]
+# navigator_plugin_processes/process_window/process_window.py:202
+"{shown} of {count} process match the filter" = ["تطابق التصفية {shown} من {count} عملية", "تطابق التصفية {shown} من {count} عملية", "تطابق التصفية {shown} من {count} عمليتين", "تطابق التصفية {shown} من {count} عمليات", "تطابق التصفية {shown} من {count} عملية", "تطابق التصفية {shown} من {count} عملية"]
+# navigator_plugin_processes/process_window/process_window.py:273
+"The cursor is on no process" = "المؤشر ليس على عملية"
+# navigator_plugin_processes/process_window/process_window.py:275, navigator_plugin_processes/processes.py:449
+"Navigator does not signal that process" = "لا يرسل Navigator إشارات إلى هذه العملية"
+# navigator_plugin_processes/process_window/process_window.py:325
+"Ask process {pid} ({name}) to end?" = "هل تطلب من العملية {pid} ({name}) أن تنتهي؟"
+# navigator_plugin_processes/process_window/process_window.py:352
+"Signal {pid}" = "إشارة {pid}"
+# navigator_plugin_processes/process_window/process_window.py:385
+"Cannot signal process {pid} ({name}): {error}" = "تعذر إرسال إشارة إلى العملية {pid} ({name}): {error}"
+# navigator_plugin_processes/process_window/process_window.py:310
+"Process {pid}" = "العملية {pid}"
+# navigator_plugin_processes/processes.py:54
+"running" = "تعمل"
+# navigator_plugin_processes/processes.py:54
+"sleeping" = "نائمة"
+# navigator_plugin_processes/processes.py:54
+"waiting for disk" = "تنتظر القرص"
+# navigator_plugin_processes/processes.py:54
+"zombie" = "زومبي"
+# navigator_plugin_processes/processes.py:55
+"stopped" = "متوقفة"
+# navigator_plugin_processes/processes.py:55
+"traced" = "متتبَّعة"
+# navigator_plugin_processes/processes.py:55
+"dead" = "ميتة"
+# navigator_plugin_processes/processes.py:55
+"idle" = "خاملة"
+# navigator_plugin_processes/processes.py:55
+"parked" = "مركونة"
+# navigator_plugin_processes/processes.py:56
+"paging" = "تبديل صفحات"
+# navigator_plugin_processes/processes.py:380, navigator_plugin_processes/processes.py:458
+"The process has ended" = "انتهت العملية"
+# navigator_plugin_processes/processes.py:404
+"Process" = "العملية"
+# navigator_plugin_processes/processes.py:405
+"Name" = "الاسم"
+# navigator_plugin_processes/processes.py:407
+"Program" = "البرنامج"
+# navigator_plugin_processes/processes.py:411
+"Parent" = "الأصل"
+# navigator_plugin_processes/processes.py:412
+"Started" = "بدأت"
+# navigator_plugin_processes/processes.py:413
+"Threads" = "الخيوط"
+# navigator_plugin_processes/processes.py:414
+"Nice" = "الأولوية"
+# navigator_plugin_processes/processes.py:415
+"Resident" = "المقيمة"
+# navigator_plugin_processes/processes.py:417
+"Open files" = "الملفات المفتوحة"
+# navigator_plugin_processes/processes.py:418
+"Environment" = "البيئة"

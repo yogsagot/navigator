@@ -67,7 +67,7 @@ Navigator ile çalışma:
 Araçlar:
 
 - [Hesap makinesi](calculator.md): dört yüzü, ifadeler ve tuşlar
-- [Araçlar](utilities.md): süreç listesi, hizmetler, sistem monitörü, ortam, sistem bilgisi, takvim, karakter
+- [Araçlar](utilities.md): ortam, sistem bilgisi, takvim, karakter
   tablosu, SmartPad, sistem menüsü
 - [Oyun](game.md): tuşları, En İyi 10, ayarları
 
