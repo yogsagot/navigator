@@ -2444,10 +2444,6 @@ direction = "rtl"
 "~U~nmount image" = "~پ~یاده کردن تصویر"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "تصویر دیسکی که پنل در آن است، یا زیر مکان‌نما: پیاده و جدا می‌شود"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "اندازه پوشه‌~ه~ا"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "آنچه زیر پوشه پنل جا می‌گیرد، بزرگ‌ترین نخست"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "سطل ~ز~باله"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2816,26 +2812,10 @@ direction = "rtl"
 "~I~nsert" = "~د~رج"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~ک~پی"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "اندازه پوشه‌ها"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "اندازه ~ظ~اهری"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "بایت‌هایی که فایل‌ها دارند، نه جایی که روی دیسک می‌گیرند"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~ر~فتن"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~ا~ندازه‌ها"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "مرتب‌سازی، خواندن دوباره و پاک کردن فهرست اندازه پوشه‌ها"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "بر پایه ~ا~ندازه"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "بر پایه ~م~دخل‌ها"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "رفتن به ~پ~وشه"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~ح~ذف..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "حجم‌ها"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5499,12 +5479,6 @@ direction = "rtl"
 "Unmount" = "پیاده"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "بیرون"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "مدخل‌ها"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "ظاهری"
-# navigator/widgets/shell/commands.py:263
-"Go" = "برو"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "فرایندها"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5891,32 +5865,6 @@ direction = "rtl"
 "Nothing found" = "چیزی یافت نشد"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} از {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "سهم"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "روی سیستم فایل دیگر: شمرده نشد"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "خوانده نشد"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "پیوند سختی که با نام دیگری شمرده شده"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "پیوند نمادین، به‌عنوان خودش شمرده شده"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "استفاده"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} بایت، {used} بایت روی دیسک"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} مدخل زیر آن"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "خواندن {path} - {count} مدخل، {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} در {count} مدخل"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "مکان‌نما روی هیچ مدخلی نیست"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "هیچ مدیر فایلی باز نیست"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "منتظر خوانده شدن پوشه بمانید"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "آزاد %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6479,8 +6427,6 @@ direction = "rtl"
 "Tree window" = "پنجره درخت"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "پنجره حجم‌ها"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "پنجره اندازه پوشه‌ها"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "ردیف‌های فهرست فرایندها"
 # navigator/lib/config/keybindings.py

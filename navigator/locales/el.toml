@@ -2443,10 +2443,6 @@ flag = "GR"
 "~U~nmount image" = "~Α~ποπροσάρτηση εικόνας"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Η εικόνα δίσκου όπου βρίσκεται το πλαίσιο, ή στον δρομέα του: αποπροσαρτημένη και αποσυνδεδεμένη"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Μεγέθη ~κ~αταλόγων"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Τι καταλαμβάνει χώρο κάτω από τον κατάλογο του πλαισίου, τα μεγαλύτερα πρώτα"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Κάδ~ο~ς"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "GR"
 "~I~nsert" = "~Ε~ισαγωγή"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Α~ν~τιγραφή"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Μεγέθη καταλόγων"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~Φ~αινόμενο μέγεθος"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Τα byte που περιέχουν τα αρχεία αντί για τον χώρο που πιάνουν στον δίσκο"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~Μ~ετάβαση"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "Μ~ε~γέθη"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Ταξινόμηση, νέα ανάγνωση και διαγραφή όσων απαριθμούν τα μεγέθη καταλόγων"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Ταξινόμηση κατά ~μ~έγεθος"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Ταξινόμηση κατά ~ε~γγραφές"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Μετάβαση ~σ~τον κατάλογο"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~Δ~ιαγραφή..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Τόμοι"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "GR"
 "Unmount" = "Αποπρ"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Εξαγωγή"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Εγγραφές"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Φαινόμ."
-# navigator/widgets/shell/commands.py:263
-"Go" = "Μετάβ"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Διεργασίες"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "GR"
 "Nothing found" = "Δεν βρέθηκε τίποτα"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} από {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Μερίδιο"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Σε άλλο σύστημα αρχείων: δεν μετράται"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Δεν διαβάστηκε"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Σκληρός σύνδεσμος, ήδη μετρημένος με άλλο όνομα"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Συμβολικός σύνδεσμος, μετράται ως ο εαυτός του"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Χρήση"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte στον δίσκο"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} εγγραφές από κάτω"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Ανάγνωση {path} - {count} εγγραφές, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} σε {count} εγγραφές"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Ο δρομέας δεν είναι σε καμία εγγραφή"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Κανένας διαχειριστής αρχείων δεν είναι ανοιχτός"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Περιμένετε να διαβαστεί ο κατάλογος"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Ελεύθ. %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "GR"
 "Tree window" = "Παράθυρο δέντρου"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Παράθυρο τόμων"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Παράθυρο μεγεθών καταλόγων"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Γραμμές λίστας διεργασιών"
 # navigator/lib/config/keybindings.py

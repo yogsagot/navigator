@@ -36,19 +36,3 @@ bendilinn á möppu í trénu sýnir þá möppu í spjaldinu. Ef *Sjálfvirk m�
 *Diskur > Möpputré* opnar tréð í sérstökum glugga á skjáborðinu, sem helst opinn meðan þú vinnur annars staðar.
 `Enter` á möppu sendir virka spjald virka skráastjórans þangað. Glugginn hefur sína eigin valmynd, *Tré*, með
 *Endurlesa* (`Ctrl+R`), *Hraðleit* (`Ctrl+S`) og *Loka*; `Esc` lokar honum líka.
-
-## Möppustærðir
-
-*Diskur > Möppustærðir* mælir möppu virka spjaldsins og telur upp það sem í henni er eftir stærð, svo þú sjáir hvað
-tekur plássið.
-
-![Glugginn Möppustærðir: stærð hverrar færslu, hlutdeild hennar sem stika og hversu margar færslur hún geymir, þær stærstu fyrst](shots/directory-sizes.svg)
-
-| Lykill | Hvað hann gerir |
-|---|---|
-| `Enter`, `Right` | Fara inn í möppu |
-| `Backspace`, `Left` | Fara út aftur |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Raða eftir nafni, stærð, fjölda færslna; aftur snýr við |
-| `Ctrl+A` | Skipta milli stærðar innihaldsins og plásssins sem er tekið á disknum |
-| `F8`, `Del` | Eyða, eins og í spjaldi |
-| `Ctrl+R` | Mæla aftur |

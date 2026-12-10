@@ -33,3 +33,14 @@ def test_every_help_scene_has_both_files_and_they_are_the_same_size():
         height = len(rows) * screenshot.CELL_H + 2 * screenshot.PAD
         svg = (shots / f"{name}.svg").read_text(encoding="utf-8")
         assert f'width="{width}" height="{height}"' in svg.splitlines()[0]
+
+
+def test_every_plugin_scene_has_both_files_in_its_plugin_s_help():
+    """A plugin's scenes (``plugins/ID/screenshots.py``) write into its own package's ``docs/en/shots/``,
+    not Navigator's -- the dirsizes plugin's *directory-sizes* among them."""
+    assert "directory-sizes" in {scene.name for scene in screenshot.PLUGIN_SCENES}
+    assert not {scene.name for scene in screenshot.PLUGIN_SCENES} & {scene.name for scene in screenshot.SCENES}
+    for scene in screenshot.PLUGIN_SCENES:
+        shots = scene.plugin / "docs" / "en" / "shots"
+        assert (shots / f"{scene.name}.svg").is_file() and (shots / f"{scene.name}.ans").is_file(), scene.name
+        assert not (ROOT / "docs" / "en" / "shots" / f"{scene.name}.svg").exists()

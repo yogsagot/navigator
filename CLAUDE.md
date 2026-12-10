@@ -89,7 +89,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `s3` (Amazon S3 and compatible endpoints as `s3://`/`s3+http://`; boto3 -- Navigator's own drive until
   2026-12-10, its link manager the generic one read through a `sessions.LinkForm`), `containers` (Docker and
   Podman containers and Android devices over adb as `docker://`/`podman://`/`adb://`, each with a live link manager
-  and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`),
+  and a Remote shell; Navigator's own until 2026-12-10, on the base's `ExecDrive`), `dirsizes` (Disk > Directory
+  sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place),
   `mail` (`.eml`/`.mbox` as archives), `snapshots` (previous versions from snapper/Timeshift/ZFS/NetApp),
   `vcs` (hg/svn/jj status letters), `packages` (owning package column, `pkg://` drive),
   `pdftools` (merge, split, extract, rotate, encrypt PDFs), `music` (song tag columns, rename by and edit tags;
@@ -190,7 +191,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   directory, clock and console). The README's writes `docs/screenshot.svg` plus the text copy between the README's
   `<!-- screenshot:begin/end -->` markers; Help's are cropped and written twice, `docs/en/shots/NAME.svg` and `.ans`
   (`navigator-help` skill). `--check` exits 1 when any is stale (a test runs it with `--no-readme`, the README's
-  going stale with the version), `--only NAME` paints one, `--theme`/`--size`/`--language` pick how.
+  going stale with the version), `--only NAME` paints one, `--theme`/`--size`/`--language` pick how. A plugin's
+  scenes are `plugins/ID/screenshots.py`'s `scenes(tool)`, painted with that plugin loaded into its own
+  `navigator_plugin_ID/docs/CODE/shots/` (`--language` only where its Help has that language)
   The README links the SVG by absolute `raw.githubusercontent.com` URL because PyPI renders the same README
 - Regenerate a component's Python from its markup: **`./venv/bin/python -m navml build navkit navml navigator`** — both
   component packages, and navkit for `Application`'s `_surface.pyi` (below), and naming them is necessary because the no-argument form builds the installed `navml` package
@@ -316,7 +319,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `colours-themes-glyphs` | palconv and themes, palette pinning, glyph tiers, icons, file-type colours |
 | `console-command-line` | console/pyte/pty, subshell, Ctrl+O, the command line, completion, history, atuin |
 | `navigator-panels` | Manager and Panel: view modes, tagging, quick search, hidden files, hiding sides |
-| `navigator-trees` | TreeView, DirectoryTree, Alt+T, the tree window, Disk > Volumes, Disk > Directory sizes (ncdu-like) |
+| `navigator-trees` | TreeView, DirectoryTree, Alt+T, the tree window, Disk > Volumes (Directory sizes is the `dirsizes` plugin) |
 | `navigator-desktop` | Options > Save/Load desktop, `desktop_state`, Startup's *Autosave desktop* |
 | `navigator-user-menu` | F2's `menu.ini` user menu, its macros, running an item, `tempdir`/`system.temp_dir`; the `.ini` associations (Enter, F3/F4, Quick run) |
 | `navigator-processes` | Utilities > Process list (FAR's process panel, a departure): `/proc` model, CPU sampling, tree, signals and the root helper's `kill`, `[processes] refresh` |

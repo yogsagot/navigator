@@ -2443,10 +2443,6 @@ flag = "KR"
 "~U~nmount image" = "이미지 마운트 해제(~U~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "패널이 있는 디스크 이미지나 커서의 이미지: 마운트 해제하고 분리"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "디렉터리 크기(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "패널 디렉터리 아래 공간을 차지하는 것, 큰 것부터"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "휴지통(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "KR"
 "~I~nsert" = "삽입(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "복사(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "디렉터리 크기"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "겉보기 크기(~A~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "디스크 점유량이 아닌 파일의 바이트 수"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "이동(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "크기(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "디렉터리 크기 목록 정렬, 다시 읽기, 삭제"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "크기순(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "항목 수순(~E~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "디렉터리로 이동(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "삭제(~D~)..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "볼륨"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "KR"
 "Unmount" = "해제"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "꺼내기"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "항목"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "겉보기"
-# navigator/widgets/shell/commands.py:263
-"Go" = "이동"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "프로세스"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "KR"
 "Nothing found" = "찾은 것이 없습니다"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count} 중 {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "비율"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "다른 파일 시스템: 세지 않음"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "읽을 수 없었음"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "다른 이름으로 이미 센 하드 링크"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "심볼릭 링크, 그 자체로 셈"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "사용"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size}바이트, 디스크에서 {used}바이트"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "아래 항목 {count}개"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} 읽는 중 - 항목 {count}개, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: 항목 {count}개에 {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "커서가 항목 위에 없습니다"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "열린 파일 관리자가 없습니다"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "디렉터리를 다 읽을 때까지 기다리십시오"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "여유 %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "KR"
 "Tree window" = "트리 창"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "볼륨 창"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "디렉터리 크기 창"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "프로세스 목록 행"
 # navigator/lib/config/keybindings.py

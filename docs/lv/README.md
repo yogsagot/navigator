@@ -37,7 +37,7 @@ Faili un direktorijas:
   lietotni, drukāšana
 - [Arhīvi](archives.md): formāti, atvēršana, pārbaude, arhīva izveide un izvilkšana no tā
 - [Salīdzināšana](compare.md): direktorijas, sinhronizācijas logs, divi faili
-- [Direktoriju koki](trees.md): koks blakus panelim, direktorijas maiņa, koka logs, direktoriju izmēri
+- [Direktoriju koki](trees.md): koks blakus panelim, direktorijas maiņa, koka logs
 - [Vietas ārpus diska](drives.md): arhīvi, serveri, konteineri, sējumi, diska attēli, atkritne
 - [Darbs kā root](as-root.md): darīt to, kam jums trūkst atļaujas, un root piekļuve
 - [Savienojumi](connections.md): savienojumu pārvaldnieks, paroles, servera atslēgas, portu pārsūtīšana,

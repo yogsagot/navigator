@@ -2443,10 +2443,6 @@ flag = "AD"
 "~U~nmount image" = "Desmunta ~l~a imatge"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "La imatge de disc on és el plafó, o la del cursor: desmuntada i desconnectada"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "M~i~da dels directoris"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "El que ocupa l'espai sota el directori del plafó, el més gran primer"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~P~aperera"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "AD"
 "~I~nsert" = "~I~nsereix"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Co~p~ia"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Mida dels directoris"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Mida ~a~parent"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Els bytes que contenen els fitxers en lloc de l'espai que ocupen al disc"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~V~és"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~M~ides"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Ordena, torna a llegir i esborra el que llista la mida dels directoris"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Ordena per ~m~ida"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Ordena per ~e~ntrades"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~V~és al directori"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~S~uprimeix..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volums"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "AD"
 "Unmount" = "Desmunta"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Expulsa"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Entrades"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Aparent"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Vés"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Processos"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "AD"
 "Nothing found" = "No s'ha trobat res"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} de {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Part"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "En un altre sistema de fitxers: no comptat"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "No s'ha pogut llegir"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Un enllaç fort ja comptat amb un altre nom"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Un enllaç simbòlic, comptat com a ell mateix"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Usat"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bytes, {used} bytes al disc"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} entrades a sota"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "S'està llegint {path} - {count} entrades, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} en {count} entrades"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "El cursor no és en cap entrada"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "No hi ha cap gestor de fitxers obert"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Espereu que es llegeixi el directori"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% lliure"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "AD"
 "Tree window" = "Finestra de l'arbre"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Finestra de volums"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Finestra de mida dels directoris"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Files de la llista de processos"
 # navigator/lib/config/keybindings.py

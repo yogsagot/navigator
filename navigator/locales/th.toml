@@ -2443,10 +2443,6 @@ flag = "TH"
 "~U~nmount image" = "ถอดอิมเมจ(~U~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "อิมเมจดิสก์ที่พาเนลอยู่ หรือที่เคอร์เซอร์: ถอดและแยกออก"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "ขนาดไดเรกทอรี(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "สิ่งที่ใช้พื้นที่ใต้ไดเรกทอรีของพาเนล ใหญ่สุดก่อน"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "ถังขยะ(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "TH"
 "~I~nsert" = "แทรก(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "คัดลอก(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "ขนาดไดเรกทอรี"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "ขนาดปรากฏ(~A~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "ไบต์ที่ไฟล์เก็บ แทนพื้นที่ที่ใช้บนดิสก์"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "ไป(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "ขนาด(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "เรียง อ่านใหม่ และลบสิ่งที่รายการขนาดไดเรกทอรีแสดง"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "เรียงตามขนาด(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "เรียงตามจำนวนรายการ(~E~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "ไปที่ไดเรกทอรี(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "ลบ(~D~)..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "วอลุ่ม"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "TH"
 "Unmount" = "ถอด"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "ดีดออก"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "รายการ"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "ปรากฏ"
-# navigator/widgets/shell/commands.py:263
-"Go" = "ไป"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "โปรเซส"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "TH"
 "Nothing found" = "ไม่พบอะไร"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} จาก {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "สัดส่วน"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "อยู่บนระบบไฟล์อื่น: ไม่นับ"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "อ่านไม่ได้"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "ฮาร์ดลิงก์ที่นับแล้วภายใต้ชื่ออื่น"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "ลิงก์สัญลักษณ์ นับเป็นตัวเอง"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "ใช้แล้ว"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} ไบต์ {used} ไบต์บนดิสก์"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} รายการข้างใต้"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "กำลังอ่าน {path} - {count} รายการ {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} ใน {count} รายการ"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "เคอร์เซอร์ไม่ได้อยู่บนรายการ"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "ไม่มีตัวจัดการไฟล์ที่เปิดอยู่"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "รอให้อ่านไดเรกทอรีเสร็จ"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% ว่าง"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "TH"
 "Tree window" = "หน้าต่างต้นไม้"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "หน้าต่างวอลุ่ม"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "หน้าต่างขนาดไดเรกทอรี"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "แถวรายการโปรเซส"
 # navigator/lib/config/keybindings.py

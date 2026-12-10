@@ -36,19 +36,3 @@ na stranici [Ploče datoteka](settings.md#ploče-datoteka) u postavkama, to čin
 *Disk > Stablo mapa* otvara stablo u vlastitom prozoru na radnoj površini, koji ostaje otvoren dok radite
 drugdje. `Enter` na mapi šalje onamo aktivnu ploču aktivnog upravitelja datoteka. Prozor ima vlastiti izbornik
 *Stablo*, s naredbama *Ponovo* (`Ctrl+R`), *Brzo traženje* (`Ctrl+S`) i *Zatvori*; zatvara ga i `Esc`.
-
-## Veličine mapa
-
-*Disk > Veličine mapa* mjeri mapu aktivne ploče i navodi što je u njoj po veličini, da vidite što zauzima
-prostor.
-
-![Prozor Veličine mapa: veličina svake stavke, njezin udio kao traka i koliko stavki sadrži, najveće prvo](shots/directory-sizes.svg)
-
-| Tipka | Što radi |
-|---|---|
-| `Enter`, `Right` | Ulaze u mapu |
-| `Backspace`, `Left` | Vraćaju se van |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Razvrstavaju po nazivu, veličini, broju stavki; ponovno obrće redoslijed |
-| `Ctrl+A` | Prebacuje između veličine sadržaja i prostora zauzetog na disku |
-| `F8`, `Del` | Brišu, kao u ploči |
-| `Ctrl+R` | Ponovno mjeri |

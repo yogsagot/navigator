@@ -31,7 +31,7 @@ Ficheiros e directorios:
 - [Operacións con ficheiros](file-operations.md): copiar e mover, renomear, borrar, desfacer, atributos, ligazóns, dividir e combinar, UU, sumas de comprobación, cifrado, converter texto, abrir con outra aplicación, imprimir
 - [Arquivos](archives.md): os formatos, abrir, probar, crear un arquivo e extraer dun
 - [Comparar](compare.md): directorios, a xanela Sincronizar, dous ficheiros
-- [Árbores de directorios](trees.md): a árbore ao carón dun panel, cambiar de directorio, a xanela da árbore, tamaños dos directorios
+- [Árbores de directorios](trees.md): a árbore ao carón dun panel, cambiar de directorio, a xanela da árbore
 - [Lugares distintos do disco](drives.md): arquivos, servidores, contedores, volumes, imaxes de disco, a Papeleira
 - [Traballar como root](as-root.md): facer o que non ten permiso para facer, e o acceso de root
 - [Conexións](connections.md): o xestor de ligazóns, contrasinais, chaves de equipo, redirecións de portos, ligazóns gardadas

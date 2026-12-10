@@ -2443,10 +2443,6 @@ flag = "TM"
 "~U~nmount image" = "Keşbi ~a~ýyrmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Paneliň durýan ýa-da kursordaky disk keşbi: aýrylyp bölünýär"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Bukjalaryň ~ö~lçegleri"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Paneliň bukjasynyň aşagynda ýeri näme eýeleýär, iň ulusy birinji"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~S~ebet"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "TM"
 "~I~nsert" = "~G~oýmak"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Gö~ç~ürmek"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Bukjalaryň ölçegleri"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~G~örünýän ölçeg"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Diskde eýeleýän ýeri däl, faýllardaky baýtlar"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "G~e~çmek"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~Ö~lçegler"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Bukjalaryň ölçegleri sanawyny tertiplemek, täzeden okamak we pozmak"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "~Ö~lçeg boýunça tertiplemek"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Ýazgylar boýunça ~t~ertiplemek"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~B~ukja geçmek"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~P~ozmak..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Göwrümler"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "TM"
 "Unmount" = "Aýyrmak"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Çykarmak"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Ýazgylar"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Görünýän"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Geçmek"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Prosesler"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "TM"
 "Nothing found" = "Hiç zat tapylmady"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count}-dan {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Paý"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Başga faýl ulgamynda: hasaplanmady"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Okalmady"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Başga at bilen hasaplanan gaty baglanyşyk"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Simwoliki baglanyşyk, özi hökmünde hasaplandy"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Ulanylan"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} baýt, diskde {used} baýt"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "Onuň aşagynda {count} ýazgy"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} okalýar - {count} ýazgy, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} ýazgyda {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kursor hiç bir ýazgyda däl"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Hiç bir faýl dolandyryjysy açyk däl"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Bukja okalýança garaşyň"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Boş %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "TM"
 "Tree window" = "Agaç penjiresi"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Göwrümler penjiresi"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Bukjalaryň ölçegleri penjiresi"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Prosesler sanawynyň setirleri"
 # navigator/lib/config/keybindings.py

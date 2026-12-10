@@ -37,7 +37,7 @@ Failid ja kataloogid:
   muu rakendusega, printimine
 - [Arhiivid](archives.md): vormingud, avamine, testimine, arhiivi loomine ja sellest lahtipakkimine
 - [Võrdlemine](compare.md): kataloogid, sünkroonimise aken, kaks faili
-- [Kataloogipuud](trees.md): paneeli kõrval olev puu, kataloogi vahetamine, puu aken, kataloogide suurused
+- [Kataloogipuud](trees.md): paneeli kõrval olev puu, kataloogi vahetamine, puu aken
 - [Kohad peale ketta](drives.md): arhiivid, serverid, konteinerid, köited, kettatõmmised, prügikast
 - [Töö rootina](as-root.md): teha seda, milleks õigusi pole, ja root-juurdepääs
 - [Ühendused](connections.md): ühenduste haldur, paroolid, hostivõtmed, pordiedastused, salvestatud ühendused

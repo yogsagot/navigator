@@ -2443,10 +2443,6 @@ flag = "SK"
 "~U~nmount image" = "~O~dpojiť obraz"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Obraz disku, v ktorom je panel, alebo pod kurzorom: odpojený a uvoľnený"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Veľkosti ~a~dresárov"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Čo zaberá miesto pod adresárom panela, najväčšie najprv"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~K~ôš"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "SK"
 "~I~nsert" = "~V~ložiť"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opírovať"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Veľkosti adresárov"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~Z~danlivá veľkosť"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Bajty, ktoré súbory obsahujú, namiesto miesta, ktoré zaberajú na disku"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "P~r~ejsť"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~V~eľkosti"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Zoradiť, znova načítať a zmazať, čo vypisujú veľkosti adresárov"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Zoradiť podľa ~v~eľkosti"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Zoradiť podľa ~p~oložiek"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Prejsť do ~a~dresára"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~O~dstrániť..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Zväzky"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "SK"
 "Unmount" = "Odpoj"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Vysuň"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Položky"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Zdanlivé"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Prejsť"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Procesy"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "SK"
 "Nothing found" = "Nič sa nenašlo"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} z {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Podiel"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Na inom súborovom systéme: nezapočítané"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Nebolo možné prečítať"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Pevný odkaz už započítaný pod iným názvom"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Symbolický odkaz, započítaný ako on sám"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Použité"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bajtov, {used} bajtov na disku"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} položiek pod ním"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Čítanie {path} - {count} položiek, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} v {count} položkách"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kurzor nie je na žiadnej položke"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Nie je otvorený žiadny správca súborov"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Počkajte, kým sa adresár prečíta"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Voľné %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "SK"
 "Tree window" = "Okno stromu"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Okno zväzkov"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Okno veľkostí adresárov"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Riadky zoznamu procesov"
 # navigator/lib/config/keybindings.py

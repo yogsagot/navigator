@@ -2443,10 +2443,6 @@ flag = "HU"
 "~U~nmount image" = "Lemezkép ~l~eválasztása"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "A lemezkép, amelyen a panel van, vagy a kurzora alatt: leválasztva és lekapcsolva"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Könyvtár~m~éretek"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Mi foglalja a helyet a panel könyvtára alatt, a legnagyobb elöl"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "K~u~ka"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "HU"
 "~I~nsert" = "~B~eszúrás"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Má~s~olás"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Könyvtárméretek"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~L~átszólagos méret"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "A fájlokban lévő bájtok a lemezen foglalt hely helyett"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~U~grás"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~M~éretek"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "A könyvtárméretek listájának rendezése, újraolvasása és törlése"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Rendezés ~m~éret szerint"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "~R~endezés bejegyzések szerint"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~U~grás a könyvtárba"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~T~örlés..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Kötetek"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "HU"
 "Unmount" = "Levál"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Kiad"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Bejegyz."
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Látszólag"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Ugrás"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Folyamatok"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "HU"
 "Nothing found" = "Nincs találat"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} / {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Arány"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Másik fájlrendszeren: nem számolva"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Nem olvasható"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Merev hivatkozás, már más néven megszámolva"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Szimbolikus hivatkozás, önmagaként számolva"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Foglalt"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bájt, {used} bájt a lemezen"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} bejegyzés alatta"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} olvasása - {count} bejegyzés, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} {count} bejegyzésben"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "A kurzor nincs bejegyzésen"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Nincs nyitott fájlkezelő"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Várjon, amíg a könyvtár beolvasódik"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Szabad %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "HU"
 "Tree window" = "Fa ablak"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Kötetek ablak"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Könyvtárméretek ablak"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Folyamatlista sorai"
 # navigator/lib/config/keybindings.py

@@ -2443,10 +2443,6 @@ flag = "PH"
 "~U~nmount image" = "I-~u~nmount ang image"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Ang disk image na kinaroroonan ng panel, o nasa cursor nito: ina-unmount at tinatanggal"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~L~aki ng mga direktoryo"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Ang kumukuha ng espasyo sa ilalim ng direktoryo ng panel, pinakamalaki muna"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~B~asurahan"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "PH"
 "~I~nsert" = "~I~singit"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Ko~p~yahin"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Laki ng mga direktoryo"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~A~ktwal na laki"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Ang mga byte na laman ng file sa halip na espasyong kinukuha sa disk"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~P~umunta"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "Mga ~l~aki"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Pagsunud-sunurin, basahin muli at burahin ang inilista ng laki ng direktoryo"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Ayon sa ~l~aki"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Ayon sa ~e~ntry"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Pumunta sa ~d~irektoryo"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "B~u~rahin..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Mga volume"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "PH"
 "Unmount" = "I-unmount"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "I-eject"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Mga entry"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Aktwal"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Pumunta"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Mga proseso"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "PH"
 "Nothing found" = "Walang nakita"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} sa {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Bahagi"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Sa ibang file system: hindi binilang"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Hindi mabasa"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Hard link na nabilang na sa ibang pangalan"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Symbolic link, binilang bilang sarili nito"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Gamit"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte sa disk"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} entry sa ilalim nito"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Binabasa ang {path} - {count} entry, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} sa {count} entry"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Walang entry sa cursor"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Walang bukas na file manager"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Hintaying mabasa ang direktoryo"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% Bakante"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "PH"
 "Tree window" = "Window ng puno"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Window ng mga volume"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Window ng laki ng direktoryo"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Hilera ng process list"
 # navigator/lib/config/keybindings.py

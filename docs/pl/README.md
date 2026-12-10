@@ -38,7 +38,7 @@ Pliki i katalogi:
   w innej aplikacji, drukowanie
 - [Archiwa](archives.md): formaty, otwieranie, testowanie, tworzenie archiwum i wypakowywanie z niego
 - [Porównywanie](compare.md): katalogi, okno synchronizacji, dwa pliki
-- [Drzewa katalogów](trees.md): drzewo obok panelu, zmiana katalogu, okno drzewa, rozmiary katalogów
+- [Drzewa katalogów](trees.md): drzewo obok panelu, zmiana katalogu, okno drzewa
 - [Miejsca inne niż dysk](drives.md): archiwa, serwery, kontenery, woluminy, obrazy dysków, Kosz
 - [Praca jako root](as-root.md): robienie tego, do czego brakuje uprawnień, i dostęp roota
 - [Połączenia](connections.md): menedżer połączeń, hasła, klucze hostów, przekierowania portów, zapisane

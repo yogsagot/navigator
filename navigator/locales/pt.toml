@@ -2443,10 +2443,6 @@ flag = "BR"
 "~U~nmount image" = "Desmontar ~i~magem"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "A imagem de disco em que o painel está, ou sob o cursor: desmontada e desanexada"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~T~amanhos de diretórios"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "O que ocupa espaço no diretório do painel, maiores primeiro"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~L~ixeira"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "BR"
 "~I~nsert" = "~I~nserir"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Co~p~iar"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Tamanhos de diretórios"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Tamanho ~a~parente"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Os bytes que os arquivos contêm em vez do espaço que ocupam no disco"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~I~r"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~T~amanhos"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Ordenar, reler e excluir o que a lista de tamanhos mostra"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Ordenar por ~t~amanho"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Ordenar por ~e~ntradas"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~I~r para o diretório"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "E~x~cluir..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volumes"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "BR"
 "Unmount" = "Desmontar"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Ejetar"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Entradas"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Aparente"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Ir"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Processos"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "BR"
 "Nothing found" = "Nada encontrado"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} de {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Parte"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Em outro sistema de arquivos: não contado"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Não pôde ser lido"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Um link físico já contado com outro nome"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Um link simbólico, contado como ele mesmo"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Usado"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bytes, {used} bytes no disco"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} entradas abaixo"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Lendo {path} - {count} entradas, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} em {count} entradas"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "O cursor não está em nenhuma entrada"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Nenhum gerenciador de arquivos aberto"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Espere o diretório ser lido"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Livre %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "BR"
 "Tree window" = "Janela da árvore"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Janela de volumes"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Janela de tamanhos de diretórios"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Linhas da lista de processos"
 # navigator/lib/config/keybindings.py

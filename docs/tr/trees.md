@@ -36,19 +36,3 @@ oluşturur, *Yeniden oku* ise ağacı yeniden okur.
 *Disk > Dizin ağacı*, ağacı masaüstünde kendine ait bir pencerede açar; bu pencere siz başka yerde çalışırken açık
 kalır. Bir dizin üzerinde `Enter`, etkin dosya yöneticisinin etkin panelini oraya gönderir. Pencerenin kendi *Ağaç*
 menüsü vardır: *Yeniden oku* (`Ctrl+R`), *Hızlı arama* (`Ctrl+S`) ve *Kapat*; `Esc` de onu kapatır.
-
-## Dizin boyutları
-
-*Disk > Dizin boyutları*, etkin panelin dizinini ölçer ve içindekileri boyuta göre listeler; böylece yeri neyin
-kapladığını görebilirsiniz.
-
-![Dizin boyutları penceresi: her girdinin boyutu, bir çubuk olarak payı ve kaç girdi barındırdığı, en büyüğü önce](shots/directory-sizes.svg)
-
-| Tuş | Ne yapar |
-|---|---|
-| `Enter`, `Right` | Bir dizine girer |
-| `Backspace`, `Left` | Geri çıkar |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Ada, boyuta, girdi sayısına göre sıralar; yeniden basmak sırayı tersine çevirir |
-| `Ctrl+A` | İçeriğin boyutu ile diskte kaplanan yer arasında geçiş yapar |
-| `F8`, `Del` | Bir paneldeki gibi siler |
-| `Ctrl+R` | Yeniden ölçer |

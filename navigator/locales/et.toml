@@ -2443,10 +2443,6 @@ flag = "EE"
 "~U~nmount image" = "~L~ahuta tõmmis"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Kettatõmmis, milles paneel on või kursori all: lahti haagitud ja eemaldatud"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Kataloogide ~s~uurused"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Mis võtab paneeli kataloogi all ruumi, suurimad ees"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "P~r~ügikast"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "EE"
 "~I~nsert" = "~L~isa"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opeeri"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Kataloogide suurused"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Nä~i~v suurus"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Failide baidid, mitte ruum, mida need kettal võtavad"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~M~ine"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~S~uurused"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Sorteeri, loe uuesti ja kustuta kataloogide suuruste loendit"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Sorteeri ~s~uuruse järgi"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Sorteeri ~k~irjete järgi"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~M~ine kataloogi"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "K~u~stuta..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Köited"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "EE"
 "Unmount" = "Lahuta"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Väljasta"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Kirjed"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Näiv"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Mine"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Protsessid"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "EE"
 "Nothing found" = "Midagi ei leitud"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} / {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Osa"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Teises failisüsteemis: ei loeta"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Ei saanud lugeda"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Kõva link, juba loetud teise nime all"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Sümbollink, loetud iseendana"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Kasutatud"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} baiti, {used} baiti kettal"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} kirjet selle all"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Lugemine: {path} - {count} kirjet, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} {count} kirjes"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kursor pole ühelgi kirjel"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Ükski failihaldur pole avatud"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Oodake, kuni kataloog on loetud"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Vaba %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "EE"
 "Tree window" = "Puu aken"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Köidete aken"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Kataloogide suuruste aken"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Protsesside loendi read"
 # navigator/lib/config/keybindings.py

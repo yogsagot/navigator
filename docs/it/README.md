@@ -39,8 +39,7 @@ File e directory:
   stampare
 - [Archivi](archives.md): i formati, aprire, verificare, creare un archivio ed estrarre da esso
 - [Confronto](compare.md): directory, la finestra Sincronizza, due file
-- [Alberi di directory](trees.md): l'albero accanto a un pannello, cambiare directory, la finestra dell'albero, le
-  dimensioni delle directory
+- [Alberi di directory](trees.md): l'albero accanto a un pannello, cambiare directory, la finestra dell'albero
 - [Luoghi diversi dal disco](drives.md): archivi, server, container, volumi, immagini disco, il Cestino
 - [Lavorare come root](as-root.md): fare ciò per cui non hai i permessi, e l'accesso root
 - [Connessioni](connections.md): il gestore delle connessioni, password, chiavi host, inoltro delle porte,

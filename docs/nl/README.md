@@ -39,7 +39,7 @@ Bestanden en mappen:
   een andere toepassing, afdrukken
 - [Archieven](archives.md): de formaten, openen, testen, een archief maken en eruit uitpakken
 - [Vergelijken](compare.md): mappen, het venster Synchroniseren, twee bestanden
-- [Mappenbomen](trees.md): de boom naast een paneel, van map wisselen, het boomvenster, mapgroottes
+- [Mappenbomen](trees.md): de boom naast een paneel, van map wisselen, het boomvenster
 - [Andere plaatsen dan de schijf](drives.md): archieven, servers, containers, volumes, schijfimages, de Prullenbak
 - [Werken als root](as-root.md): doen waarvoor u de rechten mist, en root-toegang
 - [Verbindingen](connections.md): het verbindingsbeheer, wachtwoorden, hostsleutels, poortdoorsturingen,

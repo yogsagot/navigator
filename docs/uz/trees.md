@@ -37,19 +37,3 @@ daraxtni qayta oʻqiydi.
 *Disk > Jildlar daraxti* daraxtni ish stolida oʻz oynasida ochadi, u boshqa joyda ishlayotganingizda ochiq
 turadi. Jildda `Enter` faol fayl menejerining faol panelini oʻsha yerga yuboradi. Oynaning oʻz *Daraxt*
 menyusi bor, unda *Yangila* (`Ctrl+R`), *Tez qidiruv* (`Ctrl+S`) va *Yopish*; `Esc` ham uni yopadi.
-
-## Jild oʻlchamlari
-
-*Disk > Jild oʻlchamlari* faol panel jildini oʻlchaydi va undagilarni oʻlchami boʻyicha roʻyxatlaydi, shunda
-joyni nima egallayotganini koʻrasiz.
-
-![Jild oʻlchamlari oynasi: har bir elementning oʻlchami, ulushi chiziq sifatida va undagi elementlar soni, kattasidan boshlab](shots/directory-sizes.svg)
-
-| Tugma | Vazifasi |
-|---|---|
-| `Enter`, `Right` | Jildga kirish |
-| `Backspace`, `Left` | Orqaga chiqish |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Nomi, oʻlchami, elementlar soni boʻyicha saralash; yana bosilsa teskari |
-| `Ctrl+A` | Tarkib oʻlchami va diskda egallangan joy orasida almashish |
-| `F8`, `Del` | Panelda boʻlgani kabi oʻchirish |
-| `Ctrl+R` | Qayta oʻlchash |

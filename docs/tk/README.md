@@ -37,7 +37,7 @@ Faýllar we bukjalar:
   açmak, çap etmek
 - [Arhiwler](archives.md): formatlar, açmak, barlamak, arhiw döretmek we ondan çykarmak
 - [Deňeşdirmek](compare.md): bukjalar, Synchronize penjiresi, iki faýl
-- [Bukjalar agajy](trees.md): panelin ýanyndaky agaç, bukjany çalyşmak, agaç penjiresi, bukjalaryň ölçegleri
+- [Bukjalar agajy](trees.md): panelin ýanyndaky agaç, bukjany çalyşmak, agaç penjiresi
 - [Diskden başga ýerler](drives.md): arhiwler, serwerler, konteýnerler, göwrümler, disk keşpleri, Sebet
 - [Root hökmünde işlemek](as-root.md): rugsadyňyz ýetmeýän zady etmek we root girelgesi
 - [Birikmeler](connections.md): baglanyşyk dolandyryjysy, parollar, serwer açarlary, port ugrukdyrmalary,

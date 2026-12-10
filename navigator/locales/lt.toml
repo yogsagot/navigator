@@ -2443,10 +2443,6 @@ flag = "LT"
 "~U~nmount image" = "~A~tjungti atvaizdį"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Disko atvaizdis, kuriame yra skydelis ar jo žymeklis: atjungtas ir atkabintas"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Katalogų ~d~ydžiai"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Kas užima vietą po skydelio katalogu, didžiausi pirma"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Ši~u~kšlinė"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "LT"
 "~I~nsert" = "Į~t~erpti"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "K~o~pijuoti"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Katalogų dydžiai"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~T~ariamas dydis"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Baitai failuose, o ne vieta, kurią jie užima diske"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~E~iti"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~D~ydžiai"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "To, ką rodo katalogų dydžiai, rikiavimas, perskaitymas ir šalinimas"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Rikiuoti pagal ~d~ydį"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Rikiuoti pagal ~į~rašus"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~E~iti į katalogą"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "Ša~l~inti..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Tomai"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "LT"
 "Unmount" = "Atjung"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Išstumti"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Įrašai"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Tariamas"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Eiti"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Procesai"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "LT"
 "Nothing found" = "Nieko nerasta"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} iš {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Dalis"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Kitoje failų sistemoje: neskaičiuojama"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Nepavyko perskaityti"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Kieta nuoroda, jau suskaičiuota kitu vardu"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Simbolinė nuoroda, skaičiuojama kaip ji pati"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Užimta"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} baitų, {used} baitų diske"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} įrašų po juo"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Skaitomas {path} - {count} įrašų, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} {count} įrašuose"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Žymeklis ne ant įrašo"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Neatverta jokia failų tvarkytuvė"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Palaukite, kol katalogas bus perskaitytas"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Laisva %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "LT"
 "Tree window" = "Medžio langas"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Tomų langas"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Katalogų dydžių langas"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Procesų sąrašo eilutės"
 # navigator/lib/config/keybindings.py

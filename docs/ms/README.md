@@ -37,7 +37,7 @@ Fail dan direktori:
   gabung, UU, hasil semak, penyulitan, penukaran teks, membuka dengan aplikasi lain, mencetak
 - [Arkib](archives.md): format, membuka, menguji, mencipta arkib dan mengekstrak daripadanya
 - [Perbandingan](compare.md): direktori, tetingkap Segerakkan, dua fail
-- [Pepohon direktori](trees.md): pepohon di sebelah panel, menukar direktori, tetingkap pepohon, saiz direktori
+- [Pepohon direktori](trees.md): pepohon di sebelah panel, menukar direktori, tetingkap pepohon
 - [Tempat selain cakera](drives.md): arkib, pelayan, bekas, volum, imej cakera, Tong Sampah
 - [Bekerja sebagai root](as-root.md): melakukan perkara yang anda tiada kebenarannya, dan akses root
 - [Sambungan](connections.md): pengurus pautan, kata laluan, kunci hos, pemajuan port, pautan tersimpan

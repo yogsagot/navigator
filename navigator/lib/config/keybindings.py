@@ -94,7 +94,6 @@ TABLES: tuple[tuple[str, str, str | None], ...] = (
     ("manager", "File panels", "navigator.widgets.manager.manager:Manager"),
     ("tree_window", "Tree window", "navigator.widgets.tree.tree_window:TreeWindow"),
     ("volumes_window", "Volumes window", "navigator.widgets.shell.volumes_window:VolumesWindow"),
-    ("usage_window", "Directory sizes window", "navigator.widgets.shell.usage_window:UsageWindow"),
     ("process_window", "Process list", "navigator.widgets.shell.process_window:ProcessWindow"),
     ("process_list", "Process list rows", "navigator.widgets.shell.process_list:ProcessList"),
     ("service_window", "Services", "navigator.widgets.shell.service_window:ServiceWindow"),

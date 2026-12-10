@@ -2443,10 +2443,6 @@ flag = "KE"
 "~U~nmount image" = "~O~ndoa picha ya diski"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Picha ya diski ambayo paneli imo, au iliyo kwenye kishale chake: huondolewa na kutenganishwa"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~U~kubwa wa folda"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Kinachochukua nafasi chini ya folda ya paneli, kikubwa zaidi kwanza"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Pipa la ~t~aka"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "KE"
 "~I~nsert" = "~W~eka"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~N~akili"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Ukubwa wa folda"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Ukubwa ~d~hahiri"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Baiti ambazo faili zinashika badala ya nafasi zinazochukua kwenye diski"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~N~enda"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~U~kubwa"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Panga, soma upya na futa kile ambacho orodha ya ukubwa wa folda inaonyesha"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Panga kwa ~u~kubwa"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Panga kwa ~v~ipengee"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~N~enda kwenye folda"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~F~uta..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volyumu"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "KE"
 "Unmount" = "Banua"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Toa"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Vitu"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Dhahiri"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Nenda"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Michakato"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "KE"
 "Nothing found" = "Hakuna kilichopatikana"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} kati ya {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Sehemu"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Kwenye mfumo mwingine wa faili: haihesabiwi"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Haikuweza kusomwa"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Kiungo kigumu ambacho tayari kimehesabiwa kwa jina jingine"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Kiungo ishara, kimehesabiwa kama chenyewe"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Imetumika"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "baiti {size}, baiti {used} kwenye diski"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "vitu {count} chini yake"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Inasoma {path} - vitu {count}, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} katika vitu {count}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kishale hakiko kwenye kitu chochote"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Hakuna kidhibiti faili kilicho wazi"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Subiri folda isomwe"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Huru %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "KE"
 "Tree window" = "Dirisha la mti"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Dirisha la volyumu"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Dirisha la ukubwa wa folda"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Safu za orodha ya michakato"
 # navigator/lib/config/keybindings.py

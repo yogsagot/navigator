@@ -38,7 +38,7 @@ Fájlok és könyvtárak:
   alkalmazással, nyomtatás
 - [Archívumok](archives.md): a formátumok, megnyitás, tesztelés, archívum létrehozása és kibontás belőle
 - [Összehasonlítás](compare.md): könyvtárak, a szinkronizálási ablak, két fájl
-- [Könyvtárfák](trees.md): a fa a panel mellett, könyvtárváltás, a faablak, könyvtárméretek
+- [Könyvtárfák](trees.md): a fa a panel mellett, könyvtárváltás, a faablak
 - [Helyek a lemezen kívül](drives.md): archívumok, kiszolgálók, konténerek, kötetek, lemezképek, a Kuka
 - [Munka rootként](as-root.md): amihez nincs jogosultsága, és a root-hozzáférés
 - [Kapcsolatok](connections.md): a kapcsolatkezelő, jelszavak, gazdagépkulcsok, porttovábbítások, mentett

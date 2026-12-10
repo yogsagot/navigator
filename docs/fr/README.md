@@ -39,8 +39,7 @@ Fichiers et répertoires :
   l'ouverture avec une autre application, l'impression
 - [Archives](archives.md) : les formats, ouvrir, tester, créer une archive et en extraire
 - [Comparer](compare.md) : des répertoires, la fenêtre de synchronisation, deux fichiers
-- [Arborescences](trees.md) : l'arbre à côté d'un panneau, changer de répertoire, la fenêtre d'arborescence, les
-  tailles des répertoires
+- [Arborescences](trees.md) : l'arbre à côté d'un panneau, changer de répertoire, la fenêtre d'arborescence
 - [Ailleurs que sur le disque](drives.md) : archives, serveurs, conteneurs, volumes, images disque, la Corbeille
 - [Travailler en tant que root](as-root.md) : faire ce pour quoi vous n'avez pas les permissions, et l'accès root
 - [Connexions](connections.md) : le gestionnaire de connexions, les mots de passe, les clés d'hôte, les

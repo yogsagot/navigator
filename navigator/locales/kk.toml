@@ -2443,10 +2443,6 @@ flag = "KZ"
 "~U~nmount image" = "Кескінді ~а~жырату"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Панель ішіндегі немесе курсордағы диск кескіні: ажыратылады және бөлінеді"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Бума ~ө~лшемдері"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Панель бумасы астында орын алатындар, ең үлкені бірінші"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~С~ебет"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "KZ"
 "~I~nsert" = "~Қ~ою"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~К~өшіру"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Бума өлшемдері"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~К~өрінетін өлшем"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Файлдардың дискіде алатын орны емес, сақтайтын байттары"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~Ө~ту"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "Ө~л~шемдер"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Бума өлшемдері тізімін сұрыптау, қайта оқу және жою"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Ө~л~шем бойынша сұрыптау"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "~Ж~азбалар бойынша сұрыптау"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Бумаға ~ө~ту"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "Ж~о~ю..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Томдар"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "KZ"
 "Unmount" = "Ажырату"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Шығару"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Жазбалар"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Көрінетін"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Өту"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Процестер"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "KZ"
 "Nothing found" = "Ештеңе табылмады"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count} ішінен {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Үлес"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Басқа файл жүйесінде: есептелмейді"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Оқу мүмкін болмады"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Басқа атпен бұрын есептелген қатты сілтеме"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Символдық сілтеме, өзі ретінде есептеледі"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Пайдаланылған"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} байт, дискіде {used} байт"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "Астында {count} жазба"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} оқылуда - {count} жазба, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} жазбада {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Курсор ешбір жазбада емес"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Ашық файл басқарушысы жоқ"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Буманың оқылуын күтіңіз"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Бос %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "KZ"
 "Tree window" = "Ағаш терезесі"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Томдар терезесі"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Бума өлшемдері терезесі"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Процестер тізімі жолдары"
 # navigator/lib/config/keybindings.py

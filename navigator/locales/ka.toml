@@ -2443,10 +2443,6 @@ flag = "GE"
 "~U~nmount image" = "~ა~სლის მოხსნა"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "დისკის ასლი, რომელშიც პანელია ან კურსორთან: მოიხსნება და გამოირთვება"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "საქაღალდეების ~ზ~ომები"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "რა იკავებს ადგილს პანელის საქაღალდის ქვეშ, უდიდესი ჯერ"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~ს~ანაგვე"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "GE"
 "~I~nsert" = "ჩ~ა~სმა"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~კ~ოპირება"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "საქაღალდეების ზომები"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~ხ~ილული ზომა"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "ფაილების ბაიტები, არა მათ მიერ დისკზე დაკავებული ადგილი"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~გ~ადასვლა"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~ზ~ომები"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "საქაღალდეების ზომების დალაგება, ხელახლა წაკითხვა და წაშლა"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "~ზ~ომით"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "ჩ~ა~ნაწერებით"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "საქაღალდეზე ~გ~ადასვლა"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "წაშ~ლ~ა..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "ტომები"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "GE"
 "Unmount" = "მოხსნა"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "ამოღება"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "ჩანაწ."
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "ხილული"
-# navigator/widgets/shell/commands.py:263
-"Go" = "გადას."
 # navigator/widgets/shell/commands.py:274
 "Processes" = "პროცესები"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "GE"
 "Nothing found" = "ვერაფერი მოიძებნა"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} {count}-დან"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "წილი"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "სხვა ფაილურ სისტემაზე: არ ითვლება"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "ვერ წაიკითხა"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "სხვა სახელით უკვე დათვლილი მყარი ბმული"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "სიმბოლური ბმული, დათვლილი თავისით"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "გამოყ."
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} ბაიტი, დისკზე {used} ბაიტი"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "ქვემოთ {count} ჩანაწერი"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path}-ის კითხვა - {count} ჩანაწერი, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} {count} ჩანაწერში"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "კურსორი არცერთ ჩანაწერზე არ არის"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "ფაილების მენეჯერი ღია არ არის"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "დაელოდეთ საქაღალდის წაკითხვას"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "თავ. %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "GE"
 "Tree window" = "ხის ფანჯარა"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "ტომების ფანჯარა"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "საქაღალდეების ზომების ფანჯარა"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "პროცესების სიის ხაზები"
 # navigator/lib/config/keybindings.py

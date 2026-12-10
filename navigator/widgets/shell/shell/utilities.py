@@ -28,7 +28,6 @@ from navigator.widgets.shell.commands import (
     About,
     NewManager,
     OpenTreeWindow,
-    OpenUsageWindow,
     OpenVolumesWindow,
     OpenProcessWindow,
     OpenServiceWindow,
@@ -618,14 +617,4 @@ class Utilities(_Base):
         from navigator.widgets.shell.volumes_window import VolumesWindow
 
         self.desktop.open(VolumesWindow())
-        return True
-
-    async def on_open_usage_window(self, event: OpenUsageWindow) -> bool:
-        """Disk > Directory sizes: what takes the room under the active panel's
-        directory -- on whatever drive it is -- in a window."""
-        from navigator.widgets.shell.usage_window import UsageWindow
-
-        manager = self.active_manager
-        panel = manager.active_panel if manager is not None else None
-        self.desktop.open(UsageWindow(start=panel.location if panel is not None else None, manager=manager))
         return True

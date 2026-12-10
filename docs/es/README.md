@@ -39,8 +39,7 @@ Archivos y directorios:
   imprimir
 - [Archivos comprimidos](archives.md): los formatos, abrir, comprobar, crear un archivo comprimido y extraer de él
 - [Comparar](compare.md): directorios, la ventana Sincronizar, dos archivos
-- [Árboles de directorios](trees.md): el árbol junto a un panel, cambiar de directorio, la ventana del árbol, los
-  tamaños de directorios
+- [Árboles de directorios](trees.md): el árbol junto a un panel, cambiar de directorio, la ventana del árbol
 - [Lugares distintos del disco](drives.md): archivos comprimidos, servidores, contenedores, volúmenes, imágenes de
   disco, la Papelera
 - [Trabajar como root](as-root.md): hacer aquello para lo que le faltan permisos, y el acceso de root

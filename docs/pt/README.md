@@ -37,8 +37,7 @@ Arquivos e diretórios:
   dividir e juntar, UU, somas de verificação, criptografia, conversão de texto, abrir com outro aplicativo, imprimir
 - [Arquivos compactados](archives.md): os formatos, abrir, testar, criar um arquivo compactado e extrair de um
 - [Comparação](compare.md): diretórios, a janela Sincronizar, dois arquivos
-- [Árvores de diretórios](trees.md): a árvore ao lado de um painel, mudar de diretório, a janela da árvore, tamanhos
-  de diretórios
+- [Árvores de diretórios](trees.md): a árvore ao lado de um painel, mudar de diretório, a janela da árvore
 - [Lugares além do disco](drives.md): arquivos compactados, servidores, contêineres, volumes, imagens de disco, a
   Lixeira
 - [Trabalhar como root](as-root.md): fazer o que você não tem permissão para fazer, e o acesso de root

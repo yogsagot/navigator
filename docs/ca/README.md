@@ -36,8 +36,7 @@ Fitxers i directoris:
   dividir i combinar, UU, sumes de verificació, xifratge, convertir text, obrir amb una altra aplicació, imprimir
 - [Arxius](archives.md): els formats, obrir, provar, crear un arxiu i extreure'n
 - [Comparació](compare.md): directoris, la finestra Sincronitza, dos fitxers
-- [Arbres de directoris](trees.md): l'arbre al costat d'un plafó, canviar de directori, la finestra d'arbre, mides
-  dels directoris
+- [Arbres de directoris](trees.md): l'arbre al costat d'un plafó, canviar de directori, la finestra d'arbre
 - [Llocs que no són el disc](drives.md): arxius, servidors, contenidors, volums, imatges de disc, la Paperera
 - [Treballar com a root](as-root.md): fer allò per al qual us falta el permís, i l'accés de root
 - [Connexions](connections.md): el gestor d'enllaços, contrasenyes, claus de servidor, reenviaments de port, enllaços

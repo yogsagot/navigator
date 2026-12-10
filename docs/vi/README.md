@@ -36,7 +36,7 @@ Tệp và thư mục:
   tách và ghép, UU, tổng kiểm tra, mã hóa, chuyển đổi văn bản, mở bằng ứng dụng khác, in
 - [Tệp nén](archives.md): các định dạng, mở, kiểm tra, tạo tệp nén và giải nén từ tệp nén
 - [So sánh](compare.md): thư mục, cửa sổ Đồng bộ, hai tệp
-- [Cây thư mục](trees.md): cây bên cạnh một bảng, đổi thư mục, cửa sổ cây, dung lượng thư mục
+- [Cây thư mục](trees.md): cây bên cạnh một bảng, đổi thư mục, cửa sổ cây
 - [Những nơi khác ngoài đĩa](drives.md): tệp nén, máy chủ, container, phân vùng (volume), ảnh đĩa, Thùng rác
 - [Làm việc với quyền root](as-root.md): làm những việc bạn không có quyền, và quyền truy cập root
 - [Kết nối](connections.md): trình quản lý kết nối, mật khẩu, khóa máy chủ, chuyển tiếp cổng, kết nối đã lưu

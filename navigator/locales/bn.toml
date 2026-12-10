@@ -2443,10 +2443,6 @@ flag = "BD"
 "~U~nmount image" = "ইমেজ আনমাউন্ট(~U~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "প্যানেল যে ডিস্ক ইমেজে, বা কার্সরে: আনমাউন্ট ও বিচ্ছিন্ন হয়"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "ডিরেক্টরির আকার(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "প্যানেলের ডিরেক্টরির নিচে কী জায়গা নেয়, বড়টি আগে"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "ট্র্যাশ(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "BD"
 "~I~nsert" = "বসান(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "কপি(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "ডিরেক্টরির আকার"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "দৃশ্যমান আকার(~A~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "ফাইলে থাকা বাইট, ডিস্কে নেওয়া জায়গা নয়"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "যান(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "আকার(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "ডিরেক্টরির আকারের তালিকা সাজান, আবার পড়ুন ও মুছুন"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "আকার অনুযায়ী(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "এন্ট্রি অনুযায়ী(~E~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "ডিরেক্টরিতে যান(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "মুছুন(~D~)..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "ভলিউম"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "BD"
 "Unmount" = "আনমাউন্ট"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "ইজেক্ট"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "এন্ট্রি"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "দৃশ্যমান"
-# navigator/widgets/shell/commands.py:263
-"Go" = "যান"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "প্রসেস"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "BD"
 "Nothing found" = "কিছু পাওয়া যায়নি"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count}-এর {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "অংশ"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "অন্য ফাইল সিস্টেমে: গোনা হয়নি"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "পড়া যায়নি"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "অন্য নামে আগেই গোনা হার্ড লিংক"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "সিম্বলিক লিংক, নিজে হিসেবে গোনা"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "ব্যবহৃত"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} বাইট, ডিস্কে {used} বাইট"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "এর নিচে {count}টি এন্ট্রি"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} পড়া হচ্ছে - {count}টি এন্ট্রি, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count}টি এন্ট্রিতে {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "কার্সর কোনো এন্ট্রিতে নেই"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "কোনো ফাইল ব্যবস্থাপক খোলা নেই"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "ডিরেক্টরি পড়া শেষ হওয়ার অপেক্ষা করুন"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "খালি %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "BD"
 "Tree window" = "ট্রি উইন্ডো"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "ভলিউম উইন্ডো"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "ডিরেক্টরির আকার উইন্ডো"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "প্রসেস তালিকার সারি"
 # navigator/lib/config/keybindings.py

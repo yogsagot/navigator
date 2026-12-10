@@ -39,8 +39,7 @@ Dateien und Verzeichnisse:
   Anwendung, Drucken
 - [Archive](archives.md): die Formate, Öffnen, Testen, ein Archiv erstellen und daraus entpacken
 - [Vergleichen](compare.md): Verzeichnisse, das Fenster Synchronisieren, zwei Dateien
-- [Verzeichnisbäume](trees.md): der Baum neben einem Panel, Verzeichnis wechseln, das Baumfenster,
-  Verzeichnisgrößen
+- [Verzeichnisbäume](trees.md): der Baum neben einem Panel, Verzeichnis wechseln, das Baumfenster
 - [Orte außer der Festplatte](drives.md): Archive, Server, Container, Datenträger, Festplattenabbilder, der
   Papierkorb
 - [Als root arbeiten](as-root.md): tun, wofür Ihnen die Berechtigung fehlt, und root-Zugriff

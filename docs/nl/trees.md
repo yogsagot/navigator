@@ -37,19 +37,3 @@ aan onder de cursor, en *Opnieuw lezen* leest de boom opnieuw.
 *Schijf > Mappenboom* opent de boom in een eigen venster op het bureaublad, dat open blijft terwijl u elders werkt.
 `Enter` op een map stuurt het actieve paneel van de actieve bestandsbeheerder daarheen. Het venster heeft een eigen
 menu *Boom*, met *Opnieuw lezen* (`Ctrl+R`), *Snel zoeken* (`Ctrl+S`) en *Sluiten*; `Esc` sluit het ook.
-
-## Mapgroottes
-
-*Schijf > Mapgroottes* meet de map van het actieve paneel en toont de inhoud ervan op grootte, zodat u ziet wat de
-ruimte inneemt.
-
-![Het venster Mapgroottes: de grootte van elk item, zijn aandeel als balk, en hoeveel items het bevat, de grootste eerst](shots/directory-sizes.svg)
-
-| Toets | Wat deze doet |
-|---|---|
-| `Enter`, `Right` | Een map binnengaan |
-| `Backspace`, `Left` | Weer teruggaan |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Sorteren op naam, grootte, aantal items; nogmaals keert om |
-| `Ctrl+A` | Wisselen tussen de grootte van de inhoud en de ruimte die op de schijf wordt ingenomen |
-| `F8`, `Del` | Wissen, zoals in een paneel |
-| `Ctrl+R` | Opnieuw meten |

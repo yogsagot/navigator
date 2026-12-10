@@ -2443,10 +2443,6 @@ flag = "ID"
 "~U~nmount image" = "~L~epas image"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Image disk tempat panel berada, atau di kursornya: dilepas dan dicabut"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~U~kuran direktori"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Apa yang memakan ruang di bawah direktori panel, terbesar dulu"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~T~empat Sampah"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "ID"
 "~I~nsert" = "~S~isipkan"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Sa~l~in"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Ukuran direktori"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Uku~r~an nyata"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Byte yang dimuat berkas, bukan ruang yang dipakainya di disk"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "Ke ~s~ana"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~U~kuran"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Urutkan, baca ulang dan hapus yang didaftar ukuran direktori"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Urutkan menurut ~u~kuran"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Urutkan menurut ~e~ntri"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~K~e direktori"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~H~apus..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volume"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "ID"
 "Unmount" = "Lepas"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Keluarkan"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Entri"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Nyata"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Ke sana"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Proses"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "ID"
 "Nothing found" = "Tidak ada yang ditemukan"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} dari {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Bagian"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Di sistem berkas lain: tidak dihitung"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Tidak dapat dibaca"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Tautan keras yang sudah dihitung dengan nama lain"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Tautan simbolik, dihitung sebagai dirinya sendiri"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Terpakai"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte di disk"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} entri di bawahnya"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Membaca {path} - {count} entri, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} dalam {count} entri"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kursor tidak di atas entri"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Tidak ada pengelola berkas terbuka"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Tunggu sampai direktori selesai dibaca"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% Kosong"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "ID"
 "Tree window" = "Jendela pohon"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Jendela volume"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Jendela ukuran direktori"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Baris daftar proses"
 # navigator/lib/config/keybindings.py

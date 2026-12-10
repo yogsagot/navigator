@@ -2443,10 +2443,6 @@ flag = "IN"
 "~U~nmount image" = "इमेज अनमाउंट करें(~U~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "वह डिस्क इमेज जिसमें पैनल है, या कर्सर पर: अनमाउंट और अलग की जाती है"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "निर्देशिका आकार(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "पैनल की निर्देशिका के नीचे जगह क्या लेता है, सबसे बड़ा पहले"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "कचरा पात्र(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "IN"
 "~I~nsert" = "डालें(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "कॉपी करें(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "निर्देशिका आकार"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "प्रत्यक्ष आकार(~A~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "फ़ाइलों में रखे बाइट, डिस्क पर ली गई जगह नहीं"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "जाएँ(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "आकार(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "निर्देशिका आकार सूची को क्रमबद्ध करें, फिर पढ़ें और मिटाएँ"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "आकार से क्रम(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "प्रविष्टियों से क्रम(~E~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "निर्देशिका पर जाएँ(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "हटाएँ(~D~)..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "वॉल्यूम"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "IN"
 "Unmount" = "अनमाउंट"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "इजेक्ट"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "प्रविष्टियाँ"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "प्रत्यक्ष"
-# navigator/widgets/shell/commands.py:263
-"Go" = "जाएँ"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "प्रोसेस"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "IN"
 "Nothing found" = "कुछ नहीं मिला"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count} में से {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "हिस्सा"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "दूसरे फ़ाइल सिस्टम पर: नहीं गिना"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "पढ़ा नहीं जा सका"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "दूसरे नाम से पहले गिना हार्ड लिंक"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "सिम्बॉलिक लिंक, स्वयं के रूप में गिना"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "उपयोग"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} बाइट, डिस्क पर {used} बाइट"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "नीचे {count} प्रविष्टियाँ"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} पढ़ा जा रहा है - {count} प्रविष्टियाँ, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} प्रविष्टियों में {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "कर्सर किसी प्रविष्टि पर नहीं"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "कोई फ़ाइल प्रबंधक खुला नहीं"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "निर्देशिका पढ़े जाने की प्रतीक्षा करें"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "खाली %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "IN"
 "Tree window" = "ट्री विंडो"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "वॉल्यूम विंडो"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "निर्देशिका आकार विंडो"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "प्रोसेस सूची पंक्तियाँ"
 # navigator/lib/config/keybindings.py

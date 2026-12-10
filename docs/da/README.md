@@ -38,7 +38,7 @@ Filer og mapper:
   udskrivning
 - [Arkiver](archives.md): formaterne, åbning, test, oprettelse af et arkiv og udpakning fra et
 - [Sammenligning](compare.md): mapper, vinduet Synkronisér, to filer
-- [Mappetræer](trees.md): træet ved siden af et panel, skift af mappe, trævinduet, mappestørrelser
+- [Mappetræer](trees.md): træet ved siden af et panel, skift af mappe, trævinduet
 - [Andre steder end disken](drives.md): arkiver, servere, containere, drev, diskaftryk, papirkurven
 - [At arbejde som root](as-root.md): at gøre det, du mangler rettigheder til, og root-adgang
 - [Forbindelser](connections.md): linkhåndteringen, adgangskoder, værtsnøgler, portvideresendelser, gemte links

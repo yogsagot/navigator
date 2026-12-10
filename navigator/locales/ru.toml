@@ -2443,10 +2443,6 @@ flag = "RU"
 "~U~nmount image" = "Отключить о~б~раз"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Образ диска, в котором находится панель или на котором стоит курсор: отключается и отсоединяется"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~Р~азмеры каталогов"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Что занимает место в каталоге панели, крупное сначала"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~К~орзина"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "RU"
 "~I~nsert" = "~В~ставить"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Копи~р~овать"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Размеры каталогов"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~К~ажущийся размер"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Байты, которые хранят файлы, а не место, занятое на диске"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~П~ерейти"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~Р~азмеры"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Сортировка, обновление и удаление в списке размеров каталогов"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Сортировать по ~р~азмеру"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Сортировать по ~ч~ислу элементов"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~П~ерейти в каталог"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~У~далить..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Тома"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "RU"
 "Unmount" = "Отключить"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Извлечь"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Элементы"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Кажущийся"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Перейти"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Процессы"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "RU"
 "Nothing found" = "Ничего не найдено"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} из {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Доля"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "На другой файловой системе: не учтено"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Не удалось прочитать"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Жёсткая ссылка, уже учтённая под другим именем"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Символическая ссылка, учтена как есть"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Занято"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} байт, {used} байт на диске"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} элементов внутри"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Чтение {path} - {count} элементов, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} в {count} элементах"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Курсор не на элементе"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Файловый менеджер не открыт"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Дождитесь окончания чтения каталога"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Свободно %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "RU"
 "Tree window" = "Окно дерева"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Окно томов"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Окно размеров каталогов"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Строки списка процессов"
 # navigator/lib/config/keybindings.py

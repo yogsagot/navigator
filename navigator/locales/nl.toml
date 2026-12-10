@@ -2443,10 +2443,6 @@ flag = "NL"
 "~U~nmount image" = "Image ~o~ntkoppelen"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Het schijfimage waarin het paneel staat, of onder de cursor: ontkoppeld en losgemaakt"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Map~g~roottes"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Wat de ruimte inneemt onder de map van het paneel, grootste eerst"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "P~r~ullenbak"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "NL"
 "~I~nsert" = "~I~nvoegen"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opiëren"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Mapgroottes"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "S~c~hijnbare grootte"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "De bytes die bestanden bevatten in plaats van de ruimte die ze op schijf innemen"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~G~a naar"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "G~r~oottes"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Sorteren, opnieuw lezen en wissen wat de mapgroottes tonen"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Sorteren op ~g~rootte"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Sorteren op ~i~tems"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Naar ~m~ap"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~V~erwijderen..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volumes"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "NL"
 "Unmount" = "Ontkop"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Uitwerp"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Items"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Schijnb."
-# navigator/widgets/shell/commands.py:263
-"Go" = "Ga"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Processen"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "NL"
 "Nothing found" = "Niets gevonden"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} van {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Aandeel"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Op een ander bestandssysteem: niet geteld"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Kon niet worden gelezen"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Een harde link die al onder een andere naam is geteld"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Een symbolische link, als zichzelf geteld"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Gebruikt"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bytes, {used} bytes op de schijf"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} items eronder"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} lezen - {count} items, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} in {count} items"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "De cursor staat op geen item"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Er is geen bestandsbeheerder open"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Wacht tot de map is gelezen"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Vrij %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "NL"
 "Tree window" = "Boomvenster"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Volumesvenster"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Mapgroottesvenster"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Rijen proceslijst"
 # navigator/lib/config/keybindings.py

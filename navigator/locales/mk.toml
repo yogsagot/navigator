@@ -2443,10 +2443,6 @@ flag = "MK"
 "~U~nmount image" = "~О~дмонтирај слика"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Сликата на дискот во која е панелот, или онаа кај курсорот: одмонтирана и откачена"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~Г~олемини на папки"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Што зафаќа простор под папката на панелот, најголемото прво"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~К~орпа"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "MK"
 "~I~nsert" = "~В~метни"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~К~опирај"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Големини на папки"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~П~ривидна големина"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Бајтите што ги содржат датотеките наместо просторот што го зафаќаат на дискот"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~О~ди"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~Г~олемини"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Сортирај, повторно прочитај и бриши го она што го листаат големините на папки"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Сортирај по ~г~олемина"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Сортирај по ~с~тавки"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Оди ~в~о папката"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "И~з~бриши..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Томови"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "MK"
 "Unmount" = "Одмонтирај"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Исфрли"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Ставки"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Привидно"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Оди"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Процеси"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "MK"
 "Nothing found" = "Ништо не е пронајдено"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} од {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Удел"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "На друг датотечен систем: не е броено"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Не можеше да се прочита"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Тврда врска веќе броена под друго име"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Симболична врска, броена како самата себе"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Искористено"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} бајти, {used} бајти на дискот"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} ставки под неа"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Се чита {path} - {count} ставки, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} во {count} ставки"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Курсорот не е на ниедна ставка"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Нема отворен управувач со датотеки"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Почекајте папката да се прочита"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Слободно %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "MK"
 "Tree window" = "Прозорец со дрво"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Прозорец со томови"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Прозорец со големини на папки"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Редови на листата процеси"
 # navigator/lib/config/keybindings.py

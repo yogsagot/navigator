@@ -36,7 +36,7 @@ Fayllar və qovluqlar:
   linklər, bölmə və birləşdirmə, UU, yoxlama cəmləri, şifrələmə, mətnin çevrilməsi, başqa tətbiqlə açma, çap
 - [Arxivlər](archives.md): formatlar, açma, yoxlama, arxiv yaratmaq və ondan çıxarmaq
 - [Müqayisə](compare.md): qovluqlar, Sinxronlaşdırma pəncərəsi, iki fayl
-- [Qovluq ağacları](trees.md): panelin yanındakı ağac, qovluğun dəyişdirilməsi, ağac pəncərəsi, qovluq ölçüləri
+- [Qovluq ağacları](trees.md): panelin yanındakı ağac, qovluğun dəyişdirilməsi, ağac pəncərəsi
 - [Diskdən başqa yerlər](drives.md): arxivlər, serverlər, konteynerlər, həcmlər, disk obrazları, Zibil qutusu
 - [Root kimi işləmək](as-root.md): icazəniz çatmayanı etmək və root girişi
 - [Bağlantılar](connections.md): bağlantı meneceri, parollar, host açarları, port yönləndirmələri, saxlanmış

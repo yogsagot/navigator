@@ -62,7 +62,7 @@ async def erase_located(here: Location, entries: list[Any], *, quiet: bool=False
 *entries*, named in the directory *here*, erased as F8 erases them
 -- the dialog, the Trash, the questions; what went in full.  What
 [`erase_entries()`](#erasingerase_entries) does for a panel, for a window that lists files
-without being one (Disk > Directory sizes), which reads the panels
+without being one (the dirsizes plugin's Disk > Directory sizes), which reads the panels
 again itself.
 
 #### `Erasing._trashes()`

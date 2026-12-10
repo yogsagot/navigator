@@ -2442,10 +2442,6 @@ name = "Kurmancî"
 "~U~nmount image" = "Wêneyê ~v~eqetîne"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Wêneyê dîskê ku panel tê de ye an li cem nîşankerê ye: tê veqetandin û rakirin"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "~M~ezinahiya peldankan"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Çi cih di bin peldanka panelê de digire, mezintirîn pêşî"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~S~elika çopê"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2814,26 +2810,10 @@ name = "Kurmancî"
 "~I~nsert" = "~T~ê bixe"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opî bike"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Mezinahiya peldankan"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Mezinahiya ~x~uya"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Baytên ku pel dihewînin, ne cihê ku li dîskê digirin"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~H~ere"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~M~ezinahî"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Lîsteya mezinahiya peldankan rêz bike, dîsa bixwîne û jê bibe"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Li gorî ~m~ezinahiyê rêz bike"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Li gorî ~t~omaran rêz bike"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Here ~p~eldankê"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~J~ê bibe..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Dengdêr"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5497,12 +5477,6 @@ name = "Kurmancî"
 "Unmount" = "Veqetîne"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Derxe"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Tomar"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Xuya"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Here"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Proses"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5889,32 +5863,6 @@ name = "Kurmancî"
 "Nothing found" = "Tiştek nehat dîtin"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} ji {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Par"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Li ser pergaleke pelan a din: nehat hejmartin"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Nehat xwendin"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Girêdaneke hişk a jixwe bi navekî din hatî hejmartin"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Girêdaneke sembolîk, wekî xwe hat hejmartin"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Bikaranîn"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bayt, {used} bayt li ser dîskê"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} tomar di bin wê de"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} tê xwendin - {count} tomar, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} di {count} tomaran de"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Nîşanker ne li ser tomarekê ye"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Tu rêveberê pelan vekirî nîne"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Li benda xwendina peldankê bisekine"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Vala %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6477,8 +6425,6 @@ name = "Kurmancî"
 "Tree window" = "Paceya darê"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Paceya dengdêran"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Paceya mezinahiya peldankan"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Rêzên lîsteya proseyan"
 # navigator/lib/config/keybindings.py

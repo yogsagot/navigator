@@ -2443,10 +2443,6 @@ flag = "TR"
 "~U~nmount image" = "Kalıbı ~a~yır"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Panelin içinde ya da imlecinde olduğu disk kalıbı: ayrılır ve çıkarılır"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Dizin b~o~yutları"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Panelin dizininde yeri kaplayanlar, en büyüğü önce"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~Ç~öp kutusu"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "TR"
 "~I~nsert" = "~E~kle"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opyala"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Dizin boyutları"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Görünen boy~u~t"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Diskte kapladıkları yer değil, dosyaların tuttuğu baytlar"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~G~it"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "B~o~yutlar"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Dizin boyutları listesini sırala, yeniden oku ve sil"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "~B~oyuta göre sırala"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "~Ö~ğe sayısına göre sırala"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~D~izine git"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~S~il..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Birimler"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "TR"
 "Unmount" = "Ayır"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Çıkar"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Öğeler"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Görünen"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Git"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Süreçler"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "TR"
 "Nothing found" = "Hiçbir şey bulunamadı"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} / {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Pay"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Başka dosya sisteminde: sayılmadı"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Okunamadı"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Başka adla zaten sayılmış katı bağlantı"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Sembolik bağlantı, kendisi olarak sayıldı"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Kullanılan"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bayt, diskte {used} bayt"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "Altında {count} öğe"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} okunuyor - {count} öğe, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} öğede {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "İmleç bir öğede değil"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Açık dosya yöneticisi yok"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Dizinin okunmasını bekleyin"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Boş %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "TR"
 "Tree window" = "Ağaç penceresi"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Birimler penceresi"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Dizin boyutları penceresi"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Süreç listesi satırları"
 # navigator/lib/config/keybindings.py

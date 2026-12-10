@@ -2443,10 +2443,6 @@ flag = "IS"
 "~U~nmount image" = "~A~ftengja diskmynd"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Diskmyndin sem spjaldið er í, eða við bendilinn: aftengd og losuð"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Möppu~s~tærðir"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Hvað tekur plássið undir möppu spjaldsins, stærst fyrst"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~R~uslafata"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "IS"
 "~I~nsert" = "~S~etja inn"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~A~frita"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Möppustærðir"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Sý~n~ileg stærð"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Bætin sem skrár innihalda frekar en plássið sem þær taka á diski"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~F~ara"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~S~tærðir"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Raða, endurlesa og eyða því sem möppustærðir sýna"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Raða eftir ~s~tærð"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Raða eftir ~f~ærslum"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Fara í ~m~öppu"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "E~y~ða..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Drif"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "IS"
 "Unmount" = "Aftengja"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Spýta út"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Færslur"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Sýnileg"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Fara"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Ferlar"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "IS"
 "Nothing found" = "Ekkert fannst"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} af {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Hlutur"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Á öðru skráakerfi: ekki talið"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Ekki tókst að lesa"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Harður tengill þegar talinn undir öðru nafni"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Táknrænn tengill, talinn sem hann sjálfur"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Notað"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bæti, {used} bæti á diski"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} færslur undir"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Les {path} - {count} færslur, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} í {count} færslum"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Bendillinn er á engri færslu"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Enginn skráastjóri opinn"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Bíddu þar til mappan er lesin"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Laust %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "IS"
 "Tree window" = "Trjágluggi"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Drifagluggi"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Gluggi möppustærða"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Línur ferlalista"
 # navigator/lib/config/keybindings.py

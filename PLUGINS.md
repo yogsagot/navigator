@@ -72,6 +72,11 @@ navigator_plugin_protect/
   ...                  # its .nml components and their generated *_nml.py and .pyi, its modules
 ```
 
+A plugin kept in Navigator's own repository (`plugins/ID/`) may also have `plugins/ID/screenshots.py`, beside the
+package so it never ships: `scenes(tool)` answers the pictures its help pages show, painted by
+`tools/screenshot.py` with the plugin loaded, into `docs/<lang>/shots/NAME.svg` and `.ans` (the `dirsizes` plugin's
+is the example).
+
 ```toml
 id = "protect"                                   # lower-case letters and digits (no _): owns plugin_protect*
 name = "Protect"

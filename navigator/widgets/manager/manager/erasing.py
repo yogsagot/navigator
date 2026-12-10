@@ -89,7 +89,7 @@ class Erasing(_Base):
         """*entries*, named in the directory *here*, erased as F8 erases them
         -- the dialog, the Trash, the questions; what went in full.  What
         :meth:`erase_entries` does for a panel, for a window that lists files
-        without being one (Disk > Directory sizes), which reads the panels
+        without being one (the dirsizes plugin's Disk > Directory sizes), which reads the panels
         again itself."""
         from navigator.lib.file_ops import fileerase
         from navigator.widgets.file_ops.delete_dialog import DeleteDialog

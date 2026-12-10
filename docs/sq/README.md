@@ -38,7 +38,7 @@ Skedarët dhe dosjet:
   tjetër, printimi
 - [Arkivat](archives.md): formatet, hapja, testimi, krijimi i një arkivi dhe nxjerrja prej tij
 - [Krahasimi](compare.md): dosjet, dritarja Synchronize, dy skedarë
-- [Pemët e dosjeve](trees.md): pema pranë një paneli, ndryshimi i dosjes, dritarja e pemës, madhësitë e dosjeve
+- [Pemët e dosjeve](trees.md): pema pranë një paneli, ndryshimi i dosjes, dritarja e pemës
 - [Vende të tjera përveç diskut](drives.md): arkivat, serverët, kontejnerët, vëllimet, imazhet e diskut, koshi
 - [Puna si root](as-root.md): bërja e asaj për të cilën mungon leja, dhe qasja root
 - [Lidhjet](connections.md): menaxheri i lidhjeve, fjalëkalimet, çelësat e serverit, përcjellja e porteve, lidhjet e

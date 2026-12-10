@@ -36,7 +36,7 @@ Files and directories:
   combine, UU, checksums, encryption, converting text, opening with another application, printing
 - [Archives](archives.md): the formats, opening, testing, creating an archive and extracting from one
 - [Comparing](compare.md): directories, the Synchronize window, two files
-- [Directory trees](trees.md): the tree beside a panel, changing directory, the tree window, directory sizes
+- [Directory trees](trees.md): the tree beside a panel, changing directory, the tree window
 - [Places other than the disk](drives.md): archives, servers, containers, volumes, disk images, the Trash
 - [Working as root](as-root.md): doing what you lack the permission for, and root access
 - [Connections](connections.md): the link manager, passwords, host keys, port forwards, saved links

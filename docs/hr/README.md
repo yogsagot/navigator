@@ -38,7 +38,7 @@ Datoteke i mape:
   aplikacijom, ispis
 - [Arhive](archives.md): formati, otvaranje, provjera, stvaranje arhive i raspakiravanje iz nje
 - [Usporedba](compare.md): mape, prozor Sinkronizacija, dvije datoteke
-- [Stabla mapa](trees.md): stablo uz ploču, promjena mape, prozor stabla, veličine mapa
+- [Stabla mapa](trees.md): stablo uz ploču, promjena mape, prozor stabla
 - [Mjesta osim diska](drives.md): arhive, poslužitelji, kontejneri, volumeni, slike diskova, Smeće
 - [Rad kao root](as-root.md): radnje za koje nemate dopuštenje i root pristup
 - [Veze](connections.md): upravitelj veza, lozinke, ključevi poslužitelja, prosljeđivanja portova, spremljene

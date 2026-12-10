@@ -38,7 +38,7 @@ Berkas dan direktori:
   mencetak
 - [Arsip](archives.md): format, membuka, menguji, membuat arsip dan mengekstrak darinya
 - [Membandingkan](compare.md): direktori, jendela Sinkronisasi, dua berkas
-- [Pohon direktori](trees.md): pohon di samping panel, berganti direktori, jendela pohon, ukuran direktori
+- [Pohon direktori](trees.md): pohon di samping panel, berganti direktori, jendela pohon
 - [Tempat selain disk](drives.md): arsip, server, kontainer, volume, image disk, Tempat Sampah
 - [Bekerja sebagai root](as-root.md): melakukan hal yang izinnya tidak Anda miliki, dan akses root
 - [Koneksi](connections.md): pengelola koneksi, kata sandi, kunci host, penerusan port, koneksi tersimpan

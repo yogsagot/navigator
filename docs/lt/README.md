@@ -37,7 +37,7 @@ Failai ir katalogai:
   kita programa, spausdinimas
 - [Archyvai](archives.md): formatai, atvėrimas, tikrinimas, archyvo kūrimas ir išskleidimas
 - [Palyginimas](compare.md): katalogai, langas Sinchronizavimas, du failai
-- [Katalogų medžiai](trees.md): medis prie skydelio, katalogo keitimas, medžio langas, katalogų dydžiai
+- [Katalogų medžiai](trees.md): medis prie skydelio, katalogo keitimas, medžio langas
 - [Kitos vietos nei diskas](drives.md): archyvai, serveriai, konteineriai, tomai, disko atvaizdžiai, šiukšlinė
 - [Darbas kaip root](as-root.md): ką galima daryti neturint leidimo, ir root prieiga
 - [Ryšiai](connections.md): ryšių tvarkytuvė, slaptažodžiai, serverių raktai, prievadų peradresavimas, įrašyti

@@ -2443,10 +2443,6 @@ flag = "NO"
 "~U~nmount image" = "~A~vmonter avbilde"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Diskavbildet panelet er i, eller ved markøren: avmontert og frakoblet"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Mappe~s~tørrelser"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Hva som tar plass under panelets mappe, største først"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~P~apirkurv"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "NO"
 "~I~nsert" = "~S~ett inn"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Ko~p~ier"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Mappestørrelser"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~T~ilsynelatende"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Byte filene inneholder i stedet for plassen de tar på disken"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~G~å"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~S~tørrelser"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Sorter, les på nytt og slett det mappestørrelsene viser"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Sorter etter ~s~tørrelse"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Sorter etter ~o~ppføringer"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~G~å til mappe"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "Sl~e~tt..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volumer"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "NO"
 "Unmount" = "Avmont"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Løs ut"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Oppføringer"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Tilsyn."
-# navigator/widgets/shell/commands.py:263
-"Go" = "Gå"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Prosesser"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "NO"
 "Nothing found" = "Ingenting funnet"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} av {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Andel"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "På et annet filsystem: ikke talt"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Kunne ikke leses"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "En hard lenke som allerede er talt under et annet navn"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "En symbolsk lenke, talt som seg selv"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Brukt"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte på disken"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} oppføringer under den"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Leser {path} - {count} oppføringer, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} i {count} oppføringer"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Markøren står ikke på en oppføring"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Ingen filbehandler er åpen"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Vent til mappen er lest"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Ledig %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "NO"
 "Tree window" = "Trevindu"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Volumvindu"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Mappestørrelsesvindu"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Prosesslistens rader"
 # navigator/lib/config/keybindings.py

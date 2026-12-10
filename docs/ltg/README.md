@@ -31,7 +31,7 @@ Faili i direktorejis:
 - [Failu operaceji](file-operations.md): kopiešona i puorvītuošona, puorsaukšona, dzēšona, atsaukšona, atributi, saitis, dalēšona i salīkšona, UU, kontrolsummys, šifrēšona, teksta puorveidošona, attaiseišona ar cytu programu, drukuošona
 - [Arhivi](archives.md): formati, attaiseišona, puorbaude, arhiva izveidošona i izvilkšona nu tuo
 - [Saleidzynuošona](compare.md): direktorejis, Sinhronizacejis lūgs, divi faili
-- [Direktoreju kūki](trees.md): kūks pi paneļa, direktorejis maiņa, kūka lūgs, direktoreju lelumi
+- [Direktoreju kūki](trees.md): kūks pi paneļa, direktorejis maiņa, kūka lūgs
 - [Vītys, kas nav disks](drives.md): arhivi, serveri, konteineri, sējumi, diska attāli, Atkrytne
 - [Dorbs kai root](as-root.md): dareit tū, kam tryukst atļaujas, i root pīejs
 - [Savīnuojumi](connections.md): savīnuojumu pōrvaldnīks, paroļs, resursdatora atslāgys, portu puorsyutejumi, saglobuotī savīnuojumi

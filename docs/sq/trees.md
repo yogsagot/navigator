@@ -36,19 +36,3 @@ shënuar në faqen [Panelet e skedarëve](settings.md#panelet-e-skedarëve) të 
 *Disku > Pema e dosjeve* e hap pemën në një dritare më vete në desktop, që qëndron e hapur ndërsa punoni gjetkë.
 `Enter` mbi një dosje dërgon aty panelin aktiv të menaxherit aktiv të skedarëve. Dritarja ka menynë e vet *Pema*, me
 *Rilexo* (`Ctrl+R`), *Kërkim i shpejtë* (`Ctrl+S`) dhe *Mbyll*; `Esc` e mbyll gjithashtu.
-
-## Madhësitë e dosjeve
-
-*Disku > Madhësia e dosjeve* mat dosjen e panelit aktiv dhe liston atë që ka brenda sipas madhësisë, që të shihni
-çfarë zë vendin.
-
-![Dritarja Madhësia e dosjeve: madhësia e çdo elementi, pjesa e tij si shirit, dhe sa elemente përmban, më të mëdhatë të parët](shots/directory-sizes.svg)
-
-| Tasti | Çfarë bën |
-|---|---|
-| `Enter`, `Right` | Hyn në një dosje |
-| `Backspace`, `Left` | Del prapa |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Rendit sipas emrit, madhësisë, numrit të elementeve; përsëri e kthen mbrapsht |
-| `Ctrl+A` | Kalon mes madhësisë së përmbajtjes dhe vendit që zë në disk |
-| `F8`, `Del` | Fshin, si në një panel |
-| `Ctrl+R` | Mat sërish |

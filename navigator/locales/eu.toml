@@ -2443,10 +2443,6 @@ flag = "ES"
 "~U~nmount image" = "~D~esmuntatu irudia"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Panela dagoen disko-irudia, edo kurtsorekoa: desmuntatua eta askatua"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Karpeten ~t~amainak"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Panelaren karpetaren azpian lekua zerk hartzen duen, handiena lehenik"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~Z~akarrontzia"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "ES"
 "~I~nsert" = "~T~xertatu"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opiatu"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Karpeten tamainak"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "It~x~urazko tamaina"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Fitxategiek duten byte kopurua, diskoan hartzen duten lekuaren ordez"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~J~oan"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~T~amainak"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Ordenatu, berriro irakurri eta ezabatu karpeten tamainek zerrendatzen dutena"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "~O~rdenatu tamainaren arabera"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Ordenatu ~s~arreren arabera"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~J~oan karpetara"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~E~zabatu..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Bolumenak"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "ES"
 "Unmount" = "Desmuntatu"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Egotzi"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Sarrerak"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Itxurazkoa"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Joan"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Prozesuak"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "ES"
 "Nothing found" = "Ez da ezer aurkitu"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} / {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Zatia"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Beste fitxategi-sistema batean: zenbatu gabe"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Ezin izan da irakurri"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Beste izen batekin zenbatutako esteka gogorra"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Esteka sinbolikoa, bere burua bezala zenbatua"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Erabilia"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte diskoan"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} sarrera azpian"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} irakurtzen - {count} sarrera, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} {count} sarreratan"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kurtsorea ez dago sarrera batean"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Ez dago fitxategi-kudeatzailerik irekita"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Itxaron karpeta irakurri arte"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% librea"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "ES"
 "Tree window" = "Zuhaitz-leihoa"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Bolumen-leihoa"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Karpeten tamainen leihoa"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Prozesu-zerrendaren errenkadak"
 # navigator/lib/config/keybindings.py

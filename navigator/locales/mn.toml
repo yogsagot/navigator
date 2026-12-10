@@ -2443,10 +2443,6 @@ flag = "MN"
 "~U~nmount image" = "Дүрс ~с~алгах"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Самбар байгаа эсвэл курсор дээрх дискний дүрс: салгаж, тусгаарлана"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Х~а~втасны хэмжээ"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Самбарын хавтсанд зайг юу эзэлж байгаа, томоос нь"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Х~о~гийн сав"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "MN"
 "~I~nsert" = "~О~руулах"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~Х~уулах"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Хавтасны хэмжээ"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Х~а~рагдах хэмжээ"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Дискэнд эзлэх зай биш, файлын агуулах байт"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~О~чих"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~Х~эмжээ"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Хавтасны хэмжээний жагсаалтыг эрэмбэлэх, дахин унших, устгах"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Хэмжээгээр ~э~рэмбэлэх"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "~Б~ичлэгээр эрэмбэлэх"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Хавтас руу ~о~чих"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~У~стгах..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Боть"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "MN"
 "Unmount" = "Салгах"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Гаргах"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Бичлэг"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Харагдах"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Очих"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Процесс"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "MN"
 "Nothing found" = "Юу ч олдсонгүй"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count}-аас {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Хувь"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Өөр файлын системд: тоолоогүй"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Уншиж чадсангүй"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Өөр нэрээр тоологдсон хатуу холбоос"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Символт холбоос, өөрөөрөө тоологдсон"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Ашигласан"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} байт, дискэнд {used} байт"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "Доор нь {count} бичлэг"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} уншиж байна - {count} бичлэг, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} бичлэгт {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Курсор бичлэг дээр биш"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Файлын менежер нээлттэй биш"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Хавтас уншигдтал хүлээнэ үү"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Сул %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "MN"
 "Tree window" = "Модны цонх"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Ботийн цонх"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Хавтасны хэмжээний цонх"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Процессын жагсаалтын мөр"
 # navigator/lib/config/keybindings.py

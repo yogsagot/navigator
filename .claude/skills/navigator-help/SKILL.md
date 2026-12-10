@@ -89,7 +89,7 @@ Rules:
 | `file-operations.md` | `copy`, `make-directory`, `multi-rename`, `erase`, `file-attributes`, `links`, `split`, `uu-encode`, `checksums`, `encryption`, `convert-text` |
 | `archives.md`, `compare.md` | `create-archive`, `open-archive` (120x24, a zip the stage writes, detailed), `extract`; `compare-directories`, `synchronize`, `compare-files` |
 | `viewer.md`, `editor.md` | `viewer`, `viewer-hex`, `viewer-find`, `markup-view`, `quick-view`, `filter-lines`, `data-tree`, `table-view`; `editor`, `editor-replace`, `margins`, `go-to-line` |
-| `trees.md`, `drives.md`, `bookmarks.md` | `tree-panel`, `change-directory`, `directory-sizes`, `tree-window`; `volumes`, `trash` (120x24); `bookmarks` |
+| `trees.md`, `drives.md`, `bookmarks.md` | `tree-panel`, `change-directory`, `tree-window`; `volumes`, `trash` (120x24); `bookmarks` |
 | `windows.md`, `dialogs.md`, `console.md`, `user-menu.md` | `window-list`, `command-palette`; `file-dialog`; `completion`, `console`, `command-window`, `command-history`; `user-menu` |
 | `utilities.md`, `calculator.md`, `game.md` | `process-list`, `services`, `system-monitor`, `environment`, `system-information`, `calendar`, `character-table`; `calculator` (Simple) and `calculator-classic`, `-scientific`, `-programming`; `game` |
 | `connections.md`, `settings.md`, `customizing.md` | `link-manager`, `connect`, `host-key`, `port-forwards`, `saved-links`; `settings` (Confirmations) and `settings-PAGE` for each other page; `key-bindings`, `colors` (80x30) |
@@ -110,10 +110,16 @@ help page never makes it stale. `clipboard.md`, `macros.md`, `command-line.md` a
   editor's colouring (`_lex_stop is None`), a list's first rows, the tree's count. A window is opened with
   `desktop.open()` and put at a size with `_placed()` -- `PAGE` (66 by 18) fits an 80-column help page with its
   shadow; a zoomed one would be the whole screen.
+- **A plugin's scenes** live in `plugins/ID/screenshots.py` (beside the package, never in its wheel): `scenes(tool)`
+  is handed `tools/screenshot.py` itself (no import of it, which would load a second copy) and answers
+  `tool.Scene`s using `tool._until`, `tool._placed`, `tool.PAGE`. `plugin_scenes()` sets `Scene.plugin`; `paint`
+  registers that plugin before the theme is loaded (so its `styles/*.nss` is in it) and the app starts it; the
+  pictures go to `navigator_plugin_ID/docs/CODE/shots/`, a language only where the plugin's Help has it.
+  `tests/test_screenshot.py` checks they exist and are current (`--check --no-readme` covers them).
 - **A scene of what is the machine's replaces the function its test replaces**, with rows written out:
   `processes.Sampler.__call__`, `services.gather` (and `[services] manager`, before the window is made),
-  `monitor.Monitor.__call__`, `volumes.gather_all` with `desktop.volume_program`, `dirusage.scan` (sizes on the
-  disk are the file system's), `bookmarks.mounted_places`, `encrypt.available`, `AttrDialog`'s `facts`,
+  `monitor.Monitor.__call__`, `volumes.gather_all` with `desktop.volume_program`, the dirsizes plugin's `dirusage.scan`
+  (sizes on the disk are the file system's), `bookmarks.mounted_places`, `encrypt.available`, `AttrDialog`'s `facts`,
   `SystemFacts`, a dict for the environment. The game seeds `game.rng` and stops `tick`. The trees are rooted on
   the scratch directory as `/project` (`_pin_tree`: `directory_root` and `_walk_down`), not on `/`.
 - **Which go stale with what**: `key-bindings` with `TABLES` or a global default key, `command-palette` with a
@@ -271,11 +277,11 @@ their window's. `tests/test_help_window.py`'s fixture clears the file manager's 
 being its own.
 
 **The rest**: `file-operations.md` also has Make a directory, Erase and File attributes; `compare.md` (Compare
-directories, Synchronize, Compare files); `trees.md` (the tree beside a panel, Change directory, Directory sizes);
+directories, Synchronize, Compare files); `trees.md` (the tree beside a panel, Change directory);
 `user-menu.md` (the user menu's file and macros, the four association files); `customizing.md` (Key bindings,
 Colours); `utilities.md` (Process list, Services, System monitor, the environment). Named by `DeleteDialog`,
 `AttrDialog`, `MkdirDialog`, `CompareDialog`, `ChangeDirDialog`, `KeyBindingsDialog`, `ColorsDialog` and the
-windows `ProcessWindow`, `ServiceWindow`, `MonitorWindow`, `TreeWindow`, `UsageWindow`, `VolumesWindow`,
+windows `ProcessWindow`, `ServiceWindow`, `MonitorWindow`, `TreeWindow`, `VolumesWindow`,
 `SyncWindow`, `DiffWindow`; the bar's *Utilities* menu, *User menu*, *Links*, *Link* and *Remote shell*.
 **A page's example must survive its own macros**: in a user menu `$` is the other panel's file, so `$EDITOR` in
 an example would be wrong.

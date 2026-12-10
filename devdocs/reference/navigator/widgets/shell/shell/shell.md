@@ -221,7 +221,6 @@ Markup: [`shell.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`on_open_service_window()`](utilities.md#utilitieson_open_service_window) | [`Utilities`](utilities.md#utilities) | Utilities > Services: the system's services in a window. |
 | [`on_open_monitor_window()`](utilities.md#utilitieson_open_monitor_window) | [`Utilities`](utilities.md#utilities) | Utilities > System monitor: the processors, the memory and the sensors in a window. |
 | [`on_open_volumes_window()`](utilities.md#utilitieson_open_volumes_window) | [`Utilities`](utilities.md#utilities) | Disk > Volumes: the mounted volumes in a window. |
-| [`on_open_usage_window()`](utilities.md#utilitieson_open_usage_window) | [`Utilities`](utilities.md#utilities) | Disk > Directory sizes: what takes the room under the active panel's directory -- on whatever drive it is -- in a window. |
 
 #### `Shell.console_visible`
 

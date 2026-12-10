@@ -15,7 +15,6 @@ File operations without their widgets: copy, move, link, erase, attributes, find
 - [`dircompare`](dircompare.md) -- Which files one panel has that the other lacks: DN's `CM_CompareDirs`.
 - [`dirlength`](dirlength.md) -- How many bytes a directory holds: DN's `CountDirLen` (DISKINFO.PAS).
 - [`dirsync`](dirsync.md) -- Two directory trees compared, and brought level: *Compare directories*' *Window, recursive*.
-- [`dirusage`](dirusage.md) -- What takes the room under a directory: the model behind Disk > Directory sizes.
 - [`duplicates`](duplicates.md) -- Panel > Find duplicates: files with the same contents, as a panel's listing.
 - [`encrypt`](encrypt.md) -- File > Encoding > Encryption: the tagged files encrypted, and decrypted again, by GnuPG's `gpg` or by `age` -- **a departure, asked for**: DOS Navigator encrypted nothing.
 - [`fileattr`](fileattr.md) -- File attributes: the model half of Alt+E, with no widget in it.

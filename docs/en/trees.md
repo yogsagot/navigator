@@ -36,19 +36,3 @@ cursor, and *Re-read* reads the tree again.
 *Disk > Directory tree* opens the tree in a window of its own on the desktop, which stays open while you work
 elsewhere. `Enter` on a directory sends the active file manager's active panel there. The window has its own *Tree*
 menu, with *Re-read* (`Ctrl+R`), *Quick search* (`Ctrl+S`) and *Close*; `Esc` closes it too.
-
-## Directory sizes
-
-*Disk > Directory sizes* measures the active panel's directory and lists what is in it by size, so you can see
-what takes the room.
-
-![The Directory sizes window: each entry's size, its share as a bar, and how many entries it holds, largest first](shots/directory-sizes.svg)
-
-| Key | What it does |
-|---|---|
-| `Enter`, `Right` | Go into a directory |
-| `Backspace`, `Left` | Go back out |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Sort by name, size, number of entries; again reverses |
-| `Ctrl+A` | Switch between the size of the contents and the room taken on the disk |
-| `F8`, `Del` | Erase, as in a panel |
-| `Ctrl+R` | Measure again |

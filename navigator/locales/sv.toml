@@ -2443,10 +2443,6 @@ flag = "SE"
 "~U~nmount image" = "~A~vmontera avbild"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Diskavbilden panelen är i, eller vid markören: avmonterad och frånkopplad"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Katalog~s~torlekar"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Vad som tar plats under panelens katalog, störst först"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~P~apperskorg"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "SE"
 "~I~nsert" = "~I~nfoga"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Ko~p~iera"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Katalogstorlekar"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "S~k~enbar storlek"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Byten filerna innehåller i stället för platsen de tar på disken"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~G~å"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~S~torlekar"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Sortera, läs om och radera det katalogstorlekarna listar"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Sortera efter ~s~torlek"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Sortera efter ~p~oster"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Gå ~t~ill katalog"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "Ta ~b~ort..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volymer"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "SE"
 "Unmount" = "Avmont"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Mata ut"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Poster"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Skenbar"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Gå"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Processer"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "SE"
 "Nothing found" = "Inget hittades"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} av {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Andel"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "På ett annat filsystem: inte räknat"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Kunde inte läsas"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "En hårdlänk som redan räknats under ett annat namn"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "En symbolisk länk, räknad som sig själv"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Använt"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte på disken"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} poster under den"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Läser {path} - {count} poster, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} i {count} poster"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Markören står inte på någon post"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Ingen filhanterare är öppen"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Vänta tills katalogen är läst"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Ledigt %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "SE"
 "Tree window" = "Trädfönster"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Volymfönster"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Katalogstorleksfönster"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Processlistans rader"
 # navigator/lib/config/keybindings.py

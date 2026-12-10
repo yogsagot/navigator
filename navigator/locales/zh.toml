@@ -2443,10 +2443,6 @@ flag = "CN"
 "~U~nmount image" = "卸载映像(~U~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "面板所在或光标处的磁盘映像: 卸载并分离"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "目录大小(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "面板目录中占用空间的内容，从大到小"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "回收站(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "CN"
 "~I~nsert" = "插入(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "复制(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "目录大小"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "表观大小(~A~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "文件所含字节数，而非其在磁盘上占用的空间"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "转到(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "大小(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "排序、刷新和删除目录大小列表中的内容"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "按大小排序(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "按项目数排序(~E~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "转到目录(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "删除(~D~)..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "卷"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "CN"
 "Unmount" = "卸载"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "弹出"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "项目"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "表观"
-# navigator/widgets/shell/commands.py:263
-"Go" = "转到"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "进程"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "CN"
 "Nothing found" = "未找到"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at}/{count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "占比"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "位于其他文件系统：未计入"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "无法读取"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "已以其他名称计入的硬链接"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "符号链接，按其自身计算"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "已用"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} 字节，磁盘上 {used} 字节"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "其下 {count} 个项目"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "正在读取 {path} - {count} 个项目，{size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}：{count} 个项目共 {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "光标不在项目上"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "没有打开的文件管理器"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "请等待目录读取完成"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "可用 %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "CN"
 "Tree window" = "树窗口"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "卷窗口"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "目录大小窗口"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "进程列表行"
 # navigator/lib/config/keybindings.py

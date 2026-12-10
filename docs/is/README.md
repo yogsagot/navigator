@@ -37,7 +37,7 @@ Skrár og möppur:
   sameina, UU, tékksummur, dulkóðun, umbreyting texta, opnun með öðru forriti, prentun
 - [Safnskrár](archives.md): sniðin, opnun, prófun, gerð safnskrár og úrpökkun úr henni
 - [Samanburður](compare.md): möppur, glugginn Synchronize, tvær skrár
-- [Möpputré](trees.md): tréð við hlið spjalds, að skipta um möppu, trjágluggi, möppustærðir
+- [Möpputré](trees.md): tréð við hlið spjalds, að skipta um möppu, trjágluggi
 - [Staðir aðrir en diskurinn](drives.md): safnskrár, netþjónar, gámar, drif, diskmyndir, ruslafatan
 - [Að vinna sem root](as-root.md): að gera það sem þú hefur ekki heimild til, og aðgangur sem root
 - [Tengingar](connections.md): tengingastjórinn, lykilorð, hýsilslyklar, gáttarframsending, vistaðar tengingar

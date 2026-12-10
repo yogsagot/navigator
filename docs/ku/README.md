@@ -36,7 +36,7 @@ Pel û peldank:
   dabeşkirin û hevgirtin, UU, kontrolkom, şîfrekirin, guhertina nivîsê, vekirin bi sepaneke din, çapkirin
 - [Arşîv](archives.md): format, vekirin, ceribandin, çêkirina arşîvekê û derxistina ji yekê
 - [Berhevkirin](compare.md): peldank, paceya hevdemkirinê, du pel
-- [Darên peldankan](trees.md): dara li kêleka panelekê, guhertina peldankê, paceya darê, mezinahiya peldankan
+- [Darên peldankan](trees.md): dara li kêleka panelekê, guhertina peldankê, paceya darê
 - [Cihên ji bilî dîskê](drives.md): arşîv, server, konteyner, dengdêr, wêneyên dîskê, selika çopê
 - [Xebat wekî root](as-root.md): kirina tiştê ku destûra te tune ye, û gihîştina root
 - [Girêdan](connections.md): rêveberê girêdanan, şîfre, mifteyên mêvandar, veguhêzandina portan, girêdanên tomarkirî

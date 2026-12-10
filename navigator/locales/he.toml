@@ -2444,10 +2444,6 @@ direction = "rtl"
 "~U~nmount image" = "~ב~טל עיגון תמונה"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "תמונת הדיסק שהחלונית בתוכה, או שתחת הסמן: העיגון מבוטל והיא מנותקת"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "גדלי ~ת~יקיות"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "מה תופס מקום בתיקיית הלוח, הגדול ראשון"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~א~שפה"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2816,26 +2812,10 @@ direction = "rtl"
 "~I~nsert" = "~ה~כנס"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "ה~ע~תק"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "גדלי תיקיות"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "גודל ~נ~ראה"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "הבתים שהקבצים מכילים ולא המקום שהם תופסים בדיסק"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~ל~ך"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~ג~דלים"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "מיון, רענון ומחיקה ברשימת גדלי התיקיות"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "מיין לפי ~ג~ודל"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "מיין לפי מספר ~פ~ריטים"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~ע~בור לתיקייה"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~מ~חק..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "כרכים"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5499,12 +5479,6 @@ direction = "rtl"
 "Unmount" = "נתק"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "הוצא"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "פריטים"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "נראה"
-# navigator/widgets/shell/commands.py:263
-"Go" = "עבור"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "תהליכים"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5891,32 +5865,6 @@ direction = "rtl"
 "Nothing found" = "לא נמצא דבר"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} מתוך {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "חלק"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "במערכת קבצים אחרת: לא נספר"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "לא ניתן לקרוא"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "קישור קשיח שכבר נספר בשם אחר"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "קישור סמלי, נספר כעצמו"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "בשימוש"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} בתים, {used} בתים בדיסק"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} פריטים בתוכו"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "קורא {path} - {count} פריטים, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} ב-{count} פריטים"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "הסמן אינו על פריט"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "אין מנהל קבצים פתוח"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "המתן לסיום קריאת התיקייה"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% פנוי"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6479,8 +6427,6 @@ direction = "rtl"
 "Tree window" = "חלון עץ"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "חלון כרכים"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "חלון גדלי תיקיות"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "שורות רשימת התהליכים"
 # navigator/lib/config/keybindings.py

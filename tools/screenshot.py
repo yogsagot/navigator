@@ -26,6 +26,15 @@ the rules), cropped to the thing it shows and written twice into
   own help window reads in the SVG's place (:func:`as_ansi` has the grammar,
   ``navigator/lib/help/ansi.py`` the reader) and ``cat`` shows in a terminal.
 
+**A plugin's pictures** (the ones in this repository, ``plugins/ID``) are
+scenes too: ``plugins/ID/screenshots.py`` -- beside its package, so never in its
+wheel -- has ``scenes(tool)``, given this module, answering a list of
+:class:`Scene` (its helpers -- ``tool._until``, ``tool._placed``,
+``tool.PAGE`` -- are the plugin's to use), painted with that plugin
+loaded as Navigator loads it and written into the plugin's own
+``navigator_plugin_ID/docs/CODE/shots/``, where its Help pages find them
+(:data:`PLUGIN_SCENES`, :func:`plugin_scenes`).
+
 ``--check`` writes nothing and exits 1 if anything would change, which is what
 to run after a change to anything a scene paints.  ``--only NAME`` paints one
 scene; ``--no-readme`` leaves the desktop out, which is what the test runs
@@ -282,6 +291,10 @@ class Scene:
     #: the task is cancelled with the app.
     stage: Callable[[Any], Awaitable[Any]]
     size: tuple[int, int] = (80, 24)
+    #: A plugin's scene: the plugin's package (``plugins/ID/navigator_plugin_ID``),
+    #: loaded into the application before it runs, its pictures written under
+    #: the package's ``docs/`` (:func:`plugin_scenes` sets it).
+    plugin: Path | None = None
 
 
 async def _about(app: Any) -> None:
@@ -1385,40 +1398,6 @@ async def _volumes(app: Any) -> Any:
     return window
 
 
-async def _directory_sizes(app: Any) -> Any:
-    from navigator.lib.file_ops import dirusage
-    from navigator.lib.file_ops.dirusage import UsageNode
-    from navigator.widgets.shell.usage_window import UsageWindow
-
-    # A tree written out, not read: what a file takes on the disk is the
-    # file system's, and a directory's own size too.
-    def tree(name: str, entries: dict[str, Any], parent: Any = None) -> Any:
-        node = UsageNode(name, is_dir=True, size=4096, usage=4096, parent=parent)
-        for child_name, value in entries.items():
-            if isinstance(value, dict):
-                child = tree(child_name, value, node)
-            else:
-                child = UsageNode(child_name, size=value, usage=-(-value // 4096) * 4096, parent=node)
-            node.children.append(child)
-            size, usage, items = child.counted()
-            node.size, node.usage, node.items = node.size + size, node.usage + usage, node.items + items
-        return node
-
-    made = tree(".", {
-        "src": {"navigator": {"panel.py": 412_000, "viewer.py": 268_000, "editor.py": 301_000},
-                "navkit": {"screen.py": 96_000, "widget.py": 142_000}, "app.py": 12_847},
-        "docs": {"manual.pdf": 2_400_000, "screenshot.svg": 181_000},
-        "tests": {"test_panel.py": 88_000, "test_viewer.py": 64_000},
-        "navigator.log": 183_552, "README.md": 7_482, "LICENSE": 1_071,
-    })
-    dirusage.scan = lambda location, job=None, **kwargs: made
-    window = app.shell.desktop.open(UsageWindow(start=Path("."), manager=app.manager))
-    window.take_keyboard()
-    await _until(lambda: window.tree is not None and not window.scanning)
-    window.title = "/home/user/project"
-    return _placed(app, window, *PAGE)
-
-
 async def _bookmarks(app: Any) -> Any:
     from navigator.lib.config import bookmarks
 
@@ -1619,7 +1598,6 @@ SCENES: tuple[Scene, ...] = (
     Scene("system-information", _system_information),
     Scene("environment", _environment),
     Scene("volumes", _volumes),
-    Scene("directory-sizes", _directory_sizes),
     Scene("bookmarks", _bookmarks),
     Scene("game", _game, size=(80, 30)),
     # Taller than the rest: at 24 rows the File menu is cut and scrolls.
@@ -1653,6 +1631,50 @@ SCENES: tuple[Scene, ...] = (
     Scene("calculator-programming", _calculator_face("programming", "255*3+1")),
 )
 README_SCENE = SCENES[0]
+
+#: Where the plugins kept in this repository are.
+PLUGINS = ROOT / "plugins"
+
+
+def plugin_scenes() -> tuple[Scene, ...]:
+    """Every plugin's scenes: ``plugins/ID/screenshots.py``'s ``scenes(tool)``,
+    given this module, each told its plugin's package -- the plugin's
+    directory on the path, as its tests put it."""
+    import importlib.util
+
+    found: list[Scene] = []
+    for script in sorted(PLUGINS.glob("*/screenshots.py")):
+        packages = sorted(script.parent.glob("navigator_plugin_*/plugin.toml"))
+        if not packages:
+            continue
+        if str(script.parent) not in sys.path:
+            # At the end: the plugin's ``tests`` must not hide Navigator's own.
+            sys.path.append(str(script.parent))
+        spec = importlib.util.spec_from_file_location(f"_screenshots_{script.parent.name}", script)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        found += [replace(scene, plugin=packages[0].parent) for scene in module.scenes(sys.modules[__name__])]
+    return tuple(found)
+
+
+#: The plugins' scenes, after Navigator's own.
+PLUGIN_SCENES = plugin_scenes()
+
+
+def _registered(package: Path) -> Any:
+    """*package*'s plugin found and registered by Navigator's own loader --
+    before the theme is loaded, so its stylesheet is part of it -- to start
+    with the application as Navigator starts its plugins
+    (``navigator.testing.plugin_app``)."""
+    from navigator.lib.plugins import Plugins
+
+    found = Plugins.discover(folder=package.parent, entry_points=[])
+    found.items = [record for record in found.items if record.source == str(package)]
+    found.register()
+    record = found.items[0]
+    if record.state != "registered":
+        raise RuntimeError(f"plugin {record.name} did not register: {record.state}: {record.error}")
+    return found
 
 
 def cropped(buffer: ScreenBuffer, widget: Any) -> ScreenBuffer:
@@ -1762,12 +1784,15 @@ def paint(
     width, height = size or scene.size
 
     async def main() -> ScreenBuffer:
+        plugins = _registered(scene.plugin) if scene.plugin is not None else None
         app = Navigator(
             Path("."),
             Path("src"),
             load_scheme(theme),
             terminal=HeadlessTerminal(width, height, info),
         )
+        if plugins is not None:
+            app.plugins = plugins
         task = asyncio.create_task(app.run_async())
         await asyncio.sleep(0.15)
         # Staged for the picture, and untrue on purpose: under a modal the key
@@ -2135,9 +2160,11 @@ def as_svg(buffer: ScreenBuffer, info: TerminalInfo) -> str:
 # -- the command line ---------------------------------------------------------
 
 
-def shots_dir(language_code: str | None) -> Path:
-    """Where a language's Help pictures go: ``docs/CODE/shots``."""
-    return DOCS / (language_code or "en") / "shots"
+def shots_dir(language_code: str | None, scene: Scene | None = None) -> Path:
+    """Where a language's Help pictures go: ``docs/CODE/shots``, or a plugin's
+    scene's under its package's ``docs/``."""
+    base = scene.plugin / "docs" if scene is not None and scene.plugin is not None else DOCS
+    return base / (language_code or "en") / "shots"
 
 
 def outputs_of(
@@ -2146,7 +2173,7 @@ def outputs_of(
     """Every file *scene* writes, by path."""
     buffer, info = paint(scene, theme, size, language_code)
     if scene is not README_SCENE:
-        where = shots_dir(language_code)
+        where = shots_dir(language_code, scene)
         return {
             where / f"{scene.name}.svg": as_svg(buffer, info),
             where / f"{scene.name}.ans": as_ansi(buffer, info),
@@ -2169,7 +2196,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--size", default=None, help="WIDTHxHEIGHT of the terminal (default: the scene's, 80x24)")
     parser.add_argument("--check", action="store_true", help="write nothing; exit 1 if anything would change")
     parser.add_argument(
-        "--only", default=None, metavar="NAME", choices=[scene.name for scene in SCENES],
+        "--only", default=None, metavar="NAME", choices=[scene.name for scene in (*SCENES, *PLUGIN_SCENES)],
         help="paint this scene alone (%(choices)s)",
     )
     parser.add_argument(
@@ -2191,7 +2218,9 @@ def main(argv: list[str] | None = None) -> int:
         size = (width, height)
 
     outputs: dict[Path, str] = {}
-    for scene in SCENES:
+    for scene in (*SCENES, *PLUGIN_SCENES):
+        if scene.plugin is not None and args.language is not None and not (scene.plugin / "docs" / args.language).is_dir():
+            continue  # a language the plugin's Help is not written in
         if args.only in (None, scene.name) and not (args.no_readme and scene is README_SCENE):
             outputs.update(outputs_of(scene, args.theme, size, args.language))
     stale = [path for path, text in outputs.items() if not path.exists() or path.read_text(encoding="utf-8") != text]

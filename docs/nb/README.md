@@ -37,7 +37,7 @@ Filer og mapper:
   deling og sammenslåing, UU, sjekksummer, kryptering, konvertering av tekst, åpning med et annet program, utskrift
 - [Arkiver](archives.md): formatene, åpning, testing, å lage et arkiv og å pakke ut fra et
 - [Sammenligning](compare.md): mapper, vinduet Synkroniser, to filer
-- [Mappetrær](trees.md): treet ved siden av et panel, bytte mappe, tre-vinduet, mappestørrelser
+- [Mappetrær](trees.md): treet ved siden av et panel, bytte mappe, tre-vinduet
 - [Andre steder enn disken](drives.md): arkiver, servere, containere, volumer, diskavbilder, papirkurven
 - [Å arbeide som root](as-root.md): å gjøre det du mangler tillatelse til, og root-tilgang
 - [Tilkoblinger](connections.md): koblingsbehandleren, passord, vertsnøkler, portvideresending, lagrede koblinger

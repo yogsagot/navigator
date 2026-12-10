@@ -57,7 +57,5 @@ or through its own directory:
 - [`trash_can`](trash_can.md) -- ≡ > Trashcan on/off: DOS Navigator's `TTrashCan` (GAUGES.PAS).
 - [`unicode_chart`](unicode_chart/README.md) -- *Character Table*: any Unicode character, by block, category, Nerd Font set or name.
 - [`unicode_grid`](unicode_grid/README.md) -- The grid of characters inside the *Character Table*.
-- [`usage_list`](usage_list/README.md) -- The `UsageList` component: a directory's entries, biggest first, with bars.
-- [`usage_window`](usage_window/README.md) -- Disk > Directory sizes: what takes the room under a directory, in a window of its own.
 - [`volume_list`](volume_list/README.md) -- The `VolumeList` component: the mounted volumes, one per row, under column titles.
 - [`volumes_window`](volumes_window/README.md) -- Disk > Volumes: the mounted volumes in a window of their own.

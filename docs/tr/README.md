@@ -37,7 +37,7 @@ Dosyalar ve dizinler:
   açma, yazdırma
 - [Arşivler](archives.md): biçimler, açma, sınama, arşiv oluşturma ve arşivden çıkarma
 - [Karşılaştırma](compare.md): dizinler, Eşitleme penceresi, iki dosya
-- [Dizin ağaçları](trees.md): panelin yanındaki ağaç, dizin değiştirme, ağaç penceresi, dizin boyutları
+- [Dizin ağaçları](trees.md): panelin yanındaki ağaç, dizin değiştirme, ağaç penceresi
 - [Disk dışındaki yerler](drives.md): arşivler, sunucular, kapsayıcılar, birimler, disk görüntüleri, Çöp Kutusu
 - [Root olarak çalışma](as-root.md): izniniz olmayan işleri yapma ve root erişimi
 - [Bağlantılar](connections.md): bağlantı yöneticisi, parolalar, sunucu anahtarları, port yönlendirmeleri,

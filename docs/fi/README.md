@@ -31,7 +31,7 @@ Tiedostot ja hakemistot:
 - [Tiedostotoiminnot](file-operations.md): kopiointi ja siirto, uudelleennimeäminen, poisto, kumoaminen, määritteet, linkit, jakaminen ja yhdistäminen, UU, tarkistussummat, salaus, tekstin muuntaminen, avaaminen toisella sovelluksella, tulostus
 - [Arkistot](archives.md): muodot, avaaminen, testaaminen, arkiston luominen ja purkaminen
 - [Vertailu](compare.md): hakemistot, Synkronoi-ikkuna, kaksi tiedostoa
-- [Hakemistopuut](trees.md): paneelin vieressä oleva puu, hakemiston vaihto, puuikkuna, hakemistojen koot
+- [Hakemistopuut](trees.md): paneelin vieressä oleva puu, hakemiston vaihto, puuikkuna
 - [Muut paikat kuin levy](drives.md): arkistot, palvelimet, säiliöt, taltiot, levykuvat, Roskakori
 - [Työskentely rootina](as-root.md): se, mihin sinulla ei ole oikeutta, ja root-oikeudet
 - [Yhteydet](connections.md): yhteyksien hallinta, salasanat, isäntäavaimet, porttiohjaukset, tallennetut yhteydet

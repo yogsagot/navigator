@@ -37,7 +37,7 @@ Datoteke in mape:
   drugo aplikacijo, tiskanje
 - [Arhivi](archives.md): oblike, odpiranje, preizkus, ustvarjanje arhiva in razširjanje iz njega
 - [Primerjanje](compare.md): mape, okno Sinhroniziraj, dve datoteki
-- [Drevesa map](trees.md): drevo ob plošči, zamenjava mape, okno z drevesom, velikosti map
+- [Drevesa map](trees.md): drevo ob plošči, zamenjava mape, okno z drevesom
 - [Mesta, ki niso disk](drives.md): arhivi, strežniki, vsebniki, nosilci, diskovne slike, Koš
 - [Delo kot root](as-root.md): početje tistega, za kar nimate dovoljenja, in dostop root
 - [Povezave](connections.md): upravitelj povezav, gesla, ključi gostiteljev, preusmeritve vrat, shranjene povezave

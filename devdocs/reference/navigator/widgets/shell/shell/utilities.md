@@ -328,12 +328,3 @@ async def on_open_volumes_window(event: OpenVolumesWindow) -> bool
 ```
 
 Disk > Volumes: the mounted volumes in a window.
-
-#### `Utilities.on_open_usage_window()`
-
-```python
-async def on_open_usage_window(event: OpenUsageWindow) -> bool
-```
-
-Disk > Directory sizes: what takes the room under the active panel's
-directory -- on whatever drive it is -- in a window.

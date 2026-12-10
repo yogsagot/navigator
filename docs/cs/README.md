@@ -37,7 +37,7 @@ Soubory a adresáře:
   odkazy, rozdělení a spojení, UU, kontrolní součty, šifrování, převod textu, otevření v jiné aplikaci, tisk
 - [Archivy](archives.md): formáty, otevírání, testování, vytvoření archivu a rozbalení z něj
 - [Porovnávání](compare.md): adresáře, okno synchronizace, dva soubory
-- [Stromy adresářů](trees.md): strom vedle panelu, změna adresáře, okno stromu, velikosti adresářů
+- [Stromy adresářů](trees.md): strom vedle panelu, změna adresáře, okno stromu
 - [Jiná místa než disk](drives.md): archivy, servery, kontejnery, svazky, obrazy disků, Koš
 - [Práce jako root](as-root.md): co dělat, když vám chybí oprávnění, a přístup roota
 - [Spojení](connections.md): správce spojení, hesla, klíče hostitelů, přesměrování portů, uložená spojení

@@ -39,7 +39,7 @@ Faili na folda:
   kwa programu nyingine, kuchapisha
 - [Majalada](archives.md): miundo, kufungua, kujaribu, kuunda jalada na kutoa kutoka kwenye jalada
 - [Kulinganisha](compare.md): folda, dirisha la Synchronize, faili mbili
-- [Miti ya folda](trees.md): mti kando ya paneli, kubadilisha folda, dirisha la mti, ukubwa wa folda
+- [Miti ya folda](trees.md): mti kando ya paneli, kubadilisha folda, dirisha la mti
 - [Mahali pengine zaidi ya diski](drives.md): majalada, seva, kontena, volyumu, picha za diski, Pipa la taka
 - [Kufanya kazi kama root](as-root.md): kufanya usichokuwa na ruhusa nacho, na ufikiaji wa root
 - [Miunganisho](connections.md): kidhibiti cha viungo, nenosiri, funguo za mpangishi, uelekezaji wa milango,

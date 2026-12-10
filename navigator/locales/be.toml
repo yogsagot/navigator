@@ -2443,10 +2443,6 @@ flag = "BY"
 "~U~nmount image" = "~А~дмантаваць вобраз"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Вобраз дыска, у якім панэль, або пад курсорам: адмантаваны і адлучаны"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Пам~е~ры тэчак"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Што займае месца пад тэчкай панэлі, найбольшае першым"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~К~ошык"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "BY"
 "~I~nsert" = "~У~ставіць"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~К~апіяваць"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Памеры тэчак"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~Б~ачны памер"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Байты, што змяшчаюць файлы, а не месца, якое яны займаюць на дыску"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~П~ерайсці"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "П~а~меры"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Сартаваць, перачытаць і сцерці тое, што паказваюць памеры тэчак"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Па ~п~амеры"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Па ~з~апісах"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Перайсці ~ў~ тэчку"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~В~ыдаліць..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Тамы"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "BY"
 "Unmount" = "Адмантаваць"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Выняць"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Запісы"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Бачны"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Перайсці"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Працэсы"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "BY"
 "Nothing found" = "Нічога не знойдзена"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} з {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Доля"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "На іншай файлавай сістэме: не лічыцца"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Не ўдалося прачытаць"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Жорсткая спасылка, ужо падлічаная пад іншым імем"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Сімвалічная спасылка, падлічаная як яна сама"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Занята"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} байтаў, {used} байтаў на дыску"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} запісаў пад ім"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Чытанне {path} - {count} запісаў, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} у {count} запісах"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Курсор не на запісе"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Няма адкрытага кіраўніка файлаў"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Пачакайце, пакуль тэчка прачытаецца"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Вольна %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "BY"
 "Tree window" = "Акно дрэва"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Акно тамоў"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Акно памераў тэчак"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Радкі спіса працэсаў"
 # navigator/lib/config/keybindings.py

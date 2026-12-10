@@ -38,7 +38,7 @@ Fayllar va jildlar:
   boshqa dastur bilan ochish, chop etish
 - [Arxivlar](archives.md): formatlar, ochish, tekshirish, arxiv yaratish va undan chiqarib olish
 - [Solishtirish](compare.md): jildlar, Sinxronlash oynasi, ikki fayl
-- [Jildlar daraxtlari](trees.md): panel yonidagi daraxt, jildni almashtirish, daraxt oynasi, jild oʻlchamlari
+- [Jildlar daraxtlari](trees.md): panel yonidagi daraxt, jildni almashtirish, daraxt oynasi
 - [Diskdan boshqa joylar](drives.md): arxivlar, serverlar, konteynerlar, hajmlar, disk obrazlari, Savat
 - [Root sifatida ishlash](as-root.md): ruxsatingiz yetmaydigan ishni bajarish va root huquqi
 - [Ulanishlar](connections.md): ulanishlar menejeri, parollar, host kalitlari, port yoʻnaltirishlar, saqlangan

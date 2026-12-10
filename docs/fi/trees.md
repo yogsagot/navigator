@@ -31,18 +31,3 @@ Puu näyttää piilohakemistot, kun paneeli näyttää ne (`Ctrl+H`).
 ![Hakemistopuu-ikkuna: projektin hakemistot, src avattuna ja kohdistimen kohdalla, sekä sen tiedostojen määrä ja koko alareunassa](shots/tree-window.svg)
 
 *Levy > Hakemistopuu* avaa puun omaan ikkunaansa työpöydälle, ja se pysyy auki, kun työskentelet muualla. `Enter` hakemistossa lähettää aktiivisen tiedostonhallinnan aktiivisen paneelin sinne. Ikkunalla on oma valikkonsa *Puu*, jossa on *Virkistä* (`Ctrl+R`), *Pikahaku* (`Ctrl+S`) ja *Sulje*; myös `Esc` sulkee sen.
-
-## Hakemistojen koot
-
-*Levy > Hakemistojen koot* mittaa aktiivisen paneelin hakemiston ja luettelee sen sisällön koon mukaan, jotta näet, mikä vie tilaa.
-
-![Hakemistojen koot -ikkuna: kunkin kohteen koko, sen osuus palkkina ja kuinka monta kohdetta se sisältää, suurin ensin](shots/directory-sizes.svg)
-
-| Näppäin | Mitä se tekee |
-|---|---|
-| `Enter`, `Right` | Siirtyy hakemistoon |
-| `Backspace`, `Left` | Palaa takaisin ulos |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Lajittelee nimen, koon tai kohteiden määrän mukaan; uudelleen kääntää järjestyksen |
-| `Ctrl+A` | Vaihtaa sisällön koon ja levyllä viedyn tilan välillä |
-| `F8`, `Del` | Poistaa, kuten paneelissa |
-| `Ctrl+R` | Mittaa uudelleen |

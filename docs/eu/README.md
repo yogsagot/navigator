@@ -38,7 +38,7 @@ Fitxategiak eta karpetak:
   batekin irekitzea, inprimatzea
 - [Artxiboak](archives.md): formatuak, irekitzea, probatzea, artxibo bat sortzea eta bertatik erauztea
 - [Alderatzea](compare.md): karpetak, Sinkronizatu leihoa, bi fitxategi
-- [Karpeta-zuhaitzak](trees.md): panel baten aldameneko zuhaitza, karpeta aldatzea, zuhaitz-leihoa, karpeten tamainak
+- [Karpeta-zuhaitzak](trees.md): panel baten aldameneko zuhaitza, karpeta aldatzea, zuhaitz-leihoa
 - [Diskoa ez diren lekuak](drives.md): artxiboak, zerbitzariak, edukiontziak, bolumenak, disko-irudiak, Zakarrontzia
 - [Root gisa lan egitea](as-root.md): baimenik ez duzun gauza egitea, eta root sarbidea
 - [Konexioak](connections.md): esteka-kudeatzailea, pasahitzak, ostalari-gakoak, ataka-birbideraketak, gordetako estekak

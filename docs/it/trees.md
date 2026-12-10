@@ -37,19 +37,3 @@ una directory sotto il cursore, e *Rileggi* rilegge l'albero.
 *Disco > Albero directory* apre l'albero in una finestra propria sul desktop, che resta aperta mentre lavori
 altrove. `Enter` su una directory vi manda il pannello attivo del gestore di file attivo. La finestra ha un proprio
 menu *Albero*, con *Rileggi* (`Ctrl+R`), *Ricerca rapida* (`Ctrl+S`) e *Chiudi*; anche `Esc` la chiude.
-
-## Dimensioni delle directory
-
-*Disco > Dimensioni directory* misura la directory del pannello attivo ed elenca il suo contenuto per dimensione,
-così puoi vedere che cosa occupa lo spazio.
-
-![La finestra Dimensioni directory: la dimensione di ogni voce, la sua quota come barra, e quante voci contiene, le più grandi per prime](shots/directory-sizes.svg)
-
-| Tasto | Che cosa fa |
-|---|---|
-| `Enter`, `Right` | Entra in una directory |
-| `Backspace`, `Left` | Torna fuori |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Ordinano per nome, dimensione, numero di voci; di nuovo invertono l'ordine |
-| `Ctrl+A` | Passa dalla dimensione del contenuto allo spazio occupato sul disco e viceversa |
-| `F8`, `Del` | Elimina, come in un pannello |
-| `Ctrl+R` | Misura di nuovo |

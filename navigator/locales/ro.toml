@@ -2443,10 +2443,6 @@ flag = "RO"
 "~U~nmount image" = "~D~emontare imagine"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Imaginea de disc în care e panoul, sau de la cursorul lui: demontată și detașată"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Mă~r~imi directoare"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Ce ocupă spațiul sub directorul panoului, cele mai mari întâi"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~C~oș"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "RO"
 "~I~nsert" = "~I~nserare"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "Co~p~iere"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Mărimi directoare"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Mărime ~a~parentă"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Octeții din fișiere în loc de spațiul ocupat pe disc"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~S~alt"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~M~ărimi"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Sortare, recitire și ștergere a ce listează mărimile directoarelor"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Sortare după ~m~ărime"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Sortare după ~i~ntrări"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~S~alt la director"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "Ș~t~ergere..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volume"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "RO"
 "Unmount" = "Demont"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Eject"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Intrări"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Aparent"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Salt"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Procese"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "RO"
 "Nothing found" = "Nimic găsit"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} din {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Parte"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Pe alt sistem de fișiere: nenumărat"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Nu a putut fi citit"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "O legătură fizică deja numărată sub alt nume"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "O legătură simbolică, numărată ca ea însăși"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Folosit"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} octeți, {used} octeți pe disc"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} intrări sub el"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Citire {path} - {count} intrări, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} în {count} intrări"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Cursorul nu e pe nicio intrare"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Niciun manager de fișiere nu e deschis"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Așteptați citirea directorului"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Liber %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "RO"
 "Tree window" = "Fereastra arborelui"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Fereastra volumelor"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Fereastra mărimilor directoarelor"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Rânduri listă de procese"
 # navigator/lib/config/keybindings.py

@@ -2443,10 +2443,6 @@ flag = "JP"
 "~U~nmount image" = "イメージのマウントを解除(~U~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "パネルがいるディスクイメージ、またはカーソル位置のイメージ: マウントを解除して切り離す"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "ディレクトリサイズ(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "パネルのディレクトリで場所を取っているもの、大きい順"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "ごみ箱(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "JP"
 "~I~nsert" = "挿入(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "コピー(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "ディレクトリサイズ"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "見かけのサイズ(~A~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "ディスク上の占有量ではなくファイルのバイト数"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "移動(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "サイズ(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "ディレクトリサイズ一覧の並べ替え、再読込、削除"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "サイズ順(~S~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "項目数順(~E~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "ディレクトリへ移動(~G~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "削除(~D~)..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "ボリューム"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "JP"
 "Unmount" = "アンマウント"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "取り出し"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "項目"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "見かけ"
-# navigator/widgets/shell/commands.py:263
-"Go" = "移動"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "プロセス"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "JP"
 "Nothing found" = "見つかりません"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} / {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "割合"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "別のファイルシステム: 数えていません"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "読めませんでした"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "別の名前で数え済みのハードリンク"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "シンボリックリンク、それ自体として数えます"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "使用"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} バイト、ディスク上 {used} バイト"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "中に {count} 項目"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} を読込中 - {count} 項目、{size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} 項目で {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "カーソルが項目の上にありません"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "ファイルマネージャーが開いていません"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "ディレクトリの読込が終わるまでお待ちください"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "空き %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "JP"
 "Tree window" = "ツリーウィンドウ"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "ボリュームウィンドウ"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "ディレクトリサイズウィンドウ"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "プロセス一覧の行"
 # navigator/lib/config/keybindings.py

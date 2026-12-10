@@ -37,7 +37,7 @@ Filer och kataloger:
   slå ihop, UU, kontrollsummor, kryptering, konvertera text, öppna med ett annat program, utskrift
 - [Arkiv](archives.md): formaten, att öppna, testa, skapa ett arkiv och packa upp ur ett
 - [Jämföra](compare.md): kataloger, fönstret Synkronisera, två filer
-- [Katalogträd](trees.md): trädet bredvid en panel, byta katalog, trädfönstret, katalogstorlekar
+- [Katalogträd](trees.md): trädet bredvid en panel, byta katalog, trädfönstret
 - [Andra platser än disken](drives.md): arkiv, servrar, containrar, volymer, diskavbilder, papperskorgen
 - [Arbeta som root](as-root.md): att göra det du saknar behörighet för, och root-åtkomst
 - [Anslutningar](connections.md): länkhanteraren, lösenord, värdnycklar, portvidarebefordringar, sparade länkar

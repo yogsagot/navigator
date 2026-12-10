@@ -2443,10 +2443,6 @@ flag = "UZ"
 "~U~nmount image" = "Obrazni u~z~ish"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Panel ichidagi yoki kursordagi disk obrazi: uziladi va ajratiladi"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Jild ~o~ʻlchamlari"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Panel jildi ostida joy egallaganlar, eng kattasi birinchi"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~S~avat"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "UZ"
 "~I~nsert" = "~Q~oʻyish"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~N~usxalash"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Jild oʻlchamlari"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "~K~oʻrinadigan hajm"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Fayllarning diskda egallagan joyi emas, saqlagan baytlari"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "~O~ʻtish"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~H~ajmlar"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Jild oʻlchamlari roʻyxatini saralash, qayta oʻqish va oʻchirish"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "~H~ajm boʻyicha saralash"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "~Y~ozuvlar boʻyicha saralash"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~J~ildga oʻtish"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "Oʻ~c~hirish..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Hajmlar"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "UZ"
 "Unmount" = "Uzish"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Chiqarish"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Yozuvlar"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Koʻrinadigan"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Oʻtish"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Jarayonlar"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "UZ"
 "Nothing found" = "Hech narsa topilmadi"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{count} dan {at}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Ulush"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Boshqa fayl tizimida: hisoblanmaydi"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Oʻqib boʻlmadi"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Boshqa nom bilan allaqachon hisoblangan qattiq havola"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Simvolik havola, oʻzi sifatida hisoblanadi"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Ishlatilgan"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bayt, diskda {used} bayt"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "Ostida {count} ta yozuv"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "{path} oʻqilmoqda - {count} ta yozuv, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {count} ta yozuvda {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kursor hech qanday yozuvda emas"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Ochiq fayl menejeri yoʻq"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Jild oʻqilishini kuting"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "Boʻsh %"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "UZ"
 "Tree window" = "Daraxt oynasi"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Hajmlar oynasi"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Jild oʻlchamlari oynasi"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Jarayonlar roʻyxati satrlari"
 # navigator/lib/config/keybindings.py

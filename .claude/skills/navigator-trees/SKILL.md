@@ -1,6 +1,6 @@
 ---
 name: navigator-trees
-description: Directory trees -- navml's TreeView/TreeNode, Navigator's DirectoryTree (Ctrl+T in the passive panel), Alt+T Choose Directory (TTreeDialog, change_dir_dialog), Disk > Directory tree window (TTreeWindow, tree_window), Disk > Volumes (VolumesWindow, VolumeList, navigator/lib/system/volumes.py), Disk > Directory sizes (ncdu's view: UsageWindow, UsageList, navigator/lib/file_ops/dirusage.py), tree quick search (Ctrl+S, path-based), and hidden-file handling in trees. Use when working on any tree view.
+description: Directory trees -- navml's TreeView/TreeNode, Navigator's DirectoryTree (Ctrl+T in the passive panel), Alt+T Choose Directory (TTreeDialog, change_dir_dialog), Disk > Directory tree window (TTreeWindow, tree_window), Disk > Volumes (VolumesWindow, VolumeList, navigator/lib/system/volumes.py), Disk > Directory sizes (now the dirsizes plugin: UsageWindow, UsageList, dirusage.py), tree quick search (Ctrl+S, path-based), and hidden-file handling in trees. Use when working on any tree view.
 ---
 
 # Trees
@@ -120,19 +120,13 @@ Slots `[94-101]`, `[104-110]`.
   The menu takes the keyboard (Quick search needs it), so *Close tree* hands it to the panel put back, DN's
   `SwitchView`. Tests aim at a row that is painted: the tree reads from `/`, and where it scrolls depends on /tmp.
 
-- **Disk > Directory sizes** (`OpenUsageWindow`, `UsageWindow`, `UsageList`; a departure, asked for -- DN had Alt+G
-  and the tree's info line, never a ranking) is `ncdu`'s view, laid out as Volumes. `dirusage.scan` walks the whole
-  tree once into `UsageNode`s on `Background("nav-usage")`, a `call_every` timer showing the `UsageJob`'s counters;
-  only the newest scan (`_scans`) lands, and closing or Ctrl+R stops the one under way. Rules beyond `dirlength`'s:
-  a directory's own size counts, another `st_dev` is listed but not entered (`other_fs`, `ncdu -x`; remote drives say
-  0 so never), a hard link counts once (`hardlink`). Both `size` (apparent) and `usage` (`st_blocks`*512) are kept;
-  Ctrl+A or the box picks one. Enter/Right descend, Backspace/Left/`..` ascend, all in memory. Sorting is Ctrl+N/
-  Ctrl+S/Ctrl+E (name/size/entries; again reverses) -- **not Ctrl+F3..F5**, which *New manager*, the desktop's close
-  and size/move hold. F8/Del goes through `Manager.erase_located` (F8's dialog, Trash, questions, As root; factored
-  out of `erase_entries`), then `dirusage.remove` takes it off the totals with no rescan; the window is given the
-  manager as SyncWindow is. *Go* (`GoToUsage`) sends the active panel there (a file: `Panel.go_to_entry`) and closes;
-  Enter on a file does it and stays. Its menu *~S~izes* ticks the sort and *Apparent size*; in lv, *~G~o to directory*
-  and *~D~elete...* stand where *~G~o*/*~D~elete* would share a hotkey with *Re-read*/*Close*.
+- **Disk > Directory sizes is the `dirsizes` plugin** (`plugins/dirsizes`, since 2026-12-10; `OpenUsageWindow`,
+  `UsageWindow`, `UsageList`, `dirusage.py` moved there with their names; a departure, asked for -- DN had Alt+G
+  and the tree's info line, never a ranking). It keeps its Disk menu place through `add_menu_item(in_place=True,
+  after=UnmountImage)`; its key table is `plugin_dirsizes_window`. What it needs of the base:
+  `Manager.erase_located` (F8's dialog, Trash, questions, As root, for a window that lists files without being a
+  panel), `Panel.go_to_entry`, `navml.background.Background`. Its own notes are `dirusage.py`'s docstring and the
+  plugin's README; its scene is `plugins/dirsizes/screenshots.py`.
 
 ## Read when
 
@@ -148,14 +142,6 @@ Slots `[94-101]`, `[104-110]`.
 - `VolumeList.row_tooltip`: the whole mount point and device, the mount's options (`Volume.options`, the fourth
   field of `/proc/self/mounts` through `volumes.mount_options`) and the sizes in exact bytes. A greyed Mount,
   Unmount or Eject says why (`VolumesWindow.refusal`).
-- **Directory sizes' *Name* column scrolls sideways** (a departure, asked for, as the process list's *Command*), from
-  the left, since names are cut at their end. Left and Right are `ncdu`'s up and down the tree here
-  (`UsageWindow.on_key` takes them only without a modifier), so **Shift+Left/Right** move it a column and
-  **Ctrl+Left/Right** `BIG_STEP` (20) (`UsageList.on_key`, `x_delta`, applied to the whole cell, mark included).
-  Going into or out of a directory starts it from the left again. **Its bar** (`UsageWindow.hbar`) is on the bottom
-  frame under the column (`name_x`), shown only while a name on screen is cut or the column is scrolled
-  (`overflows_across`, `name_span` against `name_room`). The right bar is the list's own, shown only while there are
-  more entries than rows.
 - **The *Mount point* column scrolls sideways** (a departure, asked for, as the process list's *Command*). It opens
   on the mount points' ends, as `_cut_start` cuts them, so it scrolls *from the right*: `VolumeList.back` is how
   many columns are held back at each end. Left adds one, Right takes one back, and Ctrl+Left/Right move by

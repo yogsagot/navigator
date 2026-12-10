@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "dirsizes"
+name = "Directory sizes"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_dirsizes:DirSizesPlugin"
+description = "Disk > Directory sizes: what takes the room under a directory, biggest first, as ncdu shows it."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/dirsizes"
+license = "MIT"
+category = "files"
+tags = ["disk", "usage", "ncdu", "sizes", "space"]
+
+# What "remove with its data" deletes: its key bindings, if the user rebound the window's keys.
+[data]
+settings = false
+tables = false
+keybindings = true

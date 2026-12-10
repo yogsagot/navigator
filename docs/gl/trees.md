@@ -31,18 +31,3 @@ Unha árbore mostra os directorios ocultos cando o panel os mostra (`Ctrl+H`).
 ![A xanela Árbore de directorios: os directorios do proxecto, src aberto e baixo o cursor, e o número de ficheiros que contén e o seu tamaño abaixo](shots/tree-window.svg)
 
 *Disco > Árbore de directorios* abre a árbore nunha xanela propia do escritorio, que segue aberta mentres traballa noutro sitio. `Enter` sobre un directorio envía alí o panel activo do xestor de ficheiros activo. A xanela ten o seu propio menú *Árbore*, con *Reler* (`Ctrl+R`), *Busca rápida* (`Ctrl+S`) e *Pechar*; `Esc` tamén a pecha.
-
-## Tamaño dos directorios
-
-*Disco > Tamaño dos directorios* mide o directorio do panel activo e lista o que hai nel por tamaño, para ver que ocupa o espazo.
-
-![A xanela Tamaño dos directorios: o tamaño de cada entrada, a súa proporción como unha barra e cantas entradas contén, a máis grande primeiro](shots/directory-sizes.svg)
-
-| Tecla | Que fai |
-|---|---|
-| `Enter`, `Right` | Entra nun directorio |
-| `Backspace`, `Left` | Volve saír |
-| `Ctrl+N`, `Ctrl+S`, `Ctrl+E` | Ordena por nome, tamaño, número de entradas; outra vez inverte |
-| `Ctrl+A` | Alterna entre o tamaño do contido e o espazo ocupado no disco |
-| `F8`, `Del` | Borra, como nun panel |
-| `Ctrl+R` | Mide de novo |

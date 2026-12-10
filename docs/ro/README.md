@@ -38,8 +38,7 @@ Fișiere și directoare:
   tipărire
 - [Arhive](archives.md): formatele, deschiderea, testarea, crearea unei arhive și extragerea din ea
 - [Comparare](compare.md): directoare, fereastra Sincronizare, două fișiere
-- [Arbori de directoare](trees.md): arborele de lângă un panou, schimbarea directorului, fereastra arborelui,
-  mărimile directoarelor
+- [Arbori de directoare](trees.md): arborele de lângă un panou, schimbarea directorului, fereastra arborelui
 - [Alte locuri decât discul](drives.md): arhive, servere, containere, volume, imagini de disc, Coșul
 - [Lucrul ca root](as-root.md): a face ceea ce nu aveți permisiunea să faceți, și accesul root
 - [Conexiuni](connections.md): managerul de legături, parole, chei de gazdă, redirecționări de port, legături

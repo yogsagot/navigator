@@ -2443,10 +2443,6 @@ flag = "AL"
 "~U~nmount image" = "Çmonto ~i~mazhin"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Imazhi i diskut ku është paneli, ose ai i kursorit: çmontohet dhe shkëputet"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Madhësia e ~d~osjeve"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Çfarë zë vend nën dosjen e panelit, më e madhja së pari"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~K~oshi"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "AL"
 "~I~nsert" = "~F~ut"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opjo"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Madhësia e dosjeve"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Madhësia e ~d~ukshme"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Bajtet që mbajnë skedarët në vend të vendit që zënë në disk"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "S~h~ko"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~M~adhësitë"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Rendit, rilexo dhe fshi atë që liston madhësia e dosjeve"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Rendit sipas ~m~adhësisë"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Rendit sipas ~h~yrjeve"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "~S~hko te dosja"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~F~shi..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Vëllimet"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "AL"
 "Unmount" = "Çmonto"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Nxirr"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Hyrjet"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "E dukshme"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Shko"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Proceset"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "AL"
 "Nothing found" = "Nuk u gjet asgjë"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at} nga {count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Pjesa"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Në një sistem tjetër skedarësh: nuk numërohet"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Nuk u lexua"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Një lidhje e fortë e numëruar tashmë me një emër tjetër"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Një lidhje simbolike, e numëruar si vetvetja"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Përdorur"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} bajte, {used} bajte në disk"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} hyrje nën të"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Po lexohet {path} - {count} hyrje, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} në {count} hyrje"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Kursori nuk është mbi asnjë hyrje"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Nuk ka menaxher skedarësh të hapur"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Prisni të lexohet dosja"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% e lirë"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "AL"
 "Tree window" = "Dritarja e pemës"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Dritarja e vëllimeve"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Dritarja e madhësisë së dosjeve"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Rreshtat e listës së proceseve"
 # navigator/lib/config/keybindings.py

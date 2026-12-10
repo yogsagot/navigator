@@ -2443,10 +2443,6 @@ flag = "VN"
 "~U~nmount image" = "~T~háo ảnh đĩa"
 # navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Ảnh đĩa chứa panel, hoặc tại con trỏ: tháo mount và tách ra"
-# navigator/widgets/shell/main_menu/main_menu.nml:336
-"Directory ~s~izes" = "Dung lượng thư mục (~s~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"What takes the room under the panel's directory, biggest first" = "Những gì chiếm chỗ bên dưới thư mục của panel, lớn nhất trước"
 # navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Thùng ~r~ác"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
@@ -2815,26 +2811,10 @@ flag = "VN"
 "~I~nsert" = "~C~hèn"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~S~ao chép"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
-"Directory sizes" = "Dung lượng thư mục"
-# navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
-"~A~pparent size" = "Cỡ thực tế (~a~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:108, navigator/widgets/shell/usage_window/usage_window.nml:143
-"The bytes files hold rather than the room they take on the disk" = "Số byte tệp chứa thay vì chỗ chúng chiếm trên đĩa"
 # navigator/widgets/shell/usage_window/usage_window.nml:112, navigator/widgets/shell/volumes_window/volumes_window.nml:178
 "~G~o" = "Đ~i~"
-# navigator/widgets/shell/usage_window/usage_window.nml:134
-"~S~izes" = "~K~ích thước"
-# navigator/widgets/shell/usage_window/usage_window.nml:136
-"Sort, re-read and erase what the directory sizes list" = "Sắp xếp, đọc lại và xóa những gì dung lượng thư mục liệt kê"
-# navigator/widgets/shell/usage_window/usage_window.nml:140
-"Sort by ~s~ize" = "Theo kích thước (~s~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:141
-"Sort by ~e~ntries" = "Theo số mục (~e~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:145, navigator/widgets/manager/manager/navigation.py:216
 "~G~o to directory" = "Đến thư ~m~ục"
-# navigator/widgets/shell/usage_window/usage_window.nml:146
-"~D~elete..." = "~X~óa..."
 # navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volume"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
@@ -5498,12 +5478,6 @@ flag = "VN"
 "Unmount" = "Tháo"
 # navigator/widgets/shell/commands.py:207
 "Eject" = "Đẩy ra"
-# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
-"Entries" = "Số mục"
-# navigator/widgets/shell/commands.py:256
-"Apparent" = "Biểu kiến"
-# navigator/widgets/shell/commands.py:263
-"Go" = "Đi"
 # navigator/widgets/shell/commands.py:274
 "Processes" = "Tiến trình"
 # navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
@@ -5890,32 +5864,6 @@ flag = "VN"
 "Nothing found" = "Không tìm thấy gì"
 # navigator/widgets/shell/unicode_grid/unicode_grid.py:129
 "{at} of {count}" = "{at}/{count}"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Share" = "Tỉ lệ"
-# navigator/widgets/shell/usage_list/usage_list.py:184
-"On another file system: not counted" = "Trên hệ thống tệp khác: không đếm"
-# navigator/widgets/shell/usage_list/usage_list.py:186
-"Could not be read" = "Không đọc được"
-# navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "Liên kết cứng đã được đếm dưới tên khác"
-# navigator/widgets/shell/usage_list/usage_list.py:190
-"A symbolic link, counted as itself" = "Liên kết tượng trưng, đếm như chính nó"
-# navigator/widgets/shell/usage_list/usage_list.py:196
-"Used" = "Đã dùng"
-# navigator/widgets/shell/usage_list/usage_list.py:180
-"{size} bytes, {used} bytes on the disk" = "{size} byte, {used} byte trên đĩa"
-# navigator/widgets/shell/usage_list/usage_list.py:182
-"{count} entries beneath it" = "{count} mục bên dưới"
-# navigator/widgets/shell/usage_window/usage_window.py:130
-"Reading {path} - {count} entries, {size}" = "Đang đọc {path} - {count} mục, {size}"
-# navigator/widgets/shell/usage_window/usage_window.py:193
-"{path}: {size} in {count} entries" = "{path}: {size} trong {count} mục"
-# navigator/widgets/shell/usage_window/usage_window.py:297
-"The cursor is on no entry" = "Con trỏ không ở trên mục nào"
-# navigator/widgets/shell/usage_window/usage_window.py:299
-"No file manager is open" = "Không có trình quản lý tệp nào đang mở"
-# navigator/widgets/shell/usage_window/usage_window.py:301
-"Wait for the directory to be read" = "Chờ đọc xong thư mục"
 # navigator/widgets/shell/volume_list/volume_list.py:184
 "Free %" = "% Trống"
 # navigator/widgets/shell/volume_list/volume_list.py:184
@@ -6478,8 +6426,6 @@ flag = "VN"
 "Tree window" = "Cửa sổ cây"
 # navigator/lib/config/keybindings.py
 "Volumes window" = "Cửa sổ volume"
-# navigator/lib/config/keybindings.py
-"Directory sizes window" = "Cửa sổ dung lượng thư mục"
 # navigator/lib/config/keybindings.py
 "Process list rows" = "Hàng danh sách tiến trình"
 # navigator/lib/config/keybindings.py
