@@ -1,0 +1,22 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Language server: ``[plugin_lsp] enabled``, whether a
+#: new editor opens its text on the server ``lsp.ini`` names for it.  The
+#: Editor/Viewer page had this box until the language servers became this
+#: plugin.  A page a plugin adds (``host.register_settings_page``).
+LspSettingsPage(SettingsPage):
+    class help_topic: "plugin_lsp/README.md"
+    class section_name: "plugin_lsp"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Language server"
+
+    CheckBoxes:
+        id: enabled
+        key: "enabled"
+        x: 2
+        y: 1
+        width: 30
+        height: 1
+        items: ["Language server"]

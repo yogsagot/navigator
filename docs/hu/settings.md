@@ -122,8 +122,6 @@ A szerkesztő beállításai:
 - *Fájl zárolása*: a szerkesztő zárolja a fájlját, és ezt a zárolást más programok is látják.
 - *A Tab tabulátort szúr be*: a `Tab` tabulátor karaktert szúr be, nem szóközöket.
 - *Sorszámok*: a sorok bal oldalon számozva vannak.
-- *Nyelvi kiszolgáló*: egy új szerkesztő megnyitja a szövegét azon a [nyelvi kiszolgálón](editor.md#nyelvi-kiszolgálók),
-  amelyet az `lsp.ini` megnevez hozzá. Alapértelmezés szerint ki van kapcsolva, mivel egy programot indít.
 - *Beállítássáv*: az alsó keret mutatja az ablak beállításait, és egy kattintás átkapcsol egyet.
 
 A megjelenítő beállításai: a *Hexa mód* hexadecimálisan nyitja meg a fájlokat, a *Sorok tördelése* tördeli a

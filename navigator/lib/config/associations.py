@@ -68,9 +68,6 @@ QUICK_RUN = "quickrun.ini"
 HIGHLIGHT = "highlight.ini"
 #: The editor's macros (DN's ``MACRO`` blocks in ``DN.HGL``): ``navigator.lib.config.macros``.
 MACROS = "macros.ini"
-#: Which language server the editor talks to for which file (not DN's):
-#: :mod:`navigator.lib.editor.lsp.config` reads it.
-LSP = "lsp.ini"
 #: F2's user menu, DN's ``DN.MNU``: :mod:`navigator.lib.config.usermenu` reads it.
 MENU = "menu.ini"  # usermenu.GLOBAL_NAME, spelt out: importing the user menu is for when it is used
 
@@ -103,7 +100,7 @@ class Group:
 LAYERS: dict[str, list[tuple[str, str | Path]]] = {}
 
 #: Bumped by every change to :data:`LAYERS`: what a reader that caches by the
-#: file's stamp adds to it (``highlight.read_rules``, ``lsp.config.read``).
+#: file's stamp adds to it (``highlight.read_rules``, the lsp plugin's ``config.read``).
 layer_revision = 0
 
 #: What can be layered: the files read by :func:`read`, and the two with a reader of their own.
@@ -112,8 +109,8 @@ LAYERABLE = ()  # set below, once the names are all there
 
 def add_layer(file_name: str, source: str | Path, owner: str = "") -> None:
     """Sections for *file_name* (``extensions.ini``, ``viewers.ini``,
-    ``editors.ini``, ``quickrun.ini``, ``highlight.ini``, ``lsp.ini`` or
-    ``macros.ini``), as
+    ``editors.ini``, ``quickrun.ini``, ``highlight.ini``, ``macros.ini``, or a
+    plugin's own registered with *layerable* -- ``lsp.ini``), as
     that file spells them -- *source* its text or a ``Path`` to it -- read
     after the user's own.  A layer that does not parse is left out and
     reported.  ``ValueError`` for another file.  Taken back by :func:`remove_layers`."""
@@ -281,8 +278,6 @@ Disk usage = du -sh !\\*
     MENU: files("navigator.assets").joinpath("menu.ini").read_text(encoding="utf-8"),
     # The editor's macros, commented and with a few to start from.
     MACROS: files("navigator.assets").joinpath("macros.ini").read_text(encoding="utf-8"),
-    # Language servers for the editor, commented, the usual ones named.
-    LSP: files("navigator.assets").joinpath("lsp.ini").read_text(encoding="utf-8"),
 }
 
 
@@ -318,4 +313,28 @@ def seed_all() -> list[str]:
     return problems
 
 
-LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, LSP, MACROS)
+LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, MACROS)
+
+
+def register_file(file_name: str, template: str, *, layerable: bool = True) -> None:
+    """A plugin's own file beside ``navigator.ini`` (``lsp.ini``, the language
+    server plugin's): written from *template* if it is not there -- at once,
+    and by :func:`seed` whenever it is edited -- and, *layerable*, taking
+    other plugins' layers (:func:`add_layer`).  Its reader is the plugin's:
+    :func:`path_of`, :func:`layer_texts`, :data:`layer_revision`.
+    ``ValueError`` for a name Navigator's own files have.  Taken back by
+    :func:`unregister_file`; the file stays, the user's."""
+    global LAYERABLE
+    if file_name in TEMPLATES or file_name in LAYERABLE or "/" in file_name or not file_name.endswith(".ini"):
+        raise ValueError(f"{file_name} is not a name a plugin's file can have here")
+    TEMPLATES[file_name] = template
+    if layerable:
+        LAYERABLE = (*LAYERABLE, file_name)
+
+
+def unregister_file(file_name: str) -> None:
+    """A :func:`register_file` taken back: no template, no layers."""
+    global LAYERABLE
+    TEMPLATES.pop(file_name, None)
+    LAYERABLE = tuple(name for name in LAYERABLE if name != file_name)
+    LAYERS.pop(file_name, None)

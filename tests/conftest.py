@@ -149,9 +149,8 @@ def _plugin_registries():
     from navigator.lib.editor import extensions
     from navigator.widgets.drives.link_manager import link_manager
     from navigator.widgets.setup import added_pages
-    # Navigator's own editor extensions (the language servers) and its pane
-    # (the split preview) are given to the editor when it is first imported:
-    # before the registries are taken.
+    # The editor imported before the registries are taken, so that nothing a
+    # first import registers is taken for a test's.
     import navigator.widgets.editor.edit_window.edit_window  # noqa: F401
     from navigator.widgets.editor import option_items, panes
 

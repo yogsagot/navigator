@@ -232,56 +232,6 @@ direction = "rtl"
 "Take the cursor back to marker 8" = "إعادة المؤشر إلى العلامة 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "إعادة المؤشر إلى العلامة 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "خادم الل~غ~ة"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "المشكلة التال~ي~ة"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "الانتقال إلى الشيء التالي الذي أبلغ عنه خادم اللغة"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "المشكلة السا~ب~قة"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "الانتقال إلى ما أبلغ عنه خادم اللغة قبل المؤشر"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "المش~ك~لات..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "كل ما أبلغ عنه خادم اللغة، لاختيار واحد للانتقال إليه"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "الانتقال إلى ال~ت~عريف"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "الانتقال إلى حيث يُعرَّف الاسم الذي عند المؤشر"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "البحث عن الم~ر~اجع..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "كل مكان يُستخدم فيه الاسم الذي عند المؤشر، لاختيار واحد للانتقال إليه"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "رج~و~ع"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "الرجوع إلى حيث كان الانتقال إلى آخر تعريف أو مرجع"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~م~علومات الرمز"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "ما يقوله خادم اللغة عن الاسم الذي عند المؤشر"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "إكما~ل~"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "الأسماء التي يقترحها خادم اللغة لما تجري كتابته"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "معلومات الم~ع~املات"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "توقيع الاستدعاء الذي فيه المؤشر، مع تمييز معامله الحالي"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "ت~ن~سيق"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "تنسيق النص كما يفعل خادم اللغة؛ وإذا عُلّمت كتلة، فأسطرها وحدها"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "إعا~د~ة تسمية..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "إعادة تسمية الاسم الذي عند المؤشر في كل مكان يُستخدم فيه، في كل ملف"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "إ~ج~راءات..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "ما يعرض خادم اللغة فعله هنا: إصلاح مشكلة، ترتيب الاستيرادات"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "فقر~ة~"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -416,10 +366,6 @@ direction = "rtl"
 "Line ~n~umbers" = "أ~ر~قام الأسطر"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "ترقيم الأسطر في هامش بجانب النص"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~خ~ادم اللغة"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "فتح النص على خادم اللغة الذي يسميه lsp.ini له"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "تمييز ال~س~طر الحالي"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1600,8 +1546,6 @@ direction = "rtl"
 "Tab ~k~ey inserts tabs" = "مفتاح ~T~ab يُدرج الجدولة"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "أرقام الأسطر"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "خادم اللغة"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "شريط ال~خ~يارات"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2524,10 +2468,6 @@ direction = "rtl"
 "Macro file e~d~it..." = "تحرير ملف الما~ك~رو..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "تحرير macros.ini: وحدات ماكرو المحرر التي يعرضها Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "تحرير ملف خوادم الل~غ~ة..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "تحرير lsp.ini: أي خادم لغة يستخدمه المحرر لأي ملف"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "تعريف القائمة ال~ش~املة..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3718,28 +3658,8 @@ direction = "rtl"
 "Save as" = "حفظ باسم"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "حفظ الكل"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "المشكلة التالية"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "المشكلة السابقة"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "المشكلات"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "الانتقال إلى التعريف"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "البحث عن المراجع"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "رجوع"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "معلومات الرمز"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "إكمال"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "معلومات المعاملات"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "إعادة تسمية الرمز"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "إجراءات الشيفرة"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "لا يمكن كتابة {char} (U+{code:04X}) في السطر {line} بترميز {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3794,10 +3714,6 @@ direction = "rtl"
 "Save file {name}?" = "حفظ الملف {name}؟"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "هذه العملية تتطلب كتلا عمودية"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "لا شيء لإكماله هنا"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "المؤشر ليس في استدعاء يعرفه خادم اللغة"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "وحدات الماكرو"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3818,8 +3734,6 @@ direction = "rtl"
 "The clipboard is empty" = "الحافظة فارغة"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "النص فارغ"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "لم يبلغ خادم اللغة عن أي مشكلات"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "تنسيق السطر يعمل على كتل الأسطر"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3836,16 +3750,12 @@ direction = "rtl"
 "Encoding: a click reopens or saves the text in another" = "الترميز: النقر يعيد فتح النص أو يحفظه بترميز آخر"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "العلامة {n} غير موضوعة"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "تعذّر تشغيل خادم اللغة {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "في النص محارف لا يستطيع {encoding} كتابتها، فليست له بايتات تُقرأ من جديد."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "لا يمكن قراءة النص بترميز {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~ذ~هاب إلى سطر..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "أدوات ~خ~ادم اللغة"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~ز~يادة الإزاحة"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3858,38 +3768,8 @@ direction = "rtl"
 "~L~ower case" = "أحرف ~ص~غيرة"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~ح~فظ"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "لم تُجرَ بعض التغييرات: ملفات يجب إنشاؤها أو إعادة تسميتها أو حذفها"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "لم يغيّر التنسيق شيئًا"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "لا يمكن إعادة تسمية هذا"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~ا~لاسم الجديد"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "لم تُعَد تسمية أي شيء"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "لا يعرض خادم اللغة شيئًا لفعله هنا"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "هذا النص غير مفتوح على خادم لغة"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "خادم اللغة لا يقدّم هذا"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "لا شيء للرجوع إليه"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "لم يُعثر على تعريف"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "لم يُعثر على مراجع"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "المراجع"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "ليس لدى خادم اللغة ما يقوله عن هذا"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "التعريفات"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "تعذّر على خادم اللغة الإجابة: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "استغرق ذلك وقتًا طويلًا"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "لغات ~ب~رمجة"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ direction = "rtl"
 "Extension File" = "ملف الامتدادات"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "ملف التلوين"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "ملف خوادم اللغة"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "ملف الماكرو"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ direction = "rtl"
 "A new editor numbers its lines in a gutter" = "يرقّم المحرر الجديد أسطره في هامش"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "يعرض المحرر الجديد الأسطر الطويلة ملتفّة عند حافته دون تغيير النص"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "المحرر الجديد يفتح نصه على خادم اللغة الذي يسميه lsp.ini له"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "كيف يقرأ المحرر ملفًا ليس UTF-8: ‏utf-8 يُبقي بايتاته، أو صفحة ترميز"
 # navigator/settings.py

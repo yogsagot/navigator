@@ -232,56 +232,6 @@ direction = "rtl"
 "Take the cursor back to marker 8" = "بازگرداندن مکان‌نما به نشانه ۸"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "بازگرداندن مکان‌نما به نشانه ۹"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "سرور ~ز~بان"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "مشکل ~ب~عدی"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "رفتن به مورد بعدی که سرور زبان گزارش کرد"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "مشکل ~ق~بلی"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "رفتن به موردی که سرور زبان پیش از مکان‌نما گزارش کرد"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "~م~شکلات..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "هر آنچه سرور زبان گزارش کرد، برای انتخاب یکی و رفتن به آن"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "رفتن به ~ت~عریف"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "رفتن به جایی که نام زیر مکان‌نما تعریف شده است"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "~ی~افتن ارجاع‌ها..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "همه جاهایی که نام زیر مکان‌نما به کار رفته است، برای انتخاب یکی و رفتن به آن"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "با~ز~گشت"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "بازگشت به جایی که از آن به آخرین تعریف یا ارجاع رفته شد"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~ا~طلاعات نماد"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "آنچه سرور زبان درباره نام زیر مکان‌نما می‌گوید"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "ت~ک~میل"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "نام‌هایی که سرور زبان برای آنچه در حال تایپ است پیشنهاد می‌کند"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "اطلاعات ~پ~ارامترها"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "امضای فراخوانی‌ای که مکان‌نما در آن است، با پارامتر کنونی‌اش متمایز"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "قا~ل~ب‌بندی"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "چیدن متن به شیوه سرور زبان؛ اگر بلوکی نشانه‌گذاری شده باشد، خط‌های آن"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "تغییر ~ن~ام..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "تغییر نامِ نام زیر مکان‌نما در هر جا که به کار رفته، در همه فایل‌ها"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "کن~ش~‌ها..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "آنچه سرور زبان پیشنهاد می‌کند اینجا انجام دهد: رفع یک مشکل، مرتب کردن واردسازی‌ها"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~ب~ند"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -416,10 +366,6 @@ direction = "rtl"
 "Line ~n~umbers" = "ش~م~اره خط‌ها"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "شماره‌گذاری خط‌ها در نواری کنار متن"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "سرور ~ز~بان"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "باز کردن متن روی سرور زبانی که lsp.ini برای آن نام می‌برد"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "برجسته‌سازی ~خ~ط جاری"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1600,8 +1546,6 @@ direction = "rtl"
 "Tab ~k~ey inserts tabs" = "کلید ~T~ab تب درج می‌کند"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "شماره خط‌ها"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "سرور زبان"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~ن~وار گزینه‌ها"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2524,10 +2468,6 @@ direction = "rtl"
 "Macro file e~d~it..." = "ویرای~ش~ فایل ماکرو..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "ویرایش macros.ini: ماکروهای ویرایشگر، پیشنهادشده با Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "ویرایش فایل سرورهای ~ز~بان..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "ویرایش lsp.ini: ویرایشگر برای کدام فایل از کدام سرور زبان استفاده می‌کند"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "ت~ع~ریف منوی سراسری..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3718,28 +3658,8 @@ direction = "rtl"
 "Save as" = "با نام"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "همه"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "مشکل بعدی"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "مشکل قبلی"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "مشکلات"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "رفتن به تعریف"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "یافتن ارجاع‌ها"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "بازگشت"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "اطلاعات نماد"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "تکمیل"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "اطلاعات پارامترها"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "تغییر نام نماد"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "کنش‌های کد"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) در خط {line} با {encoding} نوشته نمی‌شود"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3794,10 +3714,6 @@ direction = "rtl"
 "Save file {name}?" = "فایل {name} ذخیره شود؟"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "این کار به بلوک‌های عمودی نیاز دارد"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "اینجا چیزی برای تکمیل نیست"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "مکان‌نما در فراخوانی‌ای نیست که سرور زبان آن را بشناسد"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "ماکروها"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3818,8 +3734,6 @@ direction = "rtl"
 "The clipboard is empty" = "کلیپ‌بورد خالی است"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "متن خالی است"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "سرور زبان هیچ مشکلی گزارش نکرده است"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "قالب خط روی بلوک‌های خطی کار می‌کند"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3836,16 +3750,12 @@ direction = "rtl"
 "Encoding: a click reopens or saves the text in another" = "کدگذاری: کلیک متن را با کدگذاری دیگری باز یا ذخیره می‌کند"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "نشانه {n} گذاشته نشده"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "سرور زبان {name} راه‌اندازی نشد: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "متن نویسه‌هایی دارد که {encoding} نمی‌نویسد، پس بایتی برای خواندن دوباره ندارد."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "متن به‌صورت {encoding} خوانده نمی‌شود."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "رفتن به ~خ~ط..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "ابزارهای ~س~رور زبان"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~ت~ورفتگی بلوک"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3858,38 +3768,8 @@ direction = "rtl"
 "~L~ower case" = "~ک~وچک"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~ذ~خیره"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "برخی از تغییرات انجام نشد: فایل‌هایی برای ساختن، تغییر نام یا حذف"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "قالب‌بندی چیزی را تغییر نداد"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "نام این را نمی‌توان تغییر داد"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "نام ~ت~ازه"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "نام هیچ چیزی تغییر نکرد"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "سرور زبان اینجا کاری برای انجام پیشنهاد نمی‌کند"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "این متن روی هیچ سرور زبانی باز نیست"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "سرور زبان این را ارائه نمی‌کند"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "جایی برای بازگشت نیست"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "تعریفی یافت نشد"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "ارجاعی یافت نشد"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "ارجاع‌ها"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "سرور زبان درباره این چیزی برای گفتن ندارد"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "تعریف‌ها"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "سرور زبان نتوانست پاسخ دهد: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "بیش از حد طول کشید"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "زبان‌های ~ب~رنامه‌نویسی"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ direction = "rtl"
 "Extension File" = "فایل پسوندها"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "فایل برجسته‌سازی"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "فایل سرورهای زبان"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "فایل ماکرو"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ direction = "rtl"
 "A new editor numbers its lines in a gutter" = "ویرایشگر تازه خط‌هایش را در یک نوار شماره می‌زند"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "ویرایشگر تازه خط‌های بلند را شکسته در لبه‌اش نشان می‌دهد، متن بی‌تغییر"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "ویرایشگر تازه متنش را روی سرور زبانی که lsp.ini برای آن نام می‌برد باز می‌کند"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "فایل غیر UTF-8 در ویرایشگر چگونه خوانده شود: utf-8 بایت‌هایش را نگه می‌دارد، یا یک صفحه‌کد"
 # navigator/settings.py

@@ -117,8 +117,6 @@ Redigerarens alternativ:
 - *Lås fil*: redigeraren håller ett lås på sin fil som andra program kan se.
 - *Tabbtangent infogar tabbar*: `Tab` infogar ett tabbtecken, inte blanksteg.
 - *Radnummer*: raderna numreras längs vänsterkanten.
-- *Språkserver*: en ny redigerare öppnar sin text i den [språkserver](editor.md#språkservrar) som `lsp.ini`
-  anger för den. Avstängt som standard, eftersom det startar ett program.
 - *Alternativfält*: den nedre ramen visar fönstrets alternativ, och ett klick växlar ett av dem.
 
 Visarens alternativ: *Hexläge* öppnar filer hexadecimalt, *Bryt rader* bryter långa rader, och *Alternativfält*

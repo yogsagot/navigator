@@ -20,7 +20,7 @@ do ponuky pravého tlačidla, je v podponuke *Zásuvné moduly* tej ponuky. Kaž
 zásuvný modul niečo vložil.
 
 Funkcia, ktorá bola súčasťou Navigatora, kým sa nestala jedným z [vlastných zásuvných modulov Navigatora](#vlastné-zásuvné-moduly-navigatora), si
-zachováva svoje staré miesto: *Súbor > Projekty*, *Súbor > Kódovanie > Šifrovanie*, *Editor > Možnosti > Náhľad vedľa*, *Disk > Veľkosti adresárov* a
+zachováva svoje staré miesto: *Súbor > Projekty*, *Súbor > Kódovanie > Šifrovanie*, *Editor > Možnosti > Náhľad vedľa*, *Editor > Jazykový server*, *Disk > Veľkosti adresárov* a
 položky *Nástroje > Pripojenie* a *Nástroje > Vzdialený shell*.
 
 ## Vlastné zásuvné moduly Navigatora
@@ -37,6 +37,7 @@ moduly* na konci obsahu Pomocníka.
 | `encryption` | *Súbor > Kódovanie > Šifrovanie*, pomocou GnuPG alebo age |
 | `dirsizes` | *Disk > Veľkosti adresárov*: čo zaberá miesto pod adresárom |
 | `preview` | *Editor > Možnosti > Náhľad vedľa*: Zobraziť text Markdown alebo HTML vykreslený vedľa neho |
+| `lsp` | *Editor > Jazykový server*: Otvoriť text na jazykovom serveri, ktorý preň určuje lsp.ini |
 | `projects` | *Súbor > Projekty*: strom priečinka vedľa editora, jeho súbory na kartách |
 | `processes`, `services` | Zoznam procesov a monitor systému; služby systému |
 | `git`, `vcs` | Log, commity a vetvy gitu; stavové písmená pre git, Mercurial, Subversion a Jujutsu |

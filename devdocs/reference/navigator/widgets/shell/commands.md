@@ -816,22 +816,6 @@ Options > Highlight file edit: DOS Navigator's `cmEditHGL`, `highlight.ini` (DN'
 title = 'Highlight File'
 ```
 
-### `EditLSP`
-
-```python
-class EditLSP(Command)
-```
-
-Options > Language servers file edit (not DN's): `lsp.ini`, which
-language server the editor uses for which file
-(`navigator.lib.editor.lsp.config`).
-
-#### `EditLSP.title`
-
-```python
-title = 'Language Servers File'
-```
-
 ### `EditMacros`
 
 ```python

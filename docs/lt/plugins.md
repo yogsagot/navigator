@@ -20,7 +20,7 @@ spustelėjimo meniu, yra to meniu pomeniu *Papildiniai*. Kiekvienas rodomas tik 
 ką nors įdėjo.
 
 Funkcija, kuri buvo Navigator dalis, kol netapo vienu iš [paties Navigator papildinių](#paties-navigator-papildiniai), lieka savo senoje
-vietoje: *Failas > Projektai*, *Failas > Koduotė > Šifravimas*, *Redaguoti > Parinktys > Padalyta peržiūra*, *Diskas > Katalogų dydžiai* ir *Įrankiai > Ryšys*
+vietoje: *Failas > Projektai*, *Failas > Koduotė > Šifravimas*, *Redaguoti > Parinktys > Padalyta peržiūra*, *Redaguoti > Kalbos serveris*, *Diskas > Katalogų dydžiai* ir *Įrankiai > Ryšys*
 bei *Įrankiai > Nuotolinis apvalkalas* punktai.
 
 ## Paties Navigator papildiniai
@@ -37,6 +37,7 @@ bei *Įrankiai > Nuotolinis apvalkalas* punktai.
 | `encryption` | *Failas > Koduotė > Šifravimas*, su GnuPG arba age |
 | `dirsizes` | *Diskas > Katalogų dydžiai*: kas užima vietą kataloge |
 | `preview` | *Redaguoti > Parinktys > Padalyta peržiūra*: Rodyti Markdown ar HTML tekstą atvaizduotą šalia jo paties |
+| `lsp` | *Redaguoti > Kalbos serveris*: Teksto atvėrimas kalbos serveryje, kurį jam nurodo lsp.ini |
 | `projects` | *Failas > Projektai*: aplanko medis šalia redaktoriaus, jo failai kortelėse |
 | `processes`, `services` | Procesų sąrašą ir sistemos monitorių; sistemos tarnybas |
 | `git`, `vcs` | git žurnalą, įrašus ir šakas; būsenos raides git, Mercurial, Subversion ir Jujutsu |

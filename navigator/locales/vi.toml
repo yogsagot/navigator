@@ -231,56 +231,6 @@ flag = "VN"
 "Take the cursor back to marker 8" = "Đưa con trỏ về mốc 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Đưa con trỏ về mốc 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "M~á~y chủ ngôn ngữ"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Vấn đề tiếp (~x~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Đi tới điều tiếp theo máy chủ ngôn ngữ đã báo"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Vấn đề trước (~p~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Đi tới điều máy chủ ngôn ngữ đã báo trước con trỏ"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Các vấn đề (~e~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Mọi điều máy chủ ngôn ngữ đã báo, để chọn một điều để đi tới"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Đi tới định nghĩa (~d~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Đi tới nơi định nghĩa tên tại con trỏ"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Tìm tham chiếu (~r~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Mọi nơi dùng tên tại con trỏ, để chọn một nơi để đi tới"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "Quay lại (~b~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Quay lại nơi đã rời đi khi tới định nghĩa hoặc tham chiếu gần nhất"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Thông tin ký hiệu (~i~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Điều máy chủ ngôn ngữ nói về tên tại con trỏ"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Hoàn thành (~c~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Các tên máy chủ ngôn ngữ đề xuất cho những gì đang gõ"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Thông tin tham số (~m~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Chữ ký của lời gọi chứa con trỏ, tham số hiện tại được làm nổi bật"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "Định dạng (~f~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Trình bày văn bản như máy chủ ngôn ngữ làm; khi có khối được đánh dấu thì các dòng của khối"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Đổi tên (~n~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Đổi tên cái tên tại con trỏ ở mọi nơi nó được dùng, trong mọi tệp"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Hành động (~a~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Điều máy chủ ngôn ngữ đề xuất làm tại đây: sửa một vấn đề, sắp xếp lại các import"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Đoạn ~v~ăn"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "VN"
 "Line ~n~umbers" = "~S~ố dòng"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Đánh số các dòng ở lề bên cạnh văn bản"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Máy chủ ngôn ngữ (~l~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Mở văn bản trên máy chủ ngôn ngữ mà lsp.ini chỉ định cho nó"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Tô sáng dòng ~h~iện tại"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "VN"
 "Tab ~k~ey inserts tabs" = "P~h~ím Tab chèn tab"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Số dòng"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Máy chủ ngôn ngữ"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Dải tù~y~ chọn"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "VN"
 "Macro file e~d~it..." = "Sửa tệp macro (~d~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sửa macros.ini: macro của trình soạn thảo, mở bằng Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Sửa tệp máy chủ ngôn ngữ (~u~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Sửa lsp.ini: trình soạn thảo dùng máy chủ ngôn ngữ nào cho tệp nào"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Định n~g~hĩa menu toàn cục..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "VN"
 "Save as" = "Lưu như"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Lưu hết"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Vấn đề tiếp"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Vấn đề trước"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Các vấn đề"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Đi tới định nghĩa"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Tìm tham chiếu"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Quay lại"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Thông tin ký hiệu"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Hoàn thành"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Thông tin tham số"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Đổi tên ký hiệu"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Hành động mã"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Không thể ghi {char} (U+{code:04X}) ở dòng {line} bằng {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "VN"
 "Save file {name}?" = "Lưu tệp {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Thao tác này cần khối dọc"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Không có gì để hoàn thành ở đây"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Con trỏ không nằm trong lời gọi mà máy chủ ngôn ngữ biết"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Macro"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "VN"
 "The clipboard is empty" = "Bộ nhớ tạm trống"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Văn bản trống"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Máy chủ ngôn ngữ không báo vấn đề nào"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Định dạng dòng chỉ áp dụng cho khối dòng"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "VN"
 "Encoding: a click reopens or saves the text in another" = "Bảng mã: nhấp để mở lại hoặc lưu văn bản bằng bảng mã khác"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Chưa đặt mốc {n}"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Không khởi động được máy chủ ngôn ngữ {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Văn bản có ký tự mà {encoding} không ghi được, nên không có byte để đọc lại."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Văn bản không đọc được theo {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "Đến ~d~òng..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Công cụ ~m~áy chủ ngôn ngữ"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Thụt ~v~ào khối"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "VN"
 "~L~ower case" = "Chữ ~t~hường"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~L~ưu"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Một số thay đổi chưa được thực hiện: các tệp cần tạo, đổi tên hoặc xóa"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Định dạng không thay đổi gì"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Không thể đổi tên mục này"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Tên ~m~ới"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Không có gì được đổi tên"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Máy chủ ngôn ngữ không đề xuất việc gì để làm tại đây"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Văn bản này chưa được mở trên máy chủ ngôn ngữ"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Máy chủ ngôn ngữ không hỗ trợ việc này"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Không có nơi nào để quay lại"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Không tìm thấy định nghĩa"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Không tìm thấy tham chiếu"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Tham chiếu"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Máy chủ ngôn ngữ không có gì để nói về điều này"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Định nghĩa"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Máy chủ ngôn ngữ không thể trả lời: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "mất quá nhiều thời gian"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "Ngôn ngữ ~l~ập trình"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "VN"
 "Extension File" = "Tệp đuôi tệp"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Tệp tô sáng"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Tệp máy chủ ngôn ngữ"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Tệp macro"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "VN"
 "A new editor numbers its lines in a gutter" = "Trình soạn thảo mới đánh số dòng ở lề"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Trình soạn thảo mới hiện dòng dài ngắt ở mép, văn bản không đổi"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Trình soạn thảo mới mở văn bản trên máy chủ ngôn ngữ mà lsp.ini chỉ định cho nó"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Trình soạn thảo đọc tệp không phải UTF-8 thế nào: utf-8 giữ nguyên byte, hoặc một trang mã"
 # navigator/settings.py

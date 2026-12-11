@@ -21,7 +21,7 @@ kapag may inilagay doon ang ilang plugin.
 
 Ang feature na bahagi ng Navigator bago ito naging isa sa
 [sariling mga plugin ng Navigator](#ang-sariling-mga-plugin-ng-navigator) ay nananatili sa dati nitong lugar:
-*File > Mga proyekto*, *File > Encoding > Encryption*, *Editor > Mga opsyon > Hating silip*, *Disk > Laki ng mga direktoryo*, at ang mga entry ng
+*File > Mga proyekto*, *File > Encoding > Encryption*, *Editor > Mga opsyon > Hating silip*, *Editor > Language server*, *Disk > Laki ng mga direktoryo*, at ang mga entry ng
 *Mga Utility > Link* at *Mga Utility > Remote shell*.
 
 ## Ang sariling mga plugin ng Navigator
@@ -38,6 +38,7 @@ nakalista ang manual nito sa ilalim ng *Mga plugin* sa dulo ng mga nilalaman ng 
 | `encryption` | *File > Encoding > Encryption*, gamit ang GnuPG o age |
 | `dirsizes` | *Disk > Laki ng mga direktoryo*: kung ano ang kumukuha ng espasyo sa ilalim ng isang direktoryo |
 | `preview` | *Editor > Mga opsyon > Hating silip*: Ipakita nang naka-render ang Markdown o HTML na teksto sa tabi nito |
+| `lsp` | *Editor > Language server*: Buksan ang teksto sa language server na itinakda ng lsp.ini para dito |
 | `projects` | *File > Mga proyekto*: ang puno ng isang folder sa tabi ng editor, ang mga file nito sa mga tab |
 | `processes`, `services` | Ang listahan ng mga proseso at ang system monitor; ang mga serbisyo ng system |
 | `git`, `vcs` | Log, mga commit at mga branch ng git; mga titik ng katayuan para sa git, Mercurial, Subversion at Jujutsu |

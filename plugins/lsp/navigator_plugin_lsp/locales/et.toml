@@ -1,0 +1,132 @@
+[meta]
+name = "Eesti"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Keeleserver"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Keeleserverite fail"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Ava tekst keeleserveris, mille lsp.ini sellele määrab"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~K~eeleserveri tööriistad"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Mine ~d~efinitsioonile"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Leia ~v~iited..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "Mine ~t~agasi"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "Sümboli ~i~nfo"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Ni~m~eta ümber..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "Tegevu~s~ed..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "Vo~r~minda"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "Täie~n~da"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~P~arameetrite info"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "~J~ärgmine probleem"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Ee~l~mine probleem"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Pro~b~leemid..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Keele~s~erver"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "~K~eeleserver"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Muuda lsp.ini: millist keeleserverit redaktor millise faili jaoks kasutab"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Mine järgmise kohani, millest keeleserver teatas"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Mine kohani, millest keeleserver teatas enne kursorit"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Kõik, millest keeleserver teatas, et valida üks, kuhu minna"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Mine kohta, kus kursori juures olev nimi on defineeritud"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Kõik kohad, kus kursori juures olevat nime kasutatakse, et valida üks, kuhu minna"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Tagasi kohta, kust viimati definitsioonile või viitele mindi"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Mida keeleserver kursori juures oleva nime kohta ütleb"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Nimed, mida keeleserver trükitava jaoks pakub"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Selle väljakutse signatuur, milles kursor on, praegune parameeter esile tõstetud"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Paiguta tekst nii, nagu keeleserver seda teeb; märgitud ploki korral selle read"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Nimeta kursori juures olev nimi ümber kõikjal, kus seda kasutatakse, igas failis"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Mida keeleserver siin teha pakub: parandada probleemi, korrastada impordid"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "M~u~uda keeleserverite faili..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Järgmine probleem"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Eelmine probleem"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Probleemid"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Mine definitsioonile"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Leia viited"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Tagasi"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Sümboli info"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Täienda"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parameetrite info"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Vorming"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Sümboli ümbernimetamine"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Koodi tegevused"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Siin pole midagi täiendada"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kursor ei ole väljakutses, mida keeleserver tunneb"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Keeleserverit {name} ei õnnestunud käivitada: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Keeleserver pole probleemidest teatanud"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Osa muudatusi jäi tegemata: faile tuleb luua, ümber nimetada või kustutada"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Vormindamine ei muutnud midagi"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Seda ei saa ümber nimetada"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~U~us nimi"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Midagi ei nimetatud ümber"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Keeleserver ei paku siin midagi teha"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "See tekst pole keeleserveris avatud"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Keeleserver seda ei paku"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Pole kuhugi tagasi minna"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Definitsiooni ei leitud"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Viiteid ei leitud"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Viited"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Keeleserveril pole selle kohta midagi öelda"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definitsioonid"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Keeleserver ei saanud vastata: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "see võttis liiga kaua aega"

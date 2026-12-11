@@ -19,7 +19,7 @@ apakšizvēlnē *Spraudņi* (`Rīki > Spraudņi`, `Disks > Spraudņi`), tāpat k
 ir šīs izvēlnes apakšizvēlnē *Spraudņi*. Katra parādās tikai tad, kad kāds spraudnis tajā kaut ko ielicis.
 
 Funkcija, kas bija Navigator daļa, pirms tā kļuva par vienu no [paša Navigator spraudņiem](#paša-navigator-spraudņi), saglabā savu veco
-vietu: *Fails > Projekti*, *Fails > Kodējums > Kriptogrāfija*, *Redaktors > Iestatījumi > Dalīts priekšskatījums*, *Disks > Direktoriju izmēri* un *Rīki > Savienojumi*
+vietu: *Fails > Projekti*, *Fails > Kodējums > Kriptogrāfija*, *Redaktors > Iestatījumi > Dalīts priekšskatījums*, *Redaktors > Valodas serveris*, *Disks > Direktoriju izmēri* un *Rīki > Savienojumi*
 un *Rīki > Attālā čaula* ieraksti.
 
 ## Paša Navigator spraudņi
@@ -36,6 +36,7 @@ palīdzības satura beigās.
 | `encryption` | *Fails > Kodējums > Kriptogrāfija*, ar GnuPG vai age |
 | `dirsizes` | *Disks > Direktoriju izmēri*: kas aizņem vietu direktorijā |
 | `preview` | *Redaktors > Iestatījumi > Dalīts priekšskatījums*: Rādīt Markdown vai HTML tekstu atveidotu blakus pašam |
+| `lsp` | *Redaktors > Valodas serveris*: Atvērt tekstu valodas serverī, ko tam nosaka lsp.ini |
 | `projects` | *Fails > Projekti*: mapes koks blakus redaktoram, tās faili cilnēs |
 | `processes`, `services` | Procesu sarakstu un sistēmas monitoru; sistēmas servisus |
 | `git`, `vcs` | git žurnālu, komitus un zarus; statusa burtus git, Mercurial, Subversion un Jujutsu |

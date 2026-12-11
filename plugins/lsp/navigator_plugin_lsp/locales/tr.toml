@@ -1,0 +1,132 @@
+[meta]
+name = "Türkçe"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Dil sunucusu"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Dil sunucuları dosyası"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Metni lsp.ini'nin onun için belirttiği dil sunucusunda aç"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "Dil s~u~nucusu araçları"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "~T~anıma git"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~R~eferansları bul..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~G~eri dön"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "Sembol ~b~ilgisi"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "~Y~eniden adlandır..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "~E~ylemler..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "Biçimlen~d~ir"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "Ta~m~amla"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~P~arametre bilgisi"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "~S~onraki sorun"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Ön~c~eki sorun"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Sor~u~nlar..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "D~i~l sunucusu"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "D~i~l sunucusu"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini'yi düzenle: editörün hangi dosya için hangi dil sunucusunu kullandığı"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Dil sunucusunun bildirdiği bir sonraki şeye git"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Dil sunucusunun imleçten önce bildirdiği şeye git"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Dil sunucusunun bildirdiği her şey, gidilecek birini seçmek için"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "İmleçteki adın tanımlandığı yere git"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "İmleçteki adın kullanıldığı her yer, gidilecek birini seçmek için"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Son tanıma ya da referansa gidilen yere geri dön"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Dil sunucusunun imleçteki ad hakkında söyledikleri"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Dil sunucusunun yazılmakta olan için önerdiği adlar"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "İmlecin içinde bulunduğu çağrının imzası, geçerli parametresi ayrı gösterilir"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Metni dil sunucusunun yaptığı gibi düzenle; bir blok işaretliyse onun satırlarını"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "İmleçteki adı kullanıldığı her yerde, her dosyada yeniden adlandır"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Dil sunucusunun burada yapmayı önerdikleri: bir sorunu düzelt, içe aktarmaları düzenle"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "D~i~l sunucuları dosyası..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Sonraki sorun"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Önceki sorun"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Sorunlar"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Tanıma git"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Referansları bul"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Geri"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Sembol bilgisi"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Tamamla"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parametre bilgisi"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Biçim"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Sembolü yeniden adlandır"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Kod eylemleri"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Burada tamamlanacak bir şey yok"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "İmleç, dil sunucusunun bildiği bir çağrının içinde değil"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "{name} dil sunucusu başlatılamadı: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Dil sunucusu hiçbir sorun bildirmedi"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Değişikliklerin bir kısmı yapılmadı: oluşturulacak, yeniden adlandırılacak veya silinecek dosyalar"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Biçimlendirme hiçbir şeyi değiştirmedi"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Bu yeniden adlandırılamaz"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~Y~eni ad"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Hiçbir şey yeniden adlandırılmadı"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Dil sunucusunun burada yapmayı önerdiği bir şey yok"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Bu metin bir dil sunucusunda açık değil"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Dil sunucusu bunu sunmuyor"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Geri dönülecek yer yok"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Tanım bulunamadı"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Referans bulunamadı"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Referanslar"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Dil sunucusunun bu konuda söyleyecek bir şeyi yok"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Tanımlar"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Dil sunucusu yanıt veremedi: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "çok uzun sürdü"

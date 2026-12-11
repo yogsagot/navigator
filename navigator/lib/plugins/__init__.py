@@ -596,14 +596,36 @@ class Host:
 
     def add_config_layer(self, file_name: str, source: Any) -> None:
         """Sections for ``extensions.ini``, ``viewers.ini``, ``editors.ini``,
-        ``quickrun.ini``, ``highlight.ini``, ``lsp.ini`` or ``macros.ini`` (the
-        editor's, by name: the user's own of a name win) -- *source* the text or a
+        ``quickrun.ini``, ``highlight.ini``, ``macros.ini`` (the editor's, by
+        name: the user's own of a name win) or a plugin's own
+        (:meth:`register_config_file`, ``lsp.ini``) -- *source* the text or a
         ``Path`` -- read **after** the user's own, so the user's always win.  Call
         it in ``register``: a lexer or server already looked up is not looked up again."""
         from navigator.lib.config import associations
 
         associations.add_layer(file_name, source, self.name)
         self.on_close(lambda: associations.remove_layers(self.name))
+
+    def register_config_file(self, file_name: str, template: str | Path, *, layerable: bool = True) -> Path:
+        """A file of the plugin's own beside ``navigator.ini`` -- named as the
+        user knows it (``lsp.ini``), not :meth:`own`'s way, since it is the
+        user's to edit -- written from *template* (its text, or a ``Path`` to
+        it) now if it is not there, and again whenever it has gone and is edited
+        (``Shell.edit_associations``).  *layerable*: other plugins may add
+        sections after the user's (:meth:`add_config_layer`).  The plugin reads
+        it itself: ``associations.path_of(file_name)`` and, for its layers,
+        ``associations.layer_texts(file_name)``.  Answers where it is; when the
+        plugin stops, the file stays."""
+        from navigator.lib.config import associations
+
+        text = template.read_text(encoding="utf-8") if isinstance(template, Path) else template
+        associations.register_file(file_name, text, layerable=layerable)
+        self.on_close(lambda: associations.unregister_file(file_name))
+        try:
+            associations.seed(file_name)
+        except OSError as error:
+            HOOKS.report(error, f"plugin {self.name}: writing {file_name}")
+        return associations.path_of(file_name)
 
     def register_panel_column(self, key: str, heading: str, width: int, text: Callable[[Any], str], *,
                               description: str = "", default: bool = True, caption: str = "") -> str:

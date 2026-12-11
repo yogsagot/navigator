@@ -231,56 +231,6 @@ flag = "MK"
 "Take the cursor back to marker 8" = "Врати го курсорот на маркер 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Врати го курсорот на маркер 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Јази~ч~ен сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Нар~е~ден проблем"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Оди на следното нешто што го пријави јазичниот сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Пре~т~ходен проблем"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Оди на она што јазичниот сервер го пријави пред курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Проб~л~еми..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Сè што пријави јазичниот сервер, за да изберете каде да одите"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Оди на ~д~ефиниција"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Оди таму каде што е дефинирано името под курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Најди ~р~еференци..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Секое место каде што се користи името под курсорот, за да изберете каде да одите"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~Н~азад"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Назад таму од каде што последен пат се отиде на дефиниција или референца"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~И~нформации за симболот"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Што вели јазичниот сервер за името под курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Д~о~полни"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Имињата што јазичниот сервер ги нуди за она што се пишува"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Информации за ~п~араметрите"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Потписот на повикот во кој е курсорот, со тековниот параметар издвоен"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~Ф~орматирај"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Распореди го текстот како што тоа го прави јазичниот сервер; ако е означен блок, неговите редови"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Преи~м~енувај..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Преименувај го името под курсорот секаде каде што се користи, во секоја датотека"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Дејст~в~а..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Што нуди јазичниот сервер да направи тука: да поправи проблем, да ги среди увозите"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Пас~у~с"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "MK"
 "Line ~n~umbers" = "~Б~роеви на редови"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Нумерирај ги редовите во лента покрај текстот"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~Ј~азичен сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Отвори го текстот на јазичниот сервер што lsp.ini го наведува за него"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Истакни го тековниот ~р~ед"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "MK"
 "Tab ~k~ey inserts tabs" = "~T~ab вметнува табулатори"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Броеви на редови"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Јазичен сервер"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Ле~н~та со опции"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "MK"
 "Macro file e~d~it..." = "Уреди датотека со ~м~акроа..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Уреди macros.ini: макроата на уредувачот, понудени со Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Уреди датотека за ~ј~азични сервери..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Уреди lsp.ini: кој јазичен сервер го користи уредувачот за која датотека"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Дефиниција на ~г~лобално мени..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "MK"
 "Save as" = "Зачувај како"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Зачувај ги сите"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Нареден проблем"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Претходен проблем"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Проблеми"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Оди на дефиниција"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Најди референци"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Назад"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Информации за симболот"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Дополни"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Информации за параметрите"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Преименувај симбол"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Дејства врз кодот"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) на ред {line} не може да се запише во {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "MK"
 "Save file {name}?" = "Да се зачува датотеката {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Оваа операција бара вертикални блокови"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Тука нема што да се дополни"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Курсорот не е во повик што јазичниот сервер го знае"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Макроа"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "MK"
 "The clipboard is empty" = "Клипбордот е празен"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Текстот е празен"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Јазичниот сервер не пријави проблеми"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Форматот на ред работи на блокови од редови"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "MK"
 "Encoding: a click reopens or saves the text in another" = "Кодирање: клик го отвора повторно или зачувува текстот во друго"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Маркерот {n} не е поставен"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Јазичниот сервер {name} не можеше да се стартува: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Текстот има знаци што {encoding} не може да ги запише, па нема бајти за повторно читање."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Текстот не се чита како {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "Оди на ~р~ед..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Алатки на ~ј~азичниот сервер"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~В~овлечи блок"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "MK"
 "~L~ower case" = "~М~али букви"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~З~ачувај"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Некои од промените не се направени: датотеки за создавање, преименување или бришење"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Форматирањето не промени ништо"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Ова не може да се преименува"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Н~ово име"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Ништо не е преименувано"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Јазичниот сервер не нуди ништо да се направи тука"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Овој текст не е отворен на јазичен сервер"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Јазичниот сервер не го нуди ова"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Нема каде да се врати назад"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Не е најдена дефиниција"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Не се најдени референци"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Референци"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Јазичниот сервер нема што да каже за ова"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Дефиниции"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Јазичниот сервер не можеше да одговори: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "траеше предолго"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~П~рограмски јазици"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "MK"
 "Extension File" = "Датотека со наставки"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Датотека за истакнување"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Датотека за јазични сервери"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Датотека со макроа"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "MK"
 "A new editor numbers its lines in a gutter" = "Нов уредувач ги нумерира редовите во лента"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Нов уредувач ги прикажува долгите редови прекршени на работ, без промена на текстот"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Нов уредувач го отвора текстот на јазичниот сервер што lsp.ini го наведува за него"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Како уредувачот чита датотека што не е UTF-8: utf-8 ги чува бајтите, или кодна страница"
 # navigator/settings.py

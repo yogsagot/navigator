@@ -966,18 +966,6 @@ Not DN's, whose *Auto wrap* put real breaks in the text: a long line is
 shown on as many rows as it needs, the text unchanged.  With no
 checkbox (the page is full): Editor > Options switches it per editor.
 
-#### `EditorDefaultsData.language_servers`
-
-```python
-language_servers: bool = Setting(False, doc='A new editor opens its text on the language server lsp.in...
-```
-
-Not DN's, which knew no language beyond DN.HGL's colours: the text
-opened on the language server `lsp.ini` names for it, its problems
-underlined (`navigator.lib.editor.lsp`).  Off by default -- it runs
-programs.  A checkbox on the Editor/Viewer page, before *Option strip*,
-which stays last; Editor > Options switches it per editor.
-
 #### `EditorDefaultsData.fallback_encoding`
 
 ```python
@@ -2946,7 +2934,7 @@ OBSOLETE: dict[str, frozenset[str]] = {'system': frozenset({'fast_execution', 'a
 ```
 
 `{section: keys}` an older `navigator.ini` may hold for DN options that
-only meant something on DOS.  [`Settings.load()`](#settingsload) drops them rather than
+only meant something on DOS, or for Navigator's own that became a plugin's.  [`Settings.load()`](#settingsload) drops them rather than
 keeping them as extras, so the next save leaves them out of the file.
 
 ### `SETTINGS`

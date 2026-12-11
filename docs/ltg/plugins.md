@@ -18,7 +18,7 @@ apakšizvieļnē *Spraudni* (`Reiki > Spraudni`, `Disks > Spraudni`), taipat kai
 izvieļnei, ir tuos izvieļnis apakšizvieļnē *Spraudni*. Kotra ruodās viņ tod, kod kaids spraudnis tymā kū ir īlics.
 
 Funkceja, kas beja Navigator daļa, īprīkš tuo kai tuo palyka par vīnu nu [Navigator pošys spraudņu](#navigator-pošys-spraudni),
-patur sovu vacū vītu: *Fails > Projekti*, *Fails > Kodiešona > Kriptografeja*, *Redaktors > Īstatejumi > Dalāts prīkšskots*, *Disks > Direktoreju lelumi* i
+patur sovu vacū vītu: *Fails > Projekti*, *Fails > Kodiešona > Kriptografeja*, *Redaktors > Īstatejumi > Dalāts prīkšskots*, *Redaktors > Volūdys serveris*, *Disks > Direktoreju lelumi* i
 *Reiki > Savīnuojumi* i *Reiki > Attuoluo čaula* īroksti.
 
 ## Navigator pošys spraudni
@@ -35,6 +35,7 @@ Navigator autori roksta ari itūs spraudņus, bet jī nav Navigator pakotņu da�
 | `encryption` | *Fails > Kodiešona > Kriptografeja*, ar GnuPG voi age |
 | `dirsizes` | *Disks > Direktoreju lelumi*: kas aizjam vītu direktorejā |
 | `preview` | *Redaktors > Īstatejumi > Dalāts prīkšskots*: Ruodeit Markdown voi HTML tekstu atveiduotu blokus sev |
+| `lsp` | *Redaktors > Volūdys serveris*: Attaiseit tekstu volūdys serverī, kuru jam nūsoka lsp.ini |
 | `projects` | *Fails > Projekti*: mapis kūks blokus redaktoram, jōs faili šķierkļūs |
 | `processes`, `services` | Procesu saroksts i sistemys monitors; sistemys servisi |
 | `git`, `vcs` | git žurnals, komiti i zori; statusa burti git, Mercurial, Subversion i Jujutsu |

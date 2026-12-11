@@ -98,7 +98,6 @@ Vebijarkên edîtorê:
 - *Pelê kilît bike*: edîtor li ser pelê xwe kilîtekê digire ku bernameyên din dikarin bibînin.
 - *Bişkoka Tab tabê dinivîse*: `Tab` tîpeke tabê dinivîse, ne valahî.
 - *Hejmarên rêzan*: rêz li çepê têne hejmartin.
-- *Pêşkêşkarê zimên*: edîtorekî nû nivîsa xwe li [pêşkêşkarê zimên](editor.md#pêşkêşkarên-zimên) ê ku `lsp.ini` ji bo wê nav dike vedike. Bi default girtî ye, ji ber ku bernameyekê dest pê dike.
 - *Benda vebijarkan*: çarçoveya jêrîn vebijarkên paceyê nîşan dide, û klîk yekê diguherîne.
 
 Vebijarkên nîşanderê: *Awayê Hex* pelan bi hex vedike, *Rêzan pêçe* rêzên dirêj dipêçe, û *Benda vebijarkan* wekî ya edîtorê ye.

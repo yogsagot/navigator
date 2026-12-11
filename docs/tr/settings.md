@@ -121,8 +121,6 @@ Düzenleyici seçenekleri:
 - *Dosyayı kilitle*: düzenleyici, dosyası üzerinde diğer programların görebileceği bir kilit tutar.
 - *Tab tuşu sekme ekler*: `Tab`, boşluklar yerine bir sekme karakteri ekler.
 - *Satır numaraları*: satırlar sol tarafta numaralanır.
-- *Dil sunucusu*: yeni bir düzenleyici, metnini `lsp.ini` dosyasının onun için adını verdiği
-  [dil sunucusunda](editor.md#dil-sunucuları) açar. Bir program başlattığı için varsayılan olarak kapalıdır.
 - *Seçenek şeridi*: alt çerçeve pencerenin seçeneklerini gösterir ve bir tıklama birini değiştirir.
 
 Görüntüleyici seçenekleri: *Hex kipi* dosyaları onaltılık olarak açar, *Satırları kaydır* uzun satırları kaydırır ve

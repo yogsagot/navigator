@@ -124,8 +124,6 @@ Muharrir parametrlari:
 - *Faylni qulflash*: muharrir oʻz faylida boshqa dasturlar koʻra oladigan qulfni ushlab turadi.
 - *Tab tugmasi tab yozadi*: `Tab` boʻshliqlar oʻrniga tab belgisini yozadi.
 - *Satr raqamlari*: satrlar chap tomonda raqamlanadi.
-- *Til serveri*: yangi muharrir oʻz matnini `lsp.ini` unga nomlagan [til serveri](editor.md#til-serverlari)
-  ga ochadi. Odatda oʻchiq, chunki u dastur ishga tushiradi.
 - *Parametrlar paneli*: pastki ramka oynaning parametrlarini koʻrsatadi va bosish birini almashtiradi.
 
 Koʻruvchi parametrlari: *Hex rejimi* fayllarni hex shaklida ochadi, *Satrlarni koʻchirish* uzun satrlarni

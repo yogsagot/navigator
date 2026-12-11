@@ -231,56 +231,6 @@ flag = "TW"
 "Take the cursor back to marker 8" = "將游標帶回標記 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "將游標帶回標記 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "語言伺服器(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "下一個問題(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "前往語言伺服器回報的下一處"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "上一個問題(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "前往語言伺服器在游標之前回報的那一處"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "問題清單(~E~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "語言伺服器回報的全部內容，從中選一處前往"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "前往定義(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "前往游標處名稱的定義位置"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "尋找參考(~R~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "游標處名稱被使用的每一處，從中選一處前往"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "返回(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "回到上次前往定義或參考之前的位置"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "符號資訊(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "語言伺服器對游標處名稱的說明"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "自動完成(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "語言伺服器為正在輸入的內容提供的名稱"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "參數資訊(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "游標所在呼叫的簽章，目前的參數另行標示"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "格式化(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "依語言伺服器的方式排版文字；若標記了區塊，則只排版區塊中的行"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "重新命名(~N~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "在所有檔案中，將游標處的名稱在其被使用的每一處重新命名"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "程式碼動作(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "語言伺服器在此處可執行的動作：修正問題、整理匯入"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "段落(~R~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "TW"
 "Line ~n~umbers" = "行號(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "在文字旁的邊欄中為行編號"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "語言伺服器(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "在 lsp.ini 為其指定的語言伺服器上開啟文字"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "標示目前行(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "TW"
 "Tab ~k~ey inserts tabs" = "Tab 鍵插入 Tab(~K~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "行號"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "語言伺服器"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "選項欄(~S~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "TW"
 "Macro file e~d~it..." = "編輯巨集檔案(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "編輯 macros.ini:編輯器的巨集,由 Ctrl+J 0 提供"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "編輯語言伺服器檔案(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "編輯 lsp.ini：編輯器對哪個檔案使用哪個語言伺服器"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "全域選單定義(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "TW"
 "Save as" = "另存"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "全部儲存"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "下一個問題"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "上一個問題"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "問題"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "前往定義"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "尋找參考"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "返回"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "符號資訊"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "自動完成"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "參數資訊"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "重新命名符號"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "程式碼動作"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "第 {line} 行的 {char} (U+{code:04X}) 無法以 {encoding} 寫入"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "TW"
 "Save file {name}?" = "儲存檔案 {name}？"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "此操作需要欄區塊"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "此處沒有可自動完成的內容"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "游標不在語言伺服器所知的呼叫中"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "巨集"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "TW"
 "The clipboard is empty" = "剪貼簿為空"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "文字為空"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "語言伺服器未回報任何問題"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "行格式化僅適用於行區塊"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "TW"
 "Encoding: a click reopens or saves the text in another" = "編碼：按一下可用其他編碼重新開啟或儲存文字"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "標記 {n} 尚未放置"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "無法啟動語言伺服器 {name}：{why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "文字中有 {encoding} 無法寫入的字元，因此沒有可重新讀取的位元組。"
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "該文字無法按 {encoding} 讀取。"
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "跳至行(~G~)..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "語言伺服器工具(~O~)"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "縮排區塊(~I~)"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "TW"
 "~L~ower case" = "小寫(~L~)"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "儲存(~V~)"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "部分變更未執行：需要建立、重新命名或刪除的檔案"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "格式化未做任何變更"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "此處無法重新命名"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "新名稱(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "未重新命名任何內容"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "語言伺服器在此處沒有可執行的動作"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "此文字未在語言伺服器上開啟"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "語言伺服器不提供此功能"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "沒有可返回的位置"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "找不到定義"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "找不到參考"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "參考"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "語言伺服器對此沒有可說明的內容"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "定義"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "語言伺服器無法回答：{why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "耗時過長"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "程式語言(~P~)"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "TW"
 "Extension File" = "副檔名檔案"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "標示檔案"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "語言伺服器檔案"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "巨集檔案"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "TW"
 "A new editor numbers its lines in a gutter" = "新編輯器在邊欄中為行編號"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "新編輯器在邊緣處折行顯示長行，文字不變"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "新編輯器在 lsp.ini 為其指定的語言伺服器上開啟文字"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "編輯器如何讀取非 UTF-8 檔案：utf-8 保留其位元組，或指定內碼表"
 # navigator/settings.py

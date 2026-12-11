@@ -1,0 +1,132 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Server de limbaj"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Fișier servere de limbaj"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Deschide textul pe serverul de limbaj pe care lsp.ini îl numește pentru el"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "I~n~strumentele serverului de limbaj"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Salt la ~d~efiniție"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Căutare ~r~eferințe..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "Î~n~apoi"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~I~nformații despre simbol"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "R~e~denumire..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "Acți~u~ni..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormatare"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "~C~ompletare"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Informații despre ~p~arametri"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "Problema urmă~t~oare"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Problema ~a~nterioară"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Pro~b~leme..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "~S~erver de limbaj"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Server de ~l~imbaj"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Editarea lsp.ini: ce server de limbaj folosește editorul pentru ce fișier"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Salt la următorul lucru raportat de serverul de limbaj"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Salt la lucrul raportat de serverul de limbaj înaintea cursorului"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Tot ce a raportat serverul de limbaj, pentru a alege unde să se sară"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Salt la locul unde este definit numele de la cursor"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Fiecare loc unde este folosit numele de la cursor, pentru a alege unde să se sară"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Înapoi la locul de unde s-a sărit ultima dată la o definiție sau referință"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Ce spune serverul de limbaj despre numele de la cursor"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Numele pe care serverul de limbaj le oferă pentru ceea ce se tastează"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Semnătura apelului în care se află cursorul, cu parametrul curent evidențiat"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Așază textul așa cum o face serverul de limbaj; cu un bloc marcat, liniile acestuia"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Redenumește numele de la cursor peste tot unde este folosit, în fiecare fișier"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Ce oferă serverul de limbaj să facă aici: să repare o problemă, să ordoneze importurile"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Editare fișier servere de lim~b~aj..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Problema următoare"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Problema anterioară"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Probleme"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Salt la definiție"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Căutare referințe"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Înapoi"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Informații despre simbol"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Completare"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Informații despre parametri"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Format"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Redenumire simbol"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Acțiuni de cod"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Nimic de completat aici"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Cursorul nu se află într-un apel cunoscut de serverul de limbaj"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Serverul de limbaj {name} nu a putut fi pornit: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Serverul de limbaj nu a raportat nicio problemă"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Unele modificări nu au fost făcute: fișiere de creat, redenumit sau șters"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Formatarea nu a schimbat nimic"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Acesta nu poate fi redenumit"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~N~ume nou"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Nimic nu a fost redenumit"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Serverul de limbaj nu oferă nimic de făcut aici"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Acest text nu este deschis pe un server de limbaj"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Serverul de limbaj nu oferă acest lucru"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Nimic la care să se revină"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Nu s-a găsit nicio definiție"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Nu s-a găsit nicio referință"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Referințe"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Serverul de limbaj nu are nimic de spus despre aceasta"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definiții"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Serverul de limbaj nu a putut răspunde: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "a durat prea mult"

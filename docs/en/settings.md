@@ -118,8 +118,6 @@ Editor options:
 - *Lock file*: the editor holds a lock on its file that other programs can see.
 - *Tab key inserts tabs*: `Tab` inserts a tab character, not spaces.
 - *Line numbers*: lines are numbered down the left.
-- *Language server*: a new editor opens its text on the [language server](editor.md#language-servers) `lsp.ini`
-  names for it. Off by default, since it starts a program.
 - *Option strip*: the bottom frame shows the window's options, and a click switches one.
 
 Viewer options: *Hex mode* opens files in hex, *Wrap lines* wraps long lines, and *Option strip* is as the

@@ -169,14 +169,6 @@ async def on_edit_h_g_l(event: EditHGL) -> bool
 
 Options > Highlight file edit, `cmEditHGL`: `highlight.ini` in an editor ([`edit_associations()`](#associationsedit_associations)).
 
-#### `Associations.on_edit_l_s_p()`
-
-```python
-async def on_edit_l_s_p(event: EditLSP) -> bool
-```
-
-Options > Language servers file edit: `lsp.ini` in an editor ([`edit_associations()`](#associationsedit_associations)).
-
 #### `Associations.on_edit_macros()`
 
 ```python

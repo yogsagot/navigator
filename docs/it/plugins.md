@@ -20,7 +20,7 @@ del clic destro si trova nel sottomenu *Plugin* di quel menu. Ognuno compare sol
 qualcosa.
 
 Una funzione che faceva parte di Navigator prima di diventare uno dei [plugin di Navigator](#i-plugin-di-navigator) mantiene il suo
-vecchio posto: *File > Progetti*, *File > Codifica > Cifratura*, *Editor > Opzioni > Anteprima affiancata*, *Disco > Dimensioni directory*, e le voci di
+vecchio posto: *File > Progetti*, *File > Codifica > Cifratura*, *Editor > Opzioni > Anteprima affiancata*, *Editor > Language server*, *Disco > Dimensioni directory*, e le voci di
 *Utilità > Collegamento* e *Utilità > Shell remota*.
 
 ## I plugin di Navigator
@@ -37,6 +37,7 @@ alla fine dell'indice della Guida.
 | `encryption` | *File > Codifica > Cifratura*, con GnuPG o age |
 | `dirsizes` | *Disco > Dimensioni directory*: cosa occupa lo spazio sotto una directory |
 | `preview` | *Editor > Opzioni > Anteprima affiancata*: Mostra un testo Markdown o HTML reso accanto a sé |
+| `lsp` | *Editor > Language server*: Apre il testo sul language server che lsp.ini indica per esso |
 | `projects` | *File > Progetti*: l'albero di una cartella accanto all'editor, i suoi file in schede |
 | `processes`, `services` | L'elenco dei processi e il monitor di sistema; i servizi del sistema |
 | `git`, `vcs` | Il log, i commit e i branch di git; le lettere di stato per git, Mercurial, Subversion e Jujutsu |

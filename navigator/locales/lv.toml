@@ -231,56 +231,6 @@ flag = "LV"
 "Take the cursor back to marker 8" = "Atgriezt kursoru pie marķiera 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Atgriezt kursoru pie marķiera 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Valodas ~s~erveris"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "N~ā~kamā problēma"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Pāriet uz nākamo, ko ziņoja valodas serveris"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Ieprie~k~šējā problēma"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Pāriet uz to, ko valodas serveris ziņoja pirms kursora"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "P~r~oblēmas..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Viss, ko ziņoja valodas serveris, lai izvēlētos, uz kuru pāriet"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Pāriet uz ~d~efinīciju"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Pāriet uz vietu, kur definēts nosaukums pie kursora"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Atrast a~t~sauces..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Katra vieta, kur lietots nosaukums pie kursora, lai izvēlētos, uz kuru pāriet"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "At~p~akaļ"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Atpakaļ uz vietu, no kuras pēdējo reizi pārgāja uz definīciju vai atsauci"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~I~nformācija par simbolu"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Ko valodas serveris saka par nosaukumu pie kursora"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "P~a~pildināt"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Nosaukumi, ko valodas serveris piedāvā tam, kas tiek rakstīts"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Para~m~etru informācija"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Izsaukuma, kurā atrodas kursors, signatūra ar izceltu tā pašreizējo parametru"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormatēt"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Izkārtot tekstu tā, kā to dara valodas serveris; ja iezīmēts bloks — tā rindas"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Pārdē~v~ēt..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Pārdēvēt nosaukumu pie kursora visur, kur tas izmantots, visos failos"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Dar~b~ības..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Ko valodas serveris piedāvā šeit izdarīt: novērst problēmu, sakārtot importus"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~R~indkopa"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "LV"
 "Line ~n~umbers" = "Ri~n~du numuri"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Numurēt rindas joslā blakus tekstam"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Valodas s~e~rveris"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Atvērt tekstu valodas serverī, ko tam nosaka lsp.ini"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Izcelt ~r~indu"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "LV"
 "Tab ~k~ey inserts tabs" = "Tab tausti~ņ~š ievada tabulāciju"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Rindu numuri"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Valodas serveris"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Opciju ~j~osla"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "LV"
 "Macro file e~d~it..." = "~M~akro fails..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Rediģēt macros.ini: redaktora makro, ko piedāvā Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "~V~alodas serveru fails..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Rediģēt lsp.ini: kuru valodas serveri redaktors izmanto kuram failam"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobālā izvēlne..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "LV"
 "Save as" = "Sagl.kā"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Sagl.v."
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Nākamā problēma"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Iepriekšējā problēma"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problēmas"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Pāriet uz definīciju"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Atrast atsauces"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Atpakaļ"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Informācija par simbolu"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Papildināt"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parametru informācija"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Pārdēvēt simbolu"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Koda darbības"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) {line}. rindā nevar ierakstīt kodējumā {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "LV"
 "Save file {name}?" = "Saglabāt failu {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Šai darbībai vajag vertikālus blokus"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Šeit nav ko papildināt"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kursors neatrodas valodas serverim zināmā izsaukumā"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makro"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "LV"
 "The clipboard is empty" = "Starpliktuve ir tukša"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Teksts ir tukšs"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Valodas serveris nav ziņojis par problēmām"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Rindas formatēšana darbojas ar rindu blokiem"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "LV"
 "Encoding: a click reopens or saves the text in another" = "Kodējums: klikšķis atver tekstu no jauna vai saglabā to citā"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Marķieris {n} nav novietots"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Valodas serveri {name} neizdevās palaist: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Tekstā ir rakstzīmes, ko {encoding} nevar ierakstīt, tāpēc tam nav baitu, ko nolasīt no jauna."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Tekstu nevar nolasīt kā {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~P~āriet uz rindu..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~V~alodas servera rīki"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~B~loks pa labi"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "LV"
 "~L~ower case" = "~M~azie burti"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~S~aglabāt"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Daļa izmaiņu netika veikta: faili, kas bija jāizveido, jāpārdēvē vai jādzēš"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formatēšana neko nemainīja"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "To nevar pārdēvēt"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~J~auns vārds"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Nekas netika pārdēvēts"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Valodas serveris šeit neko nepiedāvā"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Šis teksts nav atvērts valodas serverī"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Valodas serveris to nepiedāvā"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nav kur atgriezties"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Definīcija nav atrasta"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Atsauces nav atrastas"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Atsauces"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Valodas serverim par to nav ko teikt"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definīcijas"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Valodas serveris nevarēja atbildēt: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "tas ilga pārāk ilgi"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogrammēšanas valodas"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "LV"
 "Extension File" = "Paplašinājumu fails"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Izcelšanas fails"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Valodas serveru fails"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makro fails"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "LV"
 "A new editor numbers its lines in a gutter" = "Jauns redaktors numurē rindas joslā"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Jauns redaktors rāda garas rindas pārnestas pie malas, tekstu nemainot"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Jauns redaktors atver tekstu valodas serverī, ko tam nosaka lsp.ini"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Kā redaktors lasa failu, kas nav UTF-8: utf-8 saglabā tā baitus, vai kodu lappuse"
 # navigator/settings.py

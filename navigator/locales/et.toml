@@ -231,56 +231,6 @@ flag = "EE"
 "Take the cursor back to marker 8" = "Vii kursor tagasi märgile 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Vii kursor tagasi märgile 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Keele~s~erver"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~J~ärgmine probleem"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Mine järgmise kohani, millest keeleserver teatas"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Ee~l~mine probleem"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Mine kohani, millest keeleserver teatas enne kursorit"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pro~b~leemid..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Kõik, millest keeleserver teatas, et valida üks, kuhu minna"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Mine ~d~efinitsioonile"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Mine kohta, kus kursori juures olev nimi on defineeritud"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Leia ~v~iited..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Kõik kohad, kus kursori juures olevat nime kasutatakse, et valida üks, kuhu minna"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "Mine ~t~agasi"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Tagasi kohta, kust viimati definitsioonile või viitele mindi"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Sümboli ~i~nfo"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Mida keeleserver kursori juures oleva nime kohta ütleb"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Täie~n~da"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Nimed, mida keeleserver trükitava jaoks pakub"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arameetrite info"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Selle väljakutse signatuur, milles kursor on, praegune parameeter esile tõstetud"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "Vo~r~minda"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Paiguta tekst nii, nagu keeleserver seda teeb; märgitud ploki korral selle read"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Ni~m~eta ümber..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Nimeta kursori juures olev nimi ümber kõikjal, kus seda kasutatakse, igas failis"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Tegevu~s~ed..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Mida keeleserver siin teha pakub: parandada probleemi, korrastada impordid"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "L~õ~ik"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "EE"
 "Line ~n~umbers" = "~R~eanumbrid"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Nummerda read teksti kõrval ribal"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~K~eeleserver"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Ava tekst keeleserveris, mille lsp.ini sellele määrab"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Tõsta es~i~le praegune rida"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "EE"
 "Tab ~k~ey inserts tabs" = "Tab-~k~lahv lisab tab-i"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Reanumbrid"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Keeleserver"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Val~i~kute riba"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "EE"
 "Macro file e~d~it..." = "Muuda ~m~akrode faili..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Muuda macros.ini: redaktori makrod, mida pakub Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "M~u~uda keeleserverite faili..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Muuda lsp.ini: millist keeleserverit redaktor millise faili jaoks kasutab"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobaalse menüü määratlus..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "EE"
 "Save as" = "Salv.kui"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Salv.kõik"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Järgmine probleem"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Eelmine probleem"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Probleemid"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Mine definitsioonile"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Leia viited"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Tagasi"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Sümboli info"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Täienda"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parameetrite info"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Sümboli ümbernimetamine"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Koodi tegevused"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) real {line} ei saa kirjutada kodeeringus {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "EE"
 "Save file {name}?" = "Kas salvestada fail {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "See toiming vajab vertikaalseid plokke"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Siin pole midagi täiendada"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kursor ei ole väljakutses, mida keeleserver tunneb"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makrod"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "EE"
 "The clipboard is empty" = "Lõikelaud on tühi"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Tekst on tühi"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Keeleserver pole probleemidest teatanud"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Rea vorming töötab reaplokkidega"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "EE"
 "Encoding: a click reopens or saves the text in another" = "Kodeering: klõps avab või salvestab teksti teises"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Märk {n} pole pandud"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Keeleserverit {name} ei õnnestunud käivitada: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Tekstis on märke, mida {encoding} ei saa kirjutada, seega pole sellel uuesti loetavaid baite."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Tekst ei loe kui {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~M~ine reale..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~K~eeleserveri tööriistad"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~T~aanda plokk"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "EE"
 "~L~ower case" = "~V~äiketähed"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~S~alvesta"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Osa muudatusi jäi tegemata: faile tuleb luua, ümber nimetada või kustutada"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Vormindamine ei muutnud midagi"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Seda ei saa ümber nimetada"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~U~us nimi"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Midagi ei nimetatud ümber"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Keeleserver ei paku siin midagi teha"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "See tekst pole keeleserveris avatud"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Keeleserver seda ei paku"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Pole kuhugi tagasi minna"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Definitsiooni ei leitud"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Viiteid ei leitud"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Viited"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Keeleserveril pole selle kohta midagi öelda"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definitsioonid"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Keeleserver ei saanud vastata: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "see võttis liiga kaua aega"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogrammeerimiskeeled"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "EE"
 "Extension File" = "Laiendite fail"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Esiletõstu fail"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Keeleserverite fail"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrode fail"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "EE"
 "A new editor numbers its lines in a gutter" = "Uus redaktor nummerdab oma read ribal"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Uus redaktor näitab pikki ridu oma servas murtuna, tekst muutmata"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Uus redaktor avab oma teksti keeleserveris, mille lsp.ini sellele määrab"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Kuidas redaktor loeb faili, mis pole UTF-8: utf-8 hoiab selle baidid või koodileht"
 # navigator/settings.py

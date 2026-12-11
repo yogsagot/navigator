@@ -117,8 +117,6 @@ Redaktoriaus parinktys:
 - *Failo užrakinimas*: redaktorius laiko savo failo užraktą, kurį mato kitos programos.
 - *Tab klavišas įterpia tab*: `Tab` įterpia tabuliavimo ženklą, o ne tarpus.
 - *Eilučių numeriai*: eilutės sunumeruojamos kairėje.
-- *Kalbos serveris*: naujas redaktorius atveria savo tekstą [kalbos serveryje](editor.md#kalbos-serveriai), kurį
-  jam nurodo `lsp.ini`. Pagal nutylėjimą išjungta, nes paleidžiama programa.
 - *Parinkčių juosta*: apatinis rėmelis rodo lango parinktis, o spustelėjimas vieną jų perjungia.
 
 Peržiūros parinktys: *Hex režimas* atveria failus šešioliktainiu rodiniu, *Eilučių laužymas* laužo ilgas

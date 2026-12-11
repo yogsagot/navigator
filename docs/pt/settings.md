@@ -122,8 +122,6 @@ Opções do editor:
 - *Travar arquivo*: o editor mantém no seu arquivo uma trava que outros programas podem ver.
 - *Tecla Tab insere tabs*: `Tab` insere um caractere de tabulação, não espaços.
 - *Números de linha*: as linhas são numeradas à esquerda.
-- *Servidor de linguagem*: um novo editor abre seu texto no [servidor de linguagem](editor.md#servidores-de-linguagem)
-  que `lsp.ini` indica para ele. Desligada por padrão, pois inicia um programa.
 - *Faixa de opções*: a moldura inferior mostra as opções da janela, e um clique alterna uma delas.
 
 Opções do visualizador: *Modo hex* abre os arquivos em hexadecimal, *Quebrar linhas* quebra as linhas longas, e

@@ -98,7 +98,6 @@ Editorearen aukerak:
 - *Blokeatu fitxategia*: editoreak bere fitxategian beste programek ikus dezaketen blokeo bat mantentzen du.
 - *Tab-ek tabulazioak txertatu*: `Tab`-ek tabulazio-karaktere bat txertatzen du, ez zuriuneak.
 - *Lerro-zenbakiak*: lerroak ezkerrean zenbakitzen dira.
-- *Hizkuntza-zerbitzaria*: editore berri batek bere testua `lsp.ini`-k berarentzat izendatzen duen [hizkuntza-zerbitzarian](editor.md#hizkuntza-zerbitzariak) irekitzen du. Lehenetsiz desaktibatuta dago, programa bat abiarazten baitu.
 - *Aukera-barra*: beheko markoak leihoaren aukerak erakusten ditu, eta klik batek bat aldatzen du.
 
 Ikustailearen aukerak: *Hex modua*-k fitxategiak hex-ean irekitzen ditu, *Egokitu lerroak*-k lerro luzeak egokitzen ditu, eta *Aukera-barra* editorearena bezalakoa da.

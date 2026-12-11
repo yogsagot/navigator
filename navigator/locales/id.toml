@@ -231,56 +231,6 @@ flag = "ID"
 "Take the cursor back to marker 8" = "Kembalikan kursor ke penanda 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Kembalikan kursor ke penanda 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Ser~v~er bahasa"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Masalah ber~i~kutnya"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Ke hal berikutnya yang dilaporkan server bahasa"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Masalah sebel~u~mnya"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Ke hal yang dilaporkan server bahasa sebelum kursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Ma~s~alah..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Semua yang dilaporkan server bahasa, untuk memilih satu yang dituju"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Ke ~d~efinisi"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Ke tempat nama di kursor didefinisikan"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Cari ~r~ujukan..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Setiap tempat nama di kursor dipakai, untuk memilih satu yang dituju"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~K~embali"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Kembali ke tempat asal lompatan ke definisi atau rujukan terakhir"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Info si~m~bol"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Apa yang dikatakan server bahasa tentang nama di kursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~L~engkapi"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Nama yang ditawarkan server bahasa untuk yang sedang diketik"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Info ~p~arameter"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Tanda tangan panggilan tempat kursor berada, dengan parameter saat ini ditonjolkan"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormat"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Tata teks seperti yang dilakukan server bahasa; bila ada blok yang ditandai, baris-barisnya"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Ganti ~n~ama..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Ganti nama di kursor di setiap tempat nama itu dipakai, di semua berkas"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~A~ksi..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Yang ditawarkan server bahasa di sini: memperbaiki masalah, merapikan impor"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Para~g~raf"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "ID"
 "Line ~n~umbers" = "~N~omor baris"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Beri nomor baris di kolom samping teks"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "S~e~rver bahasa"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Buka teks di server bahasa yang disebut lsp.ini untuknya"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Sorot baris s~a~at ini"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "ID"
 "Tab ~k~ey inserts tabs" = "Tombol Tab men~y~isipkan tab"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Nomor baris"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Server bahasa"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Opsi di bingkai ba~w~ah"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "ID"
 "Macro file e~d~it..." = "Ed~i~t berkas makro..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Edit macros.ini: makro editor, ditawarkan Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Edit berkas server ba~h~asa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Edit lsp.ini: server bahasa mana yang dipakai editor untuk berkas mana"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Definisi menu ~g~lobal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "ID"
 "Save as" = "Simpan sbg"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Smp.semua"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Masalah berikutnya"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Masalah sebelumnya"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Masalah"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Ke definisi"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Cari rujukan"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Kembali"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Info simbol"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Lengkapi"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Info parameter"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Ganti nama simbol"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Aksi kode"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) di baris {line} tidak dapat ditulis dalam {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "ID"
 "Save file {name}?" = "Simpan berkas {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Operasi ini memerlukan blok vertikal"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Tidak ada yang bisa dilengkapi di sini"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kursor tidak berada dalam panggilan yang dikenal server bahasa"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makro"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "ID"
 "The clipboard is empty" = "Papan klip kosong"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Teks kosong"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Server bahasa tidak melaporkan masalah apa pun"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Format baris bekerja pada blok baris"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "ID"
 "Encoding: a click reopens or saves the text in another" = "Enkode: klik membuka ulang atau menyimpan teks dengan enkode lain"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Penanda {n} belum ditaruh"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Server bahasa {name} tidak dapat dijalankan: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Teks memuat karakter yang tidak dapat ditulis {encoding}, jadi tidak ada byte untuk dibaca ulang."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Teks tidak terbaca sebagai {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~K~e baris..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Alat ~s~erver bahasa"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~I~ndentasi blok"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "ID"
 "~L~ower case" = "Huruf ~k~ecil"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "Si~m~pan"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Sebagian perubahan tidak dilakukan: berkas yang harus dibuat, diganti namanya, atau dihapus"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Pemformatan tidak mengubah apa pun"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Ini tidak bisa diganti namanya"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Nama ~b~aru"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Tidak ada yang diganti namanya"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Server bahasa tidak menawarkan apa pun di sini"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Teks ini tidak dibuka di server bahasa"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Server bahasa tidak menawarkan ini"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Tidak ada tempat untuk kembali"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Definisi tidak ditemukan"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Rujukan tidak ditemukan"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Rujukan"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Server bahasa tidak punya keterangan tentang ini"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definisi"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Server bahasa tidak dapat menjawab: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "waktunya terlalu lama"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "Bahasa ~p~emrograman"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "ID"
 "Extension File" = "Berkas Ekstensi"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Berkas Sorotan"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Berkas Server Bahasa"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Berkas Makro"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "ID"
 "A new editor numbers its lines in a gutter" = "Editor baru memberi nomor barisnya di kolom samping"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Editor baru menampilkan baris panjang terlipat di tepinya, teks tidak berubah"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Editor baru membuka teksnya di server bahasa yang disebut lsp.ini untuknya"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Cara editor membaca berkas yang bukan UTF-8: utf-8 mempertahankan byte-nya, atau kode halaman"
 # navigator/settings.py

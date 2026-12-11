@@ -1,0 +1,132 @@
+[meta]
+name = "Қазақ тілі"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Тіл сервері"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Тіл серверлері файлы"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Мәтінді lsp.ini ол үшін атайтын тіл серверінде ашу"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~Т~іл серверінің құралдары"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Анықтамаға ~ө~ту"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~С~ілтемелерді табу..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~А~ртқа"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~Т~аңба туралы ақпарат"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Атын өзге~р~ту..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "~Ә~рекеттер..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "Пішім~д~еу"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "Толы~қ~тыру"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~П~араметрлер туралы ақпарат"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "К~е~лесі мәселе"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "А~л~дыңғы мәселе"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "~М~әселелер..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Тіл ~с~ервері"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Т~і~л сервері"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini түзету: редактор қай файл үшін қай тіл серверін қолданады"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Тіл серверінің келесі хабарлағанына өту"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Тіл серверінің курсордан бұрын хабарлағанына өту"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Тіл сервері хабарлағанның бәрі, өтетін біреуін таңдау үшін"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Курсордағы атау анықталған жерге өту"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Курсордағы атау қолданылатын әр орын, өтетін біреуін таңдау үшін"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Соңғы анықтамаға не сілтемеге өтілген жерге қайту"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Тіл серверінің курсордағы атау туралы айтатыны"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Тіл сервері терілгенге ұсынатын атаулар"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Курсор тұрған шақырудың сигнатурасы, ағымдағы параметрі ерекшеленген"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Мәтінді тіл сервері сияқты орналастыру; блок белгіленсе, оның жолдары"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Курсордағы атауды ол қолданылатын барлық жерде, әр файлда өзгерту"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Тіл серверінің мұнда ұсынатыны: мәселені түзету, импорттарды ретке келтіру"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Т~і~л серверлері файлын түзету..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Келесі мәселе"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Алдыңғы мәселе"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Мәселелер"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Анықтамаға өту"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Сілтемелерді табу"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Артқа"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Таңба туралы ақпарат"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Толықтыру"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Параметрлер туралы ақпарат"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Пішім"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Таңба атын өзгерту"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Код әрекеттері"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Мұнда толықтыратын ештеңе жоқ"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Курсор тіл серверіне белгілі шақыруда емес"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "{name} тіл серверін іске қосу мүмкін болмады: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Тіл сервері ешқандай мәселе хабарлаған жоқ"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Кейбір өзгерістер жасалмады: жасалатын, аты өзгертілетін не жойылатын файлдар"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Пішімдеу ештеңе өзгертпеді"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Мұның атын өзгерту мүмкін емес"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~Ж~аңа ат"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Ештеңенің аты өзгертілмеді"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Тіл сервері мұнда ештеңе ұсынбайды"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Бұл мәтін тіл серверінде ашылмаған"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Тіл сервері мұны ұсынбайды"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Қайтатын жер жоқ"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Анықтама табылмады"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Сілтемелер табылмады"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Сілтемелер"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Тіл серверінің бұл туралы айтары жоқ"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Анықтамалар"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Тіл сервері жауап бере алмады: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "тым ұзақ созылды"

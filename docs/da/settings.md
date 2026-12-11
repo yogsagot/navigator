@@ -98,7 +98,6 @@ Editorens indstillinger:
 - *Lås fil*: editoren holder en lås på sin fil, som andre programmer kan se.
 - *Tab-tast indsætter tab*: `Tab` indsætter et tabulatortegn, ikke mellemrum.
 - *Linjenumre*: linjerne nummereres nedad i venstre side.
-- *Sprogserver*: en ny editor åbner sin tekst på den [sprogserver](editor.md#sprogservere), som `lsp.ini` angiver for den. Slået fra som standard, da det starter et program.
 - *Indstillingslinje*: den nederste ramme viser vinduets indstillinger, og et klik skifter en.
 
 Fremviserens indstillinger: *Hextilstand* åbner filer som hex, *Ombryd linjer* ombryder lange linjer, og *Indstillingslinje* er som editorens.

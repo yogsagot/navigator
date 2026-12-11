@@ -231,56 +231,6 @@ flag = "UZ"
 "Take the cursor back to marker 8" = "Kursorni 8-belgiga qaytarish"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Kursorni 9-belgiga qaytarish"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Til se~r~veri"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~K~eyingi muammo"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Til serveri xabar bergan keyingi narsaga o'tish"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "~O~ldingi muammo"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Til serveri kursordan oldin xabar bergan narsaga o'tish"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Mua~m~molar..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Til serveri xabar bergan hamma narsa, o'tish uchun birini tanlash"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "~T~aʼrifga oʻtish"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Kursordagi nom taʼriflangan joyga oʻtish"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "~H~avolalarni topish..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Kursordagi nom ishlatilgan har bir joy, oʻtish uchun birini tanlash"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "Orqaga ~q~aytish"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Oxirgi taʼrif yoki havolaga oʻtilgan joyga qaytish"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~S~imvol maʼlumoti"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Til serveri kursordagi nom haqida nima deydi"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Toʻl~d~irish"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Til serveri yozilayotgan narsa uchun taklif qiladigan nomlar"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arametr maʼlumoti"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Kursor turgan chaqiruvning imzosi, joriy parametri ajratib koʻrsatilgan"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormatlash"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Matnni til serveri qilganidek joylashtirish; blok belgilangan bo'lsa, uning satrlarini"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Qayta ~n~omlash..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Kursordagi nomni u ishlatilgan hamma joyda, har bir faylda qayta nomlash"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~A~mallar..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Til serveri bu yerda nima qilishni taklif qiladi: muammoni tuzatish, importlarni tartibga solish"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~X~atboshi"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "UZ"
 "Line ~n~umbers" = "Satr ~r~aqamlari"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Satrlarni matn yonidagi hoshiyada raqamlash"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Ti~l~ serveri"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Matnni lsp.ini u uchun ko'rsatgan til serverida ochish"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Joriy ~s~atrni ajratish"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "UZ"
 "Tab ~k~ey inserts tabs" = "Tab tu~g~masi tab yozadi"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Satr raqamlari"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Til serveri"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Parametrlar ~p~aneli"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "UZ"
 "Macro file e~d~it..." = "Makr~o~s faylini tahrirlash..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini ni tahrirlash: muharrir makroslari, Ctrl+J 0 bilan taklif qilinadi"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Til ser~v~erlari faylini tahrirlash..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini ni tahrirlash: muharrir qaysi fayl uchun qaysi til serveridan foydalanadi"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobal menyu taʼrifi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "UZ"
 "Save as" = "Boshqa"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Hammasi"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Keyingi muammo"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Oldingi muammo"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Muammolar"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Taʼrifga oʻtish"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Havolalarni topish"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Orqaga"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Simvol maʼlumoti"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Toʻldirish"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parametr maʼlumoti"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Simvolni qayta nomlash"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kod amallari"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}-satrdagi {char} (U+{code:04X}) ni {encoding} da yozib boʻlmaydi"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "UZ"
 "Save file {name}?" = "{name} fayli saqlansinmi?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Bu amal uchun vertikal bloklar kerak"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Bu yerda toʻldiradigan narsa yoʻq"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kursor til serveri biladigan chaqiruv ichida emas"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makroslar"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "UZ"
 "The clipboard is empty" = "Almashinuv buferi boʻsh"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Matn boʻsh"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Til serveri hech qanday muammo haqida xabar bermadi"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Satr formati satr bloklarida ishlaydi"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "UZ"
 "Encoding: a click reopens or saves the text in another" = "Kodlash: bosish matnni boshqasida qayta ochadi yoki saqlaydi"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "{n}-belgi qoʻyilmagan"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "{name} til serverini ishga tushirib bo'lmadi: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Matnda {encoding} yoza olmaydigan belgilar bor, shuning uchun qayta oʻqiladigan baytlar yoʻq."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Matn {encoding} sifatida oʻqilmaydi."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "Satrga ~o~ʻtish..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Til serveri ~v~ositalari"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Blokka ~c~hekinish berish"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "UZ"
 "~L~ower case" = "K~i~chik harflar"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "Saql~a~sh"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Oʻzgarishlarning bir qismi kiritilmadi: yaratiladigan, qayta nomlanadigan yoki oʻchiriladigan fayllar"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formatlash hech narsani oʻzgartirmadi"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Buni qayta nomlab boʻlmaydi"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Y~angi nom"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Hech narsa qayta nomlanmadi"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Til serveri bu yerda qilish uchun hech narsa taklif qilmaydi"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Bu matn til serverida ochilmagan"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Til serveri buni taklif qilmaydi"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Qaytadigan joy yoʻq"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Taʼrif topilmadi"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Havolalar topilmadi"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Havolalar"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Til serverida bu haqda aytadigan gap yoʻq"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Taʼriflar"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Til serveri javob bera olmadi: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "bu juda uzoq davom etdi"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~D~asturlash tillari"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "UZ"
 "Extension File" = "Kengaytmalar fayli"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Ajratish fayli"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Til serverlari fayli"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makros fayli"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "UZ"
 "A new editor numbers its lines in a gutter" = "Yangi muharrir satrlarni hoshiyada raqamlaydi"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Yangi muharrir uzun satrlarni chetida koʻchirilgan holda koʻrsatadi, matn oʻzgarmaydi"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Yangi muharrir matnini lsp.ini u uchun ko'rsatgan til serverida ochadi"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 boʻlmagan faylni muharrir qanday oʻqiydi: utf-8 baytlarini saqlaydi, yoki kod sahifasi"
 # navigator/settings.py

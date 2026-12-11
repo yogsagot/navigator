@@ -231,56 +231,6 @@ flag = "NO"
 "Take the cursor back to marker 8" = "Før markøren tilbake til merke 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Før markøren tilbake til merke 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "S~p~råkserver"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~N~este problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Gå til det neste språkserveren rapporterte"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "~F~orrige problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Gå til det språkserveren rapporterte før markøren"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pr~o~blemer..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Alt språkserveren rapporterte, for å velge ett å gå til"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Gå til ~d~efinisjon"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Gå til der navnet ved markøren er definert"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Finn ~r~eferanser..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Hvert sted navnet ved markøren brukes, for å velge ett å gå til"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "Gå ~t~ilbake"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Tilbake dit den siste definisjonen eller referansen ble gått til fra"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~S~ymbolinfo"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Hva språkserveren sier om navnet ved markøren"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Fu~l~lfør"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Navnene språkserveren foreslår for det som skrives"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arameterinfo"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Signaturen til kallet markøren står i, med gjeldende parameter fremhevet"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "For~m~ater"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Legg ut teksten slik språkserveren gjør; med en blokk merket, dens linjer"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "~G~i nytt navn..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Gi navnet ved markøren nytt navn overalt der det brukes, i alle filer"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~H~andlinger..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Hva språkserveren tilbyr å gjøre her: rette et problem, rydde i importene"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "A~v~snitt"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "NO"
 "Line ~n~umbers" = "Linje~n~umre"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Nummerer linjene i en marg ved siden av teksten"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~S~pråkserver"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Åpne teksten på språkserveren lsp.ini angir for den"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Fremhev ~g~jeldende linje"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "NO"
 "Tab ~k~ey inserts tabs" = "Tab-~t~ast setter inn tab"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Linjenumre"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Språkserver"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Val~g~linjer"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "NO"
 "Macro file e~d~it..." = "Rediger ~m~akrofil..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Rediger macros.ini: redigererens makroer, tilbudt av Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Rediger spr~å~kserverfil..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Rediger lsp.ini: hvilken språkserver redigereren bruker for hvilken fil"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobal menydefinisjon..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "NO"
 "Save as" = "Lagre som"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Lagre alle"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Neste problem"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Forrige problem"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problemer"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Gå til definisjon"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Finn referanser"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Gå tilbake"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Symbolinfo"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Fullfør"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parameterinfo"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Gi symbol nytt navn"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kodehandlinger"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) på linje {line} kan ikke skrives i {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "NO"
 "Save file {name}?" = "Lagre filen {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Denne handlingen trenger loddrette blokker"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Ingenting å fullføre her"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Markøren står ikke i et kall språkserveren kjenner"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makroer"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "NO"
 "The clipboard is empty" = "Utklippstavlen er tom"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Teksten er tom"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Språkserveren har ikke rapportert noen problemer"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Linjeformat virker på linjeblokker"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "NO"
 "Encoding: a click reopens or saves the text in another" = "Koding: et klikk åpner på nytt eller lagrer teksten i en annen"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Merke {n} er ikke plassert"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Språkserveren {name} kunne ikke startes: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Teksten har tegn {encoding} ikke kan skrive, så den har ingen byte å lese på nytt."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Teksten leses ikke som {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~G~å til linje..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~V~erktøy for språkserver"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~I~nnrykk blokk"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "NO"
 "~L~ower case" = "Små ~b~okstaver"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "L~a~gre"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Noen av endringene ble ikke gjort: filer som skulle opprettes, få nytt navn eller slettes"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formateringen endret ingenting"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Dette kan ikke få nytt navn"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~ytt navn"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Ingenting fikk nytt navn"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Språkserveren tilbyr ingenting å gjøre her"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Denne teksten er ikke åpnet på en språkserver"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Språkserveren tilbyr ikke dette"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Ingenting å gå tilbake til"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Fant ingen definisjon"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Fant ingen referanser"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Referanser"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Språkserveren har ingenting å si om dette"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definisjoner"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Språkserveren kunne ikke svare: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "det tok for lang tid"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogrammeringsspråk"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "NO"
 "Extension File" = "Endelsesfil"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Fargingsfil"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Språkserverfil"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrofil"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "NO"
 "A new editor numbers its lines in a gutter" = "En ny redigerer nummererer linjene i en marg"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "En ny redigerer viser lange linjer brutt ved kanten, teksten uendret"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "En ny redigerer åpner teksten sin på språkserveren lsp.ini angir for den"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Hva redigereren leser en fil som ikke er UTF-8 som: utf-8 beholder bytene, eller en tegntabell"
 # navigator/settings.py

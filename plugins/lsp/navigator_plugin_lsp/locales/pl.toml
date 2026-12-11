@@ -1,0 +1,132 @@
+[meta]
+name = "Polski"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Serwer języka"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Plik serwerów języka"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Otwórz tekst na serwerze języka, który wskazuje dla niego lsp.ini"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "Na~r~zędzia serwera języka"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Przejdź do ~d~efinicji"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~Z~najdź odwołania..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~W~stecz"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~I~nformacje o symbolu"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Z~m~ień nazwę..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "Działa~n~ia..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormatuj"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "~U~zupełnij"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Informacje o ~p~arametrach"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "N~a~stępny problem"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "P~o~przedni problem"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "P~r~oblemy..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "S~e~rwer języka"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "S~e~rwer języka"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Edytuj lsp.ini: którego serwera języka edytor używa dla którego pliku"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Przejdź do następnej rzeczy zgłoszonej przez serwer języka"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Przejdź do rzeczy zgłoszonej przez serwer języka przed kursorem"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Wszystko, co zgłosił serwer języka, by wybrać, dokąd przejść"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Przejdź tam, gdzie zdefiniowano nazwę pod kursorem"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Każde miejsce użycia nazwy pod kursorem, by wybrać, dokąd przejść"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Wróć tam, skąd ostatnio przechodzono do definicji lub odwołania"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Co serwer języka mówi o nazwie pod kursorem"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Nazwy, które serwer języka proponuje dla tego, co jest wpisywane"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Sygnatura wywołania, w którym jest kursor, z wyróżnionym bieżącym parametrem"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Rozmieść tekst tak, jak robi to serwer języka; przy zaznaczonym bloku – jego wiersze"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Zmień nazwę pod kursorem wszędzie, gdzie jest używana, w każdym pliku"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Co serwer języka proponuje tu zrobić: naprawić problem, uporządkować importy"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Plik serwerów ~j~ęzyka..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Następny problem"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Poprzedni problem"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Problemy"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Przejdź do definicji"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Znajdź odwołania"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Wstecz"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Informacje o symbolu"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Uzupełnij"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Informacje o parametrach"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Format"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Zmień nazwę symbolu"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Działania na kodzie"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Nie ma tu czego uzupełnić"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kursor nie jest w wywołaniu znanym serwerowi języka"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Nie udało się uruchomić serwera języka {name}: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Serwer języka nie zgłosił żadnych problemów"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Części zmian nie wprowadzono: pliki do utworzenia, zmiany nazwy lub usunięcia"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Formatowanie niczego nie zmieniło"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Tego nie można przemianować"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~N~owa nazwa"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Nie zmieniono żadnej nazwy"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Serwer języka nie proponuje tu żadnych działań"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Ten tekst nie jest otwarty na serwerze języka"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Serwer języka tego nie oferuje"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Nie ma dokąd wrócić"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Nie znaleziono definicji"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Nie znaleziono odwołań"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Odwołania"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Serwer języka nie ma nic do powiedzenia na ten temat"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definicje"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Serwer języka nie mógł odpowiedzieć: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "trwało to zbyt długo"

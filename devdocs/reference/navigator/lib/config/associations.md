@@ -104,8 +104,8 @@ def add_layer(file_name: str, source: str | Path, owner: str='') -> None
 ```
 
 Sections for *file_name* (`extensions.ini`, `viewers.ini`,
-`editors.ini`, `quickrun.ini`, `highlight.ini`, `lsp.ini` or
-`macros.ini`), as
+`editors.ini`, `quickrun.ini`, `highlight.ini`, `macros.ini`, or a
+plugin's own registered with *layerable* -- `lsp.ini`), as
 that file spells them -- *source* its text or a `Path` to it -- read
 after the user's own.  A layer that does not parse is left out and
 reported.  `ValueError` for another file.  Taken back by [`remove_layers()`](#remove_layers).
@@ -198,6 +198,28 @@ Each of [`TEMPLATES`](#templates)' files that is missing written from its templa
 A complaint for each that could not be, rather than an exception: a file
 that cannot be written only leaves its association empty.
 
+### `register_file()`
+
+```python
+def register_file(file_name: str, template: str, *, layerable: bool=True) -> None
+```
+
+A plugin's own file beside `navigator.ini` (`lsp.ini`, the language
+server plugin's): written from *template* if it is not there -- at once,
+and by [`seed()`](#seed) whenever it is edited -- and, *layerable*, taking
+other plugins' layers ([`add_layer()`](#add_layer)).  Its reader is the plugin's:
+[`path_of()`](#path_of), [`layer_texts()`](#layer_texts), [`layer_revision`](#layer_revision).
+`ValueError` for a name Navigator's own files have.  Taken back by
+[`unregister_file()`](#unregister_file); the file stays, the user's.
+
+### `unregister_file()`
+
+```python
+def unregister_file(file_name: str) -> None
+```
+
+A [`register_file()`](#register_file) taken back: no template, no layers.
+
 ## Data
 
 ### `EXTENSIONS`
@@ -249,15 +271,6 @@ MACROS = 'macros.ini'
 
 The editor's macros (DN's `MACRO` blocks in `DN.HGL`): `navigator.lib.config.macros`.
 
-### `LSP`
-
-```python
-LSP = 'lsp.ini'
-```
-
-Which language server the editor talks to for which file (not DN's):
-[`navigator.lib.editor.lsp.config`](../editor/lsp/config.md) reads it.
-
 ### `MENU`
 
 ```python
@@ -284,7 +297,7 @@ layer_revision = 0
 ```
 
 Bumped by every change to [`LAYERS`](#layers): what a reader that caches by the
-file's stamp adds to it (`highlight.read_rules`, `lsp.config.read`).
+file's stamp adds to it (`highlight.read_rules`, the lsp plugin's `config.read`).
 
 ### `LAYERABLE`
 
@@ -306,5 +319,5 @@ the format, and an example to change -- DN shipped its files filled in.
 ### `LAYERABLE`
 
 ```python
-LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, LSP, MACROS)
+LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, MACROS)
 ```

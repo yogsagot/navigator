@@ -20,7 +20,7 @@ keys and `checks` are in `file_editor.py`.
   where the cursor is and going somewhere (`position()`, `go_to()`),
   the block (`selection()`), edits as one undo step (`replace()`),
   where on the screen the cursor is ([`cursor_screen()`](#extendingcursor_screen)), a text beside the
-  cursor ([`show_beside()`](#extendingshow_beside)) or in passing (`say()`), and the editor on
+  cursor ([`show_beside()`](#extendingshow_beside)) or in passing ([`say()`](#extendingsay)), and the editor on
   another file ([`editor_for()`](#extendingeditor_for)).
 
 ## Classes

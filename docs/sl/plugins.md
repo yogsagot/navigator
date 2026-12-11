@@ -20,7 +20,7 @@ v podmeniju *Vtičniki* tega menija. Vsak se pojavi šele, ko vanj kak vtičnik 
 
 Funkcija, ki je bila del Navigatorja, preden je postala eden od [Navigatorjevih lastnih
 vtičnikov](#navigatorjevi-lastni-vtičniki), ohrani svoje staro mesto: *Datoteka > Projekti*, *Datoteka > Kodiranje >
-Šifriranje*, *Editor > Možnosti > Predogled ob strani*, *Disk > Velikosti map* ter vnosi v *Orodja > Povezava* in *Orodja > Oddaljena lupina*.
+Šifriranje*, *Editor > Možnosti > Predogled ob strani*, *Editor > Jezikovni strežnik*, *Disk > Velikosti map* ter vnosi v *Orodja > Povezava* in *Orodja > Oddaljena lupina*.
 
 ## Navigatorjevi lastni vtičniki
 
@@ -36,6 +36,7 @@ Tudi te vtičnike pišejo avtorji Navigatorja, vendar niso del Navigatorjevih pa
 | `encryption` | *Datoteka > Kodiranje > Šifriranje*, z GnuPG ali age |
 | `dirsizes` | *Disk > Velikosti map*: kaj zaseda prostor v mapi |
 | `preview` | *Editor > Možnosti > Predogled ob strani*: Prikaži besedilo Markdown ali HTML izrisano ob njem |
+| `lsp` | *Editor > Jezikovni strežnik*: Odpri besedilo na jezikovnem strežniku, ki ga zanj določa lsp.ini |
 | `projects` | *Datoteka > Projekti*: drevo mape ob urejevalniku, njene datoteke v zavihkih |
 | `processes`, `services` | Seznam procesov in nadzornik sistema; storitve sistema |
 | `git`, `vcs` | Dnevnik, uveljavitve in veje gita; črke stanja za git, Mercurial, Subversion in Jujutsu |

@@ -123,8 +123,6 @@ Opțiunile editorului:
 - *Blocare fișier*: editorul ține pe fișierul său o blocare pe care o pot vedea alte programe.
 - *Tasta Tab inserează tab*: `Tab` inserează un caracter tab, nu spații.
 - *Numere de linie*: liniile sunt numerotate în stânga.
-- *Server de limbaj*: un editor nou își deschide textul pe [serverul de limbaj](editor.md#servere-de-limbaj) pe
-  care `lsp.ini` îl indică pentru el. Dezactivat implicit, deoarece pornește un program.
 - *Bandă de opțiuni*: rama de jos afișează opțiunile ferestrei, iar un clic comută una dintre ele.
 
 Opțiunile vizualizatorului: *Mod hex* deschide fișierele în hexazecimal, *Încadrare linii* încadrează liniile

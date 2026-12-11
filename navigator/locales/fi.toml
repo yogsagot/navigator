@@ -231,56 +231,6 @@ flag = "FI"
 "Take the cursor back to marker 8" = "Palauta kohdistin merkkiin 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Palauta kohdistin merkkiin 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Kielipalveli~m~en työkalut"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Seu~r~aava ongelma"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Siirry seuraavaan kohtaan, jonka kielipalvelin ilmoitti"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "E~d~ellinen ongelma"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Siirry kohtaan, jonka kielipalvelin ilmoitti ennen kohdistinta"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "O~n~gelmat..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Kaikki kielipalvelimen ilmoitukset, joista valitaan yksi siirtymistä varten"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Siirry ~m~ääritelmään"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Siirry kohtaan, jossa kohdistimen kohdalla oleva nimi on määritelty"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Etsi ~v~iittaukset..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Kaikki kohdat, joissa kohdistimen kohdalla olevaa nimeä käytetään, joista valitaan yksi siirtymistä varten"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~T~akaisin"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Takaisin kohtaan, josta viimeksi siirryttiin määritelmään tai viittaukseen"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Symbolin t~i~edot"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Mitä kielipalvelin sanoo kohdistimen kohdalla olevasta nimestä"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Tä~y~dennä"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Nimet, joita kielipalvelin tarjoaa kirjoitettavaan kohtaan"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arametritiedot"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Sen kutsun allekirjoitus, jossa kohdistin on, nykyinen parametri korostettuna"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "M~u~otoile"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Asettele teksti niin kuin kielipalvelin sen tekee; jos lohko on merkitty, sen rivit"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Nimeä uude~l~leen..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Nimeä kohdistimen kohdalla oleva nimi uudelleen kaikkialla, missä sitä käytetään, kaikissa tiedostoissa"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Toiminn~o~t..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Mitä kielipalvelin tarjoutuu tekemään tässä: korjaamaan ongelman, siistimään tuonnit"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "K~a~ppale"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "FI"
 "Line ~n~umbers" = "~R~ivinumerot"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Numeroi rivit tekstin vieressä olevaan kaistaan"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Kielipal~v~elin"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Avaa teksti kielipalvelimelle, jonka lsp.ini sille nimeää"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Korosta ~n~ykyinen rivi"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "FI"
 "Tab ~k~ey inserts tabs" = "Ta~b~-näppäin lisää sarkaimen"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Rivinumerot"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Kielipalvelin"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~V~alintapalkki"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "FI"
 "Macro file e~d~it..." = "Muokkaa makrot~i~edostoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Muokkaa macros.ini: muokkaimen makrot, joita Ctrl+J 0 tarjoaa"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Muokkaa kielipalvelintie~d~ostoa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Muokkaa lsp.ini: mitä kielipalvelinta muokkain käyttää millekin tiedostolle"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~Y~leisen valikon määritys..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "FI"
 "Save as" = "Tall.nim"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Tall.kaik"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Seuraava ongelma"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Edellinen ongelma"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Ongelmat"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Siirry määritelmään"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Etsi viittaukset"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Takaisin"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Symbolin tiedot"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Täydennä"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parametritiedot"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Nimeä symboli uudelleen"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kooditoiminnot"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Merkkiä {char} (U+{code:04X}) rivillä {line} ei voi kirjoittaa merkistöllä {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "FI"
 "Save file {name}?" = "Tallennetaanko tiedosto {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Tämä toiminto tarvitsee pystylohkoja"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Tässä ei ole mitään täydennettävää"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kohdistin ei ole kutsussa, jonka kielipalvelin tuntee"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makrot"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "FI"
 "The clipboard is empty" = "Leikepöytä on tyhjä"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Teksti on tyhjä"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Kielipalvelin ei ole ilmoittanut ongelmia"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Rivimuoto toimii rivilohkoille"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "FI"
 "Encoding: a click reopens or saves the text in another" = "Merkistö: napsautus avaa tai tallentaa tekstin uudelleen toisella"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Merkkiä {n} ei ole asetettu"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Kielipalvelinta {name} ei voitu käynnistää: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Tekstissä on merkkejä, joita {encoding} ei pysty kirjoittamaan, joten sillä ei ole tavuja uudelleen luettavaksi."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Teksti ei lue merkistönä {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~S~iirry riville..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "K~i~elipalvelimen työkalut"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~S~isennä lohko"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "FI"
 "~L~ower case" = "~P~ienet kirjaimet"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~T~allenna"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Osa muutoksista jäi tekemättä: luotavia, uudelleennimettäviä tai poistettavia tiedostoja"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Muotoilu ei muuttanut mitään"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Tätä ei voi nimetä uudelleen"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~U~usi nimi"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Mitään ei nimetty uudelleen"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Kielipalvelin ei tarjoa tässä mitään tehtävää"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Tätä tekstiä ei ole avattu kielipalvelimelle"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Kielipalvelin ei tarjoa tätä"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Ei mitään, mihin palata"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Määritelmää ei löytynyt"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Viittauksia ei löytynyt"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Viittaukset"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Kielipalvelimella ei ole tästä mitään sanottavaa"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Määritelmät"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Kielipalvelin ei voinut vastata: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "se kesti liian kauan"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~O~hjelmointikielet"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "FI"
 "Extension File" = "Tarkennetiedosto"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Korostustiedosto"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Kielipalvelintiedosto"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrotiedosto"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "FI"
 "A new editor numbers its lines in a gutter" = "Uusi muokkain numeroi rivinsä kaistaan"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Uusi muokkain näyttää pitkät rivit reunallaan rivitettyinä, teksti muuttumatta"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Uusi muokkain avaa tekstinsä kielipalvelimelle, jonka lsp.ini sille nimeää"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Miten muokkain lukee tiedoston, joka ei ole UTF-8: utf-8 säilyttää sen tavut, tai koodisivu"
 # navigator/settings.py

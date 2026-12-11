@@ -231,56 +231,6 @@ flag = "JP"
 "Take the cursor back to marker 8" = "マーカー 8 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "マーカー 9 へカーソルを戻す"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "言語サーバー(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "次の問題(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "言語サーバーが報告した次の箇所へ移動"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "前の問題(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "言語サーバーが報告したカーソルより前の箇所へ移動"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "問題の一覧(~E~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "言語サーバーが報告したすべての箇所から移動先を選択"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "定義へ移動(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "カーソル位置の名前が定義されている場所へ移動"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "参照を検索(~R~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "カーソル位置の名前が使われているすべての箇所から移動先を選択"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "戻る(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "最後に定義または参照へ移動した元の場所へ戻る"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "シンボル情報(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "カーソル位置の名前について言語サーバーが示す情報"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "補完(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "入力中の語に対して言語サーバーが示す名前の候補"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "パラメータ情報(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "カーソルがある呼び出しのシグネチャ（現在のパラメータを強調表示）"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "整形(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "言語サーバーと同じようにテキストを整形（ブロックがマークされていればその行のみ）"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "名前変更(~N~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "カーソル位置の名前を、使われているすべての箇所で、すべてのファイルにわたって変更"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "アクション(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "言語サーバーがここで提案する処理: 問題の修正、インポートの整理"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "段落(~R~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "JP"
 "Line ~n~umbers" = "行番号(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "テキストの横に行番号を表示"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "言語サーバー(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "lsp.ini が指定する言語サーバーでテキストを開く"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "現在行の強調表示(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "JP"
 "Tab ~k~ey inserts tabs" = "Tab キーでタブを挿入(~K~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "行番号"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "言語サーバー"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "オプションバー(~S~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "JP"
 "Macro file e~d~it..." = "マクロファイルの編集(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini の編集: Ctrl+J 0 で使うエディタのマクロ"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "言語サーバーファイルの編集(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini を編集: エディターがどのファイルにどの言語サーバーを使うか"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "グローバルメニュー定義(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "JP"
 "Save as" = "名前を付けて保存"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "すべて保存"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "次の問題"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "前の問題"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "問題"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "定義へ移動"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "参照を検索"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "戻る"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "シンボル情報"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "補完"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "パラメータ情報"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "シンボル名の変更"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "コードアクション"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line} 行目の {char} (U+{code:04X}) は {encoding} では書けません"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "JP"
 "Save file {name}?" = "ファイル {name} を保存しますか?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "この操作には矩形ブロックが必要です"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "ここで補完できるものはありません"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "カーソルは言語サーバーが認識する呼び出しの中にありません"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "マクロ"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "JP"
 "The clipboard is empty" = "クリップボードは空です"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "テキストが空です"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "言語サーバーは問題を報告していません"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "行の整形は行ブロックで使えます"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "JP"
 "Encoding: a click reopens or saves the text in another" = "エンコーディング: クリックで別のエンコーディングで再読み込みまたは保存"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "マーカー {n} は置かれていません"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "言語サーバー {name} を起動できませんでした: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "テキストに {encoding} で書けない文字があるため、読み直すバイト列がありません。"
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "このテキストは {encoding} として読めません。"
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "行へ移動(~G~)..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "言語サーバーツール(~O~)"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "ブロックをインデント(~I~)"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "JP"
 "~L~ower case" = "小文字(~L~)"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "保存(~V~)"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "一部の変更は行われませんでした: ファイルの作成、名前変更、削除"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "整形しても何も変わりませんでした"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "これは名前を変更できません"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "新しい名前(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "何も名前変更されませんでした"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "言語サーバーがここで提案する処理はありません"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "このテキストは言語サーバーで開かれていません"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "言語サーバーはこの機能を提供していません"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "戻る先がありません"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "定義が見つかりません"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "参照が見つかりません"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "参照"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "言語サーバーからこれについての情報はありません"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "定義"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "言語サーバーが応答できませんでした: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "時間がかかりすぎました"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "プログラミング言語(~P~)"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "JP"
 "Extension File" = "拡張子ファイル"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "強調ファイル"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "言語サーバーファイル"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "マクロファイル"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "JP"
 "A new editor numbers its lines in a gutter" = "新しいエディターで行番号を表示"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "新しいエディターで長い行を端で折り返して表示"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "新しいエディターで lsp.ini が指定する言語サーバーにテキストを開く"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 でないファイルをエディターがどう読むか: utf-8 はバイトを保持、またはコードページ"
 # navigator/settings.py

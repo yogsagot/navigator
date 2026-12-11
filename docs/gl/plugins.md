@@ -21,7 +21,7 @@ complemento puxo algo nel.
 
 Unha función que formaba parte de Navigator antes de converterse nun dos [complementos propios de
 Navigator](#os-complementos-propios-de-navigator) conserva o seu lugar de antes: *Ficheiro > Proxectos*, *Ficheiro >
-Codificación > Cifrado*, *Editor > Opcións > Vista previa dividida*, *Disco > Tamaño dos directorios*, e as entradas de *Utilidades > Ligazón* e de
+Codificación > Cifrado*, *Editor > Opcións > Vista previa dividida*, *Editor > Servidor de linguaxe*, *Disco > Tamaño dos directorios*, e as entradas de *Utilidades > Ligazón* e de
 *Utilidades > Shell remoto*.
 
 ## Os complementos propios de Navigator
@@ -38,6 +38,7 @@ un desde o [catálogo](#o-catálogo) ou con `nav plugin install ID`. Unha vez in
 | `encryption` | *Ficheiro > Codificación > Cifrado*, con GnuPG ou age |
 | `dirsizes` | *Disco > Tamaño dos directorios*: que ocupa o espazo dentro dun directorio |
 | `preview` | *Editor > Opcións > Vista previa dividida*: Mostrar un texto Markdown ou HTML procesado ao seu carón |
+| `lsp` | *Editor > Servidor de linguaxe*: Abrir o texto no servidor de linguaxe que lsp.ini indica para el |
 | `projects` | *Ficheiro > Proxectos*: a árbore dun cartafol ao lado do editor, os seus ficheiros en lapelas |
 | `processes`, `services` | A lista de procesos e o monitor do sistema; os servizos do sistema |
 | `git`, `vcs` | O rexistro, as remisións e as ramas de git; letras de estado para git, Mercurial, Subversion e Jujutsu |

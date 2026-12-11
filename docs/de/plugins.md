@@ -20,7 +20,7 @@ es einem Rechtsklick-Menü hinzufügt, im Untermenü *Plugins* jenes Menüs steh
 Plugin etwas hineingelegt hat.
 
 Eine Funktion, die zu Navigator gehörte, bevor sie eines von [Navigators eigenen Plugins](#navigators-eigene-plugins) wurde, behält ihren
-alten Platz: *Datei > Projekte*, *Datei > Kodierung > Verschlüsselung*, *Editor > Optionen > Geteilte Vorschau*, *Laufwerk > Verzeichnisgrößen* und die
+alten Platz: *Datei > Projekte*, *Datei > Kodierung > Verschlüsselung*, *Editor > Optionen > Geteilte Vorschau*, *Editor > Sprachserver*, *Laufwerk > Verzeichnisgrößen* und die
 Einträge von *Extras > Verbindung* und *Extras > Remote-Shell*.
 
 ## Navigators eigene Plugins
@@ -37,6 +37,7 @@ eines aus [dem Katalog](#der-katalog) oder mit `nav plugin install ID`. Nach der
 | `encryption` | *Datei > Kodierung > Verschlüsselung*, mit GnuPG oder age |
 | `dirsizes` | *Laufwerk > Verzeichnisgrößen*: was unter einem Verzeichnis den Platz belegt |
 | `preview` | *Editor > Optionen > Geteilte Vorschau*: Einen Markdown- oder HTML-Text neben sich selbst aufbereitet zeigen |
+| `lsp` | *Editor > Sprachserver*: Den Text beim Sprachserver öffnen, den lsp.ini dafür nennt |
 | `projects` | *Datei > Projekte*: der Baum eines Ordners neben dem Editor, seine Dateien in Registerkarten |
 | `processes`, `services` | Die Prozessliste und der Systemmonitor; die Dienste des Systems |
 | `git`, `vcs` | Log, Commits und Zweige von git; Statusbuchstaben für git, Mercurial, Subversion und Jujutsu |

@@ -123,8 +123,6 @@ Pilihan editor:
 - *Kunci fail*: editor memegang kunci pada failnya yang boleh dilihat oleh atur cara lain.
 - *Kekunci Tab menyisipkan tab*: `Tab` menyisipkan aksara tab, bukan ruang.
 - *Nombor baris*: baris dinomborkan di sebelah kiri.
-- *Pelayan bahasa*: editor baharu membuka teksnya pada [pelayan bahasa](editor.md#pelayan-bahasa) yang dinamakan
-  `lsp.ini` untuknya. Dimatikan secara lalai, kerana ia memulakan sebuah atur cara.
 - *Bar pilihan*: bingkai bawah memaparkan pilihan tetingkap, dan satu klik menukar sesuatu pilihan.
 
 Pilihan pemapar: *Mod hex* membuka fail dalam hex, *Balut baris panjang* membalut baris yang panjang, dan *Bar

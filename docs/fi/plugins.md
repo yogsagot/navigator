@@ -20,7 +20,7 @@ se lisää hiiren oikean painikkeen valikkoon, on sen valikon alivalikossa *Laaj
 laajennus on lisännyt siihen jotain.
 
 Toiminto, joka kuului Navigatoriin ennen kuin siitä tuli yksi [Navigatorin omista laajennuksista](#navigatorin-omat-laajennukset), pitää
-vanhan paikkansa: *Tiedosto > Projektit*, *Tiedosto > Merkistö > Salaus*, *Muokkaa > Valinnat > Jaettu esikatselu*, *Levy > Hakemistojen koot* sekä kohtien
+vanhan paikkansa: *Tiedosto > Projektit*, *Tiedosto > Merkistö > Salaus*, *Muokkaa > Valinnat > Jaettu esikatselu*, *Muokkaa > Kielipalvelimen työkalut*, *Levy > Hakemistojen koot* sekä kohtien
 *Työkalut > Yhteys* ja *Työkalut > Etäkomentotulkki* merkinnät.
 
 ## Navigatorin omat laajennukset
@@ -37,6 +37,7 @@ kohdassa *Laajennukset* ohjeen sisällysluettelon lopussa.
 | `encryption` | *Tiedosto > Merkistö > Salaus*, GnuPG:llä tai age:lla |
 | `dirsizes` | *Levy > Hakemistojen koot*: mikä vie tilaa hakemiston alla |
 | `preview` | *Muokkaa > Valinnat > Jaettu esikatselu*: Näytä Markdown- tai HTML-teksti esitettynä itsensä vieressä |
+| `lsp` | *Muokkaa > Kielipalvelimen työkalut*: Avaa teksti kielipalvelimelle, jonka lsp.ini sille nimeää |
 | `projects` | *Tiedosto > Projektit*: kansion puu muokkaimen vieressä, sen tiedostot välilehdillä |
 | `processes`, `services` | Prosessiluettelo ja järjestelmän valvonta; järjestelmän palvelut |
 | `git`, `vcs` | gitin loki, commitit ja haarat; tilakirjaimet gitille, Mercurialille, Subversionille ja Jujutsulle |

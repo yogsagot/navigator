@@ -1,0 +1,132 @@
+[meta]
+name = "Galego"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Servidor de linguaxe"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Ficheiro de servidores de linguaxe"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Abrir o texto no servidor de linguaxe que lsp.ini indica para el"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~F~erramentas do servidor de linguaxe"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Ir á ~d~efinición"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Buscar r~e~ferencias..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~V~olver"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~I~nformación do símbolo"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Re~n~omear..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "~A~ccións..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormatar"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "~C~ompletar"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Información dos ~p~arámetros"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "Problema se~g~uinte"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Problema an~t~erior"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "P~r~oblemas..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "~S~ervidor de linguaxe"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Servidor de lin~g~uaxe"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Editar lsp.ini: que servidor de linguaxe usa o editor para cada ficheiro"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Ir ao seguinte que informou o servidor de linguaxe"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Ir ao que informou o servidor de linguaxe antes do cursor"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Todo o que informou o servidor de linguaxe, para escoller a onde ir"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Ir a onde está definido o nome do cursor"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Cada lugar onde se usa o nome do cursor, para escoller a onde ir"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Volver a onde se estaba ao ir á última definición ou referencia"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "O que di o servidor de linguaxe sobre o nome do cursor"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Os nomes que o servidor de linguaxe ofrece para o que se está a escribir"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "A sinatura da chamada na que está o cursor, co parámetro actual destacado"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Dispor o texto como o fai o servidor de linguaxe; cun bloque marcado, as súas liñas"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Renomear o nome do cursor en todos os sitios onde se usa, en cada ficheiro"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "O que o servidor de linguaxe ofrece facer aquí: corrixir un problema, ordenar as importacións"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Editar fic~h~eiro de servidores de linguaxe..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Problema seguinte"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Problema anterior"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Problemas"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Ir á definición"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Buscar referencias"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Volver"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Información do símbolo"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Completar"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Información dos parámetros"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Formato"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Renomear símbolo"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Accións de código"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Aquí non hai nada que completar"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "O cursor non está nunha chamada que o servidor de linguaxe coñeza"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Non se puido iniciar o servidor de linguaxe {name}: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "O servidor de linguaxe non informou de ningún problema"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Algúns cambios non se fixeron: ficheiros que crear, renomear ou eliminar"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "O formatado non cambiou nada"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Isto non se pode renomear"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~N~ome novo"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Non se renomeou nada"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "O servidor de linguaxe non ofrece nada que facer aquí"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Este texto non está aberto nun servidor de linguaxe"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "O servidor de linguaxe non ofrece isto"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Non hai a onde volver"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Non se atopou ningunha definición"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Non se atopou ningunha referencia"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Referencias"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "O servidor de linguaxe non ten nada que dicir sobre isto"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definicións"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "O servidor de linguaxe non puido responder: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "tardou demasiado"

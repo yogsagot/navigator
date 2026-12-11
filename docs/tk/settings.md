@@ -116,8 +116,6 @@ Redaktoryň opsiýalary:
 - *Faýly gulplamak*: redaktor öz faýlyna beýleki programmalara görünýän gulp goýýar.
 - *Tab düwmesi tab ýazýar*: `Tab` boşluk däl-de, tab nyşanyny ýazýar.
 - *Setir belgileri*: setirler çepde belgilenýär.
-- *Dil serweri*: täze redaktor öz tekstini `lsp.ini` onuň üçin görkezýän [dil serwerine](editor.md#dil-serwerleri)
-  açýar. Programma başladýandygy üçin, deslapdan öçük.
 - *Parametr zolagy*: aşaky çarçuwa penjiräniň opsiýalaryny görkezýär, basyş bolsa birini çalyşýar.
 
 Görüjiniň opsiýalary: *Hex tertibi* faýllary hex-de açýar, *Setirleri geçirmek* uzyn setirleri geçirýär, *Parametr

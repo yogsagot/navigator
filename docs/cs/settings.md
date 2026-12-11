@@ -118,8 +118,6 @@ Volby editoru:
 - *Zamknout soubor*: editor drží na svém souboru zámek, který ostatní programy vidí.
 - *Tab vkládá tabulátory*: `Tab` vloží znak tabulátoru, ne mezery.
 - *Čísla řádků*: řádky jsou očíslované podél levého okraje.
-- *Jazykový server*: nový editor otevře svůj text na [jazykovém serveru](editor.md#jazykové-servery), který pro
-  něj uvádí `lsp.ini`. Ve výchozím stavu vypnuto, protože spouští program.
 - *Pruh možností*: spodní rámeček zobrazuje volby okna a kliknutím se volba přepne.
 
 Volby prohlížeče: *Hex režim* otevírá soubory v šestnáctkovém zobrazení, *Lámání řádků* zalamuje dlouhé řádky

@@ -1,37 +1,21 @@
 """A project's editor: what Navigator's editor does in a window that keeps its files together.
 
-A pane beside the text (the preview plugin's *Split preview*) kept per tab, and the language server's
-go-to-definition and rename opening the other files in tabs of the same window (``FileEditor.editor_for`` reads the window's ``keeps_files``).  The
-language server is the fake one Navigator's own tests talk to (``tests/lsp_fake_server.py`` beside its suite).
+A pane beside the text (the preview plugin's *Split preview*) kept per tab, and another file asked for from
+the editor -- what the lsp plugin's go-to-definition and rename do -- opening in a tab of the same window
+(``FileEditor.editor_for`` reads the window's ``keeps_files``).  No plugin's tests here use another plugin.
 """
 
 from __future__ import annotations
-
-import sys
 
 import pytest
 
 from conftest import IDLE, PACKAGE, Until, plugin_app, run_app
 from navkit.events import KeyEvent
 
-from navigator.lib.config import associations
 from navigator.lib.editor.document import Pos
-from navigator.lib.editor.lsp import servers
-from navigator.settings import SETTINGS
-from navigator.widgets.editor.language.extension import sync_of
 from navigator_plugin_projects import projects
 
-#: Navigator's own fake language server.
-FAKE = PACKAGE.parent.parent.parent / "tests" / "lsp_fake_server.py"
-
 NOTES = "# Notes\n\nSome **bold** text.\n\n" + "".join(f"Paragraph {n}.\n\n" for n in range(60)) + "## End\n"
-
-
-@pytest.fixture(autouse=True)
-def _no_servers_left():
-    servers.forget()
-    yield
-    servers.forget()
 
 
 def navigator(path):
@@ -93,38 +77,18 @@ def test_in_a_project_each_tab_keeps_its_own_pane(notes):
     assert seen == {"plain": False, "notes": True}
 
 
-# -- the language server ---------------------------------------------------------------------
+# -- another file asked for from the editor ----------------------------------------------------------
+#
+# What a language server's go-to-definition and rename do (the lsp plugin's): ``FileEditor.editor_for``,
+# which in a window with ``keeps_files`` answers this editor, showing the file in a tab of its own.
 
 
 @pytest.fixture
 def code(tmp_path, monkeypatch):
-    if not FAKE.exists():
-        pytest.skip("Navigator's tests/lsp_fake_server.py is not beside this checkout")
     monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
-    monkeypatch.setenv("FAKE_LSP_LOG", str(tmp_path / "lsp.log"))
-    ini = associations.path_of(associations.LSP)
-    ini.parent.mkdir(parents=True, exist_ok=True)
-    ini.write_text(f"[*.py]\ncommand = {sys.executable} {FAKE}\nlanguage = python\n")
-    SETTINGS.editor.language_servers = True
     (tmp_path / "lib.py").write_text("def helper(first, second):\n    return 1\n")
     (tmp_path / "main.py").write_text("from lib import helper\n\nvalue = helper()\nprint(value)\n")
     return tmp_path
-
-
-READY = Until(lambda app: sync_of(editor(app)) is not None
-              and sync_of(editor(app)).client.state == "ready", timeout=10.0)
-
-
-def at(line, index):
-    def put(app):
-        ed = editor(app)
-        ed.focus()
-        ed._go(Pos(line, index))
-    return put
-
-
-def typed(text):
-    return [KeyEvent(char, char) for char in text]
 
 
 def project_opened(folder, name):
@@ -144,21 +108,28 @@ def project_state(app):
             "windows": sum(isinstance(w, EditWindow) for w in app.shell.desktop.windows())}
 
 
-def test_in_a_project_f12_opens_the_definition_in_a_tab_and_goes_back(code):
+def test_in_a_project_another_file_opens_in_a_tab_of_the_same_window_and_back(code):
     app = navigator(code)
     seen = {}
-    run_app(app, [*project_opened(code, "main.py"), READY, at(2, 9),
-                  KeyEvent("f12"), Until(lambda a: editor(a).path.name == "lib.py", timeout=5.0), IDLE,
-                  lambda a: seen.update(there=project_state(a)),
-                  KeyEvent("left", ctrl=True, alt=True), Until(lambda a: editor(a).path.name == "main.py", timeout=5.0),
-                  IDLE, lambda a: seen.update(back=project_state(a))])
+
+    async def go(app):
+        here = editor(app)
+        there = await here.editor_for(code / "lib.py")
+        seen["same"] = there is here
+        there.go_to(Pos(0, 4))
+        seen["there"] = project_state(app)
+        back = await there.editor_for(code / "main.py")
+        back.go_to(Pos(2, 9))
+        seen["back"] = project_state(app)
+
+    run_app(app, [*project_opened(code, "main.py"), lambda a: a.shell.spawn(go(a)),
+                  Until(lambda a: "back" in seen, timeout=5.0)])
+    assert seen["same"] is True
     assert seen["there"] == {"tabs": ["main.py", "lib.py"], "shown": "lib.py", "at": (0, 4), "windows": 1}
     assert seen["back"] == {"tabs": ["main.py", "lib.py"], "shown": "main.py", "at": (2, 9), "windows": 1}
 
 
-def test_in_a_project_a_rename_changes_the_other_tabs_and_ends_where_it_began(code):
-    from navigator.widgets.shell.edit_line_dialog import EditLineDialog
-
+def test_in_a_project_an_edit_made_through_another_tab_stays_in_it(code):
     app = navigator(code)
     seen = {}
 
@@ -170,13 +141,17 @@ def test_in_a_project_a_rename_changes_the_other_tabs_and_ends_where_it_began(co
             found[tab.name] = (list(editor(app).document.lines[:3]), editor(app).modified)
         return found
 
-    run_app(app, [*project_opened(code, "main.py"), READY, at(2, 9),
-                  KeyEvent("f6", shift=True), Until(lambda a: isinstance(a.modal, EditLineDialog), timeout=5.0),
-                  *typed("assist"), KeyEvent("enter"),
-                  Until(lambda a: len(a.shell.desktop.active_window.project_tabs) == 2
-                        and editor(a).path.name == "main.py" and "assist" in editor(a).document.lines[2],
-                        timeout=5.0), IDLE,
-                  lambda a: seen.update(state=project_state(a)), lambda a: seen.update(texts=texts(a))])
+    async def rename(app):
+        here = editor(app)
+        there = await here.editor_for(code / "lib.py")
+        there.replace([(Pos(0, 4), Pos(0, 10), "assist")])
+        home = await there.editor_for(code / "main.py")
+        home.replace([(Pos(0, 16), Pos(0, 22), "assist"), (Pos(2, 8), Pos(2, 14), "assist")])
+        seen["state"] = project_state(app)
+        seen["texts"] = texts(app)
+
+    run_app(app, [*project_opened(code, "main.py"), lambda a: a.shell.spawn(rename(a)),
+                  Until(lambda a: "texts" in seen, timeout=5.0)])
     assert seen["state"]["shown"] == "main.py" and seen["state"]["windows"] == 1
     assert seen["texts"]["main.py"][0] == ["from lib import assist", "", "value = assist()"]
     assert seen["texts"]["lib.py"] == (["def assist(first, second):", "    return 1", ""], True)

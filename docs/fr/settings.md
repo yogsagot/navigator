@@ -126,8 +126,6 @@ Options de l'éditeur :
 - *Bloquer le fichier* : l'éditeur pose sur son fichier un verrou visible des autres programmes.
 - *Touche Tab insère des tabs* : `Tab` insère un caractère de tabulation, pas des espaces.
 - *Numéros de ligne* : les lignes sont numérotées sur la gauche.
-- *Serveur de langage* : un nouvel éditeur ouvre son texte auprès du [serveur de langage](editor.md#serveurs-de-langage)
-  que `lsp.ini` désigne pour lui. Désactivé par défaut, puisqu'il lance un programme.
 - *Barre d'options* : le cadre inférieur affiche les options de la fenêtre, et un clic en bascule une.
 
 Options de la visionneuse : *Mode hexa* ouvre les fichiers en hexadécimal, *Retour à la ligne* coupe les longues

@@ -118,8 +118,6 @@ Chaguo za kihariri:
 - *Funga faili*: kihariri hushikilia kufuli kwenye faili yake ambayo programu zingine zinaweza kuona.
 - *Tab huingiza vichupo*: `Tab` huingiza herufi ya kichupo, si nafasi.
 - *Namba za mistari*: mistari hupewa namba upande wa kushoto.
-- *Seva ya lugha*: kihariri kipya hufungua maandishi yake kwenye [seva ya lugha](editor.md#seva-za-lugha) ambayo `lsp.ini`
-  inaitaja kwa ajili yake. Imezimwa kwa chaguo-msingi, kwa kuwa huanzisha programu.
 - *Ukanda wa chaguo*: fremu ya chini huonyesha chaguo za dirisha, na kubofya hubadilisha moja.
 
 Chaguo za kitazamaji: *Hali ya hex* hufungua faili katika hex, *Kunja mistari* hukunja mistari mirefu, na *Ukanda wa chaguo* ni kama

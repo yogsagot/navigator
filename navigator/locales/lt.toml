@@ -231,56 +231,6 @@ flag = "LT"
 "Take the cursor back to marker 8" = "Žymeklio grąžinimas į 8 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Žymeklio grąžinimas į 9 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "~K~albos serveris"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Ki~t~a problema"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Perėjimas prie kito kalbos serverio pranešto dalyko"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "A~n~kstesnė problema"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Perėjimas prie kalbos serverio pranešto dalyko prieš žymeklį"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "P~r~oblemos..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Visa, apie ką pranešė kalbos serveris, norint pasirinkti, kur eiti"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Eiti į ~a~pibrėžtį"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Perėjimas į vietą, kur apibrėžtas pavadinimas ties žymekliu"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Rasti nu~o~rodas..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Kiekviena vieta, kur naudojamas pavadinimas ties žymekliu, norint pasirinkti, kur eiti"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~G~rįžti atgal"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Grįžimas į vietą, iš kurios paskutinį kartą eita į apibrėžtį ar nuorodą"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~S~imbolio informacija"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Ką kalbos serveris sako apie pavadinimą ties žymekliu"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~U~žbaigti"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Pavadinimai, kuriuos kalbos serveris siūlo tam, kas rašoma"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arametrų informacija"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Iškvietimo, kuriame yra žymeklis, signatūra su išskirtu dabartiniu parametru"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormatuoti"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Išdėstyti tekstą taip, kaip tai daro kalbos serveris; pažymėjus bloką – jo eilutes"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "P~e~rvadinti..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Pervadinti pavadinimą ties žymekliu visur, kur jis naudojamas, visuose failuose"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~V~eiksmai..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Ką kalbos serveris siūlo čia padaryti: ištaisyti problemą, sutvarkyti importus"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Pa~s~traipa"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "LT"
 "Line ~n~umbers" = "~E~ilučių numeriai"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Eilučių numeravimas juostoje šalia teksto"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~K~albos serveris"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Teksto atvėrimas kalbos serveryje, kurį jam nurodo lsp.ini"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "~D~abartinės eilutės paryškinimas"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "LT"
 "Tab ~k~ey inserts tabs" = "Tab ~k~lavišas įterpia tab"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Eilučių numeriai"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Kalbos serveris"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Parinkčių ~j~uosta"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "LT"
 "Macro file e~d~it..." = "Redaguoti ~m~akrokomandų failą..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini redagavimas: redaktoriaus makrokomandos, siūlomos Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Redag~u~oti kalbos serverių failą..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini redagavimas: kurį kalbos serverį redaktorius naudoja kuriam failui"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobalaus meniu apibrėžtis..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "LT"
 "Save as" = "Įr.kaip"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Įr.visus"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Kita problema"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Ankstesnė problema"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problemos"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Eiti į apibrėžtį"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Rasti nuorodas"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Atgal"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Simbolio informacija"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Užbaigti"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parametrų informacija"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Pervadinti simbolį"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kodo veiksmai"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) {line} eilutėje negali būti įrašytas {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "LT"
 "Save file {name}?" = "Įrašyti failą {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Šiai operacijai reikia vertikalių blokų"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Čia nėra ko užbaigti"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Žymeklis nėra iškvietime, kurį žino kalbos serveris"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makrokomandos"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "LT"
 "The clipboard is empty" = "Iškarpinė tuščia"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Tekstas tuščias"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Kalbos serveris nepranešė jokių problemų"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Eilutės formatas veikia su eilučių blokais"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "LT"
 "Encoding: a click reopens or saves the text in another" = "Koduotė: spustelėjimas iš naujo atveria ar įrašo tekstą kita"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Žymė {n} nepadėta"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Kalbos serverio {name} nepavyko paleisti: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Tekste yra simbolių, kurių {encoding} negali įrašyti, todėl jis neturi baitų perskaityti iš naujo."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Tekstas neskaitomas kaip {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "Eiti į ~e~ilutę..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Kalbos ~s~erverio įrankiai"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Į~t~raukti bloką"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "LT"
 "~L~ower case" = "~M~ažosios"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "Į~r~ašyti"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Dalis pakeitimų neatlikta: failai, kuriuos reikėjo sukurti, pervadinti ar ištrinti"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formatavimas nieko nepakeitė"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "To pervadinti negalima"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~aujas vardas"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Niekas nepervadinta"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Kalbos serveris čia nieko nesiūlo"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Šis tekstas neatvertas kalbos serveryje"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Kalbos serveris to nesiūlo"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nėra kur grįžti"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Apibrėžtis nerasta"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Nuorodų nerasta"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Nuorodos"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Kalbos serveris apie tai nieko nepasako"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Apibrėžtys"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Kalbos serveris negalėjo atsakyti: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "tai užtruko per ilgai"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogramavimo kalbos"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "LT"
 "Extension File" = "Plėtinių failas"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Paryškinimo failas"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Kalbos serverių failas"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrokomandų failas"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "LT"
 "A new editor numbers its lines in a gutter" = "Naujas redaktorius numeruoja eilutes juostoje"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Naujas redaktorius rodo ilgas eilutes laužytas krašte, tekstas nekeičiamas"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Naujas redaktorius atveria tekstą kalbos serveryje, kurį jam nurodo lsp.ini"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Kaip redaktorius skaito ne UTF-8 failą: utf-8 išlaiko baitus, arba kodų puslapis"
 # navigator/settings.py

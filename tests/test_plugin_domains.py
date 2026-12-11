@@ -371,26 +371,39 @@ def test_a_layer_may_be_a_path_and_a_broken_one_costs_only_itself(tmp_path, monk
         associations.add_layer("menu.ini", "", "p")
 
 
-def test_highlight_and_lsp_layers_follow_the_users_file_and_invalidate_the_cache(tmp_path, monkeypatch):
+def test_highlight_layers_follow_the_users_file_and_invalidate_the_cache(tmp_path, monkeypatch):
     from navigator.lib import highlight
     from navigator.lib.config import associations
-    from navigator.lib.editor.lsp import config
 
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
     (tmp_path / "navigator").mkdir()
     (tmp_path / "navigator" / "highlight.ini").write_text("[*.mine]\nlexer = python\n")
-    (tmp_path / "navigator" / "lsp.ini").write_text("[*.mine]\ncommand = my-server --stdio\n")
     before = highlight.read_rules()
     assert [masks for masks, _ in before.masks] == [("*.mine",)]
     associations.add_layer(associations.HIGHLIGHT, "[*.plug]\nlexer = rust\n", "p")
-    associations.add_layer(associations.LSP, "[*.plug]\ncommand = plug-server\nlanguage = plug\n", "p")
     after = highlight.read_rules()
     assert [masks for masks, _ in after.masks] == [("*.mine",), ("*.plug",)]
-    assert [spec.mask for spec in config.read()] == ["*.mine", "*.plug"]
-    assert config.matching(config.read(), "x.plug").command == ("plug-server",)
     associations.remove_layers("p")
     assert [masks for masks, _ in highlight.read_rules().masks] == [("*.mine",)]
-    assert [spec.mask for spec in config.read()] == ["*.mine"]
+
+
+def test_a_plugins_own_file_is_seeded_takes_layers_and_goes_with_it(tmp_path, monkeypatch):
+    from navigator.lib.config import associations
+    from navigator.lib.plugins import Host
+
+    monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
+    host = Host("demo")
+    path = host.register_config_file("demo.ini", "[*.x]\nkey = template\n")
+    assert path == tmp_path / "navigator" / "demo.ini" and path.read_text() == "[*.x]\nkey = template\n"
+    path.write_text("[*.x]\nkey = mine\n")
+    associations.add_layer("demo.ini", "[*.y]\nkey = layered\n", "other")
+    assert [text for _, text in associations.layer_texts("demo.ini")] == ["[*.y]\nkey = layered\n"]
+    with pytest.raises(ValueError):
+        host.register_config_file("highlight.ini", "")
+    host.close()
+    associations.remove_layers("other")
+    assert "demo.ini" not in associations.TEMPLATES and "demo.ini" not in associations.LAYERABLE
+    assert path.read_text() == "[*.x]\nkey = mine\n"  # the user's, kept
 
 
 # -- panels --------------------------------------------------------------------------------------

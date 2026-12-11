@@ -124,8 +124,6 @@ Opsi editor:
 - *Kunci berkas*: editor memegang kunci atas berkasnya yang dapat dilihat program lain.
 - *Tombol Tab menyisipkan tab*: `Tab` menyisipkan karakter tab, bukan spasi.
 - *Nomor baris*: baris diberi nomor di sebelah kiri.
-- *Server bahasa*: editor baru membuka teksnya pada [server bahasa](editor.md#server-bahasa) yang disebut
-  `lsp.ini` untuknya. Mati secara bawaan, karena opsi ini menjalankan sebuah program.
 - *Bilah opsi*: bingkai bawah menampilkan opsi jendela, dan klik mengubah salah satunya.
 
 Opsi penampil: *Mode hex* membuka berkas dalam hex, *Lipat baris panjang* melipat baris yang panjang, dan *Bilah

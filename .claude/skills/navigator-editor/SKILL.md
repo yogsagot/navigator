@@ -652,14 +652,21 @@ Split preview* added in place after *Soft wrap* by `each_window`, and *Split* on
 
 ## Language servers
 
-A departure, asked for (DN's editor knew no language beyond `DN.HGL`'s colours): the Language Server Protocol,
-diagnostics only so far. `navigator/lib/editor/lsp/` is the model, no dependency -- stdio JSON-RPC by hand:
+A departure, asked for (DN's editor knew no language beyond `DN.HGL`'s colours): the Language Server Protocol.
+**The `lsp` plugin's since 2026-12-11** (`plugins/lsp/navigator_plugin_lsp/`, flat: the protocol modules below,
+then `extension.py`, `problems.py`, `symbols.py`, `completing.py`, `refactoring.py`, `commands.py`, `settings.py`,
+`settings_page/`, the `lsp.ini` template; its own README and tests, `lsp_fake_server.py` beside them). Built on the
+editor extension API alone (*Panes and extensions* above, `navigator-plugins` *The editor*); the older names below
+-- mixins, `file_editor/*.py`, `lsp/*.py`, `_editor_for`, `_show_beside`, `apply_placed`, `problems_seen` -- are
+now the plugin's module functions over `editor`, `FileEditor.editor_for`/`show_beside`/`replace`, and `marks_seen`.
+No dependency -- stdio JSON-RPC by hand:
 
 - `protocol.py`: `encode`/`Reader` (Content-Length framing, any cut), `to_character`/`from_character` per line
   (`utf-32` = code points, offered first; `utf-16` the default; `utf-8`), `clean` (a surrogateescape byte is sent as
   U+FFFD, one unit in every encoding, so places hold), `uri_of`/`path_of`.
-- `config.py`: `lsp.ini` beside `navigator.ini` (`associations.LSP`, template `navigator/assets/lsp.ini`, seeded,
-  *Options > Language servers file edit*, `EditLSP`): mask sections, `command` (shlex; empty/`none` = no server),
+- `config.py`: `lsp.ini` beside `navigator.ini` (`config.LSP`, registered by `Host.register_config_file` with the
+  template beside the module, seeded, layerable; *Options > Language servers file edit*, `EditLSP`, added in place
+  after *Macro file edit*): mask sections, `command` (shlex; empty/`none` = no server),
   `language` (else the mask's extension), `roots` (else `.git;.hg;.svn`; none found, the file's directory).
   `spec_for`/`root_for` touch the disk -- called through `asyncio.to_thread`.
 - `client.py`: `LanguageClient(spec, root)` -- `asyncio.create_subprocess_exec` (stderr to DEVNULL, its own
@@ -668,19 +675,24 @@ diagnostics only so far. `navigator/lib/editor/lsp/` is the model, no dependency
   Only `publishDiagnostics` is read. `stop()`: `shutdown`, `exit`, kill after `STOP_TIMEOUT`.
 - `servers.py`: one client per (command, root), `client_for`; a failed one stays listed so it is not retried and
   `first_failure` says it once (a toast); `released` stops one with no text after `IDLE_SECONDS`; `shutdown()` is
-  a step of `Navigator.on_stop`; `forget()` for tests.
-- `sync.py`: `TextSync` hangs off the buffer (`EditBuffer.language`), so views share it as they share undo. It is a
-  `buffer.listeners` entry: every edit bumps `version`, shifts `problems` (`Problem.moved`, `document.shifted`; the
+  the plugin's `stop`; `forget()` for tests.
+- `sync.py`: `TextSync` belongs to the text's `LspExtension` (one per buffer), so views share it as they share
+  undo. The extension's `changed` hands it every edit (`TextSync.changed`): each bumps `version`, shifts `problems` (`Problem.moved`, `document.shifted`; the
   end with `stay`), and `CHANGE_DELAY` later the **whole** text is sent (full sync; no incremental). A report whose
   `version` is not the text's, or with none while edits are unsent, is dropped. `"replace"` clears the problems.
 
-The editor: `FileEditor.language_server` (reactive, `[editor] language_servers`, default off -- it runs programs --
-no checkbox, Editor > Options > *Language server*, `SwitchLanguageServer`, in `VIEW_STATE`), and the `Language` mixin
-(`file_editor/language.py`). `follow_language()` opens or closes the text as the switch and `path` say; it is
-called from `use_document`, `share`, `resume`, `mounted()` (a window takes its text up before it has an
-application) and Save as; `_leave_buffer` calls `leave_language`, the last view closing it (`didClose`), so a
-parked project tab is closed and reopened. `saved()`/`save()` send `didSave`. Problems repaint through the reactive
-counter `problems_seen` (`_problems_changed`, plus a `WakeEvent`: the reply comes from a task, not a batch).
+The editor: `extension.LspExtension` (registered as `plugin_lsp`) follows a text its `wants` accepts: a path, no
+`UseFile` copy (`use_set`), and the per-text switch `extension.switched` (a `WeakKeyDictionary` by buffer, seeded
+from `[plugin_lsp] enabled`, default off -- it runs programs; *Options > Settings > Language server* has the box
+the Editor/Viewer page had; Editor > Options > *Language server*, `SwitchLanguageServer`, flips it for the text and
+calls `follow_extensions`). `opened` looks up the server on a thread and opens the text (`TextSync`); `closed`
+(the last view leaving -- so a parked project tab -- or a rename, or the switch off) closes it (`didClose`);
+`saved` sends `didSave`; `typed` asks completion or the signature on a trigger; `marks` are the problems, repainted
+through `refresh()` (`marks_seen`, plus a `WakeEvent`: the reply comes from a task, not a batch). Commands are
+`FileEditor`'s through `register_widget_command`; keys through `register_keys(FileEditor, KEYS)`;
+`keybindings.MOVED_TO_PLUGINS` passes over the old `[editor]` lines. *Editor > Language ser~v~er* is added before
+Paragraph and *Options > Lan~g~uage server* after *Line numbers* by `each_window(EditWindow)`; the context menu's
+*Language server t~o~ols* by `contribute_context_menu(in_place=True)` after *Go to line*.
 
 Shown as: the characters **underlined in their own colours** (`render`, `Problem.covers`; an empty range takes the
 character it stands on, at a line's end the cell past it) -- no theme slot; a mark in `LineGutter`'s blank column
@@ -689,8 +701,8 @@ character it stands on, at a line's end the cell past it) -- no theme slot; a ma
 (Alt+Down/Alt+Up, the diff window's keys; round the ends; the message as a toast) and `ShowProblems` (a
 `PopupMenu` of `GotoProblem(index=)` entries, as many as the screen holds from the cursor's line; Ctrl+Alt+P, so
 the context menu can show a key) on Editor > Language server; all four refused with *The language server has reported no problems*. Only local files: a window on a
-`UseFile` copy (`EditWindow.use_set`) is never opened on a server, which would take the temporary name and folder. Tests: `tests/test_editor_lsp.py`
-with `tests/lsp_fake_server.py` (`XXX` an error, `TODO` a warning; `$FAKE_LSP_LOG`, `$FAKE_LSP_ENCODING`).
+`UseFile` copy (`EditWindow.use_set`) is never opened on a server, which would take the temporary name and folder. Tests: `plugins/lsp/tests/test_lsp.py`
+with `plugins/lsp/tests/lsp_fake_server.py` (`XXX` an error, `TODO` a warning; `$FAKE_LSP_LOG`, `$FAKE_LSP_ENCODING`).
 **Phase 2, a name's answers** (`file_editor/symbols.py`, the `Symbols` mixin; parsing in `lsp/requests.py`):
 `GotoDefinition` F12, `FindReferences` Shift+F12, `GoBack` Ctrl+Alt+Left (JetBrains'; Alt+Left is
 `BracketPair`), `SymbolInfo` Ctrl+Shift+I (Ctrl+Q is the WordStar presets' chord; kitty protocol only, so the

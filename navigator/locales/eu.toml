@@ -231,56 +231,6 @@ flag = "ES"
 "Take the cursor back to marker 8" = "Eraman kurtsorea 8. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Eraman kurtsorea 9. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Hizku~n~tza-zerbitzaria"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~H~urrengo arazoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Joan hizkuntza-zerbitzariak jakinarazitako hurrengo gauzara"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Au~r~reko arazoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Joan hizkuntza-zerbitzariak kurtsorearen aurretik jakinarazitako gauzara"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Ara~z~oak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Hizkuntza-zerbitzariak jakinarazitako guztia, joateko bat aukeratzeko"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Joan ~d~efiniziora"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Joan kurtsoreko izena definitzen den lekura"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Bilatu ~e~rreferentziak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Kurtsoreko izena erabiltzen den leku guztiak, joateko bat aukeratzeko"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~A~tzera"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Azken definiziora edo erreferentziara joan aurretik zeunden lekura itzuli"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Ikurraren ~i~nformazioa"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Hizkuntza-zerbitzariak kurtsoreko izenari buruz esaten duena"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~O~satu"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Hizkuntza-zerbitzariak idazten ari denerako eskaintzen dituen izenak"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arametroen informazioa"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Kurtsorea dagoen deiaren sinadura, uneko parametroa nabarmenduta"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormateatu"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Antolatu testua hizkuntza-zerbitzariak egiten duen bezala; bloke bat markatuta, haren lerroak"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "~B~errizendatu..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Berrizendatu kurtsoreko izena erabiltzen den leku guztietan, fitxategi guztietan"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "E~k~intzak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Hizkuntza-zerbitzariak hemen egiteko eskaintzen duena: arazo bat konpondu, inportazioak txukundu"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~P~aragrafoa"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "ES"
 "Line ~n~umbers" = "Lerro-~z~enbakiak"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Zenbakitu lerroak testuaren ondoko barra batean"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~H~izkuntza-zerbitzaria"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Ireki testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Nabarmendu uneko ~l~erroa"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "ES"
 "Tab ~k~ey inserts tabs" = "Tab-ek tabulazioak t~x~ertatu"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Lerro-zenbakiak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Hizkuntza-zerbitzaria"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "A~u~kera-barra"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "ES"
 "Macro file e~d~it..." = "Editatu ~m~akro-fitxategia..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editatu macros.ini: editorearen makroak, Ctrl+J 0-k eskainiak"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Editatu hizkuntza-zer~b~itzarien fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Editatu lsp.ini: editoreak zein hizkuntza-zerbitzari erabiltzen duen fitxategi bakoitzerako"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Menu ~g~lobalaren definizioa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "ES"
 "Save as" = "Gorde honela"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Gorde denak"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Hurrengo arazoa"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Aurreko arazoa"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Arazoak"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Joan definiziora"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Bilatu erreferentziak"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Atzera"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Ikurraren informazioa"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Osatu"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parametroen informazioa"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Berrizendatu ikurra"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kode-ekintzak"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}. lerroko {char} (U+{code:04X}) ezin da {encoding}(e)n idatzi"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "ES"
 "Save file {name}?" = "{name} fitxategia gorde?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Eragiketa honek bloke bertikalak behar ditu"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Hemen ez dago osatzeko ezer"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kurtsorea ez dago hizkuntza-zerbitzariak ezagutzen duen dei batean"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Macros"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "ES"
 "The clipboard is empty" = "Arbela hutsik dago"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Testua hutsik dago"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Hizkuntza-zerbitzariak ez du arazorik jakinarazi"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Lerro-formatuak lerro-blokeekin funtzionatzen du"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "ES"
 "Encoding: a click reopens or saves the text in another" = "Kodeketa: klik batek testua beste batean berriro ireki edo gordetzen du"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "{n}. marka ez dago jarrita"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Ezin izan da {name} hizkuntza-zerbitzaria abiarazi: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Testuak {encoding}(e)k idatzi ezin dituen karaktereak ditu, beraz ez du berriro irakurtzeko byterik."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Testua ez da {encoding} gisa irakurtzen."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~J~oan lerrora..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~H~izkuntza-zerbitzariaren tresnak"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~K~oska blokeari"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "ES"
 "~L~ower case" = "M~i~nuskulak"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~G~orde"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Aldaketetako batzuk ez dira egin: sortu, berrizendatu edo ezabatu beharreko fitxategiak"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formateatzeak ez du ezer aldatu"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Hau ezin da berrizendatu"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Izen ~b~erria"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Ez da ezer berrizendatu"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Hizkuntza-zerbitzariak ez du hemen ezer egiteko eskaintzen"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Testu hau ez dago hizkuntza-zerbitzari batean irekita"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Hizkuntza-zerbitzariak ez du hau eskaintzen"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Ez dago atzera joateko lekurik"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Ez da definiziorik aurkitu"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Ez da erreferentziarik aurkitu"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Erreferentziak"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Hizkuntza-zerbitzariak ez du honi buruz ezer esateko"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definizioak"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Hizkuntza-zerbitzariak ezin izan du erantzun: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "denbora gehiegi behar izan du"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogramazio-lengoaiak"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "ES"
 "Extension File" = "Luzapenak"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Nabarm."
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Hizkuntza-zerbitzarien fitxategia"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makro-fitxategia"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "ES"
 "A new editor numbers its lines in a gutter" = "Editore berri batek bere lerroak barra batean zenbatzen ditu"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Editore berri batek lerro luzeak bere ertzean egokituta erakusten ditu, testua aldatu gabe"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Editore berri batek bere testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian irekitzen du"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Editoreak UTF-8 ez den fitxategi bat nola irakurtzen duen: utf-8-k bere byteak mantentzen ditu, edo kode-orri bat"
 # navigator/settings.py

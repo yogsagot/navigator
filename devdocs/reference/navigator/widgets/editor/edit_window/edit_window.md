@@ -187,7 +187,6 @@ _replace_all = False
 - `edit_menu_search`: `SubMenu`
 - `edit_menu_place_marker`: `SubMenu`
 - `edit_menu_goto_marker`: `SubMenu`
-- `edit_menu_language_server`: `SubMenu` -- A departure: what the language server says (`lsp.ini`), on the Editor menu itself (asked for), and on the context menu too. A caption of its own, not Options' switch's: one translation could not keep clear of both menus' letters. `v`: Clear has `l` here.
 - `edit_menu_paragraph`: `SubMenu`
 - `edit_menu_line_format`: `SubMenu` -- `cmLJustify`, `cmLRight`, `cmLLeft` and `cmLCenter`: the cursor's line alone. DN gave them no key and no entry, only its macros' names -- a departure: with the default keys modern, the menu is how they are reached.
 - `edit_menu_block`: `SubMenu`

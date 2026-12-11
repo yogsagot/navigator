@@ -117,8 +117,6 @@ Tùy chọn của trình soạn thảo:
 - *Khóa tệp*: trình soạn thảo giữ một khóa trên tệp của nó mà các chương trình khác có thể thấy.
 - *Phím Tab chèn tab*: `Tab` chèn một ký tự tab, không phải các dấu cách.
 - *Số dòng*: các dòng được đánh số dọc bên trái.
-- *Máy chủ ngôn ngữ*: một trình soạn thảo mới mở văn bản của nó trên [máy chủ ngôn ngữ](editor.md#máy-chủ-ngôn-ngữ)
-  mà `lsp.ini` chỉ định cho nó. Mặc định tắt, vì nó khởi chạy một chương trình.
 - *Dải tùy chọn*: khung dưới hiện các tùy chọn của cửa sổ, và một cú nhấp sẽ bật/tắt một tùy chọn.
 
 Tùy chọn của trình xem: *Chế độ hex* mở tệp ở dạng hex, *Ngắt dòng* ngắt các dòng dài, và *Dải tùy chọn* giống như

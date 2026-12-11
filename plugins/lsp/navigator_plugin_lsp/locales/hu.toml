@@ -1,0 +1,132 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Nyelvi kiszolgáló"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Nyelvi kiszolgálók fájlja"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "A szöveg megnyitása azon a nyelvi kiszolgálón, amelyet az lsp.ini megad hozzá"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~N~yelvi kiszolgáló eszközei"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Ugrás a ~d~efinícióra"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~H~ivatkozások keresése..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~V~issza"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~S~zimbólum adatai"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Át~n~evezés..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "~M~űveletek..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormázás"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "~K~iegészítés"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~P~araméter-információ"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "Köve~t~kező probléma"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "~E~lőző probléma"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Prob~l~émák..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "~N~yelvi kiszolgáló"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "N~y~elvi kiszolgáló"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Az lsp.ini szerkesztése: melyik nyelvi kiszolgálót használja a szerkesztő melyik fájlhoz"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Ugrás a nyelvi kiszolgáló következő jelzésére"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Ugrás a nyelvi kiszolgáló kurzor előtti jelzésére"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "A nyelvi kiszolgáló minden jelzése, választás, hova ugorjon"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Ugrás oda, ahol a kurzornál álló név definiálva van"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Minden hely, ahol a kurzornál álló név szerepel, választás, hova ugorjon"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Vissza oda, ahonnan az utolsó definícióra vagy hivatkozásra ugrott"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Amit a nyelvi kiszolgáló a kurzornál álló névről mond"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "A nyelvi kiszolgáló által a gépelt szóhoz kínált nevek"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Annak a hívásnak az aláírása, amelyben a kurzor áll, kiemelve az aktuális paraméterét"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "A szöveg elrendezése úgy, ahogy a nyelvi kiszolgáló teszi; jelölt blokk esetén annak sorai"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "A kurzornál álló név átnevezése mindenhol, ahol szerepel, minden fájlban"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Amit a nyelvi kiszolgáló itt felajánl: egy probléma javítása, az importok rendezése"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "N~y~elvi kiszolgálófájl szerkesztése..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Következő probléma"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Előző probléma"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Problémák"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Ugrás a definícióra"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Hivatkozások keresése"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Vissza"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Szimbólum adatai"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Kiegészítés"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Paraméter-információ"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Formátum"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Szimbólum átnevezése"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Kódműveletek"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Itt nincs mit kiegészíteni"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "A kurzor nem olyan hívásban áll, amelyet a nyelvi kiszolgáló ismer"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "A(z) {name} nyelvi kiszolgáló nem indítható: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "A nyelvi kiszolgáló nem jelzett problémát"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Néhány változtatás nem történt meg: létrehozandó, átnevezendő vagy törlendő fájlok"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "A formázás nem változtatott semmit"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Ez nem nevezhető át"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "Ú~j~ név"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Semmi sem lett átnevezve"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "A nyelvi kiszolgáló itt nem kínál semmit"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Ez a szöveg nincs megnyitva nyelvi kiszolgálón"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "A nyelvi kiszolgáló ezt nem kínálja"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Nincs hova visszamenni"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Nem található definíció"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Nem található hivatkozás"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Hivatkozások"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "A nyelvi kiszolgálónak nincs mit mondania erről"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definíciók"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "A nyelvi kiszolgáló nem tudott válaszolni: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "túl sokáig tartott"

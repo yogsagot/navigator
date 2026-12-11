@@ -1,0 +1,132 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "言語サーバー"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "言語サーバーファイル"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "lsp.ini が指定する言語サーバーでテキストを開く"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "言語サーバーツール(~O~)"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "定義へ移動(~D~)"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "参照を検索(~R~)..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "戻る(~B~)"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "シンボル情報(~I~)"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "名前変更(~N~)..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "アクション(~A~)..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "整形(~F~)"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "補完(~C~)"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "パラメータ情報(~M~)"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "次の問題(~X~)"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "前の問題(~P~)"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "問題の一覧(~E~)..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "言語サーバー(~V~)"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "言語サーバー(~G~)"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini を編集: エディターがどのファイルにどの言語サーバーを使うか"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "言語サーバーが報告した次の箇所へ移動"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "言語サーバーが報告したカーソルより前の箇所へ移動"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "言語サーバーが報告したすべての箇所から移動先を選択"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "カーソル位置の名前が定義されている場所へ移動"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "カーソル位置の名前が使われているすべての箇所から移動先を選択"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "最後に定義または参照へ移動した元の場所へ戻る"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "カーソル位置の名前について言語サーバーが示す情報"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "入力中の語に対して言語サーバーが示す名前の候補"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "カーソルがある呼び出しのシグネチャ（現在のパラメータを強調表示）"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "言語サーバーと同じようにテキストを整形（ブロックがマークされていればその行のみ）"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "カーソル位置の名前を、使われているすべての箇所で、すべてのファイルにわたって変更"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "言語サーバーがここで提案する処理: 問題の修正、インポートの整理"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "言語サーバーファイルの編集(~U~)..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "次の問題"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "前の問題"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "問題"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "定義へ移動"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "参照を検索"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "戻る"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "シンボル情報"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "補完"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "パラメータ情報"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "形式"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "シンボル名の変更"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "コードアクション"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "ここで補完できるものはありません"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "カーソルは言語サーバーが認識する呼び出しの中にありません"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "言語サーバー {name} を起動できませんでした: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "言語サーバーは問題を報告していません"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "一部の変更は行われませんでした: ファイルの作成、名前変更、削除"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "整形しても何も変わりませんでした"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "これは名前を変更できません"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "新しい名前(~N~)"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "何も名前変更されませんでした"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "言語サーバーがここで提案する処理はありません"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "このテキストは言語サーバーで開かれていません"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "言語サーバーはこの機能を提供していません"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "戻る先がありません"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "定義が見つかりません"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "参照が見つかりません"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "参照"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "言語サーバーからこれについての情報はありません"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "定義"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "言語サーバーが応答できませんでした: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "時間がかかりすぎました"

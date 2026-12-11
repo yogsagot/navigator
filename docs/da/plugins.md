@@ -19,7 +19,7 @@ den menus undermenu *Plugins* (`Værktøjer > Plugins`, `Disk > Plugins`), liges
 højrekliksmenu, ligger i den menus undermenu *Plugins*. Hver af dem vises kun, når en udvidelse har lagt noget i den.
 
 En funktion, der var en del af Navigator, før den blev en af [Navigators egne udvidelser](#navigators-egne-udvidelser), beholder sin gamle
-plads: *Fil > Projekter*, *Fil > Kodning > Kryptering*, *Editor > Indstillinger > Delt forhåndsvisning*, *Disk > Mappestørrelser* og punkterne i *Værktøjer > Link* og
+plads: *Fil > Projekter*, *Fil > Kodning > Kryptering*, *Editor > Indstillinger > Delt forhåndsvisning*, *Editor > Sprogserver*, *Disk > Mappestørrelser* og punkterne i *Værktøjer > Link* og
 *Værktøjer > Fjernskal*.
 
 ## Navigators egne udvidelser
@@ -36,6 +36,7 @@ Navigators forfattere skriver også disse udvidelser, men de er ikke en del af N
 | `encryption` | *Fil > Kodning > Kryptering*, med GnuPG eller age |
 | `dirsizes` | *Disk > Mappestørrelser*: hvad der fylder under en mappe |
 | `preview` | *Editor > Indstillinger > Delt forhåndsvisning*: Vis en Markdown- eller HTML-tekst gengivet ved siden af sig selv |
+| `lsp` | *Editor > Sprogserver*: Åbn teksten på den sprogserver, lsp.ini nævner for den |
 | `projects` | *Fil > Projekter*: en mappes træ ved siden af editoren, dens filer i faneblade |
 | `processes`, `services` | Proceslisten og systemovervågningen; systemets tjenester |
 | `git`, `vcs` | gits log, commits og grene; statusbogstaver for git, Mercurial, Subversion og Jujutsu |

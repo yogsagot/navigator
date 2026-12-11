@@ -231,56 +231,6 @@ flag = "KR"
 "Take the cursor back to marker 8" = "표식 8로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "표식 9로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "언어 서버(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "다음 문제(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "언어 서버가 보고한 다음 항목으로 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "이전 문제(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "언어 서버가 커서 앞에 보고한 항목으로 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "문제 목록(~E~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "언어 서버가 보고한 모든 항목에서 이동할 곳 선택"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "정의로 이동(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "커서 위치의 이름이 정의된 곳으로 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "참조 찾기(~R~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "커서 위치의 이름이 쓰인 모든 곳에서 이동할 곳 선택"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "뒤로 가기(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "마지막으로 정의나 참조로 이동하기 전 위치로 돌아가기"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "심볼 정보(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "커서 위치의 이름에 대해 언어 서버가 알려 주는 내용"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "완성(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "입력 중인 단어에 대해 언어 서버가 제안하는 이름"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "매개변수 정보(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "커서가 있는 호출의 시그니처, 현재 매개변수를 강조해 표시"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "서식 지정(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "언어 서버 방식으로 텍스트 서식 지정, 블록을 표시했으면 그 줄들만"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "이름 바꾸기(~N~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "커서 위치의 이름을 쓰인 모든 곳에서, 모든 파일에 걸쳐 바꾸기"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "작업(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "언어 서버가 여기서 제안하는 작업: 문제 수정, 임포트 정리"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "문단(~R~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "KR"
 "Line ~n~umbers" = "줄 번호(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "텍스트 옆 여백에 줄 번호 표시"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "언어 서버(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "lsp.ini가 지정한 언어 서버에서 텍스트 열기"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "현재 줄 강조(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "KR"
 "Tab ~k~ey inserts tabs" = "Tab 키로 탭 삽입(~K~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "줄 번호"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "언어 서버"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "옵션 막대(~S~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "KR"
 "Macro file e~d~it..." = "매크로 파일 편집(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini 편집: Ctrl+J 0으로 쓰는 편집기 매크로"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "언어 서버 파일 편집(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini 편집: 편집기가 어떤 파일에 어떤 언어 서버를 쓸지"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "전역 메뉴 정의(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "KR"
 "Save as" = "다른 이름 저장"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "모두 저장"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "다음 문제"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "이전 문제"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "문제"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "정의로 이동"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "참조 찾기"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "뒤로"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "심볼 정보"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "완성"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "매개변수 정보"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "심볼 이름 바꾸기"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "코드 작업"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}번 줄의 {char} (U+{code:04X})는 {encoding}(으)로 쓸 수 없습니다"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "KR"
 "Save file {name}?" = "파일 {name}을(를) 저장하시겠습니까?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "이 작업에는 세로 블록이 필요합니다"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "여기서 완성할 것이 없습니다"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "커서가 언어 서버가 아는 호출 안에 있지 않습니다"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "매크로"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "KR"
 "The clipboard is empty" = "클립보드가 비어 있습니다"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "텍스트가 비어 있습니다"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "언어 서버가 보고한 문제가 없습니다"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "줄 정렬은 줄 블록에서 동작합니다"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "KR"
 "Encoding: a click reopens or saves the text in another" = "인코딩: 클릭하면 다른 인코딩으로 다시 열거나 저장"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "표식 {n}이(가) 놓이지 않았습니다"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "언어 서버 {name}을(를) 시작할 수 없습니다: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "텍스트에 {encoding}(으)로 쓸 수 없는 문자가 있어 다시 읽을 바이트가 없습니다."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "텍스트가 {encoding}(으)로 읽히지 않습니다."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "줄로 이동(~G~)..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "언어 서버 도구(~O~)"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "블록 들여쓰기(~I~)"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "KR"
 "~L~ower case" = "소문자(~L~)"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "저장(~V~)"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "일부 변경은 적용되지 않았습니다: 만들거나 이름을 바꾸거나 지울 파일"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "서식 지정으로 바뀐 것이 없습니다"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "이것은 이름을 바꿀 수 없습니다"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "새 이름(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "이름을 바꾼 것이 없습니다"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "언어 서버가 여기서 제안하는 작업이 없습니다"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "이 텍스트는 언어 서버에서 열려 있지 않습니다"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "언어 서버가 이 기능을 제공하지 않습니다"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "돌아갈 곳이 없습니다"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "정의를 찾을 수 없습니다"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "참조를 찾을 수 없습니다"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "참조"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "언어 서버가 이에 대해 알려 줄 내용이 없습니다"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "정의"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "언어 서버가 응답하지 못했습니다: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "시간이 너무 오래 걸렸습니다"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "프로그래밍 언어(~P~)"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "KR"
 "Extension File" = "확장자 파일"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "강조 파일"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "언어 서버 파일"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "매크로 파일"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "KR"
 "A new editor numbers its lines in a gutter" = "새 편집기에서 여백에 줄 번호 표시"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "새 편집기에서 긴 줄을 가장자리에서 바꿈 표시 (텍스트는 그대로)"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "새 편집기에서 lsp.ini가 지정한 언어 서버로 텍스트 열기"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "편집기가 UTF-8이 아닌 파일을 읽는 방식: utf-8은 바이트 유지, 또는 코드 페이지"
 # navigator/settings.py

@@ -22,7 +22,7 @@ kitu ndani yake.
 
 Kipengele kilichokuwa sehemu ya Navigator kabla hakijawa mojawapo ya
 [programu-jalizi za Navigator yenyewe](#programu-jalizi-za-navigator-yenyewe) hubaki mahali pake pa zamani:
-*Faili > Miradi*, *Faili > Usimbaji > Usimbaji fiche*, *Kihariri > Chaguo > Onyesho lililogawanywa*, *Diski > Ukubwa wa folda*, na vipengee vya *Vifaa > Kiungo* na
+*Faili > Miradi*, *Faili > Usimbaji > Usimbaji fiche*, *Kihariri > Chaguo > Onyesho lililogawanywa*, *Kihariri > Seva ya lugha*, *Diski > Ukubwa wa folda*, na vipengee vya *Vifaa > Kiungo* na
 *Vifaa > Ganda la mbali*.
 
 ## Programu-jalizi za Navigator yenyewe
@@ -39,6 +39,7 @@ kutoka [katalogi](#katalogi) au kwa `nav plugin install ID`. Ikishasakinishwa, m
 | `encryption` | *Faili > Usimbaji > Usimbaji fiche*, kwa GnuPG au age |
 | `dirsizes` | *Diski > Ukubwa wa folda*: kinachochukua nafasi ndani ya folda |
 | `preview` | *Kihariri > Chaguo > Onyesho lililogawanywa*: Onyesha maandishi ya Markdown au HTML yakiwa yametolewa kando yake |
+| `lsp` | *Kihariri > Seva ya lugha*: Fungua maandishi kwenye seva ya lugha ambayo lsp.ini inaitaja kwa ajili yake |
 | `projects` | *Faili > Miradi*: mti wa folda kando ya kihariri, faili zake katika vichupo |
 | `processes`, `services` | Orodha ya michakato na kifuatiliaji cha mfumo; huduma za mfumo |
 | `git`, `vcs` | Kumbukumbu, commit na matawi ya git; herufi za hali kwa git, Mercurial, Subversion na Jujutsu |

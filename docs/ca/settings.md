@@ -98,7 +98,6 @@ Opcions de l'editor:
 - *Bloca el fitxer*: l'editor reté un bloqueig sobre el seu fitxer que altres programes poden veure.
 - *Tab insereix tabulacions*: `Tab` insereix un caràcter de tabulació, no espais.
 - *Números de línia*: les línies es numeren a l'esquerra.
-- *Servidor de llenguatge*: un editor nou obre el seu text al [servidor de llenguatge](editor.md#servidors-de-llenguatge) que `lsp.ini` hi assigna. Desactivat per defecte, perquè inicia un programa.
 - *Franja d'opcions*: el marc inferior mostra les opcions de la finestra, i un clic en canvia una.
 
 Opcions del visualitzador: *Mode hex* obre els fitxers en hexadecimal, *Ajusta les línies* ajusta les línies llargues, i *Franja d'opcions* és com la de l'editor.

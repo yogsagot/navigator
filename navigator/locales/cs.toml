@@ -231,56 +231,6 @@ flag = "CZ"
 "Take the cursor back to marker 8" = "Vrátit kurzor na značku 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Vrátit kurzor na značku 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "~J~azykový server"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Da~l~ší problém"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Přejít na další věc, kterou jazykový server nahlásil"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Předch~o~zí problém"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Přejít na to, co jazykový server nahlásil před kurzorem"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pro~b~lémy..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Vše, co jazykový server nahlásil, k výběru, kam přejít"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Přejít na ~d~efinici"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Přejít tam, kde je definováno jméno pod kurzorem"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Najít ~r~eference..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Každé místo, kde se jméno pod kurzorem používá, k výběru, kam přejít"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~Z~pět"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Zpět tam, odkud se šlo na poslední definici nebo referenci"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~I~nformace o symbolu"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Co jazykový server říká o jménu pod kurzorem"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Doko~n~čit"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Jména, která jazykový server nabízí pro právě psaný text"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Informace o ~p~arametrech"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Signatura volání, ve kterém je kurzor, s vyznačeným aktuálním parametrem"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormátovat"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Uspořádat text tak, jak to dělá jazykový server; s označeným blokem jeho řádky"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Přej~m~enovat..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Přejmenovat jméno pod kurzorem všude, kde se používá, ve všech souborech"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~A~kce..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Co jazykový server nabízí udělat zde: opravit problém, uklidit importy"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Odst~a~vec"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "CZ"
 "Line ~n~umbers" = "Čís~l~a řádků"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Číslovat řádky v pruhu vedle textu"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "~J~azykový server"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Otevřít text na jazykovém serveru, který pro něj určuje lsp.ini"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Zvýraznit aktuální řád~e~k"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "CZ"
 "Tab ~k~ey inserts tabs" = "Tab ~v~kládá tabulátory"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Čísla řádků"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Jazykový server"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Pr~u~h možností"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "CZ"
 "Macro file e~d~it..." = "Soubor ~m~aker..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Upravit macros.ini: makra editoru, nabízená přes Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Soubor ~j~azykových serverů..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Upravit lsp.ini: který jazykový server editor používá pro který soubor"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobální menu..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "CZ"
 "Save as" = "Ulož.jako"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Ulož.vše"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Další problém"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Předchozí problém"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problémy"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Přejít na definici"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Najít reference"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Zpět"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Informace o symbolu"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Dokončit"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Informace o parametrech"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Přejmenovat symbol"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Akce kódu"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) na řádku {line} nelze zapsat v kódování {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "CZ"
 "Save file {name}?" = "Uložit soubor {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Tato operace potřebuje svislý blok"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Zde není co dokončit"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kurzor není ve volání, které jazykový server zná"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makra"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "CZ"
 "The clipboard is empty" = "Schránka je prázdná"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Text je prázdný"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Jazykový server nenahlásil žádné problémy"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Formát řádku pracuje s řádkovými bloky"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "CZ"
 "Encoding: a click reopens or saves the text in another" = "Kódování: kliknutím text znovu otevřete nebo uložíte v jiném"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Značka {n} není umístěna"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Jazykový server {name} se nepodařilo spustit: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Text obsahuje znaky, které {encoding} neumí zapsat, nemá tedy bajty k novému načtení."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Text nelze číst jako {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~J~ít na řádek..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Ná~s~troje jazykového serveru"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~O~dsadit blok"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "CZ"
 "~L~ower case" = "~M~alá písmena"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~U~ložit"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Některé změny nebyly provedeny: soubory k vytvoření, přejmenování nebo smazání"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formátování nic nezměnilo"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Toto nelze přejmenovat"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~ový název"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Nic nebylo přejmenováno"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Jazykový server zde nenabízí nic k provedení"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Tento text není otevřen na jazykovém serveru"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Jazykový server toto nenabízí"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Není kam se vrátit"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Definice nenalezena"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Reference nenalezeny"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Reference"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Jazykový server k tomu nemá co říct"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definice"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Jazykový server nedokázal odpovědět: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "trvalo to příliš dlouho"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogramovací jazyky"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "CZ"
 "Extension File" = "Přípony"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Zvýrazn."
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Jazykové servery"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Soubor maker"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "CZ"
 "A new editor numbers its lines in a gutter" = "Nový editor čísluje řádky v pruhu"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Nový editor zobrazuje dlouhé řádky zalomené u okraje, text beze změny"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Nový editor otevře svůj text na jazykovém serveru, který pro něj určuje lsp.ini"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Jak editor čte soubor, který není v UTF-8: utf-8 zachová jeho bajty, nebo kódová stránka"
 # navigator/settings.py

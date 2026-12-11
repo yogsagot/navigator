@@ -20,7 +20,7 @@ oʻng tugma menyusiga qoʻshgani shu menyuning *Plaginlar* ichki menyusida boʻl
 plagin unga nimadir qoʻyganda koʻrinadi.
 
 [Navigatorning oʻz plaginlaridan](#navigatorning-oʻz-plaginlari) biriga aylanishidan oldin Navigator qismi boʻlgan
-imkoniyat eski joyida qoladi: *Fayl > Loyihalar*, *Fayl > Kodlash > Shifrlash*, *Muharrir > Parametrlar > Yonma-yon oldindan koʻrish*, *Disk > Jild oʻlchamlari*, shuningdek
+imkoniyat eski joyida qoladi: *Fayl > Loyihalar*, *Fayl > Kodlash > Shifrlash*, *Muharrir > Parametrlar > Yonma-yon oldindan koʻrish*, *Muharrir > Til serveri*, *Disk > Jild oʻlchamlari*, shuningdek
 *Yordamchi dasturlar > Ulanish* va *Yordamchi dasturlar > Masofaviy shell* bandlari.
 
 ## Navigatorning oʻz plaginlari
@@ -37,6 +37,7 @@ mundarijasining oxirida *Plaginlar* ostida koʻrsatiladi.
 | `encryption` | GnuPG yoki age bilan *Fayl > Kodlash > Shifrlash* |
 | `dirsizes` | *Disk > Jild oʻlchamlari*: jild ichida joyni nima egallayotgani |
 | `preview` | *Muharrir > Parametrlar > Yonma-yon oldindan koʻrish*: Markdown yoki HTML matnini yonida ishlangan holda koʻrsatish |
+| `lsp` | *Muharrir > Til serveri*: Matnni lsp.ini u uchun ko'rsatgan til serverida ochish |
 | `projects` | *Fayl > Loyihalar*: muharrir yonida jild daraxti, uning fayllari varaqlarda |
 | `processes`, `services` | Jarayonlar roʻyxati va tizim monitori; tizim xizmatlari |
 | `git`, `vcs` | git jurnali, commitlari va tarmoqlari; git, Mercurial, Subversion va Jujutsu uchun holat harflari |

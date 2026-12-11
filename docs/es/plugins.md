@@ -20,7 +20,7 @@ que lo que añade a un menú del clic derecho está en el submenú *Complementos
 cuando algún complemento ha puesto algo en él.
 
 Una función que formaba parte de Navigator antes de convertirse en uno de [los complementos propios de
-Navigator](#los-complementos-propios-de-navigator) conserva su antiguo lugar: *Archivo > Proyectos*, *Archivo > Codificación > Cifrado*, *Editor > Opciones > Vista previa dividida*, *Disco >
+Navigator](#los-complementos-propios-de-navigator) conserva su antiguo lugar: *Archivo > Proyectos*, *Archivo > Codificación > Cifrado*, *Editor > Opciones > Vista previa dividida*, *Editor > Servidor de lenguaje*, *Disco >
 Tamaños de directorios* y las entradas de *Utilidades > Conexión* y *Utilidades > Shell remoto*.
 
 ## Los complementos propios de Navigator
@@ -37,6 +37,7 @@ instale uno desde [el catálogo](#el-catálogo) o con `nav plugin install ID`. U
 | `encryption` | *Archivo > Codificación > Cifrado*, con GnuPG o age |
 | `dirsizes` | *Disco > Tamaños de directorios*: lo que ocupa el espacio bajo un directorio |
 | `preview` | *Editor > Opciones > Vista previa dividida*: Mostrar un texto Markdown o HTML representado junto a sí mismo |
+| `lsp` | *Editor > Servidor de lenguaje*: Abrir el texto en el servidor de lenguaje que lsp.ini indica para él |
 | `projects` | *Archivo > Proyectos*: el árbol de una carpeta junto al editor, sus archivos en pestañas |
 | `processes`, `services` | La lista de procesos y el monitor del sistema; los servicios del sistema |
 | `git`, `vcs` | El registro, los commits y las ramas de git; letras de estado para git, Mercurial, Subversion y Jujutsu |

@@ -120,8 +120,6 @@ Opsionet e redaktuesit:
 - *Kyç skedarin*: redaktuesi mban një kyç mbi skedarin e vet që e shohin edhe programet e tjera.
 - *Tasti Tab fut tabulime*: `Tab` fut një shenjë tab, jo hapësira.
 - *Numrat e rreshtave*: rreshtat numërtohen në të majtë.
-- *Serveri i gjuhës*: një redaktues i ri e hap tekstin e vet te [serveri i gjuhës](editor.md#serverët-e-gjuhës) që
-  `lsp.ini` ia cakton. I çaktivizuar si parazgjedhje, sepse nis një program.
 - *Shiriti i opsioneve*: korniza e poshtme shfaq opsionet e dritares, dhe një klik e ndërron njërin.
 
 Opsionet e shikuesit: *Mënyra hex* i hap skedarët në hex, *Mbështill rreshtat* i mbështjell rreshtat e gjatë, dhe

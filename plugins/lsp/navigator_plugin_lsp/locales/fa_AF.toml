@@ -1,0 +1,132 @@
+[meta]
+name = "دری"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "سرور زبان"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "فایل سرورهای زبان"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "باز کردن متن روی سرور زبانی که lsp.ini برای آن نام می‌برد"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "ابزارهای ~س~رور زبان"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "رفتن به ~ت~عریف"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~ی~افتن ارجاع‌ها..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "با~ز~گشت"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~ا~طلاعات نماد"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "تغییر ~ن~ام..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "کن~ش~‌ها..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "قا~ل~ب‌بندی"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "ت~ک~میل"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "اطلاعات ~پ~ارامترها"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "مشکل ~ب~عدی"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "مشکل ~ق~بلی"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "~م~شکلات..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "سرور ~ز~بان"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "سرور ~ز~بان"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "ویرایش lsp.ini: ویرایشگر برای کدام فایل از کدام سرور زبان استفاده می‌کند"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "رفتن به مورد بعدی که سرور زبان گزارش کرد"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "رفتن به موردی که سرور زبان پیش از مکان‌نما گزارش کرد"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "هر آنچه سرور زبان گزارش کرد، برای انتخاب یکی و رفتن به آن"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "رفتن به جایی که نام زیر مکان‌نما تعریف شده است"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "همه جاهایی که نام زیر مکان‌نما به کار رفته است، برای انتخاب یکی و رفتن به آن"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "بازگشت به جایی که از آن به آخرین تعریف یا ارجاع رفته شد"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "آنچه سرور زبان درباره نام زیر مکان‌نما می‌گوید"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "نام‌هایی که سرور زبان برای آنچه در حال تایپ است پیشنهاد می‌کند"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "امضای فراخوانی‌ای که مکان‌نما در آن است، با پارامتر کنونی‌اش متمایز"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "چیدن متن به شیوه سرور زبان؛ اگر بلوکی نشانه‌گذاری شده باشد، خط‌های آن"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "تغییر نامِ نام زیر مکان‌نما در هر جا که به کار رفته، در همه فایل‌ها"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "آنچه سرور زبان پیشنهاد می‌کند اینجا انجام دهد: رفع یک مشکل، مرتب کردن واردسازی‌ها"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "ویرایش فایل سرورهای ~ز~بان..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "مشکل بعدی"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "مشکل قبلی"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "مشکلات"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "رفتن به تعریف"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "یافتن ارجاع‌ها"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "بازگشت"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "اطلاعات نماد"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "تکمیل"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "اطلاعات پارامترها"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "قالب"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "تغییر نام نماد"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "کنش‌های کد"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "اینجا چیزی برای تکمیل نیست"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "مکان‌نما در فراخوانی‌ای نیست که سرور زبان آن را بشناسد"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "سرور زبان {name} راه‌اندازی نشد: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "سرور زبان هیچ مشکلی گزارش نکرده است"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "برخی از تغییرات انجام نشد: فایل‌هایی برای ساختن، تغییر نام یا حذف"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "قالب‌بندی چیزی را تغییر نداد"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "نام این را نمی‌توان تغییر داد"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "نام ~ت~ازه"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "نام هیچ چیزی تغییر نکرد"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "سرور زبان اینجا کاری برای انجام پیشنهاد نمی‌کند"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "این متن روی هیچ سرور زبانی باز نیست"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "سرور زبان این را ارائه نمی‌کند"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "جایی برای بازگشت نیست"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "تعریفی یافت نشد"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "ارجاعی یافت نشد"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "ارجاع‌ها"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "سرور زبان درباره این چیزی برای گفتن ندارد"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "تعریف‌ها"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "سرور زبان نتوانست پاسخ دهد: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "بیش از حد طول کشید"

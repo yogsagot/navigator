@@ -98,7 +98,6 @@ Voľby editora:
 - *Zamknúť súbor*: editor drží na svojom súbore zámok, ktorý vidia aj iné programy.
 - *Kláves Tab vkladá tab*: `Tab` vkladá znak tabulátora, nie medzery.
 - *Čísla riadkov*: riadky sú očíslované vľavo.
-- *Jazykový server*: nový editor otvorí svoj text na [jazykovom serveri](editor.md#jazykové-servery), ktorý preň uvádza `lsp.ini`. Predvolene vypnuté, pretože spúšťa program.
 - *Lišta možností*: spodný rámec zobrazuje voľby okna a kliknutie jednu prepne.
 
 Voľby prehliadača: *Šestnástkový* otvára súbory v hexadecimálnom zobrazení, *Zalamovať riadky* zalamuje dlhé riadky a *Lišta možností* je ako v editore.

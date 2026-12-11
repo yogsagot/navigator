@@ -231,56 +231,6 @@ flag = "HU"
 "Take the cursor back to marker 8" = "A kurzor visszavitele a 8. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "A kurzor visszavitele a 9. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "~N~yelvi kiszolgáló"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Köve~t~kező probléma"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Ugrás a nyelvi kiszolgáló következő jelzésére"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "~E~lőző probléma"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Ugrás a nyelvi kiszolgáló kurzor előtti jelzésére"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Prob~l~émák..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "A nyelvi kiszolgáló minden jelzése, választás, hova ugorjon"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Ugrás a ~d~efinícióra"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Ugrás oda, ahol a kurzornál álló név definiálva van"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "~H~ivatkozások keresése..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Minden hely, ahol a kurzornál álló név szerepel, választás, hova ugorjon"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~V~issza"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Vissza oda, ahonnan az utolsó definícióra vagy hivatkozásra ugrott"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~S~zimbólum adatai"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Amit a nyelvi kiszolgáló a kurzornál álló névről mond"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~K~iegészítés"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "A nyelvi kiszolgáló által a gépelt szóhoz kínált nevek"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~araméter-információ"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Annak a hívásnak az aláírása, amelyben a kurzor áll, kiemelve az aktuális paraméterét"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormázás"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "A szöveg elrendezése úgy, ahogy a nyelvi kiszolgáló teszi; jelölt blokk esetén annak sorai"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Át~n~evezés..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "A kurzornál álló név átnevezése mindenhol, ahol szerepel, minden fájlban"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~M~űveletek..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Amit a nyelvi kiszolgáló itt felajánl: egy probléma javítása, az importok rendezése"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Beke~z~dés"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "HU"
 "Line ~n~umbers" = "~S~orszámok"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "A sorok számozása a szöveg melletti sávban"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "N~y~elvi kiszolgáló"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "A szöveg megnyitása azon a nyelvi kiszolgálón, amelyet az lsp.ini megad hozzá"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Aktuál~i~s sor kiemelése"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "HU"
 "Tab ~k~ey inserts tabs" = "A Tab tabulátort sz~ú~r be"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Sorszámok"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Nyelvi kiszolgáló"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Beállítás~s~áv"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "HU"
 "Macro file e~d~it..." = "~M~akrófájl szerkesztése..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "A macros.ini szerkesztése: a szerkesztő makrói, amelyeket a Ctrl+J 0 kínál"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "N~y~elvi kiszolgálófájl szerkesztése..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Az lsp.ini szerkesztése: melyik nyelvi kiszolgálót használja a szerkesztő melyik fájlhoz"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobális menü megadása..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "HU"
 "Save as" = "Ment.m"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Ment.mind"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Következő probléma"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Előző probléma"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problémák"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Ugrás a definícióra"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Hivatkozások keresése"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Vissza"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Szimbólum adatai"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Kiegészítés"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Paraméter-információ"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Szimbólum átnevezése"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kódműveletek"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "A(z) {char} (U+{code:04X}) a(z) {line}. sorban nem írható {encoding} kódolással"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "HU"
 "Save file {name}?" = "Menti a(z) {name} fájlt?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Ehhez a művelethez függőleges blokkok kellenek"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Itt nincs mit kiegészíteni"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "A kurzor nem olyan hívásban áll, amelyet a nyelvi kiszolgáló ismer"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makrók"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "HU"
 "The clipboard is empty" = "A vágólap üres"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "A szöveg üres"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "A nyelvi kiszolgáló nem jelzett problémát"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "A sorformázás sorblokkokon működik"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "HU"
 "Encoding: a click reopens or saves the text in another" = "Kódolás: egy kattintás újra megnyitja vagy menti a szöveget egy másikkal"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "A(z) {n}. jelző nincs elhelyezve"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "A(z) {name} nyelvi kiszolgáló nem indítható: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "A szövegben olyan karakterek vannak, amelyeket a(z) {encoding} nem tud írni, így nincsenek újraolvasható bájtjai."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "A szöveg nem olvasható {encoding} kódolásként."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~U~grás sorra..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~N~yelvi kiszolgáló eszközei"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Blokk ~b~ehúzása"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "HU"
 "~L~ower case" = "~K~isbetűk"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~M~entés"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Néhány változtatás nem történt meg: létrehozandó, átnevezendő vagy törlendő fájlok"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "A formázás nem változtatott semmit"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Ez nem nevezhető át"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Ú~j~ név"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Semmi sem lett átnevezve"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "A nyelvi kiszolgáló itt nem kínál semmit"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Ez a szöveg nincs megnyitva nyelvi kiszolgálón"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "A nyelvi kiszolgáló ezt nem kínálja"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nincs hova visszamenni"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Nem található definíció"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Nem található hivatkozás"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Hivatkozások"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "A nyelvi kiszolgálónak nincs mit mondania erről"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definíciók"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "A nyelvi kiszolgáló nem tudott válaszolni: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "túl sokáig tartott"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogramnyelvek"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "HU"
 "Extension File" = "Kiterjesztésfájl"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Kiemelésfájl"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Nyelvi kiszolgálók fájlja"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrófájl"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "HU"
 "A new editor numbers its lines in a gutter" = "Egy új szerkesztő sávban számozza a sorait"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Egy új szerkesztő a hosszú sorokat a szélén tördelve mutatja, a szöveg változatlan"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Egy új szerkesztő megnyitja a szövegét azon a nyelvi kiszolgálón, amelyet az lsp.ini megad hozzá"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Hogyan olvassa a szerkesztő a nem UTF-8 fájlt: az utf-8 megtartja a bájtjait, vagy egy kódlap"
 # navigator/settings.py

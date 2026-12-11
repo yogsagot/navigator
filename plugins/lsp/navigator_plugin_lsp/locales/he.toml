@@ -1,0 +1,132 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "שרת שפה"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "קובץ שרתי שפה"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "פתח את הטקסט בשרת השפה ש-lsp.ini מציין עבורו"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~כ~לי שרת שפה"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "עבור ל~ה~גדרה"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~מ~צא הפניות..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~ח~זרה"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "מידע על ה~ס~מל"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "שי~נ~וי שם..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "פעו~ל~ות..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~ע~יצוב"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "ה~ש~למה"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "מידע על ~פ~רמטרים"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "הבעיה ה~ב~אה"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "הבעיה ה~ק~ודמת"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "בע~י~ות..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "~ש~רת שפה"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "ש~ר~ת שפה"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "ערוך את lsp.ini: באיזה שרת שפה העורך משתמש לאיזה קובץ"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "עבור לדבר הבא ששרת השפה דיווח עליו"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "עבור לדבר ששרת השפה דיווח עליו לפני הסמן"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "כל מה ששרת השפה דיווח עליו, כדי לבחור אחד ולעבור אליו"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "עבור למקום שבו מוגדר השם שבסמן"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "כל מקום שבו נעשה שימוש בשם שבסמן, כדי לבחור אחד ולעבור אליו"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "חזרה למקום שממנו עברת להגדרה או להפניה האחרונה"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "מה ששרת השפה אומר על השם שבסמן"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "השמות ששרת השפה מציע עבור מה שמוקלד"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "החתימה של הקריאה שבה נמצא הסמן, והפרמטר הנוכחי שלה מודגש"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "פריסת הטקסט כפי ששרת השפה עושה זאת; כשבלוק מסומן, השורות שלו"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "שינוי השם שבסמן בכל מקום שבו הוא משמש, בכל קובץ"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "מה ששרת השפה מציע לעשות כאן: לתקן בעיה, לסדר את הייבואים"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "עריכת קובץ שרתי ש~פ~ה..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "הבעיה הבאה"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "הבעיה הקודמת"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "בעיות"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "עבור להגדרה"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "מצא הפניות"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "חזרה"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "מידע על הסמל"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "השלמה"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "מידע על פרמטרים"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "תבנית"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "שינוי שם סמל"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "פעולות קוד"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "אין כאן מה להשלים"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "הסמן אינו בתוך קריאה ששרת השפה מכיר"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "לא ניתן להפעיל את שרת השפה {name}: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "שרת השפה לא דיווח על בעיות"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "חלק מהשינויים לא בוצעו: קבצים ליצירה, לשינוי שם או למחיקה"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "העיצוב לא שינה דבר"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "לא ניתן לשנות את השם הזה"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "שם ~ח~דש"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "שום שם לא שונה"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "שרת השפה לא מציע כאן שום פעולה"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "טקסט זה אינו פתוח בשרת שפה"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "שרת השפה אינו מציע זאת"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "אין לאן לחזור"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "לא נמצאה הגדרה"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "לא נמצאו הפניות"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "הפניות"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "לשרת השפה אין מה לומר על זה"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "הגדרות"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "שרת השפה לא הצליח לענות: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "זה לקח יותר מדי זמן"

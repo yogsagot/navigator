@@ -1,0 +1,132 @@
+[meta]
+name = "繁體中文"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "語言伺服器"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "語言伺服器檔案"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "在 lsp.ini 為其指定的語言伺服器上開啟文字"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "語言伺服器工具(~O~)"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "前往定義(~D~)"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "尋找參考(~R~)..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "返回(~B~)"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "符號資訊(~I~)"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "重新命名(~N~)..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "程式碼動作(~A~)..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "格式化(~F~)"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "自動完成(~C~)"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "參數資訊(~M~)"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "下一個問題(~X~)"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "上一個問題(~P~)"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "問題清單(~E~)..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "語言伺服器(~V~)"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "語言伺服器(~G~)"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "編輯 lsp.ini：編輯器對哪個檔案使用哪個語言伺服器"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "前往語言伺服器回報的下一處"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "前往語言伺服器在游標之前回報的那一處"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "語言伺服器回報的全部內容，從中選一處前往"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "前往游標處名稱的定義位置"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "游標處名稱被使用的每一處，從中選一處前往"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "回到上次前往定義或參考之前的位置"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "語言伺服器對游標處名稱的說明"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "語言伺服器為正在輸入的內容提供的名稱"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "游標所在呼叫的簽章，目前的參數另行標示"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "依語言伺服器的方式排版文字；若標記了區塊，則只排版區塊中的行"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "在所有檔案中，將游標處的名稱在其被使用的每一處重新命名"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "語言伺服器在此處可執行的動作：修正問題、整理匯入"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "編輯語言伺服器檔案(~U~)..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "下一個問題"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "上一個問題"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "問題"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "前往定義"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "尋找參考"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "返回"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "符號資訊"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "自動完成"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "參數資訊"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "格式"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "重新命名符號"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "程式碼動作"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "此處沒有可自動完成的內容"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "游標不在語言伺服器所知的呼叫中"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "無法啟動語言伺服器 {name}：{why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "語言伺服器未回報任何問題"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "部分變更未執行：需要建立、重新命名或刪除的檔案"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "格式化未做任何變更"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "此處無法重新命名"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "新名稱(~N~)"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "未重新命名任何內容"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "語言伺服器在此處沒有可執行的動作"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "此文字未在語言伺服器上開啟"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "語言伺服器不提供此功能"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "沒有可返回的位置"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "找不到定義"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "找不到參考"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "參考"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "語言伺服器對此沒有可說明的內容"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "定義"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "語言伺服器無法回答：{why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "耗時過長"

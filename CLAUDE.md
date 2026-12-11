@@ -58,9 +58,6 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   tags (`navigator/lib/system/mediainfo.py`); without it those lines are left out
 - squashfs-tools' `unsquashfs`, when installed, reads a `.squashfs`/`.sqfs` image and an AppImage's (Ctrl+PgDn) as an
   archive; deb, rpm, cpio and single `.gz/.bz2/.xz/.zst` files need nothing (`navigator-drives`)
-- A language server (`pylsp`, `clangd`, `rust-analyzer`...), when installed and named in `lsp.ini`, is what the
-  editor's Editor > Options > *Language server* talks to over stdio (`navigator/lib/editor/lsp/`, off by default;
-  `navigator-editor`, *Language servers*)
 - Three optional extras, each greyed out with what to install when missing: `navigator-fm[sftp]` (paramiko,
   needing the compiled `cryptography`), `navigator-fm[keyring]` (*Save in
   keyring*) and `navigator-fm[images]` (Pillow, compiled: F3 and Ctrl+Q show pictures on a kitty or sixel terminal;
@@ -94,7 +91,11 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   and `processes` (Process list and System monitor) -- both Navigator's own until 2026-12-10, the Options > Settings >
   Tools page gone with them --, `projects` (File > Projects, in its old place; Navigator's own until 2026-12-10: an
   editor window with `keeps_files` gets go-to-definition's file in its own tab, and *Clear histories* fires
-  `history.cleared`), `preview` (the editor's Editor > Options > Split preview, a pane over the editor extension
+  `history.cleared`), `lsp` (the editor's language servers over stdio -- `pylsp`, `clangd`, `rust-analyzer`...
+  named in `lsp.ini`, which keeps its name and place through `Host.register_config_file`: problems as marks, F12,
+  completion, rename, code actions; an editor extension and commands `FileEditor` runs; Navigator's own until
+  2026-12-11, its menus in place, its commands' names kept, `[plugin_lsp] enabled` the old `[editor]
+  language_servers`), `preview` (the editor's Editor > Options > Split preview, a pane over the editor extension
   API; Navigator's own until 2026-12-11, its menu item and command name kept), `dirsizes` (Disk > Directory
   sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place), `encryption` (File >
   Encoding > Encryption over gpg/age; Navigator's own until 2026-12-10, through the Manager's public operation

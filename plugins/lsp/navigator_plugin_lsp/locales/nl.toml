@@ -1,0 +1,132 @@
+[meta]
+name = "Nederlands"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Taalserver"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Taalserverbestand"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "De tekst openen op de taalserver die lsp.ini ervoor noemt"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "Taalserver-hulp~m~iddelen"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Naar ~d~efinitie"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~V~erwijzingen zoeken..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~T~erug"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~S~ymboolinfo"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "~H~ernoemen..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "A~c~ties..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~O~pmaken"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "~A~anvullen"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Para~m~eterinfo"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "Vo~l~gend probleem"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Vor~i~g probleem"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "~P~roblemen..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Taal~s~erver"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Taa~l~server"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini bewerken: welke taalserver de editor voor welk bestand gebruikt"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Naar het volgende gaan dat de taalserver meldde"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Naar wat de taalserver vóór de cursor meldde gaan"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Alles wat de taalserver meldde, om er één te kiezen om naartoe te gaan"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Naar waar de naam bij de cursor gedefinieerd is gaan"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Elke plek waar de naam bij de cursor gebruikt wordt, om er één te kiezen om naartoe te gaan"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Terug naar de plek vanwaar de laatste definitie of verwijzing werd opgezocht"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Wat de taalserver over de naam bij de cursor zegt"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "De namen die de taalserver aanbiedt voor wat er getypt wordt"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "De signatuur van de aanroep waarin de cursor staat, met de huidige parameter uitgelicht"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "De tekst opmaken zoals de taalserver dat doet; met een gemarkeerd blok, de regels daarvan"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "De naam bij de cursor hernoemen overal waar hij gebruikt wordt, in elk bestand"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Wat de taalserver hier aanbiedt te doen: een probleem oplossen, de imports opruimen"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "~T~aalserverbestand bewerken..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Volgend probleem"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Vorig probleem"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Problemen"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Naar definitie"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Verwijzingen zoeken"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Terug"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Symboolinfo"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Aanvullen"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parameterinfo"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Format"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Symbool hernoemen"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Codeacties"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Hier valt niets aan te vullen"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "De cursor staat niet in een aanroep die de taalserver kent"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "De taalserver {name} kon niet worden gestart: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "De taalserver heeft geen problemen gemeld"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Sommige wijzigingen zijn niet gemaakt: bestanden om aan te maken, te hernoemen of te verwijderen"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Opmaken heeft niets veranderd"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Dit kan niet hernoemd worden"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~N~ieuwe naam"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Er is niets hernoemd"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "De taalserver biedt hier niets te doen aan"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Deze tekst is niet geopend op een taalserver"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "De taalserver biedt dit niet aan"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Niets om naar terug te gaan"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Geen definitie gevonden"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Geen verwijzingen gevonden"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Verwijzingen"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "De taalserver heeft hier niets over te zeggen"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definities"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "De taalserver kon niet antwoorden: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "het duurde te lang"

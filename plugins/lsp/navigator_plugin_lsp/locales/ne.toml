@@ -1,0 +1,132 @@
+[meta]
+name = "नेपाली"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "भाषा सर्भर"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "भाषा सर्भर फाइल"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "lsp.ini ले तोकेको भाषा सर्भरमा पाठ खोल्नुहोस्"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "भाषा सर्भर उपकरणहरू(~O~)"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "परिभाषामा जानुहोस्(~D~)"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "सन्दर्भहरू खोज्नुहोस्(~R~)..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "पछाडि जानुहोस्(~B~)"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "प्रतीक जानकारी(~I~)"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "नाम फेर्नुहोस्(~N~)..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "कार्यहरू(~A~)..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "ढाँचा मिलाउनुहोस्(~F~)"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "पूरा गर्नुहोस्(~C~)"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "प्यारामिटर जानकारी(~M~)"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "अर्को समस्या(~X~)"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "अघिल्लो समस्या(~P~)"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "समस्याहरू(~E~)..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "भाषा सर्भर(~V~)"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "भाषा सर्भर(~G~)"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini सम्पादन: सम्पादकले कुन फाइलका लागि कुन भाषा सर्भर प्रयोग गर्छ"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "भाषा सर्भरले रिपोर्ट गरेको अर्को कुरामा जानुहोस्"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "भाषा सर्भरले कर्सरभन्दा अघि रिपोर्ट गरेको कुरामा जानुहोस्"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "भाषा सर्भरले रिपोर्ट गरेका सबै कुरा, जानका लागि एउटा छान्न"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "कर्सरमा रहेको नाम परिभाषित भएको ठाउँमा जानुहोस्"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "कर्सरमा रहेको नाम प्रयोग भएका हरेक ठाउँ, जानका लागि एउटा छान्न"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "पछिल्लो पटक परिभाषा वा सन्दर्भमा जाँदा छोडेको ठाउँमा फर्कनुहोस्"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "कर्सरमा रहेको नामबारे भाषा सर्भरले के भन्छ"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "टाइप गरिँदै गरेको कुराका लागि भाषा सर्भरले दिने नामहरू"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "कर्सर भएको कलको हस्ताक्षर, यसको हालको प्यारामिटर छुट्याइएको"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "भाषा सर्भरले जस्तै पाठ मिलाउनुहोस्; ब्लक चिन्ह लगाइएको भए, त्यसका लाइनहरू"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "कर्सरमा रहेको नाम प्रयोग भएका सबै ठाउँमा, हरेक फाइलमा फेर्नुहोस्"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "भाषा सर्भरले यहाँ के गर्न प्रस्ताव गर्छ: समस्या सच्याउने, इम्पोर्टहरू मिलाउने"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "भाषा सर्भर फाइल(~U~)..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "अर्को समस्या"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "अघिल्लो समस्या"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "समस्याहरू"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "परिभाषामा जानुहोस्"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "सन्दर्भहरू खोज्नुहोस्"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "पछाडि जानुहोस्"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "प्रतीक जानकारी"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "पूरा गर्नुहोस्"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "प्यारामिटर जानकारी"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "ढाँचा"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "प्रतीकको नाम फेर्नुहोस्"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "कोड कार्यहरू"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "यहाँ पूरा गर्ने केही छैन"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "कर्सर भाषा सर्भरले चिनेको कलभित्र छैन"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "भाषा सर्भर {name} सुरु गर्न सकिएन: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "भाषा सर्भरले कुनै समस्या रिपोर्ट गरेको छैन"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "केही परिवर्तनहरू गरिएनन्: बनाउनुपर्ने, नाम फेर्नुपर्ने वा मेटाउनुपर्ने फाइलहरू"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "ढाँचा मिलाउँदा केही परिवर्तन भएन"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "यसको नाम फेर्न मिल्दैन"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "नयाँ नाम(~N~)"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "कुनै नाम फेरिएन"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "भाषा सर्भरले यहाँ गर्न केही प्रस्ताव गर्दैन"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "यो पाठ कुनै भाषा सर्भरमा खोलिएको छैन"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "भाषा सर्भरले यो सुविधा दिँदैन"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "फर्कने ठाउँ छैन"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "कुनै परिभाषा फेला परेन"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "कुनै सन्दर्भ फेला परेन"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "सन्दर्भहरू"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "यसबारे भाषा सर्भरसँग भन्नु केही छैन"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "परिभाषाहरू"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "भाषा सर्भरले जवाफ दिन सकेन: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "धेरै समय लाग्यो"

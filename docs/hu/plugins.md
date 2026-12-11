@@ -20,7 +20,7 @@ Bővítmények`), ahogy az is, amit egy jobbklikkes menühöz ad, annak a menün
 Mindegyik csak akkor jelenik meg, ha valamelyik bővítmény tett bele valamit.
 
 Az a funkció, amely a Navigator része volt, mielőtt [a Navigator saját bővítményeinek](#a-navigator-saját-bővítményei)
-egyike lett, megtartja régi helyét: *Fájl > Projektek*, *Fájl > Kódolás > Titkosítás*, *Szerkesztés > Beállítások > Osztott előnézet*, *Lemez > Könyvtárméretek*,
+egyike lett, megtartja régi helyét: *Fájl > Projektek*, *Fájl > Kódolás > Titkosítás*, *Szerkesztés > Beállítások > Osztott előnézet*, *Szerkesztés > Nyelvi kiszolgáló*, *Lemez > Könyvtárméretek*,
 valamint az *Eszközök > Kapcsolat* és az *Eszközök > Távoli héj* bejegyzései.
 
 ## A Navigator saját bővítményei
@@ -37,6 +37,7 @@ tartalomjegyzékének végén, a *Bővítmények* alatt szerepel.
 | `encryption` | *Fájl > Kódolás > Titkosítás*, GnuPG-vel vagy age-dzsel |
 | `dirsizes` | *Lemez > Könyvtárméretek*: mi foglalja a helyet egy könyvtár alatt |
 | `preview` | *Szerkesztés > Beállítások > Osztott előnézet*: Markdown- vagy HTML-szöveg megjelenítve önmaga mellett |
+| `lsp` | *Szerkesztés > Nyelvi kiszolgáló*: A szöveg megnyitása azon a nyelvi kiszolgálón, amelyet az lsp.ini megad hozzá |
 | `projects` | *Fájl > Projektek*: egy mappa fája a szerkesztő mellett, fájljai füleken |
 | `processes`, `services` | A folyamatlistát és a rendszerfigyelőt; a rendszer szolgáltatásait |
 | `git`, `vcs` | A git naplóját, commitjait és ágait; állapotbetűket a git, a Mercurial, a Subversion és a Jujutsu számára |

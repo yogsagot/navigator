@@ -231,56 +231,6 @@ flag = "AL"
 "Take the cursor back to marker 8" = "Ktheje kursorin te shenja 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Ktheje kursorin te shenja 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "S~e~rveri i gjuhës"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Problemi ~p~asues"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Shko te gjëja tjetër që raportoi serveri i gjuhës"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Problemi i ~m~ëparshëm"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Shko te gjëja që serveri i gjuhës raportoi para kursorit"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pro~b~lemet..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Gjithçka që raportoi serveri i gjuhës, për të zgjedhur ku të shkosh"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "~S~hko te përkufizimi"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Shko te vendi ku përkufizohet emri te kursori"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Gjej ~r~eferencat..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Çdo vend ku përdoret emri te kursori, për të zgjedhur ku të shkosh"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~K~thehu"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Kthehu aty prej nga u shkua te përkufizimi ose referenca e fundit"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~I~nformacion për simbolin"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Çfarë thotë serveri i gjuhës për emrin te kursori"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "P~l~otëso"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Emrat që serveri i gjuhës ofron për atë që po shkruhet"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Informacion për p~a~rametrat"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Nënshkrimi i thirrjes ku ndodhet kursori, me parametrin aktual të veçuar"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormato"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Shtro tekstin siç e bën serveri i gjuhës; me një bllok të shënuar, rreshtat e tij"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Ri~e~mërto..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Riemërto emrin te kursori kudo që përdoret, në çdo skedar"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~V~eprimet..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Çfarë ofron serveri i gjuhës të bëjë këtu: të ndreqë një problem, të rregullojë importet"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Paragraf~i~"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "AL"
 "Line ~n~umbers" = "~N~umrat e rreshtave"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Numëro rreshtat në një shirit pranë tekstit"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Serveri i ~g~juhës"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Hap tekstin në serverin e gjuhës që lsp.ini cakton për të"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Thekso ~r~reshtin aktual"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "AL"
 "Tab ~k~ey inserts tabs" = "Tasti Tab ~f~ut tabulime"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Numrat e rreshtave"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Serveri i gjuhës"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~S~hiriti i opsioneve"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "AL"
 "Macro file e~d~it..." = "Redakto skedarin e ~m~akrove..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Redakto macros.ini: makrot e redaktuesit, të ofruara nga Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Redakto skedarin e ser~v~erëve të gjuhës..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Redakto lsp.ini: cilin server gjuhe përdor redaktuesi për cilin skedar"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Përcaktimi i menysë ~g~lobale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "AL"
 "Save as" = "Ruaj si"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Ruaj të gjitha"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Problemi pasues"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Problemi i mëparshëm"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problemet"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Shko te përkufizimi"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Gjej referencat"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Kthehu"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Informacion për simbolin"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Plotëso"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Informacion për parametrat"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Riemërto simbolin"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Veprimet e kodit"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) në rreshtin {line} nuk mund të shkruhet në {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "AL"
 "Save file {name}?" = "Të ruhet skedari {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Ky veprim kërkon blloqe vertikale"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Asgjë për të plotësuar këtu"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kursori nuk është në një thirrje që serveri i gjuhës e njeh"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makrot"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "AL"
 "The clipboard is empty" = "Kujtesa është bosh"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Teksti është bosh"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Serveri i gjuhës nuk ka raportuar asnjë problem"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Formati i rreshtit punon me blloqe rreshtash"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "AL"
 "Encoding: a click reopens or saves the text in another" = "Kodimi: një klikim rihap ose ruan tekstin në një tjetër"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Shenja {n} nuk është vendosur"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Serveri i gjuhës {name} nuk mund të niset: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Teksti ka shenja që {encoding} nuk mund t'i shkruajë, ndaj nuk ka bajte për t'u rilexuar."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Teksti nuk lexohet si {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "Shko te ~r~reshti..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Mjetet e ~s~erverit të gjuhës"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~D~hëmbëzo bllokun"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "AL"
 "~L~ower case" = "Të ~v~ogla"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~R~uaj"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Disa ndryshime nuk u bënë: skedarë për t'u krijuar, riemërtuar ose fshirë"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formatimi nuk ndryshoi asgjë"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Ky nuk mund të riemërtohet"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Emri i ~r~i"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Asgjë nuk u riemërtua"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Serveri i gjuhës nuk ofron asgjë për të bërë këtu"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Ky tekst nuk është i hapur në një server të gjuhës"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Serveri i gjuhës nuk e ofron këtë"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nuk ka ku të kthehesh"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Nuk u gjet asnjë përkufizim"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Nuk u gjet asnjë referencë"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Referencat"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Serveri i gjuhës nuk ka asgjë për të thënë për këtë"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Përkufizimet"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Serveri i gjuhës nuk mundi të përgjigjet: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "zgjati shumë"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "Gjuhë ~p~rogramimi"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "AL"
 "Extension File" = "Skedari i prapashtesave"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Skedari i theksimit"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Skedari i serverëve të gjuhës"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Skedari i makrove"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "AL"
 "A new editor numbers its lines in a gutter" = "Një redaktues i ri numëron rreshtat në një shirit"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Një redaktues i ri shfaq rreshtat e gjatë të mbështjellë në skaj, pa e ndryshuar tekstin"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Një redaktues i ri e hap tekstin e tij në serverin e gjuhës që lsp.ini cakton për të"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Si lexon redaktuesi një skedar që nuk është UTF-8: utf-8 mban bajtet e tij, ose një faqe kodi"
 # navigator/settings.py

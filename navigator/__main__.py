@@ -447,8 +447,6 @@ class Navigator(Application):
             ("closing the archives", self._close_archives),
             # And root's helper, if *As root* left one open.
             ("closing root access", self._close_elevation),
-            # The editor's language servers (not DN's): shutdown, then exit.
-            ("stopping the language servers", self._stop_language_servers),
         ):
             try:
                 result = step()
@@ -457,11 +455,6 @@ class Navigator(Application):
             except Exception as error:
                 self.shutdown_failures += 1
                 errorlog.append(error, name)
-
-    async def _stop_language_servers(self) -> None:
-        from navigator.lib.editor.lsp import servers
-
-        await servers.shutdown()
 
     def _stop_watchdog(self) -> None:
         if self._watchdog is not None:

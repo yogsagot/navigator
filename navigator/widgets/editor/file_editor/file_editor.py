@@ -44,20 +44,6 @@ from navml.widgets.dialog.static_text import StaticText
 from navml.widgets.menu.context_menu import ContextMenuHost
 
 from navigator.widgets.editor.commands import (
-    CodeActions,
-    FormatText,
-    RenameSymbol,
-    Complete,
-    ParameterInfo,
-    FindReferences,
-    GoBack,
-    GotoDefinition,
-    SymbolInfo,
-    NextProblem,
-    PreviousProblem,
-    ShowProblems,
-    GotoProblem,
-    SwitchLanguageServer,
     ReopenWithEncoding,
     SaveWithEncoding,
     SetLineEnding,
@@ -327,29 +313,6 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         # What Ctrl+A is everywhere since; WordStar's *word left* in DN, which
         # the WordStar presets give back.
         "ctrl+a": SelectAll,
-        # The language server's problems (not DN's): the diff window's keys
-        # for its next and previous difference.
-        "alt+down": NextProblem,
-        "alt+up": PreviousProblem,
-        "ctrl+alt+p": ShowProblems,
-        # And its answers about a name: VS Code's F12 and Shift+F12, JetBrains'
-        # Ctrl+Alt+Left for back; Ctrl+Shift+I, *info* (Ctrl+Q being the
-        # WordStar presets' chord), needs the kitty protocol -- the menu
-        # reaches it anywhere.
-        "f12": GotoDefinition,
-        "shift+f12": FindReferences,
-        "ctrl+alt+left": GoBack,
-        "ctrl+shift+i": SymbolInfo,
-        # Completion, every editor's Ctrl+Space (a NUL from any terminal), and
-        # VS Code's Ctrl+Shift+Space for the signature (Ctrl+P is the
-        # character table here); kitty protocol only, so also on the menu.
-        "ctrl+space": Complete,
-        "ctrl+shift+space": ParameterInfo,
-        # And its edits, JetBrains' keys: Reformat Code, Rename, Show Context
-        # Actions (the manager's Shift+F6 and Alt+Enter are its own table's).
-        "ctrl+alt+l": FormatText,
-        "shift+f6": RenameSymbol,
-        "alt+enter": CodeActions,
     }
 
     #: Every command :data:`WORDSTAR` binds, those no key above reaches among
@@ -1200,9 +1163,3 @@ class FormatMarks(StaticText):
                         await editor.emit(command())
         return True
 
-
-# The language servers (not DN's) are built on the editor's extension API, as
-# a plugin's would be: given to the class once it exists.
-from navigator.widgets.editor.language import install as _install_language  # noqa: E402
-
-_install_language(FileEditor)

@@ -231,56 +231,6 @@ flag = "GE"
 "Take the cursor back to marker 8" = "კურსორის დაბრუნება ნიშანზე 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "კურსორის დაბრუნება ნიშანზე 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "ე~ნ~ის სერვერი"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~შ~ემდეგი პრობლემა"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "ენის სერვერის მიერ მოხსენებულ შემდეგზე გადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "წინა პრობლ~ე~მა"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "ენის სერვერის მიერ კურსორამდე მოხსენებულზე გადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "პრობ~ლ~ემები..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "ყველაფერი, რაც ენის სერვერმა მოახსენა, გადასასვლელის ასარჩევად"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "განსაზღვრებაზე ~გ~ადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "გადასვლა იქ, სადაც კურსორთან მყოფი სახელია განსაზღვრული"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "მიმართვების ~ძ~ებნა..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "ყველა ადგილი, სადაც კურსორთან მყოფი სახელი გამოიყენება, გადასასვლელის ასარჩევად"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~უ~კან დაბრუნება"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "დაბრუნება იქ, საიდანაც ბოლო განსაზღვრებაზე ან მიმართვაზე გადავედით"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "სიმბოლოს ~ი~ნფორმაცია"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "რას ამბობს ენის სერვერი კურსორთან მყოფ სახელზე"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~დ~ასრულება"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "სახელები, რომლებსაც ენის სერვერი სთავაზობს აკრეფილისთვის"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~პ~არამეტრების ინფორმაცია"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "გამოძახების სიგნატურა, რომელშიც კურსორია, მიმდინარე პარამეტრი გამოყოფილია"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~ფ~ორმატირება"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "ტექსტის განლაგება ისე, როგორც ენის სერვერი აკეთებს; მონიშნული ბლოკისას — მისი სტრიქონები"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "გადა~რ~ქმევა..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "კურსორთან მყოფი სახელის გადარქმევა ყველგან, სადაც ის გამოიყენება, ყველა ფაილში"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~ქ~მედებები..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "რას გთავაზობთ ენის სერვერი აქ: პრობლემის გასწორება, იმპორტების მოწესრიგება"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "აბ~ზ~აცი"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "GE"
 "Line ~n~umbers" = "ხაზის ~ნ~ომრები"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "ხაზების დანომვრა ტექსტის გვერდით ზოლში"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "ენის სერვერის გა~მ~ოყენება"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "ტექსტის გახსნა ენის იმ სერვერზე, რომელსაც lsp.ini მისთვის ასახელებს"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "მიმდინარე ~ხ~აზის გამოყოფა"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "GE"
 "Tab ~k~ey inserts tabs" = "~T~ab ღილაკი ტაბს წერს"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "ხაზის ნომრები"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "ენის სერვერი"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "ოფციების ~ზ~ოლი"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "GE"
 "Macro file e~d~it..." = "მაკ~რ~ოების ფაილი..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini-ის რედაქტირება: რედაქტორის მაკროები, Ctrl+J 0-ით"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "ენის სერვერების ფაილის რედა~ქ~ტირება..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini-ის რედაქტირება: ენის რომელ სერვერს იყენებს რედაქტორი რომელი ფაილისთვის"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "გლო~ბ~ალური მენიუ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "GE"
 "Save as" = "როგორც"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "ყველა"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "შემდეგი პრობლემა"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "წინა პრობლემა"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "პრობლემები"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "განსაზღვრებაზე გადასვლა"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "მიმართვების ძებნა"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "უკან"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "სიმბოლოს ინფორმაცია"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "დასრულება"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "პარამეტრების ინფორმაცია"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "სიმბოლოს გადარქმევა"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "კოდის ქმედებები"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) ხაზზე {line} ვერ ჩაიწერება {encoding}-ში"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "GE"
 "Save file {name}?" = "შევინახო ფაილი {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "ამ ოპერაციას ვერტიკალური ბლოკები სჭირდება"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "აქ დასასრულებელი არაფერია"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "კურსორი არ არის ენის სერვერისთვის ცნობილ გამოძახებაში"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "მაკროები"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "GE"
 "The clipboard is empty" = "ბუფერი ცარიელია"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "ტექსტი ცარიელია"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "ენის სერვერს პრობლემები არ მოუხსენებია"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "ხაზის ფორმატი ხაზის ბლოკებზე მუშაობს"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "GE"
 "Encoding: a click reopens or saves the text in another" = "კოდირება: დაწკაპება ტექსტს სხვაში ხელახლა ხსნის ან ინახავს"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "ნიშანი {n} დასმული არ არის"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "ენის სერვერი {name} ვერ გაეშვა: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "ტექსტს აქვს სიმბოლოები, რომლებსაც {encoding} ვერ წერს, ამიტომ ხელახლა წასაკითხი ბაიტები არ არის."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "ტექსტი {encoding}-ად არ იკითხება."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "ხაზზე ~გ~ადასვლა..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~ე~ნის სერვერის ხელსაწყოები"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~ბ~ლოკის შეწევა"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "GE"
 "~L~ower case" = "~პ~ატარა ასოები"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "შე~ნ~ახვა"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "ზოგიერთი ცვლილება არ შესრულდა: შესაქმნელი, გადასარქმევი ან წასაშლელი ფაილები"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "ფორმატირებამ არაფერი შეცვალა"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "ამის გადარქმევა შეუძლებელია"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~ა~ხალი სახელი"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "არაფერს შეეცვალა სახელი"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "ენის სერვერი აქ არაფერს გთავაზობთ"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "ეს ტექსტი ენის სერვერზე არ არის გახსნილი"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "ენის სერვერი ამას არ გვთავაზობს"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "დასაბრუნებელი არაფერია"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "განსაზღვრება ვერ მოიძებნა"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "მიმართვები ვერ მოიძებნა"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "მიმართვები"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "ენის სერვერს ამაზე სათქმელი არაფერი აქვს"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "განსაზღვრებები"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "ენის სერვერმა ვერ უპასუხა: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "ძალიან დიდხანს გაგრძელდა"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~პ~როგრამირების ენები"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "GE"
 "Extension File" = "გაფართოებების ფაილი"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "გამოყოფის ფაილი"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "ენის სერვერების ფაილი"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "მაკროების ფაილი"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "GE"
 "A new editor numbers its lines in a gutter" = "ახალი რედაქტორი ხაზებს გვერდის ზოლში ნომრავს"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "ახალი რედაქტორი გრძელ ხაზებს კიდეზე გადატანით აჩვენებს, ტექსტი უცვლელია"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "ახალი რედაქტორი ტექსტს ენის იმ სერვერზე ხსნის, რომელსაც lsp.ini მისთვის ასახელებს"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "როგორ კითხულობს რედაქტორი არა-UTF-8 ფაილს: utf-8 ბაიტებს ინარჩუნებს, ან კოდური გვერდი"
 # navigator/settings.py

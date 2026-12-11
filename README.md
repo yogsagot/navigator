@@ -246,7 +246,7 @@ from *Options > Plugins > Catalogue*; it is there from the next start.
 | Places | `ftp` (FTP/FTPS), `smb` (Windows and Samba shares), `s3` (Amazon S3 and compatible), `rclone` (Google Drive, OneDrive, Dropbox and seventy more), `containers` (Docker, Podman, Android over adb), `k8s` (Kubernetes pods), `httpindex` (web directory listings), `backups` (restic, borg), `snapshots` (snapper, Timeshift, ZFS), `vaults` (gocryptfs, CryFS, VeraCrypt), `packages` (`pkg://`), `mail` (`.eml`, `.mbox`) |
 | Files | `encryption` (GnuPG, age), `dirsizes` (ncdu's directory sizes), `tags` (Dolphin's tags), `photos` (EXIF, rename by date), `music` (song tags), `pdftools` (merge, split, rotate PDFs), `share` (a web share with a QR code) |
 | Viewer | `documents` (EPUB, Word, OpenDocument, FictionBook, notebooks, reStructuredText, PDF), `binaries` (ELF, PE, Mach-O), `preview` (the editor's split preview of Markdown and HTML) |
-| Development | `git` (log, commit, branches), `vcs` (Mercurial, Subversion, Jujutsu status), `projects` (File > Projects: a folder's tree beside the editor, its files in tabs) |
+| Development | `git` (log, commit, branches), `vcs` (Mercurial, Subversion, Jujutsu status), `projects` (File > Projects: a folder's tree beside the editor, its files in tabs), `lsp` (language servers in the editor: problems, go to definition, completion, rename) |
 | System | `processes` (process list, system monitor), `services` (systemd, OpenRC, runit, SysVinit), `cron` (cron jobs and timers), `player` (music through mpv) |
 | Other | `assistant` (Claude explains files and writes commands), games: `fifteen`, `snake`, `mines`, `sudoku`, `reversi`, `klondike` |
 

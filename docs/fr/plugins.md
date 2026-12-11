@@ -20,7 +20,7 @@ qu'elle ajoute à un menu du clic droit se trouve dans le sous-menu *Plugins* de
 lorsqu'une extension y a mis quelque chose.
 
 Une fonction qui faisait partie de Navigator avant de devenir l'une des [extensions de Navigator](#les-extensions-de-navigator) garde son
-ancienne place : *Fichier > Projets*, *Fichier > Encodage > Chiffrement*, *Éditeur > Options > Aperçu divisé*, *Disque > Tailles des répertoires*, et les
+ancienne place : *Fichier > Projets*, *Fichier > Encodage > Chiffrement*, *Éditeur > Options > Aperçu divisé*, *Éditeur > Commandes du serveur de langage*, *Disque > Tailles des répertoires*, et les
 entrées de *Utilitaires > Connexion* et de *Utilitaires > Shell distant*.
 
 ## Les extensions de Navigator
@@ -37,6 +37,7 @@ figure sous *Plugins* à la fin du sommaire de l'aide.
 | `encryption` | *Fichier > Encodage > Chiffrement*, avec GnuPG ou age |
 | `dirsizes` | *Disque > Tailles des répertoires* : ce qui occupe la place sous un répertoire |
 | `preview` | *Éditeur > Options > Aperçu divisé*: Afficher un texte Markdown ou HTML mis en forme à côté de lui-même |
+| `lsp` | *Éditeur > Commandes du serveur de langage*: Ouvrir le texte sur le serveur de langage que lsp.ini lui attribue |
 | `projects` | *Fichier > Projets* : l'arborescence d'un dossier à côté de l'éditeur, ses fichiers dans des onglets |
 | `processes`, `services` | La liste des processus et le moniteur système ; les services du système |
 | `git`, `vcs` | Le journal, les commits et les branches de git ; les lettres d'état pour git, Mercurial, Subversion et Jujutsu |

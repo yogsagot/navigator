@@ -119,8 +119,6 @@ Valg for redigereren:
 - *Lås fil*: redigereren holder en lås på filen sin som andre programmer kan se.
 - *Tab-tast setter inn tab*: `Tab` setter inn et tabulatortegn, ikke mellomrom.
 - *Linjenumre*: linjene nummereres nedover til venstre.
-- *Språkserver*: en ny redigerer åpner teksten sin hos [språkserveren](editor.md#språkservere) som `lsp.ini`
-  oppgir for den. Av som standard, siden det starter et program.
 - *Valglinjer*: den nederste rammen viser vinduets valg, og et klikk bytter ett av dem.
 
 Valg for visningen: *Hexmodus* åpner filer i hex, *Bryt linjer* bryter lange linjer, og *Valglinjer* er som

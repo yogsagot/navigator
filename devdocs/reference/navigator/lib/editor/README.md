@@ -30,7 +30,6 @@ terminator, and a byte that is not UTF-8 survives as a lone surrogate
 - [`extensions`](extensions.md) -- What a plugin adds to the editor's texts: [`EditorExtension`](extensions.md#editorextension).
 - [`linedraw`](linedraw.md) -- Line drawing: DOS Navigator's `DrawLine` (`MICROED.PAS`).
 - [`lock`](lock.md) -- Keeping other programs off a file being edited: `TFileEditor.LockFile`.
-- [`lsp`](lsp/README.md) -- The editor's language servers (the Language Server Protocol): a departure, asked for.
 - [`paragraph`](paragraph.md) -- Paragraph formatting: DOS Navigator's `FormatBlock` (`EDITOR.PAS`).
 - [`save`](save.md) -- Writing a text back: `TFileEditor.SaveFile` and `WriteBlock`.
 - [`search`](search.md) -- The editor's search: DOS Navigator's `SearchData` and `TFileEditor.Search` (`MICROED.PAS`).

@@ -231,56 +231,6 @@ flag = "TH"
 "Take the cursor back to marker 8" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "เซิร์ฟเวอร์ภาษา(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "ปัญหาถัดไป(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "ไปยังสิ่งถัดไปที่เซิร์ฟเวอร์ภาษารายงาน"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "ปัญหาก่อนหน้า(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "ไปยังสิ่งที่เซิร์ฟเวอร์ภาษารายงานก่อนเคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "ปัญหา(~E~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "ทุกสิ่งที่เซิร์ฟเวอร์ภาษารายงาน เพื่อเลือกรายการที่จะไป"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "ไปยังนิยาม(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "ไปยังตำแหน่งที่นิยามชื่อที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "ค้นหาการอ้างอิง(~R~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "ทุกตำแหน่งที่ใช้ชื่อที่เคอร์เซอร์ เพื่อเลือกรายการที่จะไป"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "ย้อนกลับ(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "ย้อนกลับไปยังตำแหน่งก่อนไปยังนิยามหรือการอ้างอิงครั้งล่าสุด"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "ข้อมูลสัญลักษณ์(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "สิ่งที่เซิร์ฟเวอร์ภาษาบอกเกี่ยวกับชื่อที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "เติมคำ(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "ชื่อที่เซิร์ฟเวอร์ภาษาเสนอสำหรับสิ่งที่กำลังพิมพ์"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "ข้อมูลพารามิเตอร์(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "ลายเซ็นของการเรียกที่เคอร์เซอร์อยู่ภายใน โดยแยกพารามิเตอร์ปัจจุบันให้เห็นชัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "จัดรูปแบบ(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "จัดวางข้อความแบบที่เซิร์ฟเวอร์ภาษาทำ เมื่อทำเครื่องหมายบล็อกไว้ จะจัดเฉพาะบรรทัดของบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "เปลี่ยนชื่อ(~N~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "เปลี่ยนชื่อที่เคอร์เซอร์ทุกแห่งที่มีการใช้ ในทุกไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "การดำเนินการ(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "สิ่งที่เซิร์ฟเวอร์ภาษาเสนอให้ทำตรงนี้: แก้ปัญหา จัดระเบียบการนำเข้า"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "ย่อหน้า(~R~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "TH"
 "Line ~n~umbers" = "เลขบรรทัด(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "ใส่เลขบรรทัดในช่องข้างข้อความ"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "เซิร์ฟเวอร์ภาษา(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "เปิดข้อความบนเซิร์ฟเวอร์ภาษาที่ lsp.ini ระบุไว้สำหรับไฟล์นั้น"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "เน้นบรรทัดปัจจุบัน(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "TH"
 "Tab ~k~ey inserts tabs" = "ปุ่ม Tab แทรกแท็บ(~K~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "เลขบรรทัด"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "เซิร์ฟเวอร์ภาษา"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "แถบตัวเลือก(~S~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "TH"
 "Macro file e~d~it..." = "แก้ไขไฟล์มาโคร(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "แก้ไข macros.ini: มาโครของตัวแก้ไข ที่ Ctrl+J 0 เสนอ"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "แก้ไขไฟล์เซิร์ฟเวอร์ภาษา(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "แก้ไข lsp.ini: ตัวแก้ไขใช้เซิร์ฟเวอร์ภาษาใดกับไฟล์ใด"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "กำหนดเมนูส่วนกลาง(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "TH"
 "Save as" = "บันทึกเป็น"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "บันทึกหมด"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "ปัญหาถัดไป"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "ปัญหาก่อนหน้า"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "ปัญหา"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "ไปยังนิยาม"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "ค้นหาการอ้างอิง"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "ย้อนกลับ"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "ข้อมูลสัญลักษณ์"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "เติมคำ"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "ข้อมูลพารามิเตอร์"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "เปลี่ยนชื่อสัญลักษณ์"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "การดำเนินการกับโค้ด"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) บรรทัด {line} เขียนด้วย {encoding} ไม่ได้"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "TH"
 "Save file {name}?" = "บันทึกไฟล์ {name} หรือไม่"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "การกระทำนี้ต้องใช้บล็อกแนวตั้ง"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "ไม่มีอะไรให้เติมที่นี่"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "เคอร์เซอร์ไม่ได้อยู่ในการเรียกที่เซิร์ฟเวอร์ภาษารู้จัก"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "มาโคร"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "TH"
 "The clipboard is empty" = "คลิปบอร์ดว่าง"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "ข้อความว่าง"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "เซิร์ฟเวอร์ภาษาไม่ได้รายงานปัญหาใด"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "การจัดรูปแบบบรรทัดใช้กับบล็อกบรรทัด"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "TH"
 "Encoding: a click reopens or saves the text in another" = "การเข้ารหัสอักขระ: คลิกเพื่อเปิดใหม่หรือบันทึกด้วยแบบอื่น"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "ยังไม่ได้วางเครื่องหมาย {n}"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "ไม่สามารถเริ่มเซิร์ฟเวอร์ภาษา {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "ข้อความมีอักขระที่ {encoding} เขียนไม่ได้ จึงไม่มีไบต์ให้อ่านใหม่"
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "อ่านข้อความเป็น {encoding} ไม่ได้"
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "ไปที่บรรทัด(~G~)..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "เครื่องมือเซิร์ฟเวอร์ภาษา(~O~)"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "เยื้องบล็อกเข้า(~I~)"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "TH"
 "~L~ower case" = "ตัวพิมพ์เล็ก(~L~)"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "บันทึก(~V~)"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "การเปลี่ยนแปลงบางอย่างไม่ได้ทำ: ไฟล์ที่ต้องสร้าง เปลี่ยนชื่อ หรือลบ"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "การจัดรูปแบบไม่ได้เปลี่ยนแปลงอะไร"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "สิ่งนี้เปลี่ยนชื่อไม่ได้"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "ชื่อใหม่(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "ไม่มีสิ่งใดถูกเปลี่ยนชื่อ"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "เซิร์ฟเวอร์ภาษาไม่มีสิ่งใดเสนอให้ทำตรงนี้"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "ข้อความนี้ไม่ได้เปิดบนเซิร์ฟเวอร์ภาษา"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "เซิร์ฟเวอร์ภาษาไม่มีความสามารถนี้"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "ไม่มีตำแหน่งให้ย้อนกลับ"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "ไม่พบนิยาม"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "ไม่พบการอ้างอิง"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "การอ้างอิง"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "เซิร์ฟเวอร์ภาษาไม่มีข้อมูลเกี่ยวกับสิ่งนี้"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "นิยาม"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "เซิร์ฟเวอร์ภาษาตอบไม่ได้: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "ใช้เวลานานเกินไป"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "ภาษาโปรแกรม(~P~)"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "TH"
 "Extension File" = "ไฟล์นามสกุล"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "ไฟล์การเน้น"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "ไฟล์เซิร์ฟเวอร์ภาษา"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "ไฟล์มาโคร"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "TH"
 "A new editor numbers its lines in a gutter" = "ตัวแก้ไขใหม่ใส่เลขบรรทัดในช่องข้าง"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "ตัวแก้ไขใหม่แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "ตัวแก้ไขใหม่เปิดข้อความบนเซิร์ฟเวอร์ภาษาที่ lsp.ini ระบุไว้สำหรับไฟล์นั้น"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "ตัวแก้ไขอ่านไฟล์ที่ไม่ใช่ UTF-8 อย่างไร: utf-8 คงไบต์ไว้ หรือโค้ดเพจ"
 # navigator/settings.py

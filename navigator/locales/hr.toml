@@ -231,56 +231,6 @@ flag = "HR"
 "Take the cursor back to marker 8" = "Vrati pokazivač na oznaku 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Vrati pokazivač na oznaku 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "~J~ezični poslužitelj"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~S~ljedeći problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Idi na sljedeće što je jezični poslužitelj prijavio"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Pr~e~thodni problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Idi na ono što je jezični poslužitelj prijavio prije pokazivača"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pro~b~lemi..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Sve što je jezični poslužitelj prijavio, za odabir kamo ići"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Idi na ~d~efiniciju"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Idi na mjesto gdje je definirano ime ispod pokazivača"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Pronađi ~r~eference..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Svako mjesto gdje se koristi ime ispod pokazivača, za odabir kamo ići"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~N~atrag"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Natrag na mjesto s kojeg se otišlo na posljednju definiciju ili referencu"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~I~nformacije o simbolu"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Što jezični poslužitelj kaže o imenu ispod pokazivača"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "D~o~vrši"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Imena koja jezični poslužitelj nudi za ono što se upisuje"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Informacije o ~p~arametrima"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Potpis poziva u kojem je pokazivač, s istaknutim trenutnim parametrom"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "Ob~l~ikuj"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Oblikuj tekst kako to radi jezični poslužitelj; s označenim blokom, njegove retke"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Preimen~u~j..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Preimenuj ime ispod pokazivača svugdje gdje se koristi, u svakoj datoteci"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~A~kcije..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Što jezični poslužitelj nudi učiniti ovdje: ispraviti problem, srediti uvoze"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Odlo~m~ak"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "HR"
 "Line ~n~umbers" = "Bro~j~evi redaka"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Numeriraj retke u traci pokraj teksta"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "J~e~zični poslužitelj"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Otvori tekst na jezičnom poslužitelju koji mu lsp.ini određuje"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Istakni trenutni ~r~edak"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "HR"
 "Tab ~k~ey inserts tabs" = "Tipka Tab ~u~meće tab"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Brojevi redaka"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Jezični poslužitelj"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Traka ~m~ogućnosti"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "HR"
 "Macro file e~d~it..." = "Uredi datoteku ~m~akronaredbi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Uredi macros.ini: makronaredbe uređivača, ponuđene s Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Uredi datoteku ~j~ezičnih poslužitelja..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Uredi lsp.ini: koji jezični poslužitelj uređivač koristi za koju datoteku"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobalna definicija izbornika..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "HR"
 "Save as" = "Spr.kao"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Spr.sve"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Sljedeći problem"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Prethodni problem"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problemi"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Idi na definiciju"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Pronađi reference"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Natrag"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Informacije o simbolu"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Dovrši"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Informacije o parametrima"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Preimenuj simbol"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Akcije koda"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) u retku {line} ne može se zapisati u {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "HR"
 "Save file {name}?" = "Spremiti datoteku {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Za ovaj postupak trebaju okomiti blokovi"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Ovdje nema ničega za dovršiti"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Pokazivač nije u pozivu koji jezični poslužitelj poznaje"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makronaredbe"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "HR"
 "The clipboard is empty" = "Međuspremnik je prazan"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Tekst je prazan"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Jezični poslužitelj nije prijavio nijedan problem"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Oblik retka radi na retčanim blokovima"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "HR"
 "Encoding: a click reopens or saves the text in another" = "Kodiranje: klik ponovno otvara ili sprema tekst u drugom"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Oznaka {n} nije postavljena"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Jezični poslužitelj {name} nije se mogao pokrenuti: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Tekst ima znakove koje {encoding} ne može zapisati, pa nema bajtova za ponovno čitanje."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Tekst se ne čita kao {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~I~di na redak..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Alati ~j~ezičnog poslužitelja"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~U~vuci blok"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "HR"
 "~L~ower case" = "~M~ala slova"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~S~premi"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Neke promjene nisu napravljene: datoteke za stvaranje, preimenovanje ili brisanje"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Oblikovanje nije ništa promijenilo"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Ovo se ne može preimenovati"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~ovi naziv"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Ništa nije preimenovano"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Jezični poslužitelj ovdje ne nudi ništa"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Ovaj tekst nije otvoren na jezičnom poslužitelju"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Jezični poslužitelj ovo ne nudi"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nema se kamo vratiti"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Nije pronađena nijedna definicija"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Nije pronađena nijedna referenca"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Reference"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Jezični poslužitelj nema što reći o ovome"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definicije"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Jezični poslužitelj nije mogao odgovoriti: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "trajalo je predugo"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogramski jezici"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "HR"
 "Extension File" = "Datoteka nastavaka"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Datoteka isticanja"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Datoteka jezičnih poslužitelja"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Datoteka makronaredbi"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "HR"
 "A new editor numbers its lines in a gutter" = "Novi uređivač numerira retke u traci"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Novi uređivač prikazuje duge retke prelomljene na rubu, tekst nepromijenjen"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Novi uređivač otvara svoj tekst na jezičnom poslužitelju koji mu lsp.ini određuje"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Kako uređivač čita datoteku koja nije UTF-8: utf-8 zadržava njezine bajtove, ili kodna stranica"
 # navigator/settings.py

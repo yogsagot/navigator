@@ -231,56 +231,6 @@ flag = "DE"
 "Take the cursor back to marker 8" = "Cursor zu Marke 8 zurückbringen"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Cursor zu Marke 9 zurückbringen"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "S~p~rachserver"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "~N~ächstes Problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Zur nächsten Meldung des Sprachservers gehen"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "~V~origes Problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Zur Meldung des Sprachservers vor dem Cursor gehen"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pro~b~leme..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Alles, was der Sprachserver gemeldet hat, um eines davon anzuspringen"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Zur ~D~efinition"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Dorthin gehen, wo der Name am Cursor definiert ist"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "~R~eferenzen suchen..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Jede Stelle, an der der Name am Cursor verwendet wird, um eine davon anzuspringen"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~Z~urück"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Zurück dorthin, von wo zur letzten Definition oder Referenz gesprungen wurde"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Symbol~i~nfo"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Was der Sprachserver über den Namen am Cursor sagt"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~E~rgänzen"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Die Namen, die der Sprachserver für das gerade Getippte anbietet"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~P~arameterinfo"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Die Signatur des Aufrufs, in dem der Cursor steht, mit hervorgehobenem aktuellem Parameter"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormatieren"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Den Text so setzen, wie es der Sprachserver tut; bei markiertem Block dessen Zeilen"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "~U~mbenennen..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Den Namen am Cursor überall umbenennen, wo er verwendet wird, in jeder Datei"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~A~ktionen..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Was der Sprachserver hier anbietet: ein Problem beheben, die Importe aufräumen"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Absa~t~z"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "DE"
 "Line ~n~umbers" = "~Z~eilennummern"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Zeilen in einer Leiste neben dem Text nummerieren"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "S~p~rachserver"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Den Text beim Sprachserver öffnen, den lsp.ini dafür nennt"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Aktuelle Zeile ~h~ervorheben"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "DE"
 "Tab ~k~ey inserts tabs" = "Tab-Taste ~f~ügt Tabs ein"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Zeilennummern"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Sprachserver"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~O~ptionsleiste"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "DE"
 "Macro file e~d~it..." = "~M~akrodatei bearbeiten..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini bearbeiten: die Makros des Editors, angeboten von Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Sprachser~v~erdatei bearbeiten..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini bearbeiten: welchen Sprachserver der Editor für welche Datei nutzt"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~G~lobales Benutzermenü..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "DE"
 "Save as" = "Spei.als"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Alle sp."
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Nächstes Problem"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Voriges Problem"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Probleme"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Zur Definition"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Referenzen suchen"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Zurück"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Symbolinfo"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Ergänzen"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parameterinfo"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Symbol umbenennen"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Code-Aktionen"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) in Zeile {line} kann nicht in {encoding} geschrieben werden"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "DE"
 "Save file {name}?" = "Datei {name} speichern?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Dieser Vorgang braucht vertikale Blöcke"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Hier gibt es nichts zu ergänzen"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Der Cursor steht in keinem Aufruf, den der Sprachserver kennt"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makros"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "DE"
 "The clipboard is empty" = "Die Zwischenablage ist leer"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Der Text ist leer"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Der Sprachserver hat keine Probleme gemeldet"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Zeilenformat wirkt auf Zeilenblöcke"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "DE"
 "Encoding: a click reopens or saves the text in another" = "Kodierung: ein Klick öffnet oder speichert den Text in einer anderen"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Marke {n} ist nicht gesetzt"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Der Sprachserver {name} konnte nicht gestartet werden: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Der Text enthält Zeichen, die {encoding} nicht schreiben kann, daher gibt es keine Bytes zum erneuten Lesen."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Der Text lässt sich nicht als {encoding} lesen."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~G~ehe zu Zeile..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Sprac~h~server-Werkzeuge"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Block ~e~inrücken"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "DE"
 "~L~ower case" = "~K~lein"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "S~p~eichern"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Einige Änderungen wurden nicht vorgenommen: Dateien anlegen, umbenennen oder löschen"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Das Formatieren hat nichts geändert"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Dies kann nicht umbenannt werden"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~euer Name"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Nichts wurde umbenannt"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Der Sprachserver bietet hier nichts an"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Dieser Text ist bei keinem Sprachserver geöffnet"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Der Sprachserver bietet das nicht an"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nichts, wohin es zurückgeht"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Keine Definition gefunden"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Keine Referenzen gefunden"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Referenzen"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Der Sprachserver hat dazu nichts zu sagen"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definitionen"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Der Sprachserver konnte nicht antworten: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "es hat zu lange gedauert"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~rogrammiersprachen"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "DE"
 "Extension File" = "Erweit."
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Hervorh.datei"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Sprachserverdatei"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrodatei"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "DE"
 "A new editor numbers its lines in a gutter" = "Ein neuer Editor nummeriert seine Zeilen in einer Leiste"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Ein neuer Editor zeigt lange Zeilen am Rand umbrochen, ohne den Text zu ändern"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Ein neuer Editor öffnet seinen Text beim Sprachserver, den lsp.ini dafür nennt"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Wie der Editor eine Nicht-UTF-8-Datei liest: utf-8 behält ihre Bytes, oder eine Codepage"
 # navigator/settings.py

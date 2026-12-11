@@ -22,6 +22,7 @@ bezala. Bakoitza osagarriren batek zerbait jarri duenean bakarrik agertzen da.
 [Navigatorren osagarri propioetako](#navigatorren-osagarri-propioak) bat bihurtu aurretik Navigatorren zati zen
 funtzio batek bere leku zaharra gordetzen du: *Fitxategia > Proiektuak*, *Fitxategia > Kodeketa > Zifratzea*,
 *Editorea > Aukerak > Aurrebista zatitua*,
+*Editorea > Hizkuntza-zerbitzaria*,
 *Diskoa > Karpeten tamainak*, eta *Tresnak > Esteka* eta *Tresnak > Urruneko shell-a* menuetako sarrerak.
 
 ## Navigatorren osagarri propioak
@@ -38,6 +39,7 @@ aurkibidearen amaieran agertzen da, *Osagarriak* atalean.
 | `encryption` | *Fitxategia > Kodeketa > Zifratzea*, GnuPG edo age erabiliz |
 | `dirsizes` | *Diskoa > Karpeten tamainak*: karpeta baten azpian lekua zerk hartzen duen |
 | `preview` | *Editorea > Aukerak > Aurrebista zatitua*: Erakutsi Markdown edo HTML testua landuta bere ondoan |
+| `lsp` | *Editorea > Hizkuntza-zerbitzaria*: Ireki testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian |
 | `projects` | *Fitxategia > Proiektuak*: karpeta baten zuhaitza editorearen ondoan, bere fitxategiak fitxetan |
 | `processes`, `services` | Prozesuen zerrenda eta sistemaren monitorea; sistemaren zerbitzuak |
 | `git`, `vcs` | git-en egunkaria, commit-ak eta adarrak; egoera-letrak git, Mercurial, Subversion eta Jujutsu-rentzat |

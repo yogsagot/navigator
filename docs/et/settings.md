@@ -115,8 +115,6 @@ Redaktori valikud:
 - *Lukusta fail*: redaktor hoiab oma failil lukku, mida teised programmid näevad.
 - *Tab-klahv lisab tab-i*: `Tab` lisab tabeldusmärgi, mitte tühikud.
 - *Reanumbrid*: read nummerdatakse vasakul.
-- *Keeleserver*: uus redaktor avab oma teksti [keeleserveris](editor.md#keeleserverid), mille `lsp.ini` selle jaoks
-  nimetab. Vaikimisi väljas, sest see käivitab programmi.
 - *Valikute riba*: alumine raam näitab akna valikuid ja klõps lülitab ühte.
 
 Vaaturi valikud: *Hex-režiim* avab failid kuueteistkümnendkoodis, *Ridade murdmine* murrab pikad read ja *Valikute

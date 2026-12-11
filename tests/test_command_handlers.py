@@ -52,16 +52,16 @@ def test_every_command_handler_has_the_name_navkit_delivers_to():
 
 
 def test_the_association_file_entries_are_answered(tmp_path, monkeypatch):
-    """Options > Highlight file edit and Language servers file edit, through the
+    """Options > Highlight file edit and Macro file edit, through the
     application as the menu runs them, not by calling the method."""
     from conftest import FakeTerminal, run_app
 
     from navigator.__main__ import Navigator
-    from navigator.widgets.shell.commands import EditHGL, EditLSP
+    from navigator.widgets.shell.commands import EditHGL, EditMacros
 
     monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
     app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
     seen = {}
     run_app(app, [lambda a: seen.update(hgl=a.command_enabled(EditHGL(), a.shell),
-                                        lsp=a.command_enabled(EditLSP(), a.shell))])
-    assert seen == {"hgl": True, "lsp": True}
+                                        macros=a.command_enabled(EditMacros(), a.shell))])
+    assert seen == {"hgl": True, "macros": True}

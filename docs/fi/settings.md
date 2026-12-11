@@ -122,8 +122,6 @@ Muokkaimen asetukset:
 - *Lukitse tiedosto*: muokkain pitää tiedostoonsa lukkoa, jonka muut ohjelmat näkevät.
 - *Tab-näppäin lisää sarkaimen*: `Tab` lisää sarkainmerkin eikä välilyöntejä.
 - *Rivinumerot*: rivit numeroidaan vasemmalle.
-- *Kielipalvelin*: uusi muokkain avaa tekstinsä [kielipalvelimelle](editor.md#kielipalvelimet), jonka `lsp.ini`
-  sille nimeää. Oletuksena pois päältä, koska se käynnistää ohjelman.
 - *Valintapalkki*: alareunan kehys näyttää ikkunan valinnat, ja napsautus vaihtaa yhtä.
 
 Katselimen asetukset: *Hex-tila* avaa tiedostot heksana, *Rivitä rivit* rivittää pitkät rivit, ja *Valintapalkki* on

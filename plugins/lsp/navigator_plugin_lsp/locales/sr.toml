@@ -1,0 +1,132 @@
+[meta]
+name = "Српски"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Језички сервер"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Датотека језичких сервера"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Отвори текст на језичком серверу који lsp.ini за њега наводи"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "Алатке ~ј~езичког сервера"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Иди на ~д~ефиницију"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Нађи ~р~еференце..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~Н~азад"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~П~одаци о симболу"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Пре~и~менуј..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "А~к~ције..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~О~бликуј"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "Доп~у~ни"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Подаци о п~а~раметрима"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "~С~ледећи проблем"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Прет~х~одни проблем"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Пробл~е~ми..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "~Ј~езички сервер"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "~Ј~езички сервер"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Уреди lsp.ini: који језички сервер уређивач користи за коју датотеку"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Иди на следеће што је пријавио језички сервер"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Иди на оно што је језички сервер пријавио пре курсора"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Све што је пријавио језички сервер, да се изабере куда ће се ићи"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Иди на место где је дефинисано име код курсора"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Свако место где се користи име код курсора, да се изабере куда ће се ићи"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Назад на место одакле се последњи пут ишло на дефиницију или референцу"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Шта језички сервер каже о имену код курсора"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Имена која језички сервер нуди за оно што се куца"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Потпис позива у коме је курсор, са истакнутим тренутним параметром"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Обликуј текст онако како то ради језички сервер; са означеним блоком, његове редове"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Преименуј име код курсора свуда где се користи, у свакој датотеци"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Шта језички сервер нуди да уради овде: исправи проблем, среди увозе"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Уреди датотеку ~ј~езичких сервера..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Следећи проблем"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Претходни проблем"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Проблеми"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Иди на дефиницију"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Нађи референце"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Назад"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Подаци о симболу"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Допуни"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Подаци о параметрима"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Формат"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Преименуј симбол"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Акције кода"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Овде нема шта да се допуни"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Курсор није у позиву који језички сервер познаје"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Језички сервер {name} није могао да се покрене: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Језички сервер није пријавио ниједан проблем"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Неке измене нису направљене: датотеке за прављење, преименовање или брисање"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Обликовање ништа није променило"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Ово не може да се преименује"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~Н~ови назив"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Ништа није преименовано"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Језички сервер овде не нуди ништа да се уради"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Овај текст није отворен на језичком серверу"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Језички сервер ово не нуди"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Нема куда да се врати"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Дефиниција није пронађена"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Референце нису пронађене"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Референце"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Језички сервер нема шта да каже о овоме"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Дефиниције"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Језички сервер није могао да одговори: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "трајало је предуго"

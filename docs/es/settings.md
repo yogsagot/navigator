@@ -124,8 +124,6 @@ Opciones del editor:
 - *Bloquear archivo*: el editor mantiene sobre su archivo un bloqueo que otros programas pueden ver.
 - *Tab inserta tabuladores*: `Tab` inserta un carácter de tabulación, no espacios.
 - *Números de línea*: las líneas se numeran a lo largo del margen izquierdo.
-- *Servidor de lenguaje*: un editor nuevo abre su texto en el [servidor de lenguaje](editor.md#servidores-de-lenguaje)
-  que `lsp.ini` indica para él. Desactivado de forma predeterminada, ya que inicia un programa.
 - *Franja de opciones*: el marco inferior muestra las opciones de la ventana, y un clic cambia una.
 
 Opciones del visor: *Modo hex* abre los archivos en hexadecimal, *Ajustar líneas* ajusta las líneas largas, y

@@ -19,7 +19,7 @@ fica no submenu *Plugins* desse menu (`Utilitários > Plugins`, `Disco > Plugins
 menu do clique direito fica no submenu *Plugins* desse menu. Cada um só aparece quando algum plugin colocou algo nele.
 
 Um recurso que fazia parte do Navigator antes de se tornar um dos [plugins do próprio Navigator](#os-plugins-do-próprio-navigator) mantém o seu
-antigo lugar: *Arquivo > Projetos*, *Arquivo > Codificação > Criptografia*, *Editor > Opções > Pré-visualização ao lado*, *Disco > Tamanhos de diretórios*, e os
+antigo lugar: *Arquivo > Projetos*, *Arquivo > Codificação > Criptografia*, *Editor > Opções > Pré-visualização ao lado*, *Editor > Servidor de linguagem*, *Disco > Tamanhos de diretórios*, e os
 itens de *Utilitários > Conexão* e *Utilitários > Shell remoto*.
 
 ## Os plugins do próprio Navigator
@@ -36,6 +36,7 @@ no fim do sumário da Ajuda.
 | `encryption` | *Arquivo > Codificação > Criptografia*, com GnuPG ou age |
 | `dirsizes` | *Disco > Tamanhos de diretórios*: o que ocupa o espaço sob um diretório |
 | `preview` | *Editor > Opções > Pré-visualização ao lado*: Mostrar um texto Markdown ou HTML renderizado ao lado dele |
+| `lsp` | *Editor > Servidor de linguagem*: Abrir o texto no servidor de linguagem que o lsp.ini indica para ele |
 | `projects` | *Arquivo > Projetos*: a árvore de uma pasta ao lado do editor, os arquivos dela em abas |
 | `processes`, `services` | A lista de processos e o monitor do sistema; os serviços do sistema |
 | `git`, `vcs` | O log, os commits e os branches do git; letras de estado para git, Mercurial, Subversion e Jujutsu |

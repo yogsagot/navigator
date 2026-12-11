@@ -115,8 +115,6 @@ Valkostir ritilsins:
 - *Læsa skrá*: ritillinn heldur læsingu á skránni sem önnur forrit sjá.
 - *Tab-lykill setur dálkstafi*: `Tab` setur inn dálkstaf, ekki bil.
 - *Línunúmer*: línur eru númeraðar vinstra megin.
-- *Tungumálaþjónn*: nýr ritill opnar texta sinn á [tungumálaþjóninum](editor.md#tungumálaþjónar) sem `lsp.ini`
-  nefnir fyrir hann. Af sjálfgefið, þar sem þetta ræsir forrit.
 - *Valkostastika*: neðri rammi sýnir valkosti gluggans og smellur skiptir einum.
 
 Valkostir skoðarans: *Sextándunarhamur* opnar skrár í sextándakerfi, *Skipta línum* skiptir löngum línum og

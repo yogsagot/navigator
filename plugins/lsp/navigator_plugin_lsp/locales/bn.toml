@@ -1,0 +1,132 @@
+[meta]
+name = "বাংলা"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "ল্যাঙ্গুয়েজ সার্ভার"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "ল্যাঙ্গুয়েজ সার্ভার ফাইল"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "lsp.ini যে ল্যাঙ্গুয়েজ সার্ভারের নাম দেয় তাতে লেখাটি খুলুন"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "ল্যাঙ্গুয়েজ সার্ভার টুলস(~O~)"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "সংজ্ঞায় যান(~D~)"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "রেফারেন্স খুঁজুন(~R~)..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "ফিরে যান(~B~)"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "প্রতীকের তথ্য(~I~)"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "নাম বদল(~N~)..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "অ্যাকশন(~A~)..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "বিন্যাস(~F~)"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "সম্পূর্ণ করুন(~C~)"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "প্যারামিটারের তথ্য(~M~)"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "পরের সমস্যা(~X~)"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "আগের সমস্যা(~P~)"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "সমস্যাগুলি(~E~)..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "ল্যাঙ্গুয়েজ সার্ভার(~V~)"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "ল্যাঙ্গুয়েজ সার্ভার(~G~)"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini সম্পাদনা: সম্পাদক কোন ফাইলের জন্য কোন ল্যাঙ্গুয়েজ সার্ভার ব্যবহার করে"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "ল্যাঙ্গুয়েজ সার্ভার যা জানিয়েছে তার পরেরটিতে যান"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "ল্যাঙ্গুয়েজ সার্ভার কার্সরের আগে যা জানিয়েছে সেখানে যান"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "ল্যাঙ্গুয়েজ সার্ভার যা কিছু জানিয়েছে, যেখানে যাবেন তা বেছে নিতে"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "কার্সরের নামটি যেখানে সংজ্ঞায়িত সেখানে যান"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "কার্সরের নামটি যেখানে যেখানে ব্যবহৃত, তার একটিতে যাওয়ার জন্য বেছে নিতে"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "শেষ সংজ্ঞা বা রেফারেন্সে যেখান থেকে যাওয়া হয়েছিল সেখানে ফিরে যান"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "কার্সরের নামটি সম্পর্কে ল্যাঙ্গুয়েজ সার্ভার যা বলে"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "যা টাইপ করা হচ্ছে তার জন্য ল্যাঙ্গুয়েজ সার্ভার যে নামগুলি প্রস্তাব করে"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "কার্সর যে কলের ভিতরে আছে তার সিগনেচার, বর্তমান প্যারামিটারটি আলাদা করে দেখানো"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "ল্যাঙ্গুয়েজ সার্ভার যেভাবে করে সেভাবে লেখা বিন্যাস করুন; ব্লক চিহ্নিত থাকলে তার লাইনগুলি"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "কার্সরের নামটি যেখানে যেখানে ব্যবহৃত, প্রতিটি ফাইলে সব জায়গায় বদলান"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "ল্যাঙ্গুয়েজ সার্ভার এখানে যা করার প্রস্তাব দেয়: সমস্যা ঠিক করা, ইমপোর্ট গোছানো"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "ল্যাঙ্গুয়েজ সার্ভার ফাইল সম্পাদনা(~U~)..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "পরের সমস্যা"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "আগের সমস্যা"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "সমস্যাগুলি"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "সংজ্ঞায় যান"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "রেফারেন্স খুঁজুন"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "ফিরে যান"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "প্রতীকের তথ্য"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "সম্পূর্ণ করুন"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "প্যারামিটারের তথ্য"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "বিন্যাস"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "প্রতীকের নাম বদল"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "কোড অ্যাকশন"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "এখানে সম্পূর্ণ করার কিছু নেই"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "কার্সর এমন কোনো কলের ভিতরে নেই যা ল্যাঙ্গুয়েজ সার্ভার চেনে"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "ল্যাঙ্গুয়েজ সার্ভার {name} চালু করা যায়নি: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "ল্যাঙ্গুয়েজ সার্ভার কোনো সমস্যা জানায়নি"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "কিছু পরিবর্তন করা হয়নি: যে ফাইল তৈরি, নাম বদল বা মুছতে হতো"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "বিন্যাসে কিছুই বদলায়নি"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "এটির নাম বদলানো যায় না"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "নতুন নাম(~N~)"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "কিছুরই নাম বদলানো হয়নি"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "ল্যাঙ্গুয়েজ সার্ভার এখানে করার মতো কিছু প্রস্তাব করে না"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "এই লেখাটি কোনো ল্যাঙ্গুয়েজ সার্ভারে খোলা নেই"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "ল্যাঙ্গুয়েজ সার্ভার এটি দেয় না"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "ফিরে যাওয়ার মতো কিছু নেই"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "কোনো সংজ্ঞা পাওয়া যায়নি"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "কোনো রেফারেন্স পাওয়া যায়নি"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "রেফারেন্স"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "এ বিষয়ে ল্যাঙ্গুয়েজ সার্ভারের কিছু বলার নেই"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "সংজ্ঞা"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "ল্যাঙ্গুয়েজ সার্ভার উত্তর দিতে পারেনি: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "অনেক বেশি সময় লেগেছে"

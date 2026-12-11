@@ -1,0 +1,132 @@
+[meta]
+name = "Suomi"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Kielipalvelin"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Kielipalvelintiedosto"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Avaa teksti kielipalvelimelle, jonka lsp.ini sille nimeää"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "K~i~elipalvelimen työkalut"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Siirry ~m~ääritelmään"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Etsi ~v~iittaukset..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~T~akaisin"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "Symbolin t~i~edot"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Nimeä uude~l~leen..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "Toiminn~o~t..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "M~u~otoile"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "Tä~y~dennä"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~P~arametritiedot"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "Seu~r~aava ongelma"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "E~d~ellinen ongelma"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "O~n~gelmat..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Kielipalveli~m~en työkalut"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Kielipal~v~elin"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Muokkaa lsp.ini: mitä kielipalvelinta muokkain käyttää millekin tiedostolle"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Siirry seuraavaan kohtaan, jonka kielipalvelin ilmoitti"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Siirry kohtaan, jonka kielipalvelin ilmoitti ennen kohdistinta"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Kaikki kielipalvelimen ilmoitukset, joista valitaan yksi siirtymistä varten"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Siirry kohtaan, jossa kohdistimen kohdalla oleva nimi on määritelty"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Kaikki kohdat, joissa kohdistimen kohdalla olevaa nimeä käytetään, joista valitaan yksi siirtymistä varten"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Takaisin kohtaan, josta viimeksi siirryttiin määritelmään tai viittaukseen"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Mitä kielipalvelin sanoo kohdistimen kohdalla olevasta nimestä"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Nimet, joita kielipalvelin tarjoaa kirjoitettavaan kohtaan"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Sen kutsun allekirjoitus, jossa kohdistin on, nykyinen parametri korostettuna"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Asettele teksti niin kuin kielipalvelin sen tekee; jos lohko on merkitty, sen rivit"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Nimeä kohdistimen kohdalla oleva nimi uudelleen kaikkialla, missä sitä käytetään, kaikissa tiedostoissa"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Mitä kielipalvelin tarjoutuu tekemään tässä: korjaamaan ongelman, siistimään tuonnit"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Muokkaa kielipalvelintie~d~ostoa..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Seuraava ongelma"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Edellinen ongelma"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Ongelmat"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Siirry määritelmään"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Etsi viittaukset"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Takaisin"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Symbolin tiedot"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Täydennä"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parametritiedot"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Muoto"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Nimeä symboli uudelleen"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Kooditoiminnot"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Tässä ei ole mitään täydennettävää"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kohdistin ei ole kutsussa, jonka kielipalvelin tuntee"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Kielipalvelinta {name} ei voitu käynnistää: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Kielipalvelin ei ole ilmoittanut ongelmia"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Osa muutoksista jäi tekemättä: luotavia, uudelleennimettäviä tai poistettavia tiedostoja"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Muotoilu ei muuttanut mitään"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Tätä ei voi nimetä uudelleen"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~U~usi nimi"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Mitään ei nimetty uudelleen"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Kielipalvelin ei tarjoa tässä mitään tehtävää"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Tätä tekstiä ei ole avattu kielipalvelimelle"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Kielipalvelin ei tarjoa tätä"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Ei mitään, mihin palata"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Määritelmää ei löytynyt"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Viittauksia ei löytynyt"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Viittaukset"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Kielipalvelimella ei ole tästä mitään sanottavaa"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Määritelmät"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Kielipalvelin ei voinut vastata: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "se kesti liian kauan"

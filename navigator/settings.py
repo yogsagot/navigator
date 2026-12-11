@@ -555,7 +555,7 @@ class EditorDefaultsData(Section):
         "create_backup", "backspace_unindents", "auto_brackets", "auto_indent",
         "autowrap", "justify_on_wrap", "vertical_blocks", "optimal_fill",
         "highlight_line", "highlight_column", "persistent_blocks",
-        "overwrite_blocks", "lock_file", "insert_tabs", "line_numbers", "language_servers",
+        "overwrite_blocks", "lock_file", "insert_tabs", "line_numbers",
         "show_options",
     )
     #: DN's order was CR+LF, CR, LF; POSIX's own ending comes first here.
@@ -621,14 +621,6 @@ class EditorDefaultsData(Section):
     #: shown on as many rows as it needs, the text unchanged.  With no
     #: checkbox (the page is full): Editor > Options switches it per editor.
     soft_wrap: bool = Setting(False, doc="A new editor shows long lines wrapped at its edge, the text unchanged")
-    #: Not DN's, which knew no language beyond DN.HGL's colours: the text
-    #: opened on the language server ``lsp.ini`` names for it, its problems
-    #: underlined (``navigator.lib.editor.lsp``).  Off by default -- it runs
-    #: programs.  A checkbox on the Editor/Viewer page, before *Option strip*,
-    #: which stays last; Editor > Options switches it per editor.
-    language_servers: bool = Setting(
-        False, doc="A new editor opens its text on the language server lsp.ini names for it",
-    )
     #: A departure, asked for, with the encodings the editor learnt
     #: (``navigator.lib.editor.encodings``): ``utf-8`` keeps the bytes that
     #: do not decode as they are.
@@ -1220,7 +1212,7 @@ SECTIONS: tuple[type[Section], ...] = (
 )
 
 #: ``{section: keys}`` an older ``navigator.ini`` may hold for DN options that
-#: only meant something on DOS.  :meth:`Settings.load` drops them rather than
+#: only meant something on DOS, or for Navigator's own that became a plugin's.  :meth:`Settings.load` drops them rather than
 #: keeping them as extras, so the next save leaves them out of the file.
 OBSOLETE: dict[str, frozenset[str]] = {
     "system": frozenset({"fast_execution", "advanced_copy", "use_gio"}),
@@ -1232,6 +1224,8 @@ OBSOLETE: dict[str, frozenset[str]] = {
     # A *Find:* listing's directory is a footer line of its own, the whole
     # panel wide: the path column it was is gone.
     "column_defaults": frozenset({"find_path"}),
+    # The language servers became a plugin (2026-12-11): ``[plugin_lsp] enabled``.
+    "editor": frozenset({"language_servers"}),
 }
 
 

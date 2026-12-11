@@ -1,0 +1,132 @@
+[meta]
+name = "Latviešu"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Valodas serveris"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Valodas serveru fails"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Atvērt tekstu valodas serverī, ko tam nosaka lsp.ini"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~V~alodas servera rīki"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Pāriet uz ~d~efinīciju"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Atrast a~t~sauces..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "At~p~akaļ"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~I~nformācija par simbolu"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Pārdē~v~ēt..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "Dar~b~ības..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormatēt"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "P~a~pildināt"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Para~m~etru informācija"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "N~ā~kamā problēma"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Ieprie~k~šējā problēma"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "P~r~oblēmas..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Valodas ~s~erveris"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Valodas s~e~rveris"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Rediģēt lsp.ini: kuru valodas serveri redaktors izmanto kuram failam"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Pāriet uz nākamo, ko ziņoja valodas serveris"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Pāriet uz to, ko valodas serveris ziņoja pirms kursora"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Viss, ko ziņoja valodas serveris, lai izvēlētos, uz kuru pāriet"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Pāriet uz vietu, kur definēts nosaukums pie kursora"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Katra vieta, kur lietots nosaukums pie kursora, lai izvēlētos, uz kuru pāriet"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Atpakaļ uz vietu, no kuras pēdējo reizi pārgāja uz definīciju vai atsauci"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Ko valodas serveris saka par nosaukumu pie kursora"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Nosaukumi, ko valodas serveris piedāvā tam, kas tiek rakstīts"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Izsaukuma, kurā atrodas kursors, signatūra ar izceltu tā pašreizējo parametru"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Izkārtot tekstu tā, kā to dara valodas serveris; ja iezīmēts bloks — tā rindas"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Pārdēvēt nosaukumu pie kursora visur, kur tas izmantots, visos failos"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Ko valodas serveris piedāvā šeit izdarīt: novērst problēmu, sakārtot importus"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "~V~alodas serveru fails..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Nākamā problēma"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Iepriekšējā problēma"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Problēmas"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Pāriet uz definīciju"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Atrast atsauces"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Atpakaļ"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Informācija par simbolu"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Papildināt"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parametru informācija"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Formāts"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Pārdēvēt simbolu"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Koda darbības"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Šeit nav ko papildināt"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kursors neatrodas valodas serverim zināmā izsaukumā"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Valodas serveri {name} neizdevās palaist: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Valodas serveris nav ziņojis par problēmām"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Daļa izmaiņu netika veikta: faili, kas bija jāizveido, jāpārdēvē vai jādzēš"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Formatēšana neko nemainīja"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "To nevar pārdēvēt"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~J~auns vārds"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Nekas netika pārdēvēts"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Valodas serveris šeit neko nepiedāvā"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Šis teksts nav atvērts valodas serverī"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Valodas serveris to nepiedāvā"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Nav kur atgriezties"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Definīcija nav atrasta"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Atsauces nav atrastas"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Atsauces"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Valodas serverim par to nav ko teikt"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definīcijas"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Valodas serveris nevarēja atbildēt: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "tas ilga pārāk ilgi"

@@ -378,11 +378,12 @@ every one of them was a sixth of the time before the first frame.
 ### `_lines_readable()`
 
 ```python
-def _lines_readable(lines: Iterable[tuple[str, str]], shipped: Mapping[str, str]) -> bool
+def _lines_readable(name: str, lines: Iterable[tuple[str, str]], shipped: Mapping[str, str]) -> bool
 ```
 
-Whether every line names a command the shipped set has, with keys
-that parse: nothing [`read()`](#read) would warn of but a clash.
+Whether every line of section *name* names a command the shipped set
+has (or one moved to a plugin), with keys that parse: nothing [`read()`](#read)
+would warn of but a clash.
 
 ### `_lines_as_shipped()`
 
@@ -490,7 +491,7 @@ What [`render()`](#render) writes above the sections of `keybindings.ini`.
 ### `MOVED_TO_PLUGINS`
 
 ```python
-MOVED_TO_PLUGINS: frozenset[tuple[str, str]] = frozenset({('edit_window', 'switch_preview')})
+MOVED_TO_PLUGINS: frozenset[tuple[str, str]] = frozenset({('edit_window', 'switch_preview'), *(('editor', name) for name in ...
 ```
 
 Defaults Navigator has since changed: section, command, and the keys it

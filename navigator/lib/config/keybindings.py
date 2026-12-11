@@ -470,6 +470,11 @@ def _parse(file: Path) -> configparser.ConfigParser:
 #: itself, if it is installed -- and the next write leaves it out.
 MOVED_TO_PLUGINS: frozenset[tuple[str, str]] = frozenset({
     ("edit_window", "switch_preview"),          # the preview plugin, 2026-12-11
+    # The lsp plugin, 2026-12-11.
+    *((("editor", name) for name in (
+        "next_problem", "previous_problem", "show_problems", "goto_definition", "find_references", "go_back",
+        "symbol_info", "complete", "parameter_info", "format_text", "rename_symbol", "code_actions",
+    ))),
 })
 
 RETIRED_DEFAULTS: dict[tuple[str, str], tuple[tuple[str, ...], ...]] = {

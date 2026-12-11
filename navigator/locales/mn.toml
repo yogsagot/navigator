@@ -231,56 +231,6 @@ flag = "MN"
 "Take the cursor back to marker 8" = "Курсорыг 8-р тэмдэгт буцаах"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Курсорыг 9-р тэмдэгт буцаах"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Х~э~лний сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Дараа~г~ийн асуудал"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Хэлний серверийн мэдээлсэн дараагийн зүйл рүү очих"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Өмнөх ~а~суудал"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Хэлний серверийн курсорын өмнө мэдээлсэн зүйл рүү очих"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Асууд~л~ууд..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Хэлний серверийн мэдээлсэн бүх зүйл, очих нэгийг сонгох"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "~Т~одорхойлолт руу очих"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Курсор дээрх нэр тодорхойлогдсон газар руу очих"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Лавлагаа ~о~лох..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Курсор дээрх нэрийг ашигласан газар бүр, очих нэгийг сонгох"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~Б~уцах"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Сүүлд тодорхойлолт эсвэл лавлагаа руу очсон газраас буцах"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Символын ~м~эдээлэл"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Хэлний сервер курсор дээрх нэрийн талаар юу хэлж байгаа"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "Г~ү~йцээх"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Бичиж буй зүйлд хэлний серверийн санал болгож буй нэрс"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "~П~араметрийн мэдээлэл"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Курсор байрлах дуудлагын сигнатур, одоогийн параметрийг нь тодруулсан"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~Ф~орматлах"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Текстийг хэлний сервер шиг байрлуулах; блок тэмдэглэсэн бол түүний мөрүүдийг"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "~Н~эр солих..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Курсор дээрх нэрийг ашигласан бүх газарт, бүх файлд солих"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Ү~й~лдлүүд..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Хэлний сервер энд юу хийхийг санал болгож байгаа: асуудал засах, импортыг цэгцлэх"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Догол ~м~өр"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "MN"
 "Line ~n~umbers" = "М~ө~рийн дугаар"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Мөрүүдийг текстийн хажуугийн зурвас дээр дугаарлах"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Хэ~л~ний сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Текстийг lsp.ini-д заасан хэлний сервер дээр нээх"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Одоогийн ~м~өрийг тодруулах"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "MN"
 "Tab ~k~ey inserts tabs" = "~T~ab товч таб оруулна"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Мөрийн дугаар"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Хэлний сервер"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~С~онголтын мөр"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "MN"
 "Macro file e~d~it..." = "~М~акро файл..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini засах: засварлагчийн макро, Ctrl+J 0 санал болгоно"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Хэлний ~с~ерверийн файл..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini засах: засварлагч аль файлд аль хэлний серверийг ашиглах"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~Е~рөнхий цэс..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "MN"
 "Save as" = "Өөрөөр"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Бүгдийг"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Дараагийн асуудал"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Өмнөх асуудал"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Асуудлууд"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Тодорхойлолт руу очих"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Лавлагаа олох"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Буцах"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Символын мэдээлэл"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Гүйцээх"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Параметрийн мэдээлэл"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Символын нэр солих"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Кодын үйлдлүүд"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}-р мөрийн {char} (U+{code:04X})-г {encoding}-аар бичих боломжгүй"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "MN"
 "Save file {name}?" = "{name} файлыг хадгалах уу?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Энэ үйлдэлд босоо блок хэрэгтэй"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Энд гүйцээх зүйл алга"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Курсор хэлний серверийн мэддэг дуудлага дотор биш байна"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Макро"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "MN"
 "The clipboard is empty" = "Санах ой хоосон"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Текст хоосон"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Хэлний сервер ямар ч асуудал мэдээлээгүй"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Мөрийн формат мөрийн блокт ажиллана"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "MN"
 "Encoding: a click reopens or saves the text in another" = "Кодчлол: дарахад текстийг өөр кодчлолоор дахин нээх эсвэл хадгална"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "{n}-р тэмдэг тавигдаагүй"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Хэлний сервер {name}-г эхлүүлж чадсангүй: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Текстэд {encoding} бичиж чадахгүй тэмдэгт байгаа тул дахин унших байт алга."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Текст {encoding}-аар уншигдахгүй."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~М~өр рүү очих..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Х~э~лний серверийн хэрэгслүүд"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Блок ~д~огол"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "MN"
 "~L~ower case" = "~Ж~ижиг үсэг"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~Х~адгалах"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Зарим өөрчлөлтийг хийсэнгүй: үүсгэх, нэр солих эсвэл устгах файлууд"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Форматлахад юу ч өөрчлөгдсөнгүй"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Үүний нэрийг солих боломжгүй"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Ш~инэ нэр"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Юуны ч нэр солигдсонгүй"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Хэлний сервер энд хийх зүйл санал болгохгүй байна"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Энэ текст хэлний сервер дээр нээгдээгүй"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Хэлний сервер үүнийг санал болгодоггүй"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Буцах газар алга"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Тодорхойлолт олдсонгүй"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Лавлагаа олдсонгүй"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Лавлагаа"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Хэлний серверт энэ талаар хэлэх зүйл алга"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Тодорхойлолтууд"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Хэлний сервер хариулж чадсангүй: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "хэтэрхий удсан"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~П~рограмчлалын хэл"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "MN"
 "Extension File" = "Өргөтгөлийн файл"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Тодруулгын файл"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Хэлний серверийн файл"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Макро файл"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "MN"
 "A new editor numbers its lines in a gutter" = "Шинэ засварлагч мөрөө зурвас дээр дугаарлана"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Шинэ засварлагч урт мөрийг захад шилжүүлж харуулна, текст өөрчлөгдөхгүй"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Шинэ засварлагч текстээ lsp.ini-д заасан хэлний сервер дээр нээнэ"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 биш файлыг засварлагч юу гэж уншина: utf-8 байтыг хадгална, эсвэл кодын хуудас"
 # navigator/settings.py

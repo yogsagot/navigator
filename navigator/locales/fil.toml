@@ -231,56 +231,6 @@ flag = "PH"
 "Take the cursor back to marker 8" = "Ibalik ang cursor sa marker 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Ibalik ang cursor sa marker 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Lan~g~uage server"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Susunod na p~r~oblema"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Pumunta sa susunod na iniulat ng language server"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Nakaraang pr~o~blema"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Pumunta sa iniulat ng language server bago ang cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Mga probl~e~ma..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Lahat ng iniulat ng language server, para pumili ng isang pupuntahan"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Pumunta sa ~d~epinisyon"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Pumunta sa kung saan tinukoy ang pangalang nasa cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Hanapin ang mga ~s~anggunian..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Bawat lugar kung saan ginagamit ang pangalang nasa cursor, para pumili ng isang pupuntahan"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~B~umalik"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Bumalik sa pinanggalingan bago pumunta sa huling depinisyon o sanggunian"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~I~mpormasyon ng simbolo"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Ang sinasabi ng language server tungkol sa pangalang nasa cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~K~umpletuhin"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Ang mga pangalang inaalok ng language server para sa tinitipa"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Impormasyon ng ~p~arameter"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Ang signature ng tawag na kinaroroonan ng cursor, nakabukod ang kasalukuyang parameter nito"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "I-~f~ormat"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Ayusin ang teksto gaya ng ginagawa ng language server; kapag may minarkahang block, ang mga linya nito"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Palitan ang pa~n~galan..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Palitan ang pangalang nasa cursor saanman ito ginagamit, sa bawat file"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Mga ~a~ksiyon..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Ang inaalok ng language server na gawin dito: ayusin ang isang problema, linisin ang mga import"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~T~alata"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "PH"
 "Line ~n~umbers" = "Mga ~n~umero ng linya"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Lagyan ng numero ang mga linya sa gilid ng teksto"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Lang~u~age server"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Buksan ang teksto sa language server na itinakda ng lsp.ini para dito"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "I-highlight ang kasalukuyang ~l~inya"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "PH"
 "Tab ~k~ey inserts tabs" = "Nag~s~isingit ng tab ang Tab key"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Mga numero ng linya"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Language server"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Strip ng ~o~psyon"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "PH"
 "Macro file e~d~it..." = "I-edit ang ~m~acro file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "I-edit ang macros.ini: ang mga macro ng editor, inaalok ng Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "I-edit ang la~n~guage servers file..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "I-edit ang lsp.ini: aling language server ang ginagamit ng editor para sa aling file"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Depinisyon ng ~g~lobal menu..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "PH"
 "Save as" = "I-save as"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Save lahat"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Susunod na problema"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Nakaraang problema"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Mga problema"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Pumunta sa depinisyon"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Hanapin ang mga sanggunian"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Bumalik"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Impormasyon ng simbolo"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Kumpletuhin"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Impormasyon ng parameter"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Palitan ang pangalan ng simbolo"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Mga aksiyon sa code"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Hindi maisusulat sa {encoding} ang {char} (U+{code:04X}) sa linya {line}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "PH"
 "Save file {name}?" = "I-save ang file na {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Kailangan ng vertical na block para sa operasyong ito"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Walang makukumpleto rito"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Wala ang cursor sa isang tawag na kilala ng language server"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Mga macro"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "PH"
 "The clipboard is empty" = "Walang laman ang clipboard"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Walang laman ang teksto"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Walang iniulat na problema ang language server"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Gumagana ang format ng linya sa mga line block"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "PH"
 "Encoding: a click reopens or saves the text in another" = "Encoding: binubuksan muli o sine-save sa iba ng click ang teksto"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Hindi pa nailalagay ang marker {n}"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Hindi masimulan ang language server na {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "May mga karakter ang teksto na hindi maisusulat ng {encoding}, kaya wala itong byte na mababasa muli."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Hindi nababasa ang teksto bilang {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~P~umunta sa linya..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~M~ga tool ng language server"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "I-~i~ndent ang block"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "PH"
 "~L~ower case" = "Ma~l~iliit na titik"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "I-sa~v~e"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Hindi nagawa ang ilan sa mga pagbabago: mga file na lilikhain, papalitan ng pangalan o buburahin"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Walang binago ang pag-format"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Hindi ito mapapalitan ng pangalan"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~B~agong pangalan"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Walang napalitan ng pangalan"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Walang inaalok na gawin ang language server dito"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Hindi bukas ang tekstong ito sa isang language server"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Hindi ito iniaalok ng language server"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Walang mababalikan"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Walang nahanap na depinisyon"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Walang nahanap na sanggunian"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Mga sanggunian"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Walang masasabi ang language server tungkol dito"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Mga depinisyon"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Hindi makasagot ang language server: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "masyadong natagalan ito"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "Mga wika ng ~p~rogramming"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "PH"
 "Extension File" = "Extension File"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Highlight File"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Language Servers File"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Macro File"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "PH"
 "A new editor numbers its lines in a gutter" = "Nilalagyan ng numero ng bagong editor ang mga linya nito sa gilid"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Ipinapakita ng bagong editor ang mahahabang linya na naka-wrap sa gilid, hindi binabago ang teksto"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Binubuksan ng bagong editor ang teksto nito sa language server na itinakda ng lsp.ini para dito"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Paano binabasa ng editor ang file na hindi UTF-8: pinapanatili ng utf-8 ang mga byte, o isang code page"
 # navigator/settings.py

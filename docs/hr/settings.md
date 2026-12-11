@@ -114,8 +114,6 @@ Mogućnosti uređivača:
 - *Zaključaj datoteku*: uređivač drži zaključavanje svoje datoteke koje drugi programi vide.
 - *Tipka Tab umeće tab*: `Tab` umeće znak tabulatora, a ne razmake.
 - *Brojevi redaka*: redci su numerirani s lijeve strane.
-- *Jezični poslužitelj*: novi uređivač otvara svoj tekst na [jezičnom poslužitelju](editor.md#jezični-poslužitelji) koji
-  mu `lsp.ini` imenuje. Zadano isključeno, jer pokreće program.
 - *Traka mogućnosti*: donji okvir prikazuje mogućnosti prozora, a klik jednu od njih mijenja.
 
 Mogućnosti preglednika: *Heks način* otvara datoteke heksadekadski, *Prelamaj retke* prelama duge retke, a *Traka

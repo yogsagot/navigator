@@ -121,8 +121,6 @@ Opcje edytora:
 - *Zablokuj plik*: edytor utrzymuje na swoim pliku blokadę, którą widzą inne programy.
 - *Tab wstawia tabulację*: `Tab` wstawia znak tabulacji, a nie spacje.
 - *Numery wierszy*: wiersze są numerowane po lewej stronie.
-- *Serwer języka*: nowy edytor otwiera swój tekst w [serwerze języka](editor.md#serwery-języka), którego
-  `lsp.ini` wskazuje dla niego. Domyślnie wyłączone, ponieważ uruchamia program.
 - *Pasek opcji*: dolna ramka pokazuje opcje okna, a kliknięcie przełącza jedną z nich.
 
 Opcje podglądu: *Tryb hex* otwiera pliki w trybie szesnastkowym, *Łamanie wierszy* zawija długie wiersze, a

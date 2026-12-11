@@ -51,7 +51,6 @@ MARKS: list[Mark] = []
 @pytest.fixture(autouse=True)
 def _recorder(monkeypatch):
     monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
-    SETTINGS.editor.language_servers = False
     HEARD.clear()
     MARKS.clear()
     extensions.register("recorder", Recorder)

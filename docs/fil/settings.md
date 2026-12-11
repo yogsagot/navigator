@@ -126,8 +126,6 @@ Mga opsyon ng editor:
 - *I-lock ang file*: may hawak na lock ang editor sa file nito na nakikita ng ibang programa.
 - *Nagsisingit ng tab ang Tab key*: nagsisingit ang `Tab` ng tab character, hindi mga space.
 - *Mga numero ng linya*: binibilang ang mga linya sa kaliwa.
-- *Language server*: ibinubukas ng bagong editor ang text nito sa [language server](editor.md#mga-language-server) na
-  pinangalanan para dito ng `lsp.ini`. Naka-off bilang default, dahil nagsisimula ito ng isang programa.
 - *Strip ng opsyon*: ipinapakita ng ilalim na frame ang mga opsyon ng window, at pinapalitan ng click ang isa.
 
 Mga opsyon ng viewer: binubuksan ng *Hex mode* ang mga file sa hex, nire-wrap ng *I-wrap ang linya* ang mahahabang

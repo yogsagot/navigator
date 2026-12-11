@@ -232,56 +232,6 @@ direction = "rtl"
 "Take the cursor back to marker 8" = "החזרת הסמן לסימון 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "החזרת הסמן לסימון 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "~ש~רת שפה"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "הבעיה ה~ב~אה"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "עבור לדבר הבא ששרת השפה דיווח עליו"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "הבעיה ה~ק~ודמת"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "עבור לדבר ששרת השפה דיווח עליו לפני הסמן"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "בע~י~ות..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "כל מה ששרת השפה דיווח עליו, כדי לבחור אחד ולעבור אליו"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "עבור ל~ה~גדרה"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "עבור למקום שבו מוגדר השם שבסמן"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "~מ~צא הפניות..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "כל מקום שבו נעשה שימוש בשם שבסמן, כדי לבחור אחד ולעבור אליו"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~ח~זרה"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "חזרה למקום שממנו עברת להגדרה או להפניה האחרונה"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "מידע על ה~ס~מל"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "מה ששרת השפה אומר על השם שבסמן"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "ה~ש~למה"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "השמות ששרת השפה מציע עבור מה שמוקלד"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "מידע על ~פ~רמטרים"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "החתימה של הקריאה שבה נמצא הסמן, והפרמטר הנוכחי שלה מודגש"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~ע~יצוב"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "פריסת הטקסט כפי ששרת השפה עושה זאת; כשבלוק מסומן, השורות שלו"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "שי~נ~וי שם..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "שינוי השם שבסמן בכל מקום שבו הוא משמש, בכל קובץ"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "פעו~ל~ות..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "מה ששרת השפה מציע לעשות כאן: לתקן בעיה, לסדר את הייבואים"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~פ~סקה"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -416,10 +366,6 @@ direction = "rtl"
 "Line ~n~umbers" = "~מ~ספרי שורות"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "מספור השורות בשוליים שליד הטקסט"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "ש~ר~ת שפה"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "פתח את הטקסט בשרת השפה ש-lsp.ini מציין עבורו"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "הדגשת ~ש~ורה נוכחית"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1600,8 +1546,6 @@ direction = "rtl"
 "Tab ~k~ey inserts tabs" = "מקש ~T~ab מוסיף טאבים"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "מספרי שורות"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "שרת שפה"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "ס~ר~גל אפשרויות"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2524,10 +2468,6 @@ direction = "rtl"
 "Macro file e~d~it..." = "עריכת קובץ מאק~ר~ו..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "עריכת macros.ini: המאקרו של העורך, מוצעים ב-Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "עריכת קובץ שרתי ש~פ~ה..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "ערוך את lsp.ini: באיזה שרת שפה העורך משתמש לאיזה קובץ"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "הגדרת תפריט ~כ~ללי..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3718,28 +3658,8 @@ direction = "rtl"
 "Save as" = "שמור בשם"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "שמור הכל"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "הבעיה הבאה"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "הבעיה הקודמת"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "בעיות"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "עבור להגדרה"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "מצא הפניות"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "חזרה"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "מידע על הסמל"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "השלמה"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "מידע על פרמטרים"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "שינוי שם סמל"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "פעולות קוד"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "את {char} (U+{code:04X}) בשורה {line} אי אפשר לכתוב בקידוד {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3794,10 +3714,6 @@ direction = "rtl"
 "Save file {name}?" = "לשמור את הקובץ {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "פעולה זו דורשת בלוקים אנכיים"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "אין כאן מה להשלים"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "הסמן אינו בתוך קריאה ששרת השפה מכיר"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "מאקרו"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3818,8 +3734,6 @@ direction = "rtl"
 "The clipboard is empty" = "הלוח ריק"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "הטקסט ריק"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "שרת השפה לא דיווח על בעיות"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "עיצוב שורה פועל על בלוקי שורות"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3836,16 +3750,12 @@ direction = "rtl"
 "Encoding: a click reopens or saves the text in another" = "קידוד: לחיצה פותחת מחדש את הטקסט או שומרת אותו בקידוד אחר"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "סימון {n} לא הוצב"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "לא ניתן להפעיל את שרת השפה {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "בטקסט יש תווים ש־{encoding} אינו יכול לכתוב, ולכן אין לו בתים לקרוא מחדש."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "אי אפשר לקרוא את הטקסט כ־{encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~ע~בור לשורה..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "~כ~לי שרת שפה"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~ה~זח בלוק"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3858,38 +3768,8 @@ direction = "rtl"
 "~L~ower case" = "אותיות ~ק~טנות"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~ש~מור"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "חלק מהשינויים לא בוצעו: קבצים ליצירה, לשינוי שם או למחיקה"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "העיצוב לא שינה דבר"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "לא ניתן לשנות את השם הזה"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "שם ~ח~דש"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "שום שם לא שונה"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "שרת השפה לא מציע כאן שום פעולה"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "טקסט זה אינו פתוח בשרת שפה"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "שרת השפה אינו מציע זאת"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "אין לאן לחזור"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "לא נמצאה הגדרה"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "לא נמצאו הפניות"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "הפניות"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "לשרת השפה אין מה לומר על זה"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "הגדרות"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "שרת השפה לא הצליח לענות: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "זה לקח יותר מדי זמן"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "שפות ~ת~כנות"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ direction = "rtl"
 "Extension File" = "קובץ סיומות"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "קובץ הדגשה"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "קובץ שרתי שפה"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "קובץ מאקרו"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ direction = "rtl"
 "A new editor numbers its lines in a gutter" = "עורך חדש ממספר את שורותיו בשוליים"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "עורך חדש מציג שורות ארוכות בגלישה בקצה, בלי לשנות את הטקסט"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "עורך חדש פותח את הטקסט שלו בשרת השפה ש-lsp.ini מציין עבורו"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "כיצד העורך קורא קובץ שאינו UTF-8: ‏utf-8 שומר את הבתים, או דף קוד"
 # navigator/settings.py

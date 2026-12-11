@@ -120,8 +120,6 @@ Redaktorun seçimləri:
 - *Faylı kilidlə*: redaktor öz faylında digər proqramların görə biləcəyi kilid saxlayır.
 - *Tab düyməsi tab yazır*: `Tab` boşluq yox, tab simvolu yazır.
 - *Sətir nömrələri*: sətirlər solda nömrələnir.
-- *Dil serveri*: yeni redaktor mətnini `lsp.ini` faylının onun üçün göstərdiyi
-  [dil serverinə](editor.md#dil-serverləri) açır. Proqram işə saldığı üçün standart olaraq söndürülüdür.
 - *Seçimlər zolağı*: alt çərçivə pəncərənin seçimlərini göstərir və klik birini dəyişir.
 
 Baxışın seçimləri: *Hex rejimi* faylları hex-də açır, *Sətirləri keçir* uzun sətirləri keçirir, *Seçimlər zolağı*

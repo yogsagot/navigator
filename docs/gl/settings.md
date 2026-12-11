@@ -119,8 +119,6 @@ Opcións do editor:
 - *Bloquear ficheiro*: o editor mantén sobre o seu ficheiro un bloqueo que outros programas poden ver.
 - *Tecla Tab insire tabulacións*: `Tab` insire un carácter de tabulación, non espazos.
 - *Números de liña*: as liñas numéranse á esquerda.
-- *Servidor de linguaxe*: un editor novo abre o seu texto no [servidor de linguaxe](editor.md#servidores-de-linguaxe) que
-  `lsp.ini` lle asigna. Desactivado por defecto, xa que inicia un programa.
 - *Faixa de opcións*: o marco inferior mostra as opcións da xanela, e un clic cambia unha.
 
 Opcións do visor: *Modo hex* abre os ficheiros en hexadecimal, *Axustar liñas* axusta as liñas longas, e *Faixa de

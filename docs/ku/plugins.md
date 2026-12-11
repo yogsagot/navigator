@@ -10,7 +10,7 @@ Her guherînek di pêvekan de dema ku Navigator cara din dest pê dike derbas di
 
 Pêvek menuyên Navigator dirêj nakin. Lîstik di `≡ > Lîstik` de ye, ku gava pêvekeke lîstikê tê sazkirin cihê *Lîstik* digire, û lîstika Navigator bi xwe ya yekem e. Tiştê ku pêvekek li menuyeke din zêde dike di binmenuya *Pêvek* a wê menuyê de ye (`Amûr > Pêvek`, `Dîsk > Pêvek`), wekî ku tiştê ku li menuya klîka rastê zêde dike di binmenuya *Pêvek* a wê menuyê de ye. Her yek tenê dema ku pêvekekê tiştek tê de danîbe xuya dibe.
 
-Taybetmendiyek ku berî ku bibe yek ji [pêvekên Navigator bi xwe](#pêvekên-navigator-bi-xwe) beşek ji Navigator bû, cihê xwe yê berê diparêze: *Pel > Proje*, *Pel > Kodkirin > Şîfrekirin*, *Edîtor > Vebijark > Pêşdîtina parvekirî*, *Dîsk > Mezinahiya peldankan*, û tomarên *Amûr > Girêdan* û *Amûr > Şêla dûr*.
+Taybetmendiyek ku berî ku bibe yek ji [pêvekên Navigator bi xwe](#pêvekên-navigator-bi-xwe) beşek ji Navigator bû, cihê xwe yê berê diparêze: *Pel > Proje*, *Pel > Kodkirin > Şîfrekirin*, *Edîtor > Vebijark > Pêşdîtina parvekirî*, *Edîtor > Pêşkêşkarê zimên*, *Dîsk > Mezinahiya peldankan*, û tomarên *Amûr > Girêdan* û *Amûr > Şêla dûr*.
 
 ## Pêvekên Navigator bi xwe
 
@@ -24,6 +24,7 @@ Nivîskarên Navigator van pêvekan jî dinivîsin, lê ew ne beşek ji pakêtê
 | `encryption` | *Pel > Kodkirin > Şîfrekirin*, bi GnuPG an age |
 | `dirsizes` | *Dîsk > Mezinahiya peldankan*: çi cih di bin peldankekê de digire |
 | `preview` | *Edîtor > Vebijark > Pêşdîtina parvekirî*: Nivîsa Markdown an HTML amadekirî li kêleka xwe nîşan bide |
+| `lsp` | *Edîtor > Pêşkêşkarê zimên*: Nivîsê li ser pêşkêşkarê zimên ê ku lsp.ini jê re dide nasîn veke |
 | `projects` | *Pel > Proje*: dara peldankekê li tenişta edîtorê, pelên wê di taban de |
 | `processes`, `services` | Lîsteya pêvajoyan û çavdêriya pergalê; xizmetên pergalê |
 | `git`, `vcs` | Qeyd, commit û şaxên git; tîpên rewşê ji bo git, Mercurial, Subversion û Jujutsu |

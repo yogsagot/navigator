@@ -122,8 +122,6 @@ Opzioni dell'editor:
 - *Blocca file*: l'editor tiene sul suo file un blocco visibile agli altri programmi.
 - *Tasto Tab inserisce tab*: `Tab` inserisce un carattere di tabulazione, non spazi.
 - *Numeri di riga*: le righe sono numerate lungo il lato sinistro.
-- *Language server*: un nuovo editor apre il suo testo nel [language server](editor.md#language-server) che
-  `lsp.ini` indica per esso. Disattivata per impostazione predefinita, perché avvia un programma.
 - *Barra delle opzioni*: la cornice inferiore mostra le opzioni della finestra, e un clic ne cambia una.
 
 Opzioni del visore: *Modo hex* apre i file in esadecimale, *A capo* manda a capo le righe lunghe, e *Barra delle

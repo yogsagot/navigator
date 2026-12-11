@@ -231,56 +231,6 @@ flag = "BD"
 "Take the cursor back to marker 8" = "কার্সর চিহ্ন 8-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "কার্সর চিহ্ন 9-এ ফেরান"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "ল্যাঙ্গুয়েজ সার্ভার(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "পরের সমস্যা(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "ল্যাঙ্গুয়েজ সার্ভার যা জানিয়েছে তার পরেরটিতে যান"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "আগের সমস্যা(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "ল্যাঙ্গুয়েজ সার্ভার কার্সরের আগে যা জানিয়েছে সেখানে যান"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "সমস্যাগুলি(~E~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "ল্যাঙ্গুয়েজ সার্ভার যা কিছু জানিয়েছে, যেখানে যাবেন তা বেছে নিতে"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "সংজ্ঞায় যান(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "কার্সরের নামটি যেখানে সংজ্ঞায়িত সেখানে যান"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "রেফারেন্স খুঁজুন(~R~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "কার্সরের নামটি যেখানে যেখানে ব্যবহৃত, তার একটিতে যাওয়ার জন্য বেছে নিতে"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "ফিরে যান(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "শেষ সংজ্ঞা বা রেফারেন্সে যেখান থেকে যাওয়া হয়েছিল সেখানে ফিরে যান"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "প্রতীকের তথ্য(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "কার্সরের নামটি সম্পর্কে ল্যাঙ্গুয়েজ সার্ভার যা বলে"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "সম্পূর্ণ করুন(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "যা টাইপ করা হচ্ছে তার জন্য ল্যাঙ্গুয়েজ সার্ভার যে নামগুলি প্রস্তাব করে"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "প্যারামিটারের তথ্য(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "কার্সর যে কলের ভিতরে আছে তার সিগনেচার, বর্তমান প্যারামিটারটি আলাদা করে দেখানো"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "বিন্যাস(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "ল্যাঙ্গুয়েজ সার্ভার যেভাবে করে সেভাবে লেখা বিন্যাস করুন; ব্লক চিহ্নিত থাকলে তার লাইনগুলি"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "নাম বদল(~N~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "কার্সরের নামটি যেখানে যেখানে ব্যবহৃত, প্রতিটি ফাইলে সব জায়গায় বদলান"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "অ্যাকশন(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "ল্যাঙ্গুয়েজ সার্ভার এখানে যা করার প্রস্তাব দেয়: সমস্যা ঠিক করা, ইমপোর্ট গোছানো"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "অনুচ্ছেদ(~R~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "BD"
 "Line ~n~umbers" = "লাইন নম্বর(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "লেখার পাশে লাইনগুলোতে নম্বর দিন"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "ল্যাঙ্গুয়েজ সার্ভার(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "lsp.ini যে ল্যাঙ্গুয়েজ সার্ভারের নাম দেয় তাতে লেখাটি খুলুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "বর্তমান লাইন হাইলাইট(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "BD"
 "Tab ~k~ey inserts tabs" = "Tab কী ট্যাব বসায়(~K~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "লাইন নম্বর"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "ল্যাঙ্গুয়েজ সার্ভার"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "বিকল্প ফালি(~S~)"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "BD"
 "Macro file e~d~it..." = "ম্যাক্রো ফাইল সম্পাদনা(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini সম্পাদনা: সম্পাদকের ম্যাক্রো, Ctrl+J 0 দিয়ে দেওয়া"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "ল্যাঙ্গুয়েজ সার্ভার ফাইল সম্পাদনা(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini সম্পাদনা: সম্পাদক কোন ফাইলের জন্য কোন ল্যাঙ্গুয়েজ সার্ভার ব্যবহার করে"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "বৈশ্বিক মেনু সংজ্ঞা(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "BD"
 "Save as" = "এভাবে সংরক্ষণ"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "সব সংরক্ষণ"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "পরের সমস্যা"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "আগের সমস্যা"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "সমস্যাগুলি"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "সংজ্ঞায় যান"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "রেফারেন্স খুঁজুন"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "ফিরে যান"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "প্রতীকের তথ্য"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "সম্পূর্ণ করুন"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "প্যারামিটারের তথ্য"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "প্রতীকের নাম বদল"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "কোড অ্যাকশন"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "লাইন {line}-এ {char} (U+{code:04X}) {encoding}-এ লেখা যায় না"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "BD"
 "Save file {name}?" = "ফাইল {name} সংরক্ষণ করবেন?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "এই কাজে উল্লম্ব ব্লক দরকার"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "এখানে সম্পূর্ণ করার কিছু নেই"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "কার্সর এমন কোনো কলের ভিতরে নেই যা ল্যাঙ্গুয়েজ সার্ভার চেনে"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "ম্যাক্রো"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "BD"
 "The clipboard is empty" = "ক্লিপবোর্ড খালি"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "লেখা খালি"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "ল্যাঙ্গুয়েজ সার্ভার কোনো সমস্যা জানায়নি"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "লাইন বিন্যাস লাইন ব্লকে কাজ করে"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "BD"
 "Encoding: a click reopens or saves the text in another" = "এনকোডিং: ক্লিকে লেখা অন্যটিতে আবার খোলে বা সংরক্ষণ করে"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "চিহ্ন {n} বসানো হয়নি"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "ল্যাঙ্গুয়েজ সার্ভার {name} চালু করা যায়নি: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "লেখায় এমন অক্ষর আছে যা {encoding} লিখতে পারে না, তাই আবার পড়ার মতো বাইট নেই।"
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "লেখাটি {encoding} হিসেবে পড়া যায় না।"
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "লাইনে যান(~G~)..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "ল্যাঙ্গুয়েজ সার্ভার টুলস(~O~)"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "ব্লক ইন্ডেন্ট(~I~)"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "BD"
 "~L~ower case" = "ছোট হাতের(~L~)"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "সংরক্ষণ(~V~)"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "কিছু পরিবর্তন করা হয়নি: যে ফাইল তৈরি, নাম বদল বা মুছতে হতো"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "বিন্যাসে কিছুই বদলায়নি"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "এটির নাম বদলানো যায় না"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "নতুন নাম(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "কিছুরই নাম বদলানো হয়নি"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "ল্যাঙ্গুয়েজ সার্ভার এখানে করার মতো কিছু প্রস্তাব করে না"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "এই লেখাটি কোনো ল্যাঙ্গুয়েজ সার্ভারে খোলা নেই"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "ল্যাঙ্গুয়েজ সার্ভার এটি দেয় না"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "ফিরে যাওয়ার মতো কিছু নেই"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "কোনো সংজ্ঞা পাওয়া যায়নি"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "কোনো রেফারেন্স পাওয়া যায়নি"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "রেফারেন্স"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "এ বিষয়ে ল্যাঙ্গুয়েজ সার্ভারের কিছু বলার নেই"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "সংজ্ঞা"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "ল্যাঙ্গুয়েজ সার্ভার উত্তর দিতে পারেনি: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "অনেক বেশি সময় লেগেছে"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "প্রোগ্রামিং ভাষা(~P~)"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "BD"
 "Extension File" = "এক্সটেনশন ফাইল"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "হাইলাইট ফাইল"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "ল্যাঙ্গুয়েজ সার্ভার ফাইল"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "ম্যাক্রো ফাইল"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "BD"
 "A new editor numbers its lines in a gutter" = "নতুন সম্পাদক পাশের ফালিতে লাইন নম্বর দেয়"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "নতুন সম্পাদক লম্বা লাইন কিনারায় র‍্যাপ করে দেখায়, লেখা অপরিবর্তিত"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "নতুন সম্পাদক lsp.ini যে ল্যাঙ্গুয়েজ সার্ভারের নাম দেয় তাতে লেখা খোলে"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 নয় এমন ফাইল সম্পাদক কী হিসেবে পড়ে: utf-8 তার বাইট রাখে, বা একটি কোড পেজ"
 # navigator/settings.py

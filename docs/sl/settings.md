@@ -98,7 +98,6 @@ Možnosti urejevalnika:
 - *Zakleni datoteko*: urejevalnik drži zaklep na svoji datoteki, ki ga vidijo drugi programi.
 - *Tipka Tab vstavi tab*: `Tab` vstavi znak tabulatorja, ne presledkov.
 - *Številke vrstic*: vrstice so oštevilčene na levi.
-- *Jezikovni strežnik*: nov urejevalnik odpre svoje besedilo na [jezikovnem strežniku](editor.md#jezikovni-strežniki), ki mu ga določa `lsp.ini`. Privzeto je izklopljeno, ker zažene program.
 - *Vrstica možnosti*: spodnji okvir pokaže možnosti okna, klik pa eno od njih preklopi.
 
 Možnosti pregledovalnika: *Heks način* odpre datoteke v šestnajstiškem prikazu, *Prelamljaj vrstice* prelomi dolge vrstice, *Vrstica možnosti* pa je kot v urejevalniku.

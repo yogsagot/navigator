@@ -1,0 +1,132 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Hizkuntza-zerbitzaria"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Hizkuntza-zerbitzarien fitxategia"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Ireki testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "~H~izkuntza-zerbitzariaren tresnak"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "Joan ~d~efiniziora"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Bilatu ~e~rreferentziak..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~A~tzera"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "Ikurraren ~i~nformazioa"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "~B~errizendatu..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "E~k~intzak..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormateatu"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "~O~satu"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~P~arametroen informazioa"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "~H~urrengo arazoa"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Au~r~reko arazoa"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Ara~z~oak..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Hizku~n~tza-zerbitzaria"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "~H~izkuntza-zerbitzaria"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Editatu lsp.ini: editoreak zein hizkuntza-zerbitzari erabiltzen duen fitxategi bakoitzerako"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Joan hizkuntza-zerbitzariak jakinarazitako hurrengo gauzara"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Joan hizkuntza-zerbitzariak kurtsorearen aurretik jakinarazitako gauzara"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Hizkuntza-zerbitzariak jakinarazitako guztia, joateko bat aukeratzeko"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Joan kurtsoreko izena definitzen den lekura"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Kurtsoreko izena erabiltzen den leku guztiak, joateko bat aukeratzeko"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Azken definiziora edo erreferentziara joan aurretik zeunden lekura itzuli"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Hizkuntza-zerbitzariak kurtsoreko izenari buruz esaten duena"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Hizkuntza-zerbitzariak idazten ari denerako eskaintzen dituen izenak"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Kurtsorea dagoen deiaren sinadura, uneko parametroa nabarmenduta"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Antolatu testua hizkuntza-zerbitzariak egiten duen bezala; bloke bat markatuta, haren lerroak"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Berrizendatu kurtsoreko izena erabiltzen den leku guztietan, fitxategi guztietan"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Hizkuntza-zerbitzariak hemen egiteko eskaintzen duena: arazo bat konpondu, inportazioak txukundu"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Editatu hizkuntza-zer~b~itzarien fitxategia..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Hurrengo arazoa"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Aurreko arazoa"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Arazoak"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Joan definiziora"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Bilatu erreferentziak"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Atzera"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Ikurraren informazioa"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Osatu"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parametroen informazioa"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Formatua"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Berrizendatu ikurra"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Kode-ekintzak"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Hemen ez dago osatzeko ezer"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kurtsorea ez dago hizkuntza-zerbitzariak ezagutzen duen dei batean"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Ezin izan da {name} hizkuntza-zerbitzaria abiarazi: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Hizkuntza-zerbitzariak ez du arazorik jakinarazi"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Aldaketetako batzuk ez dira egin: sortu, berrizendatu edo ezabatu beharreko fitxategiak"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Formateatzeak ez du ezer aldatu"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Hau ezin da berrizendatu"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "Izen ~b~erria"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Ez da ezer berrizendatu"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Hizkuntza-zerbitzariak ez du hemen ezer egiteko eskaintzen"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Testu hau ez dago hizkuntza-zerbitzari batean irekita"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Hizkuntza-zerbitzariak ez du hau eskaintzen"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Ez dago atzera joateko lekurik"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Ez da definiziorik aurkitu"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Ez da erreferentziarik aurkitu"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Erreferentziak"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Hizkuntza-zerbitzariak ez du honi buruz ezer esateko"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Definizioak"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Hizkuntza-zerbitzariak ezin izan du erantzun: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "denbora gehiegi behar izan du"

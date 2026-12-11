@@ -1,0 +1,132 @@
+[meta]
+name = "Shqip"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Serveri i gjuhës"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Skedari i serverëve të gjuhës"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Hap tekstin në serverin e gjuhës që lsp.ini cakton për të"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "Mjetet e ~s~erverit të gjuhës"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "~S~hko te përkufizimi"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "Gjej ~r~eferencat..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "~K~thehu"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~I~nformacion për simbolin"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Ri~e~mërto..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "~V~eprimet..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormato"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "P~l~otëso"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "Informacion për p~a~rametrat"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "Problemi ~p~asues"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "Problemi i ~m~ëparshëm"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Pro~b~lemet..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "S~e~rveri i gjuhës"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Serveri i ~g~juhës"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "Redakto lsp.ini: cilin server gjuhe përdor redaktuesi për cilin skedar"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Shko te gjëja tjetër që raportoi serveri i gjuhës"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Shko te gjëja që serveri i gjuhës raportoi para kursorit"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Gjithçka që raportoi serveri i gjuhës, për të zgjedhur ku të shkosh"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Shko te vendi ku përkufizohet emri te kursori"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Çdo vend ku përdoret emri te kursori, për të zgjedhur ku të shkosh"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Kthehu aty prej nga u shkua te përkufizimi ose referenca e fundit"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Çfarë thotë serveri i gjuhës për emrin te kursori"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Emrat që serveri i gjuhës ofron për atë që po shkruhet"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Nënshkrimi i thirrjes ku ndodhet kursori, me parametrin aktual të veçuar"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Shtro tekstin siç e bën serveri i gjuhës; me një bllok të shënuar, rreshtat e tij"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Riemërto emrin te kursori kudo që përdoret, në çdo skedar"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Çfarë ofron serveri i gjuhës të bëjë këtu: të ndreqë një problem, të rregullojë importet"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Redakto skedarin e ser~v~erëve të gjuhës..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Problemi pasues"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Problemi i mëparshëm"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Problemet"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Shko te përkufizimi"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Gjej referencat"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Kthehu"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Informacion për simbolin"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Plotëso"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Informacion për parametrat"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Formati"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Riemërto simbolin"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Veprimet e kodit"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Asgjë për të plotësuar këtu"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kursori nuk është në një thirrje që serveri i gjuhës e njeh"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "Serveri i gjuhës {name} nuk mund të niset: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Serveri i gjuhës nuk ka raportuar asnjë problem"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Disa ndryshime nuk u bënë: skedarë për t'u krijuar, riemërtuar ose fshirë"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Formatimi nuk ndryshoi asgjë"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Ky nuk mund të riemërtohet"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "Emri i ~r~i"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Asgjë nuk u riemërtua"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Serveri i gjuhës nuk ofron asgjë për të bërë këtu"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Ky tekst nuk është i hapur në një server të gjuhës"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Serveri i gjuhës nuk e ofron këtë"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Nuk ka ku të kthehesh"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Nuk u gjet asnjë përkufizim"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Nuk u gjet asnjë referencë"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Referencat"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Serveri i gjuhës nuk ka asgjë për të thënë për këtë"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Përkufizimet"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Serveri i gjuhës nuk mundi të përgjigjet: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "zgjati shumë"

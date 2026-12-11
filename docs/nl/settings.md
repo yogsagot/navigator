@@ -124,8 +124,6 @@ Opties van de editor:
 - *Bestand vergrendelen*: de editor houdt een vergrendeling op zijn bestand die andere programma's kunnen zien.
 - *Tab-toets zet tabs*: `Tab` voegt een tabteken in, geen spaties.
 - *Regelnummers*: de regels worden aan de linkerkant genummerd.
-- *Taalserver*: een nieuwe editor opent zijn tekst bij de [taalserver](editor.md#taalservers) die `lsp.ini`
-  ervoor noemt. Standaard uit, omdat het een programma start.
 - *Optiebalk*: het onderste kader toont de opties van het venster, en een klik schakelt er een om.
 
 Opties van de viewer: *Hexmodus* opent bestanden in hex, *Regels afbreken* breekt lange regels af, en *Optiebalk*

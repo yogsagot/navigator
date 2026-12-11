@@ -1,0 +1,132 @@
+[meta]
+name = "Oʻzbekcha"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "Til serveri"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "Til serverlari fayli"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "Matnni lsp.ini u uchun ko'rsatgan til serverida ochish"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "Til serveri ~v~ositalari"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "~T~aʼrifga oʻtish"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "~H~avolalarni topish..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "Orqaga ~q~aytish"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "~S~imvol maʼlumoti"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "Qayta ~n~omlash..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "~A~mallar..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "~F~ormatlash"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "Toʻl~d~irish"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "~P~arametr maʼlumoti"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "~K~eyingi muammo"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "~O~ldingi muammo"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "Mua~m~molar..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "Til se~r~veri"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "Ti~l~ serveri"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini ni tahrirlash: muharrir qaysi fayl uchun qaysi til serveridan foydalanadi"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "Til serveri xabar bergan keyingi narsaga o'tish"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "Til serveri kursordan oldin xabar bergan narsaga o'tish"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "Til serveri xabar bergan hamma narsa, o'tish uchun birini tanlash"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "Kursordagi nom taʼriflangan joyga oʻtish"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "Kursordagi nom ishlatilgan har bir joy, oʻtish uchun birini tanlash"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "Oxirgi taʼrif yoki havolaga oʻtilgan joyga qaytish"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "Til serveri kursordagi nom haqida nima deydi"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "Til serveri yozilayotgan narsa uchun taklif qiladigan nomlar"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "Kursor turgan chaqiruvning imzosi, joriy parametri ajratib koʻrsatilgan"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "Matnni til serveri qilganidek joylashtirish; blok belgilangan bo'lsa, uning satrlarini"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "Kursordagi nomni u ishlatilgan hamma joyda, har bir faylda qayta nomlash"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "Til serveri bu yerda nima qilishni taklif qiladi: muammoni tuzatish, importlarni tartibga solish"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "Til ser~v~erlari faylini tahrirlash..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "Keyingi muammo"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "Oldingi muammo"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "Muammolar"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "Taʼrifga oʻtish"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "Havolalarni topish"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "Orqaga"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "Simvol maʼlumoti"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "Toʻldirish"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "Parametr maʼlumoti"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "Format"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "Simvolni qayta nomlash"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "Kod amallari"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "Bu yerda toʻldiradigan narsa yoʻq"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "Kursor til serveri biladigan chaqiruv ichida emas"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "{name} til serverini ishga tushirib bo'lmadi: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "Til serveri hech qanday muammo haqida xabar bermadi"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "Oʻzgarishlarning bir qismi kiritilmadi: yaratiladigan, qayta nomlanadigan yoki oʻchiriladigan fayllar"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "Formatlash hech narsani oʻzgartirmadi"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "Buni qayta nomlab boʻlmaydi"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "~Y~angi nom"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "Hech narsa qayta nomlanmadi"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "Til serveri bu yerda qilish uchun hech narsa taklif qilmaydi"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "Bu matn til serverida ochilmagan"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "Til serveri buni taklif qilmaydi"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "Qaytadigan joy yoʻq"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "Taʼrif topilmadi"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "Havolalar topilmadi"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "Havolalar"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "Til serverida bu haqda aytadigan gap yoʻq"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "Taʼriflar"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "Til serveri javob bera olmadi: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "bu juda uzoq davom etdi"

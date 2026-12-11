@@ -18,7 +18,7 @@ from navkit.reactive import bind as _bind
 from navml.component import Component as _Component
 from navigator.commands import AsciiTable, NewView, OpenSmartpad, PrintFile, Quit, Refresh, ScreenGrab, ShowUserScreen, ToggleConsole    # main_menu.nml:1
 from navigator.widgets.manager.commands import RestoreTrash, AlternateEdit, AlternateView, ArchiveFiles, Calculator, ChangeAttributes, ChangeLeft, ChangeRight, Copy, Delete, DeleteSingle, DiffFiles, Edit, EditNamed, ExtractArchive, ExtractTo, ArcTest, OpenArchive, MultiRename, Undo, FindFile, ReplaceInFiles, OpenWith, HideInactive, HideLeft, HideRight, MakeDirectory, MakeLink, EditLinkTarget, LinkAbsolute, LinkRelative, SelectBrokenLinks, SelectBadNames, ShowHardLinks, QuickRename, RenameMove, SwapPanels, ToggleMiller, UserMenu, UuDecode, UuEncode, SplitCombine, CalculateChecksums, VerifyChecksums, ConvertText, View, ViewAsDataBase, ViewAsHex, ViewAsSpreadsheet, ViewAsText, MountImage, UnmountImage    # main_menu.nml:2
-from navigator.widgets.shell.commands import OpenEdit, OpenView, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, GvfsLink, Game, HangUp, NavyLink, Terminal, SetupLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenVolumesWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory    # main_menu.nml:3
+from navigator.widgets.shell.commands import OpenEdit, OpenView, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, GvfsLink, Game, HangUp, NavyLink, Terminal, SetupLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenVolumesWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory    # main_menu.nml:3
 from navml.commands import CascadeWindows, CloseAllWindows, CloseWindow, NextWindow, PreviousWindow, SizeMoveWindow, TileWindows, WindowManager, ZoomWindow    # main_menu.nml:4
 from navml.widgets.menu.menu_bar import MenuBar    # main_menu.nml:5
 from navml.widgets.menu.menu_item import MenuItem    # main_menu.nml:6
@@ -105,7 +105,7 @@ class MainMenu(MenuBar, _Component):
     options_configuration: SubMenu    # main_menu.nml:439
     options_file_manager: SubMenu    # main_menu.nml:463
     options_archives: SubMenu    # main_menu.nml:479
-    window: SubMenu    # main_menu.nml:528
+    window: SubMenu    # main_menu.nml:524
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
@@ -255,32 +255,31 @@ class MainMenu(MenuBar, _Component):
         _w123 = MenuItem(parent=self.options)    # main_menu.nml:485
         _w124 = MenuItem(parent=self.options)    # main_menu.nml:488
         _w125 = MenuItem(parent=self.options)    # main_menu.nml:491
-        _w126 = MenuItem(parent=self.options)    # main_menu.nml:495
-        _w127 = MenuItem(parent=self.options)    # main_menu.nml:498
-        _w128 = MenuItem(parent=self.options)    # main_menu.nml:501
-        _w129 = MenuItem(parent=self.options)    # main_menu.nml:504
-        _w130 = MenuItem(parent=self.options)    # main_menu.nml:507
-        _w131 = MenuLine(parent=self.options)    # main_menu.nml:510
-        _w132 = MenuItem(parent=self.options)    # main_menu.nml:511
-        _w133 = MenuItem(parent=self.options)    # main_menu.nml:514
-        _w134 = MenuLine(parent=self.options)    # main_menu.nml:517
-        _w135 = MenuItem(parent=self.options)    # main_menu.nml:518
-        _w136 = MenuItem(parent=self.options)    # main_menu.nml:520
-        _w137 = MenuItem(parent=self.options)    # main_menu.nml:523
-        self.window = SubMenu(parent=self)    # main_menu.nml:526
-        _w138 = MenuItem(parent=self.window)    # main_menu.nml:530
+        _w126 = MenuItem(parent=self.options)    # main_menu.nml:494
+        _w127 = MenuItem(parent=self.options)    # main_menu.nml:497
+        _w128 = MenuItem(parent=self.options)    # main_menu.nml:500
+        _w129 = MenuItem(parent=self.options)    # main_menu.nml:503
+        _w130 = MenuLine(parent=self.options)    # main_menu.nml:506
+        _w131 = MenuItem(parent=self.options)    # main_menu.nml:507
+        _w132 = MenuItem(parent=self.options)    # main_menu.nml:510
+        _w133 = MenuLine(parent=self.options)    # main_menu.nml:513
+        _w134 = MenuItem(parent=self.options)    # main_menu.nml:514
+        _w135 = MenuItem(parent=self.options)    # main_menu.nml:516
+        _w136 = MenuItem(parent=self.options)    # main_menu.nml:519
+        self.window = SubMenu(parent=self)    # main_menu.nml:522
+        _w137 = MenuItem(parent=self.window)    # main_menu.nml:526
+        _w138 = MenuItem(parent=self.window)    # main_menu.nml:528
         _w139 = MenuItem(parent=self.window)    # main_menu.nml:532
-        _w140 = MenuItem(parent=self.window)    # main_menu.nml:536
-        _w141 = MenuItem(parent=self.window)    # main_menu.nml:539
-        _w142 = MenuLine(parent=self.window)    # main_menu.nml:541
-        _w143 = MenuItem(parent=self.window)    # main_menu.nml:542
-        _w144 = MenuItem(parent=self.window)    # main_menu.nml:545
-        _w145 = MenuItem(parent=self.window)    # main_menu.nml:547
-        _w146 = MenuItem(parent=self.window)    # main_menu.nml:549
-        _w147 = MenuItem(parent=self.window)    # main_menu.nml:551
-        _w148 = MenuLine(parent=self.window)    # main_menu.nml:553
+        _w140 = MenuItem(parent=self.window)    # main_menu.nml:535
+        _w141 = MenuLine(parent=self.window)    # main_menu.nml:537
+        _w142 = MenuItem(parent=self.window)    # main_menu.nml:538
+        _w143 = MenuItem(parent=self.window)    # main_menu.nml:541
+        _w144 = MenuItem(parent=self.window)    # main_menu.nml:543
+        _w145 = MenuItem(parent=self.window)    # main_menu.nml:545
+        _w146 = MenuItem(parent=self.window)    # main_menu.nml:547
+        _w147 = MenuLine(parent=self.window)    # main_menu.nml:549
+        _w148 = MenuItem(parent=self.window)    # main_menu.nml:550
         _w149 = MenuItem(parent=self.window)    # main_menu.nml:554
-        _w150 = MenuItem(parent=self.window)    # main_menu.nml:558
 
         self.system.text = '~≡~'    # main_menu.nml:57
         self.system.help_topic = 'utilities.md#the-system-menu'    # main_menu.nml:58
@@ -1214,163 +1213,152 @@ class MainMenu(MenuBar, _Component):
             yielding=True,
         )
 
-        _w126.text = _bind(    # main_menu.nml:495
-            lambda _o: _tr('Lang~u~age servers file edit...'),
-            yielding=True,
-        )
-        _w126.command = EditLSP    # main_menu.nml:495
-        _w126.help_topic = 'editor.md#language-servers'    # main_menu.nml:496
-        _w126.tooltip = _bind(    # main_menu.nml:497
-            lambda _o: _tr('Edit lsp.ini: which language server the editor uses for which file'),
-            yielding=True,
-        )
-
-        _w127.text = _bind(    # main_menu.nml:498
+        _w126.text = _bind(    # main_menu.nml:494
             lambda _o: _tr('~G~lobal menu definition...'),
             yielding=True,
         )
-        _w127.command = MenuFileEdit    # main_menu.nml:498
-        _w127.help_topic = 'user-menu.md#the-user-menu'    # main_menu.nml:499
-        _w127.tooltip = _bind(    # main_menu.nml:500
+        _w126.command = MenuFileEdit    # main_menu.nml:494
+        _w126.help_topic = 'user-menu.md#the-user-menu'    # main_menu.nml:495
+        _w126.tooltip = _bind(    # main_menu.nml:496
             lambda _o: _tr('Edit the F2 user menu used everywhere'),
             yielding=True,
         )
 
-        _w128.text = _bind(    # main_menu.nml:501
+        _w127.text = _bind(    # main_menu.nml:497
             lambda _o: _tr('Local ~m~enu definition...'),
             yielding=True,
         )
-        _w128.command = LocalMenuFileEdit    # main_menu.nml:501
-        _w128.help_topic = 'user-menu.md#the-user-menu'    # main_menu.nml:502
-        _w128.tooltip = _bind(    # main_menu.nml:503
+        _w127.command = LocalMenuFileEdit    # main_menu.nml:497
+        _w127.help_topic = 'user-menu.md#the-user-menu'    # main_menu.nml:498
+        _w127.tooltip = _bind(    # main_menu.nml:499
             lambda _o: _tr("Edit this directory's own F2 user menu"),
             yielding=True,
         )
 
-        _w129.text = _bind(lambda _o: _tr('~V~iewers...'), yielding=True)    # main_menu.nml:504
-        _w129.command = ExternalViewers    # main_menu.nml:504
-        _w129.help_topic = 'user-menu.md#file-associations'    # main_menu.nml:505
-        _w129.tooltip = _bind(    # main_menu.nml:506
+        _w128.text = _bind(lambda _o: _tr('~V~iewers...'), yielding=True)    # main_menu.nml:500
+        _w128.command = ExternalViewers    # main_menu.nml:500
+        _w128.help_topic = 'user-menu.md#file-associations'    # main_menu.nml:501
+        _w128.tooltip = _bind(    # main_menu.nml:502
             lambda _o: _tr('Edit viewers.ini: the external viewer for each kind of file'),
             yielding=True,
         )
 
-        _w130.text = _bind(lambda _o: _tr('~E~ditors...'), yielding=True)    # main_menu.nml:507
-        _w130.command = ExternalEditors    # main_menu.nml:507
-        _w130.help_topic = 'user-menu.md#file-associations'    # main_menu.nml:508
-        _w130.tooltip = _bind(    # main_menu.nml:509
+        _w129.text = _bind(lambda _o: _tr('~E~ditors...'), yielding=True)    # main_menu.nml:503
+        _w129.command = ExternalEditors    # main_menu.nml:503
+        _w129.help_topic = 'user-menu.md#file-associations'    # main_menu.nml:504
+        _w129.tooltip = _bind(    # main_menu.nml:505
             lambda _o: _tr('Edit editors.ini: the external editor for each kind of file'),
             yielding=True,
         )
 
-        _w132.text = _bind(lambda _o: _tr('~S~ave desktop'), yielding=True)    # main_menu.nml:511
-        _w132.command = SaveDesktop    # main_menu.nml:511
-        _w132.help_topic = 'windows.md#saving-the-desktop'    # main_menu.nml:512
-        _w132.tooltip = _bind(    # main_menu.nml:513
+        _w131.text = _bind(lambda _o: _tr('~S~ave desktop'), yielding=True)    # main_menu.nml:507
+        _w131.command = SaveDesktop    # main_menu.nml:507
+        _w131.help_topic = 'windows.md#saving-the-desktop'    # main_menu.nml:508
+        _w131.tooltip = _bind(    # main_menu.nml:509
             lambda _o: _tr('Keep the open windows, to have them back later'),
             yielding=True,
         )
 
-        _w133.text = _bind(lambda _o: _tr('~L~oad desktop'), yielding=True)    # main_menu.nml:514
-        _w133.command = LoadDesktop    # main_menu.nml:514
-        _w133.help_topic = 'windows.md#saving-the-desktop'    # main_menu.nml:515
-        _w133.tooltip = _bind(    # main_menu.nml:516
+        _w132.text = _bind(lambda _o: _tr('~L~oad desktop'), yielding=True)    # main_menu.nml:510
+        _w132.command = LoadDesktop    # main_menu.nml:510
+        _w132.help_topic = 'windows.md#saving-the-desktop'    # main_menu.nml:511
+        _w132.tooltip = _bind(    # main_menu.nml:512
             lambda _o: _tr('Replace these windows with the ones last saved'),
             yielding=True,
         )
 
-        _w135.text = _bind(lambda _o: _tr('C~o~lors...'), yielding=True)    # main_menu.nml:518
-        _w135.command = ChangeColors    # main_menu.nml:518
-        _w135.help_topic = 'customizing.md#colours'    # main_menu.nml:519
+        _w134.text = _bind(lambda _o: _tr('C~o~lors...'), yielding=True)    # main_menu.nml:514
+        _w134.command = ChangeColors    # main_menu.nml:514
+        _w134.help_topic = 'customizing.md#colours'    # main_menu.nml:515
 
-        _w136.text = _bind(lambda _o: _tr('S~t~ore palette'), yielding=True)    # main_menu.nml:520
-        _w136.command = StoreColors    # main_menu.nml:520
-        _w136.help_topic = 'customizing.md#colours'    # main_menu.nml:521
-        _w136.tooltip = _bind(    # main_menu.nml:522
+        _w135.text = _bind(lambda _o: _tr('S~t~ore palette'), yielding=True)    # main_menu.nml:516
+        _w135.command = StoreColors    # main_menu.nml:516
+        _w135.help_topic = 'customizing.md#colours'    # main_menu.nml:517
+        _w135.tooltip = _bind(    # main_menu.nml:518
             lambda _o: _tr('Save the colours as a theme of your own'),
             yielding=True,
         )
 
-        _w137.text = _bind(lambda _o: _tr('Lo~a~d palette'), yielding=True)    # main_menu.nml:523
-        _w137.command = LoadColors    # main_menu.nml:523
-        _w137.help_topic = 'customizing.md#colours'    # main_menu.nml:524
-        _w137.tooltip = _bind(    # main_menu.nml:525
+        _w136.text = _bind(lambda _o: _tr('Lo~a~d palette'), yielding=True)    # main_menu.nml:519
+        _w136.command = LoadColors    # main_menu.nml:519
+        _w136.help_topic = 'customizing.md#colours'    # main_menu.nml:520
+        _w136.tooltip = _bind(    # main_menu.nml:521
             lambda _o: _tr('Use colours saved in a file'),
             yielding=True,
         )
 
-        self.window.text = _bind(lambda _o: _tr('~W~indow'), yielding=True)    # main_menu.nml:526
-        self.window.help_topic = 'windows.md'    # main_menu.nml:527
-        self.window.tooltip = _bind(    # main_menu.nml:529
+        self.window.text = _bind(lambda _o: _tr('~W~indow'), yielding=True)    # main_menu.nml:522
+        self.window.help_topic = 'windows.md'    # main_menu.nml:523
+        self.window.tooltip = _bind(    # main_menu.nml:525
             lambda _o: _tr('Arrange, switch between and close windows'),
             yielding=True,
         )
 
-        _w138.text = _bind(lambda _o: _tr('~T~ile'), yielding=True)    # main_menu.nml:530
-        _w138.command = TileWindows    # main_menu.nml:530
-        _w138.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:531
+        _w137.text = _bind(lambda _o: _tr('~T~ile'), yielding=True)    # main_menu.nml:526
+        _w137.command = TileWindows    # main_menu.nml:526
+        _w137.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:527
 
-        _w139.text = _bind(lambda _o: _tr('C~a~scade'), yielding=True)    # main_menu.nml:532
-        _w139.command = CascadeWindows    # main_menu.nml:532
-        _w139.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:533
+        _w138.text = _bind(lambda _o: _tr('C~a~scade'), yielding=True)    # main_menu.nml:528
+        _w138.command = CascadeWindows    # main_menu.nml:528
+        _w138.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:529
 
-        _w140.text = _bind(lambda _o: _tr('New ~v~iew'), yielding=True)    # main_menu.nml:536
-        _w140.command = NewView    # main_menu.nml:536
-        _w140.help_topic = 'windows.md#two-views-of-one-text'    # main_menu.nml:537
-        _w140.tooltip = _bind(    # main_menu.nml:538
+        _w139.text = _bind(lambda _o: _tr('New ~v~iew'), yielding=True)    # main_menu.nml:532
+        _w139.command = NewView    # main_menu.nml:532
+        _w139.help_topic = 'windows.md#two-views-of-one-text'    # main_menu.nml:533
+        _w139.tooltip = _bind(    # main_menu.nml:534
             lambda _o: _tr("Open another window on this editor's text"),
             yielding=True,
         )
 
-        _w141.text = _bind(lambda _o: _tr('Cl~o~se all'), yielding=True)    # main_menu.nml:539
-        _w141.command = CloseAllWindows    # main_menu.nml:539
-        _w141.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:540
+        _w140.text = _bind(lambda _o: _tr('Cl~o~se all'), yielding=True)    # main_menu.nml:535
+        _w140.command = CloseAllWindows    # main_menu.nml:535
+        _w140.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:536
 
-        _w143.text = _bind(lambda _o: _tr('~S~ize/Move'), yielding=True)    # main_menu.nml:542
-        _w143.command = SizeMoveWindow    # main_menu.nml:542
-        _w143.key = 'Ctrl-F5'    # main_menu.nml:542
-        _w143.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:543
-        _w143.tooltip = _bind(    # main_menu.nml:544
+        _w142.text = _bind(lambda _o: _tr('~S~ize/Move'), yielding=True)    # main_menu.nml:538
+        _w142.command = SizeMoveWindow    # main_menu.nml:538
+        _w142.key = 'Ctrl-F5'    # main_menu.nml:538
+        _w142.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:539
+        _w142.tooltip = _bind(    # main_menu.nml:540
             lambda _o: _tr('Move and size the window with the keyboard'),
             yielding=True,
         )
 
-        _w144.text = _bind(lambda _o: _tr('~Z~oom'), yielding=True)    # main_menu.nml:545
-        _w144.command = ZoomWindow    # main_menu.nml:545
-        _w144.key = 'Alt-Z'    # main_menu.nml:545
-        _w144.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:546
+        _w143.text = _bind(lambda _o: _tr('~Z~oom'), yielding=True)    # main_menu.nml:541
+        _w143.command = ZoomWindow    # main_menu.nml:541
+        _w143.key = 'Alt-Z'    # main_menu.nml:541
+        _w143.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:542
 
-        _w145.text = _bind(lambda _o: _tr('~N~ext'), yielding=True)    # main_menu.nml:547
-        _w145.command = NextWindow    # main_menu.nml:547
-        _w145.key = 'F9'    # main_menu.nml:547
-        _w145.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:548
+        _w144.text = _bind(lambda _o: _tr('~N~ext'), yielding=True)    # main_menu.nml:543
+        _w144.command = NextWindow    # main_menu.nml:543
+        _w144.key = 'F9'    # main_menu.nml:543
+        _w144.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:544
 
-        _w146.text = _bind(lambda _o: _tr('~P~revious'), yielding=True)    # main_menu.nml:549
-        _w146.command = PreviousWindow    # main_menu.nml:549
-        _w146.key = 'Shift-F9'    # main_menu.nml:549
-        _w146.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:550
+        _w145.text = _bind(lambda _o: _tr('~P~revious'), yielding=True)    # main_menu.nml:545
+        _w145.command = PreviousWindow    # main_menu.nml:545
+        _w145.key = 'Shift-F9'    # main_menu.nml:545
+        _w145.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:546
 
-        _w147.text = _bind(lambda _o: _tr('~C~lose'), yielding=True)    # main_menu.nml:551
-        _w147.command = CloseWindow    # main_menu.nml:551
-        _w147.key = 'Ctrl-F4'    # main_menu.nml:551
-        _w147.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:552
+        _w146.text = _bind(lambda _o: _tr('~C~lose'), yielding=True)    # main_menu.nml:547
+        _w146.command = CloseWindow    # main_menu.nml:547
+        _w146.key = 'Ctrl-F4'    # main_menu.nml:547
+        _w146.help_topic = 'windows.md#working-with-windows'    # main_menu.nml:548
 
-        _w149.text = _bind(lambda _o: _tr('~L~ist...'), yielding=True)    # main_menu.nml:554
-        _w149.command = WindowManager    # main_menu.nml:554
-        _w149.key = 'Alt-0'    # main_menu.nml:554
-        _w149.help_topic = 'windows.md#window-list'    # main_menu.nml:555
-        _w149.tooltip = _bind(    # main_menu.nml:556
+        _w148.text = _bind(lambda _o: _tr('~L~ist...'), yielding=True)    # main_menu.nml:550
+        _w148.command = WindowManager    # main_menu.nml:550
+        _w148.key = 'Alt-0'    # main_menu.nml:550
+        _w148.help_topic = 'windows.md#window-list'    # main_menu.nml:551
+        _w148.tooltip = _bind(    # main_menu.nml:552
             lambda _o: _tr('All the windows, to switch to one or close it'),
             yielding=True,
         )
 
-        _w150.text = _bind(    # main_menu.nml:558
+        _w149.text = _bind(    # main_menu.nml:554
             lambda _o: _tr('~B~ackground operation...'),
             yielding=True,
         )
-        _w150.command = ShowBackground    # main_menu.nml:558
-        _w150.help_topic = 'windows.md#operations-in-the-background'    # main_menu.nml:559
-        _w150.tooltip = _bind(    # main_menu.nml:560
+        _w149.command = ShowBackground    # main_menu.nml:554
+        _w149.help_topic = 'windows.md#operations-in-the-background'    # main_menu.nml:555
+        _w149.tooltip = _bind(    # main_menu.nml:556
             lambda _o: _tr('Bring back the progress box of a copy or an erase running in the background'),
             yielding=True,
         )

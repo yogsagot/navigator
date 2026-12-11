@@ -115,8 +115,6 @@ Redaktora opcejis:
 - *Blokēt failu*: redaktors tur sovam failam bloku, kuru redz cyti programi.
 - *Tab tausteņs īrok tabulaceju*: `Tab` īrok tabulaceju, na tukšumus.
 - *Rindu numeri*: rindys tiek numaruotys kreisajā molā.
-- *Volūdys serveris*: jauns redaktors atsyuta sovu tekstu [volūdys serverim](editor.md#volūdys-serveri), kuru
-  tam nūsauc `lsp.ini`. Pa nūklusiejumam izslēgts, jo tys paleidž programu.
 - *Opceju josla*: apakšejais rūbs ruoda lūga opcejis, i klikšķis puorslādz vīnu.
 
 Skotuoja opcejis: *Hex režims* attaisa failus hex, *Puornest rindys* puornas garys rindys, a *Opceju josla* ir

@@ -1,0 +1,132 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_lsp/settings_page/settings_page.nml:22, navigator_plugin_lsp/commands.py:19, navigator_plugin_lsp/extension.py:110 ...
+"Language server" = "언어 서버"
+# navigator_plugin_lsp/__init__.py:70
+"Language Servers File" = "언어 서버 파일"
+# navigator_plugin_lsp/__init__.py:144
+"Open the text on the language server lsp.ini names for it" = "lsp.ini가 지정한 언어 서버에서 텍스트 열기"
+# navigator_plugin_lsp/__init__.py:84
+"Language server t~o~ols" = "언어 서버 도구(~O~)"
+# navigator_plugin_lsp/__init__.py:85, navigator_plugin_lsp/__init__.py:119
+"Go to ~d~efinition" = "정의로 이동(~D~)"
+# navigator_plugin_lsp/__init__.py:86, navigator_plugin_lsp/__init__.py:120
+"Find ~r~eferences..." = "참조 찾기(~R~)..."
+# navigator_plugin_lsp/__init__.py:87, navigator_plugin_lsp/__init__.py:122
+"Go ~b~ack" = "뒤로 가기(~B~)"
+# navigator_plugin_lsp/__init__.py:88, navigator_plugin_lsp/__init__.py:123
+"Symbol ~i~nfo" = "심볼 정보(~I~)"
+# navigator_plugin_lsp/__init__.py:90, navigator_plugin_lsp/__init__.py:131
+"Re~n~ame..." = "이름 바꾸기(~N~)..."
+# navigator_plugin_lsp/__init__.py:91, navigator_plugin_lsp/__init__.py:133
+"~A~ctions..." = "작업(~A~)..."
+# navigator_plugin_lsp/__init__.py:92, navigator_plugin_lsp/__init__.py:129
+"~F~ormat" = "서식 지정(~F~)"
+# navigator_plugin_lsp/__init__.py:94, navigator_plugin_lsp/__init__.py:125
+"~C~omplete" = "완성(~C~)"
+# navigator_plugin_lsp/__init__.py:95, navigator_plugin_lsp/__init__.py:126
+"Para~m~eter info" = "매개변수 정보(~M~)"
+# navigator_plugin_lsp/__init__.py:97, navigator_plugin_lsp/__init__.py:113
+"Ne~x~t problem" = "다음 문제(~X~)"
+# navigator_plugin_lsp/__init__.py:98, navigator_plugin_lsp/__init__.py:114
+"~P~revious problem" = "이전 문제(~P~)"
+# navigator_plugin_lsp/__init__.py:99, navigator_plugin_lsp/__init__.py:116
+"Probl~e~ms..." = "문제 목록(~E~)..."
+# navigator_plugin_lsp/__init__.py:110
+"Language ser~v~er" = "언어 서버(~V~)"
+# navigator_plugin_lsp/__init__.py:142
+"Lan~g~uage server" = "언어 서버(~G~)"
+# navigator_plugin_lsp/__init__.py:193
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini 편집: 편집기가 어떤 파일에 어떤 언어 서버를 쓸지"
+# navigator_plugin_lsp/__init__.py:113
+"Go to the next thing the language server reported" = "언어 서버가 보고한 다음 항목으로 이동"
+# navigator_plugin_lsp/__init__.py:115
+"Go to the thing the language server reported before the cursor" = "언어 서버가 커서 앞에 보고한 항목으로 이동"
+# navigator_plugin_lsp/__init__.py:117
+"Everything the language server reported, to choose one to go to" = "언어 서버가 보고한 모든 항목에서 이동할 곳 선택"
+# navigator_plugin_lsp/__init__.py:119
+"Go to where the name at the cursor is defined" = "커서 위치의 이름이 정의된 곳으로 이동"
+# navigator_plugin_lsp/__init__.py:121
+"Every place the name at the cursor is used, to choose one to go to" = "커서 위치의 이름이 쓰인 모든 곳에서 이동할 곳 선택"
+# navigator_plugin_lsp/__init__.py:122
+"Back to where the last definition or reference was gone to from" = "마지막으로 정의나 참조로 이동하기 전 위치로 돌아가기"
+# navigator_plugin_lsp/__init__.py:123
+"What the language server says about the name at the cursor" = "커서 위치의 이름에 대해 언어 서버가 알려 주는 내용"
+# navigator_plugin_lsp/__init__.py:125
+"The names the language server offers for what is being typed" = "입력 중인 단어에 대해 언어 서버가 제안하는 이름"
+# navigator_plugin_lsp/__init__.py:127
+"The signature of the call the cursor is in, its current parameter set apart" = "커서가 있는 호출의 시그니처, 현재 매개변수를 강조해 표시"
+# navigator_plugin_lsp/__init__.py:130
+"Lay the text out as the language server does; with a block marked, its lines" = "언어 서버 방식으로 텍스트 서식 지정, 블록을 표시했으면 그 줄들만"
+# navigator_plugin_lsp/__init__.py:132
+"Rename the name at the cursor everywhere it is used, in every file" = "커서 위치의 이름을 쓰인 모든 곳에서, 모든 파일에 걸쳐 바꾸기"
+# navigator_plugin_lsp/__init__.py:134
+"What the language server offers to do here: fix a problem, tidy the imports" = "언어 서버가 여기서 제안하는 작업: 문제 수정, 임포트 정리"
+# navigator_plugin_lsp/__init__.py:190
+"Lang~u~age servers file edit..." = "언어 서버 파일 편집(~U~)..."
+# navigator_plugin_lsp/commands.py:26
+"Next problem" = "다음 문제"
+# navigator_plugin_lsp/commands.py:33
+"Previous problem" = "이전 문제"
+# navigator_plugin_lsp/commands.py:40, navigator_plugin_lsp/problems.py:115, navigator_plugin_lsp/problems.py:120
+"Problems" = "문제"
+# navigator_plugin_lsp/commands.py:48
+"Go to definition" = "정의로 이동"
+# navigator_plugin_lsp/commands.py:56
+"Find references" = "참조 찾기"
+# navigator_plugin_lsp/commands.py:63
+"Go back" = "뒤로"
+# navigator_plugin_lsp/commands.py:71
+"Symbol info" = "심볼 정보"
+# navigator_plugin_lsp/commands.py:79
+"Complete" = "완성"
+# navigator_plugin_lsp/commands.py:87
+"Parameter info" = "매개변수 정보"
+# navigator_plugin_lsp/commands.py:95
+"Format" = "형식"
+# navigator_plugin_lsp/commands.py:103, navigator_plugin_lsp/refactoring.py:183
+"Rename symbol" = "심볼 이름 바꾸기"
+# navigator_plugin_lsp/commands.py:111, navigator_plugin_lsp/refactoring.py:257
+"Code actions" = "코드 작업"
+# navigator_plugin_lsp/completing.py:101
+"Nothing to complete here" = "여기서 완성할 것이 없습니다"
+# navigator_plugin_lsp/completing.py:186
+"The cursor is not in a call the language server knows" = "커서가 언어 서버가 아는 호출 안에 있지 않습니다"
+# navigator_plugin_lsp/extension.py:109
+"The language server {name} could not be started: {why}" = "언어 서버 {name}을(를) 시작할 수 없습니다: {why}"
+# navigator_plugin_lsp/problems.py:30
+"The language server has reported no problems" = "언어 서버가 보고한 문제가 없습니다"
+# navigator_plugin_lsp/refactoring.py:79
+"Some of the changes were not made: files to create, rename or delete" = "일부 변경은 적용되지 않았습니다: 만들거나 이름을 바꾸거나 지울 파일"
+# navigator_plugin_lsp/refactoring.py:134
+"Formatting changed nothing" = "서식 지정으로 바뀐 것이 없습니다"
+# navigator_plugin_lsp/refactoring.py:180, navigator_plugin_lsp/refactoring.py:175
+"This cannot be renamed" = "이것은 이름을 바꿀 수 없습니다"
+# navigator_plugin_lsp/refactoring.py:182
+"~N~ew name" = "새 이름(~N~)"
+# navigator_plugin_lsp/refactoring.py:192
+"Nothing was renamed" = "이름을 바꾼 것이 없습니다"
+# navigator_plugin_lsp/refactoring.py:236
+"The language server offers nothing to do here" = "언어 서버가 여기서 제안하는 작업이 없습니다"
+# navigator_plugin_lsp/symbols.py:78
+"This text is not open on a language server" = "이 텍스트는 언어 서버에서 열려 있지 않습니다"
+# navigator_plugin_lsp/symbols.py:80
+"The language server does not offer this" = "언어 서버가 이 기능을 제공하지 않습니다"
+# navigator_plugin_lsp/symbols.py:71
+"Nothing to go back to" = "돌아갈 곳이 없습니다"
+# navigator_plugin_lsp/symbols.py:134
+"No definition found" = "정의를 찾을 수 없습니다"
+# navigator_plugin_lsp/symbols.py:154
+"No references found" = "참조를 찾을 수 없습니다"
+# navigator_plugin_lsp/symbols.py:156
+"References" = "참조"
+# navigator_plugin_lsp/symbols.py:171
+"The language server has nothing to say about this" = "언어 서버가 이에 대해 알려 줄 내용이 없습니다"
+# navigator_plugin_lsp/symbols.py:138
+"Definitions" = "정의"
+# navigator_plugin_lsp/symbols.py:112
+"The language server could not answer: {why}" = "언어 서버가 응답하지 못했습니다: {why}"
+# navigator_plugin_lsp/symbols.py:113
+"it took too long" = "시간이 너무 오래 걸렸습니다"

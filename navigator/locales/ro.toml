@@ -231,56 +231,6 @@ flag = "RO"
 "Take the cursor back to marker 8" = "Ducerea cursorului înapoi la marcajul 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Ducerea cursorului înapoi la marcajul 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "~S~erver de limbaj"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Problema urmă~t~oare"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Salt la următorul lucru raportat de serverul de limbaj"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Problema ~a~nterioară"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Salt la lucrul raportat de serverul de limbaj înaintea cursorului"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "Pro~b~leme..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Tot ce a raportat serverul de limbaj, pentru a alege unde să se sară"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "Salt la ~d~efiniție"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Salt la locul unde este definit numele de la cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "Căutare ~r~eferințe..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Fiecare loc unde este folosit numele de la cursor, pentru a alege unde să se sară"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "Î~n~apoi"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Înapoi la locul de unde s-a sărit ultima dată la o definiție sau referință"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "~I~nformații despre simbol"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Ce spune serverul de limbaj despre numele de la cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "~C~ompletare"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Numele pe care serverul de limbaj le oferă pentru ceea ce se tastează"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Informații despre ~p~arametri"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Semnătura apelului în care se află cursorul, cu parametrul curent evidențiat"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormatare"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Așază textul așa cum o face serverul de limbaj; cu un bloc marcat, liniile acestuia"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "R~e~denumire..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Redenumește numele de la cursor peste tot unde este folosit, în fiecare fișier"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "Acți~u~ni..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Ce oferă serverul de limbaj să facă aici: să repare o problemă, să ordoneze importurile"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~P~aragraf"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "RO"
 "Line ~n~umbers" = "~N~umere de linie"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Numerotarea liniilor într-o bandă lângă text"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Server de ~l~imbaj"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Deschide textul pe serverul de limbaj pe care lsp.ini îl numește pentru el"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Evidențiere linie c~u~rentă"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "RO"
 "Tab ~k~ey inserts tabs" = "Tasta Tab inserează ~t~ab"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Numere de linie"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Server de limbaj"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Band~ă~ de opțiuni"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "RO"
 "Macro file e~d~it..." = "Editare fișier ~m~acro..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editarea macros.ini: macrourile editorului, oferite de Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Editare fișier servere de lim~b~aj..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "Editarea lsp.ini: ce server de limbaj folosește editorul pentru ce fișier"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "Definire meniu ~g~lobal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "RO"
 "Save as" = "Salv.ca"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Salv.tot"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Problema următoare"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Problema anterioară"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Probleme"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Salt la definiție"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "Căutare referințe"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Înapoi"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Informații despre simbol"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Completare"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Informații despre parametri"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Redenumire simbol"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Acțiuni de cod"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) de pe linia {line} nu poate fi scris în {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "RO"
 "Save file {name}?" = "Salvați fișierul {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Această operație are nevoie de blocuri verticale"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Nimic de completat aici"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Cursorul nu se află într-un apel cunoscut de serverul de limbaj"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Macrouri"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "RO"
 "The clipboard is empty" = "Clipboardul e gol"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Textul e gol"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Serverul de limbaj nu a raportat nicio problemă"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Formatul de linie funcționează pe blocuri de linii"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "RO"
 "Encoding: a click reopens or saves the text in another" = "Codificare: un clic redeschide sau salvează textul în alta"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Marcajul {n} nu este plasat"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "Serverul de limbaj {name} nu a putut fi pornit: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Textul are caractere pe care {encoding} nu le poate scrie, deci nu are octeți de recitit."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Textul nu se citește ca {encoding}."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~S~alt la linia..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "I~n~strumentele serverului de limbaj"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~I~ndentare bloc"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "RO"
 "~L~ower case" = "Mi~n~uscule"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~S~alvare"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Unele modificări nu au fost făcute: fișiere de creat, redenumit sau șters"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formatarea nu a schimbat nimic"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Acesta nu poate fi redenumit"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~ume nou"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Nimic nu a fost redenumit"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Serverul de limbaj nu oferă nimic de făcut aici"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Acest text nu este deschis pe un server de limbaj"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Serverul de limbaj nu oferă acest lucru"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Nimic la care să se revină"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Nu s-a găsit nicio definiție"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "Nu s-a găsit nicio referință"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "Referințe"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Serverul de limbaj nu are nimic de spus despre aceasta"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Definiții"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Serverul de limbaj nu a putut răspunde: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "a durat prea mult"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "Limbaje de ~p~rogramare"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5057,8 +4937,6 @@ flag = "RO"
 "Extension File" = "Fișier extensii"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Fișier evidențiere"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Fișier servere de limbaj"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Fișier macro"
 # navigator/widgets/shell/commands.py:891
@@ -6105,8 +5983,6 @@ flag = "RO"
 "A new editor numbers its lines in a gutter" = "Un editor nou își numerotează liniile într-o bandă"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Un editor nou arată liniile lungi încadrate la marginea lui, textul neschimbat"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Un editor nou își deschide textul pe serverul de limbaj pe care lsp.ini îl numește pentru el"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Cum citește editorul un fișier care nu e UTF-8: utf-8 îi păstrează octeții, sau o pagină de cod"
 # navigator/settings.py

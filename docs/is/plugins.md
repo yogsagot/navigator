@@ -22,6 +22,7 @@ eitthvað í hana.
 Eiginleiki sem var hluti af Navigator áður en hann varð ein af [eigin viðbótum
 Navigator](#eigin-viðbætur-navigator) heldur sínum gamla stað: *Skrá > Verkefni*, *Skrá > Kóðun > Dulkóðun*,
 *Ritill > Valkostir > Skipt forskoðun*,
+*Ritill > Tungumálaþjónn*,
 *Diskur > Möppustærðir* og færslurnar í *Tól > Tenging* og *Tól > Fjarskel*.
 
 ## Eigin viðbætur Navigator
@@ -38,6 +39,7 @@ Höfundar Navigator skrifa líka þessar viðbætur, en þær eru ekki hluti af 
 | `encryption` | *Skrá > Kóðun > Dulkóðun*, með GnuPG eða age |
 | `dirsizes` | *Diskur > Möppustærðir*: hvað tekur plássið undir möppu |
 | `preview` | *Ritill > Valkostir > Skipt forskoðun*: Sýna Markdown- eða HTML-texta unninn við hlið sér |
+| `lsp` | *Ritill > Tungumálaþjónn*: Opna textann á tungumálaþjóninum sem lsp.ini tilgreinir fyrir hann |
 | `projects` | *Skrá > Verkefni*: tré möppu við hlið ritilsins, skrár hennar í flipum |
 | `processes`, `services` | Ferlalistanum og kerfisvaktinni; þjónustum kerfisins |
 | `git`, `vcs` | Annál, innfærslum og greinum git; stöðustöfum fyrir git, Mercurial, Subversion og Jujutsu |

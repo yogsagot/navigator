@@ -127,8 +127,6 @@ Optionen des Editors:
 - *Exklusiv öffnen*: Der Editor hält eine Sperre auf seiner Datei, die andere Programme sehen können.
 - *Tab-Taste fügt Tabs ein*: `Tab` fügt ein Tabulatorzeichen ein, keine Leerzeichen.
 - *Zeilennummern*: Die Zeilen werden am linken Rand nummeriert.
-- *Sprachserver*: Ein neuer Editor öffnet seinen Text beim [Sprachserver](editor.md#sprachserver), den
-  `lsp.ini` dafür nennt. Standardmäßig aus, da dies ein Programm startet.
 - *Optionsleiste*: Der untere Rahmen zeigt die Optionen des Fensters, und ein Klick schaltet eine um.
 
 Optionen des Betrachters: *Hex-Modus* öffnet Dateien hexadezimal, *Zeilenumbruch* bricht lange Zeilen um, und

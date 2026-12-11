@@ -2,8 +2,8 @@
 
 A plugin reaches into F4's editor in four ways: something that follows each text (an **extension**), **commands**
 the editor runs itself, a **pane** beside the text, and an item on the bottom frame's **option strip**. F3's Markup
-view lends its renderers and its painter to all of them. Navigator's own language server client
-(`navigator/widgets/editor/language/`) and the `preview` plugin's split preview
+view lends its renderers and its painter to all of them. The `lsp` plugin's language server client
+([`plugins/lsp`](../../../plugins/lsp/README.md)) and the `preview` plugin's split preview
 ([`plugins/preview`](../../../plugins/preview/README.md)) are built on nothing else, so they are the long examples. [PLUGINS.md](../../../PLUGINS.md) lists every call.
 
 ## An extension follows a text
@@ -151,8 +151,8 @@ class TodosPlugin(Plugin):
 What the editor offers an extension is public and stays so: `position()`, `go_to()`, `selection()`,
 `replace([(start, end, text)...])` (one undo step, the cursor carried along), `cursor_screen()` (where a
 `PopupMenu` beside the cursor goes), `show_beside(text)` (the cursor's tooltip until it moves), `say()`, and
-`await editor_for(path)` (the editor on another file, brought to the front or opened). The language server's
-`navigator/widgets/editor/language/` uses all of them.
+`await editor_for(path)` (the editor on another file, brought to the front or opened). The `lsp` plugin
+(`plugins/lsp/navigator_plugin_lsp/`) uses all of them.
 
 ## A pane beside the text
 

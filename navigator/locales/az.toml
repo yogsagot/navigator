@@ -231,56 +231,6 @@ flag = "AZ"
 "Take the cursor back to marker 8" = "Kursoru 8-ci nişana qaytar"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Kursoru 9-cu nişana qaytar"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Language ser~v~er" = "Dil se~r~veri"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
-"Ne~x~t problem" = "Növbəti ~p~roblem"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Go to the next thing the language server reported" = "Dil serverinin bildirdiyi növbəti şeyə keç"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
-"~P~revious problem" = "Əvvə~l~ki problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Go to the thing the language server reported before the cursor" = "Dil serverinin kursordan əvvəl bildirdiyi şeyə keç"
-# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
-"Probl~e~ms..." = "P~r~oblemlər..."
-# navigator/widgets/editor/edit_window/edit_window.nml:394
-"Everything the language server reported, to choose one to go to" = "Dil serverinin bildirdiyi hər şey, birini seçib ona keçmək üçün"
-# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
-"Go to ~d~efinition" = "~T~ərifə keç"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"Go to where the name at the cursor is defined" = "Kursordakı adın təyin olunduğu yerə keç"
-# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
-"Find ~r~eferences..." = "İ~s~tinadları tap..."
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Every place the name at the cursor is used, to choose one to go to" = "Kursordakı adın işləndiyi hər yer, birinə keçmək üçün seçməyə"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
-"Go ~b~ack" = "~G~eri qayıt"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Back to where the last definition or reference was gone to from" = "Son tərifə və ya istinada keçilən yerə geri qayıt"
-# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
-"Symbol ~i~nfo" = "Simvol ~m~əlumatı"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"What the language server says about the name at the cursor" = "Dil serverinin kursordakı ad haqqında dedikləri"
-# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
-"~C~omplete" = "T~a~mamla"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"The names the language server offers for what is being typed" = "Dil serverinin yazılan üçün təklif etdiyi adlar"
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
-"Para~m~eter info" = "Param~e~tr məlumatı"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"The signature of the call the cursor is in, its current parameter set apart" = "Kursorun içində olduğu çağırışın imzası, cari parametri ayrıca seçilmiş"
-# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
-"~F~ormat" = "~F~ormatla"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Lay the text out as the language server does; with a block marked, its lines" = "Mətni dil serverinin etdiyi kimi düz; blok işarələnibsə, onun sətirlərini"
-# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
-"Re~n~ame..." = "Ad ~d~əyiş..."
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Rename the name at the cursor everywhere it is used, in every file" = "Kursordakı adı istifadə olunduğu hər yerdə, hər faylda dəyiş"
-# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
-"~A~ctions..." = "~Ə~məliyyatlar..."
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"What the language server offers to do here: fix a problem, tidy the imports" = "Dil serverinin burada etməyi təklif etdikləri: problemi düzəlt, idxalları səliqəyə sal"
 # navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~A~bzas"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
@@ -415,10 +365,6 @@ flag = "AZ"
 "Line ~n~umbers" = "Sətir ~n~ömrələri"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
 "Number the lines in a gutter beside the text" = "Sətirləri mətnin yanındakı zolaqda nömrələ"
-# navigator/widgets/editor/edit_window/edit_window.nml:526
-"Lan~g~uage server" = "Di~l~ serveri"
-# navigator/widgets/editor/edit_window/edit_window.nml:527
-"Open the text on the language server lsp.ini names for it" = "Mətni lsp.ini-nin onun üçün adlandırdığı dil serverində aç"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
 "Current ~l~ine highlight" = "Cari ~s~ətri vurğula"
 # navigator/widgets/editor/edit_window/edit_window.nml:529
@@ -1599,8 +1545,6 @@ flag = "AZ"
 "Tab ~k~ey inserts tabs" = "Tab düyməsi tab ~y~azır"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Sətir nömrələri"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Dil serveri"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Seçim~l~ər zolağı"
 # navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
@@ -2523,10 +2467,6 @@ flag = "AZ"
 "Macro file e~d~it..." = "Makro faylını re~d~aktə et..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini-ni redaktə et: redaktorun makroları, Ctrl+J 0 ilə təklif olunur"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Lang~u~age servers file edit..." = "Di~l~ serverləri faylını redaktə et..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini-ni redaktə et: redaktor hansı fayl üçün hansı dil serverini işlədir"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
 "~G~lobal menu definition..." = "~Q~lobal menyunun tərifi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
@@ -3717,28 +3657,8 @@ flag = "AZ"
 "Save as" = "Fərqli"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Hamısı"
-# navigator/widgets/editor/commands.py:792
-"Next problem" = "Növbəti problem"
-# navigator/widgets/editor/commands.py:799
-"Previous problem" = "Əvvəlki problem"
-# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:215, navigator/widgets/editor/file_editor/language.py:220
-"Problems" = "Problemlər"
-# navigator/widgets/editor/commands.py:814
-"Go to definition" = "Tərifə keç"
-# navigator/widgets/editor/commands.py:822
-"Find references" = "İstinadları tap"
 # navigator/widgets/editor/commands.py:829, navigator/widgets/help/commands.py:50
 "Go back" = "Geri qayıt"
-# navigator/widgets/editor/commands.py:837
-"Symbol info" = "Simvol məlumatı"
-# navigator/widgets/editor/commands.py:845
-"Complete" = "Tamamla"
-# navigator/widgets/editor/commands.py:853
-"Parameter info" = "Parametr məlumatı"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
-"Rename symbol" = "Simvolun adını dəyiş"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
-"Code actions" = "Kod əməliyyatları"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line} sətrindəki {char} (U+{code:04X}) {encoding} ilə yazıla bilmir"
 # navigator/widgets/editor/edit_window/edit_window.py:584
@@ -3793,10 +3713,6 @@ flag = "AZ"
 "Save file {name}?" = "{name} faylı saxlanılsın?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Bu əməliyyat üçün şaquli bloklar lazımdır"
-# navigator/widgets/editor/file_editor/completing.py:102
-"Nothing to complete here" = "Burada tamamlanacaq heç nə yoxdur"
-# navigator/widgets/editor/file_editor/completing.py:180
-"The cursor is not in a call the language server knows" = "Kursor dil serverinin bildiyi çağırışın içində deyil"
 # navigator/widgets/editor/file_editor/drawing.py:212, navigator/widgets/editor/file_editor/drawing.py:206, navigator/widgets/editor/file_editor/drawing.py:223
 "Macros" = "Makrolar"
 # navigator/widgets/editor/file_editor/drawing.py:206
@@ -3817,8 +3733,6 @@ flag = "AZ"
 "The clipboard is empty" = "Mübadilə buferi boşdur"
 # navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Mətn boşdur"
-# navigator/widgets/editor/file_editor/file_editor.py:914
-"The language server has reported no problems" = "Dil serveri heç bir problem bildirməyib"
 # navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Sətir formatı sətir bloklarında işləyir"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
@@ -3835,16 +3749,12 @@ flag = "AZ"
 "Encoding: a click reopens or saves the text in another" = "Kodlaşdırma: klik mətni başqasında yenidən açır və ya saxlayır"
 # navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "{n} nişanı qoyulmayıb"
-# navigator/widgets/editor/file_editor/language.py:114
-"The language server {name} could not be started: {why}" = "{name} dil serveri başladıla bilmədi: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Mətndə {encoding}-in yaza bilmədiyi simvollar var, ona görə yenidən oxunacaq baytı yoxdur."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Mətn {encoding} kimi oxunmur."
 # navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~S~ətrə keç..."
-# navigator/widgets/editor/file_editor/mouse.py:92
-"Language server t~o~ols" = "Dil se~r~veri alətləri"
 # navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Bloka ~g~irinti ver"
 # navigator/widgets/editor/file_editor/mouse.py:110
@@ -3857,38 +3767,8 @@ flag = "AZ"
 "~L~ower case" = "~K~içik hərflər"
 # navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "Sa~x~la"
-# navigator/widgets/editor/file_editor/refactoring.py:115
-"Some of the changes were not made: files to create, rename or delete" = "Dəyişikliklərin bir qismi edilmədi: yaradılacaq, adı dəyişdiriləcək və ya silinəcək fayllar"
-# navigator/widgets/editor/file_editor/refactoring.py:165
-"Formatting changed nothing" = "Formatlama heç nəyi dəyişmədi"
-# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
-"This cannot be renamed" = "Bunun adı dəyişdirilə bilməz"
 # navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Y~eni ad"
-# navigator/widgets/editor/file_editor/refactoring.py:216
-"Nothing was renamed" = "Heç nəyin adı dəyişdirilmədi"
-# navigator/widgets/editor/file_editor/refactoring.py:252
-"The language server offers nothing to do here" = "Dil serveri burada etməyə heç nə təklif etmir"
-# navigator/widgets/editor/file_editor/symbols.py:113
-"This text is not open on a language server" = "Bu mətn dil serverində açıq deyil"
-# navigator/widgets/editor/file_editor/symbols.py:115
-"The language server does not offer this" = "Dil serveri bunu təklif etmir"
-# navigator/widgets/editor/file_editor/symbols.py:104
-"Nothing to go back to" = "Geri qayıtmaq üçün heç nə yoxdur"
-# navigator/widgets/editor/file_editor/symbols.py:159
-"No definition found" = "Tərif tapılmadı"
-# navigator/widgets/editor/file_editor/symbols.py:176
-"No references found" = "İstinad tapılmadı"
-# navigator/widgets/editor/file_editor/symbols.py:178
-"References" = "İstinadlar"
-# navigator/widgets/editor/file_editor/symbols.py:190
-"The language server has nothing to say about this" = "Dil serverinin bu haqda deyəcəyi heç nə yoxdur"
-# navigator/widgets/editor/file_editor/symbols.py:163
-"Definitions" = "Təriflər"
-# navigator/widgets/editor/file_editor/symbols.py:144
-"The language server could not answer: {why}" = "Dil serveri cavab verə bilmədi: {why}"
-# navigator/widgets/editor/file_editor/symbols.py:145
-"it took too long" = "çox uzun çəkdi"
 # navigator/widgets/editor/file_type_menu.py:28
 "~P~rogramming languages" = "~P~roqramlaşdırma dilləri"
 # navigator/widgets/editor/file_type_menu.py:29
@@ -5056,8 +4936,6 @@ flag = "AZ"
 "Extension File" = "Genişlənmə faylı"
 # navigator/widgets/shell/commands.py:869
 "Highlight File" = "Vurğulama faylı"
-# navigator/widgets/shell/commands.py:877
-"Language Servers File" = "Dil serverləri faylı"
 # navigator/widgets/shell/commands.py:885
 "Macro File" = "Makro faylı"
 # navigator/widgets/shell/commands.py:891
@@ -6104,8 +5982,6 @@ flag = "AZ"
 "A new editor numbers its lines in a gutter" = "Yeni redaktor sətirlərini kənar zolaqda nömrələyir"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Yeni redaktor uzun sətirləri kənarında keçirilmiş göstərir, mətn dəyişmir"
-# navigator/settings.py
-"A new editor opens its text on the language server lsp.ini names for it" = "Yeni redaktor mətnini lsp.ini-nin onun üçün adlandırdığı dil serverində açır"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 olmayan faylı redaktorun necə oxuduğu: utf-8 baytlarını saxlayır, və ya kod səhifəsi"
 # navigator/settings.py

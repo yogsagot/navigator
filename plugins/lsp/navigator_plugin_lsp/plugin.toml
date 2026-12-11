@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "lsp"
+name = "Language servers"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_lsp:LspPlugin"
+description = "The editor talks to language servers (pylsp, clangd, rust-analyzer...): problems underlined, go to definition, references, completion, signatures, formatting, rename, code actions."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/lsp"
+license = "MIT"
+category = "development"
+tags = ["editor", "lsp", "completion", "diagnostics", "refactoring"]
+
+# What "remove with its data" deletes: its settings section.  lsp.ini stays, the user's.
+[data]
+settings = true
+tables = false
+keybindings = false
