@@ -4,6 +4,7 @@ the Networks box, closing, the saved desktop."""
 from __future__ import annotations
 
 import asyncio
+import os
 import sys
 import types
 
@@ -389,5 +390,196 @@ def test_the_saved_desktop_brings_the_tabs_back_and_joins_again(tmp_path):
         await server.welcome()
         assert await server.expect("JOIN") == "JOIN #kept"
         assert [buffer.name for buffer in again.buffers] == ["", "#kept", "bob"]
+
+    drive(navigator(tmp_path), body)
+
+
+# -- logs and DCC in the window ---------------------------------------------------------------------
+
+
+def test_a_tab_opens_with_its_log_s_last_lines(tmp_path):
+    async def body(app, server):
+        from datetime import datetime
+
+        from navigator_plugin_irc import logs
+        from navigator_plugin_irc.session import Line
+        from navigator_plugin_irc.settings import data_folder
+
+        writer = logs.LogWriter(data_folder() / "logs")
+        for number in range(3):
+            writer.write("Test", "#c", Line("#c", "message", f"yesterday {number}", nick="bob",
+                                            time=datetime(2026, 12, 10, 9, number).astimezone()))
+        await asyncio.to_thread(writer.close)
+        window = await open_test(app, server)
+        server.send(":me!u@h JOIN #c", ":bob!b@h PRIVMSG #c :today")
+        await until(lambda: len(window.buffers) == 2 and len(window.buffers[1].lines) >= 6)
+        texts = [line.text for line in window.buffers[1].lines]
+        assert texts[:3] == ["yesterday 0", "yesterday 1", "yesterday 2"]
+        assert texts[3] == "Lines from the log" and texts[-1] == "today"
+        await until(lambda: (data_folder() / "logs" / "Test" / "#c").exists() and any(
+            "today" in path.read_text() for path in (data_folder() / "logs" / "Test" / "#c").iterdir()))
+
+    drive(navigator(tmp_path), body)
+
+
+def _sender(tmp_path, data: bytes):
+    """A file offered from a local DCC sender listening for the client: the transfer and its thread."""
+    import threading
+
+    from navigator_plugin_irc import dcc
+
+    source = tmp_path / "offered.bin"
+    source.write_bytes(data)
+    sender = dcc.Transfer("send", "me", "offered.bin", source, len(data), listener=dcc.listen())
+    sender.port = sender.listener.getsockname()[1]
+    thread = threading.Thread(target=sender.send_listening, daemon=True)
+    thread.start()
+    return sender, thread
+
+
+def test_an_offered_file_is_asked_about_and_received(tmp_path, monkeypatch):
+    from navml.widgets.dialog.dialog import Dialog
+
+    told = []
+    downloads = tmp_path / "downloads"
+    monkeypatch.setattr("navigator.lib.plugins.hooks.told_written",
+                        lambda path, origin, exists: told.append((path, origin)))
+
+    async def body(app, server):
+        from navigator_plugin_irc.settings import settings
+
+        settings().download_dir = str(downloads)
+        data = os.urandom(200_000)
+        sender, thread = _sender(tmp_path, data)
+        window = await open_test(app, server)
+        server.send(f":bob!b@h PRIVMSG me :\x01DCC SEND offered.bin 2130706433 {sender.port} {len(data)}\x01")
+        await until(lambda: type(app.modal) is Dialog)
+        assert "offered.bin" in app.modal.prompt
+        await click(app, app.modal.ok)
+        await until(lambda: (downloads / "offered.bin").exists() and told, timeout=10)
+        assert (downloads / "offered.bin").read_bytes() == data
+        assert told == [(downloads / "offered.bin", "irc dcc")]
+        assert any("Received" in line.text for line in window.buffers[0].lines)
+
+    drive(navigator(tmp_path), body)
+
+
+def test_a_refused_offer_writes_nothing(tmp_path):
+    from navml.widgets.dialog.dialog import Dialog
+
+    downloads = tmp_path / "downloads"
+
+    async def body(app, server):
+        from navigator_plugin_irc.settings import settings
+
+        settings().download_dir = str(downloads)
+        sender, _ = _sender(tmp_path, b"x" * 100)
+        window = await open_test(app, server)
+        server.send(f":bob!b@h PRIVMSG me :\x01DCC SEND offered.bin 2130706433 {sender.port} 100\x01")
+        await until(lambda: type(app.modal) is Dialog)
+        await click(app, app.modal.no)
+        await until(lambda: any("Refused" in line.text for line in window.buffers[0].lines))
+        sender.cancel()
+        assert not (downloads / "offered.bin").exists()
+
+    drive(navigator(tmp_path), body)
+
+
+def test_dcc_send_offers_the_file_and_sends_it(tmp_path):
+    async def body(app, server):
+        from navigator_plugin_irc import dcc
+
+        data = os.urandom(120_000)
+        source = tmp_path / "mine.bin"
+        source.write_bytes(data)
+        await open_test(app, server)
+        await type_in(app, f"/dcc send bob {source}")
+        await press(app, "enter")
+        line = await server.expect("PRIVMSG bob")
+        offer = dcc.parse_offer("me", line.split(":", 1)[1].strip("\x01")[len("DCC "):])
+        assert offer is not None and offer.filename == "mine.bin" and offer.size == len(data)
+        receiver = dcc.Transfer("get", "me", "mine.bin", tmp_path / "got.bin", offer.size)
+        await asyncio.to_thread(receiver.receive_from, "127.0.0.1", offer.port)
+        assert receiver.state == "done" and (tmp_path / "got.bin").read_bytes() == data
+
+    drive(navigator(tmp_path), body)
+
+
+def test_the_panel_offers_send_by_dcc_for_a_file(tmp_path):
+    from navigator_plugin_irc import add_to_panel_menu
+    from navigator_plugin_irc.actions import SendByDcc
+
+    class Entry:
+        name, is_dir, directory = "photo.jpg", False, None
+
+    class Location:
+        is_local, local = True, tmp_path
+
+    class Panel:
+        selected, location = Entry(), Location()
+
+    class Menu:
+        def __init__(self):
+            self.items = []
+
+        def add_line(self):
+            self.items.append("-")
+
+        def add_item(self, caption, command):
+            self.items.append((caption, command))
+
+    menu = Menu()
+    add_to_panel_menu(Panel(), menu)
+    assert menu.items == ["-", ("Send by IRC ~D~CC...", SendByDcc(str(tmp_path / "photo.jpg")))]
+    Panel.selected = type("Dir", (), {"name": "sub", "is_dir": True, "directory": None})()
+    empty = Menu()
+    add_to_panel_menu(Panel(), empty)
+    assert empty.items == []
+
+
+def test_the_transfers_window_lists_them(tmp_path):
+    async def body(app, server):
+        from navigator_plugin_irc.actions import ShowTransfers
+        from navigator_plugin_irc.dcc import Transfer
+        from navigator_plugin_irc.transfers import TRANSFERS
+        from navigator_plugin_irc.transfers_window import TransfersWindow
+
+        TRANSFERS.append(Transfer("get", "bob", "a.txt", tmp_path / "a.txt", 2048, done=2048, state="done"))
+        TRANSFERS.append(Transfer("send", "carol", "b.txt", tmp_path / "b.txt", 0, state="failed",
+                                  error="no one came for it"))
+        await app.run_command(ShowTransfers())
+        window = app.shell.desktop.active_window
+        assert isinstance(window, TransfersWindow)
+        await until(lambda: len(window.entries.items) >= 2)
+        rows = [window.entries.row_text(index, item) for index, item in enumerate(window.entries.items)][-2:]
+        assert rows[0].startswith("<- a.txt  bob  done") and "2.0 KB" in rows[0]
+        assert rows[1] == "-> b.txt  carol  failed: no one came for it"
+        TRANSFERS.clear()
+
+    drive(navigator(tmp_path), body)
+
+
+def test_a_dcc_chat_offer_opens_a_tab_both_ways(tmp_path):
+    from navml.widgets.dialog.dialog import Dialog
+
+    async def body(app, server):
+        from navigator_plugin_irc import dcc
+
+        heard, ended = [], []
+        peer = dcc.Chat("me", heard.append, ended.append)
+        port = await peer.listen()
+        window = await open_test(app, server)
+        server.send(f":bob!b@h PRIVMSG me :\x01DCC CHAT chat 2130706433 {port}\x01")
+        await until(lambda: type(app.modal) is Dialog)
+        await click(app, app.modal.ok)
+        await until(lambda: window.buffers[window.current].name == "=bob" and window.chats["=bob"].connected)
+        await type_in(app, "hi bob")
+        await press(app, "enter")
+        await until(lambda: heard == ["hi bob"])
+        peer.send("hi you")
+        await until(lambda: window.buffers[window.current].lines[-1].text == "hi you")
+        peer.send("\x01ACTION waves\x01")
+        await until(lambda: window.buffers[window.current].lines[-1].kind == "action")
+        await peer.close()
 
     drive(navigator(tmp_path), body)

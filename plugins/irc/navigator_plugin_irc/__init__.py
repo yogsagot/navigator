@@ -25,7 +25,7 @@ from navkit.i18n import tr
 
 from navigator.plugin import Plugin
 
-from navigator_plugin_irc.actions import ConnectIrc, EditNetworks
+from navigator_plugin_irc.actions import ConnectIrc, EditNetworks, SendByDcc, ShowTransfers
 from navigator_plugin_irc.settings import IrcData
 
 
@@ -49,6 +49,53 @@ async def edit_networks(app: Any, command: Any) -> None:
     from navigator_plugin_irc.clients import edit_networks as run
 
     await run(app)
+
+
+async def show_transfers(app: Any, command: Any) -> None:
+    """*Transfers*: the window of every DCC transfer, the one open brought forward."""
+    from navigator_plugin_irc.transfers_window import TransfersWindow
+
+    desktop = app.shell.desktop
+    for window in desktop.windows():
+        if isinstance(window, TransfersWindow):
+            desktop.activate(window)
+            return
+    desktop.open(TransfersWindow())
+
+
+async def send_by_dcc(app: Any, command: SendByDcc) -> None:
+    """A panel's *Send by IRC DCC...*: a nick asked for, on the IRC window in front (the last one active)."""
+    from pathlib import Path
+
+    from navigator.widgets.shell.edit_line_dialog import EditLineDialog
+
+    from navigator_plugin_irc.irc_window import IrcWindow
+    from navigator_plugin_irc.transfers import send_file
+
+    windows = [window for window in app.shell.desktop.windows() if isinstance(window, IrcWindow)]
+    if not windows:
+        app.shell.toast(tr("Connect to an IRC network first"), title=tr("Send by IRC DCC"))
+        return
+    window = windows[-1]
+    box = EditLineDialog("", history="plugin_irc_nick")
+    box.title = tr("Send by IRC DCC -- {network}").format(network=window.network_name)
+    box.caption = tr("~N~ick to send {file} to").format(file=Path(command.path).name)
+    nick = await box.execute(app)
+    if isinstance(nick, str) and nick.strip():
+        await send_file(window, nick.split()[0], Path(command.path))
+
+
+def add_to_panel_menu(panel: Any, menu: Any) -> None:
+    """A panel's right-click menu on a file on the disk: *Send by IRC DCC...*."""
+    from pathlib import Path
+
+    entry = panel.selected
+    location = getattr(panel, "location", None)
+    if entry is None or entry.is_dir or location is None or not location.is_local:
+        return
+    directory = getattr(entry, "directory", None) or location.local
+    menu.add_line()
+    menu.add_item(tr("Send by IRC ~D~CC..."), SendByDcc(str(Path(directory) / entry.name)))
 
 
 async def _auto_connect(app: Any) -> None:
@@ -83,16 +130,22 @@ class IrcPlugin(Plugin):
         host.register_settings_page("settings", IrcSettingsPage, IrcData.name)
         host.register_command(ConnectIrc, started(connect))
         host.register_command(EditNetworks, started(edit_networks))
+        host.register_command(ShowTransfers, show_transfers)
+        host.register_command(SendByDcc, started(send_by_dcc))
         host.register_window_kind("network", IrcWindow, save_window, make_window)
 
     async def start(self, app: Any) -> None:
         menu = self.host.add_menu_submenu(app.shell.menu.utilities, tr("~I~RC client"))
         for caption, command, tooltip in (
                 (tr("~C~onnect..."), ConnectIrc, tr("A network kept, or a server typed in, connected to")),
-                (tr("~N~etworks..."), EditNetworks, tr("The networks kept: servers, nicks, passwords, channels"))):
+                (tr("~N~etworks..."), EditNetworks, tr("The networks kept: servers, nicks, passwords, channels")),
+                (tr("~T~ransfers"), ShowTransfers, tr("The DCC files received and sent"))):
             item = menu.add_item(caption, command)
             item.tooltip = tooltip
             item.help_topic = f"{self.host.help_prefix}/README.md"
+        from navigator.widgets.manager.panel import Panel
+
+        self.host.contribute_context_menu(Panel, add_to_panel_menu)
         app.shell.spawn(_auto_connect(app))
 
     async def stop(self, app: Any) -> None:
@@ -102,9 +155,16 @@ class IrcPlugin(Plugin):
         from navigator_plugin_irc.irc_window import IrcWindow
         from navigator_plugin_irc.settings import settings
 
-        sessions = [window.session for window in app.shell.desktop.windows() if isinstance(window, IrcWindow)]
-        await asyncio.gather(*(session.stop(settings().quit_message) for session in sessions),
+        from navigator_plugin_irc import logs
+        from navigator_plugin_irc.transfers import TRANSFERS
+
+        windows = [window for window in app.shell.desktop.windows() if isinstance(window, IrcWindow)]
+        for transfer in TRANSFERS:
+            transfer.cancel()
+        await asyncio.gather(*(window.session.stop(settings().quit_message) for window in windows),
+                             *(chat.close() for window in windows for chat in window.chats.values()),
                              return_exceptions=True)
+        await asyncio.to_thread(logs.close)
 
 
 __all__ = ["IrcPlugin"]

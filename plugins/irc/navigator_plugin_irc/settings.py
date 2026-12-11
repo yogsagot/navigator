@@ -37,6 +37,12 @@ class IrcData(Section):
                                      "while the terminal is not in front")
     log: bool = Setting(True, doc="Each tab's lines are written to a log in the plugin's data directory")
     auto_connect: bool = Setting(True, doc="Networks marked to connect at start do when Navigator starts")
+    download_dir: str = Setting("", doc="Where files received by DCC go; empty: the desktop's download "
+                                        "directory, else downloads in the plugin's data directory")
+    dcc_ports: str = Setting("", doc="The ports DCC listens on, as 5000-5010 (for a router's forwarding); "
+                                     "empty: any free one")
+    dcc_address: str = Setting("", doc="The address DCC offers name (the one the outside sees, behind a "
+                                       "router); empty: this end of the server's connection")
 
 
 def settings() -> IrcData:

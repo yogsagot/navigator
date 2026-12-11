@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from dataclasses import dataclass
+
 from navkit.commands import Command
 
 
@@ -87,3 +89,18 @@ class WhoisNick(Command):
     """The nick list's *Whois*."""
 
     title = "Whois nick"
+
+
+class ShowTransfers(Command):
+    """Utilities > Plugins > IRC client > *Transfers*: the DCC files received and sent."""
+
+    title = "DCC transfers"
+
+
+@dataclass(frozen=True, slots=True)
+class SendByDcc(Command):
+    """A panel's right-click *Send by IRC DCC...* on a file: offered to a nick of an IRC network."""
+
+    title = "Send by IRC DCC"
+
+    path: str = ""

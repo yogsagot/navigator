@@ -31,6 +31,8 @@ class IrcWindow(Window):
         self._completion: Completion | None = None
         #: Whether the session starts once the window is on the desktop (listening, so no line is missed).
         self.start_on_mount = False
+        #: DCC chats by their tab's name (``=nick``).
+        self.chats: dict[str, Any] = {}
         self._follow_title()
 
     # -- life -------------------------------------------------------------------------------------
@@ -43,6 +45,8 @@ class IrcWindow(Window):
         self.log.timestamp = found.timestamp
         self.log.colours = bool(found.colours)
         self.session.listen(self._event)
+        for buffer in self.buffers:
+            self._reload(buffer)
         self._show(self.current)
         if self.start_on_mount and not self.session.running:
             self.start_on_mount = False
@@ -98,6 +102,7 @@ class IrcWindow(Window):
             if index is None:
                 self.buffers.append(Buffer(event.name, event.kind))
                 index = len(self.buffers) - 1
+                self._reload(self.buffers[index])
             # Asked for (/join, /query), or the first channel while the status is all there is to see.
             if event.focus or (event.kind == "channel" and self._current().kind == "status"):
                 self._show(index)
@@ -130,8 +135,9 @@ class IrcWindow(Window):
                     f"{event.channel} ({event.users}) {event.topic}".rstrip())
             self._line(Line("", "info", text))
         elif isinstance(event, DccOffer):
-            self._line(Line("", "info", tr("{nick} offers DCC: {offer}").format(nick=event.nick,
-                                                                                 offer=event.argument)))
+            from navigator_plugin_irc.transfers import handle_offer
+
+            self.spawn(handle_offer(self, event.nick, event.argument))
 
     def _line(self, line: Line) -> None:
         from navigator_plugin_irc.settings import settings
@@ -141,12 +147,17 @@ class IrcWindow(Window):
             index = 0
         buffer = self.buffers[index]
         shown = index == self.current
-        buffer.add(line, int(settings().scrollback), shown=shown)
+        found = settings()
+        buffer.add(line, int(found.scrollback), shown=shown)
+        if found.log:
+            from navigator_plugin_irc import logs
+
+            logs.writer().write(self.network_name, buffer.name, line)
         if shown:
             self.log.show(buffer.lines)
         else:
             self._follow_tabs()
-        private = buffer.kind == "query" and line.kind in ("message", "action")
+        private = buffer.kind in ("query", "dcc") and line.kind in ("message", "action")
         if not line.own and (line.highlight or private):
             self._alert(buffer, line)
 
@@ -202,7 +213,8 @@ class IrcWindow(Window):
             text = tr("Not connected")
         else:
             server = session.server_name or (session.server.host if session.server else "")
-            lag = f" -- {tr('lag')} {session.lag:.1f} s" if session.lag is not None else ""
+            lag = (" -- " + tr("lag {seconds} s").format(seconds=f"{session.lag:.1f}")) if session.lag is not None \
+                else ""
             away = " -- " + tr("away") if session.away else ""
             text = f"{server}{lag}{away}"
         self.topic.text = text
@@ -299,9 +311,117 @@ class IrcWindow(Window):
         elif isinstance(action, typed.Close):
             self.close_tab()
         elif isinstance(action, typed.Dcc):
-            self._line(Line(buffer.name, "error", tr("DCC is not there yet")))
+            self.spawn(self._dcc(action))
+        elif buffer.kind == "dcc" and isinstance(action, typed.Say) and action.target == buffer.name:
+            self._chat_say(buffer, action)
         else:
             self.session.do(action, buffer.name)
+
+    def add_line(self, line: Line) -> None:
+        """*line* in its tab, as one the session said: what DCC tells."""
+        self._line(line)
+
+    # -- logs -------------------------------------------------------------------------------------
+
+    def _reload(self, buffer: Buffer) -> None:
+        """*buffer*'s last lines read back from its logs, on a thread, put before what it has."""
+        from navigator_plugin_irc.settings import settings
+
+        found = settings()
+        if not found.log or buffer.kind == "dcc":
+            return
+        app = self.application
+        if app is None:
+            return
+
+        async def read() -> None:
+            import asyncio
+
+            from navigator_plugin_irc import logs
+            from navigator_plugin_irc.settings import data_folder
+
+            count = min(int(found.scrollback), 500)
+            root = await asyncio.to_thread(lambda: data_folder() / "logs")
+            earlier = await asyncio.to_thread(logs.tail, root, self.network_name, buffer.name, count,
+                                              self.session.nick)
+            if buffer.lines:  # what the tab has already been logged meanwhile: only what came before it
+                first = buffer.lines[0].time.replace(microsecond=0)
+                earlier = [line for line in earlier if line.time < first]
+            if not earlier:
+                return
+            marker = Line(buffer.name, "info", tr("Lines from the log"), time=earlier[-1].time)
+            buffer.lines = tuple(earlier) + (marker,) + buffer.lines
+            if buffer is self._current():
+                self.log.show(buffer.lines)
+
+        app.spawn(read())
+
+    # -- DCC --------------------------------------------------------------------------------------
+
+    def open_chat(self, nick: str) -> Any:
+        """A DCC chat's tab (``=nick``) opened and shown; the :class:`~navigator_plugin_irc.dcc.Chat` behind it."""
+        from navigator_plugin_irc.dcc import Chat
+
+        name = "=" + nick
+        old = self.chats.pop(name, None)
+        if old is not None:
+            self.spawn(old.close())
+        chat = Chat(nick, lambda text: self._chat_line(name, nick, text),
+                    lambda why: self._line(Line(name, "info", tr("The chat has ended") + (f": {why}" if why
+                                                                                         else ""))))
+        self.chats[name] = chat
+        self._event(BufferOpened(name, "dcc", True))
+        return chat
+
+    def _chat_line(self, name: str, nick: str, text: str) -> None:
+        """A line of a DCC chat: ``/me`` (CTCP ACTION) shown as one."""
+        from navigator_plugin_irc.protocol import ctcp
+
+        query = ctcp(text)
+        if query is not None and query[0] == "ACTION":
+            self._line(Line(name, "action", query[1], nick=nick))
+        else:
+            self._line(Line(name, "message", text, nick=nick))
+
+    def _chat_say(self, buffer: Buffer, action: typed.Say) -> None:
+        chat = self.chats.get(buffer.name)
+        if chat is None or not chat.connected:
+            self._line(Line(buffer.name, "error", tr("The chat is not connected")))
+            return
+        from navigator_plugin_irc.formatting import strip as plain
+
+        text = f"\x01ACTION {action.text}\x01" if action.action else action.text
+        chat.send(text)
+        self._line(Line(buffer.name, "action" if action.action else "message", plain(action.text),
+                        nick=self.session.nick, own=True))
+
+    async def _dcc(self, action: typed.Dcc) -> None:
+        from pathlib import Path
+
+        from navigator_plugin_irc import transfers
+
+        if action.kind == "chat":
+            await transfers.offer_chat(self, action.nick)
+            return
+        path = action.path
+        if not path:
+            answer = await self._ask(tr("DCC send"), tr("~F~ile to send to {nick}").format(nick=action.nick),
+                                     self._panel_file(), "plugin_irc_dcc_file")
+            if not answer:
+                return
+            path = answer
+        await transfers.send_file(self, action.nick, Path(path).expanduser())
+
+    def _panel_file(self) -> str:
+        """The file under the active panel's cursor, as the place a file to send is looked for first."""
+        app = self.application
+        manager = getattr(getattr(app, "shell", None), "active_manager", None)
+        panel = getattr(manager, "active_panel", None)
+        entry = getattr(panel, "selected", None)
+        location = getattr(panel, "location", None)
+        if entry is None or location is None or not location.is_local or entry.is_dir:
+            return ""
+        return str(location.local / entry.name)
 
     # -- the menu's -----------------------------------------------------------------------------
 
@@ -309,6 +429,12 @@ class IrcWindow(Window):
         buffer = self._current()
         if buffer.kind == "status":
             self.request_close()
+            return
+        if buffer.kind == "dcc":
+            chat = self.chats.pop(buffer.name, None)
+            if chat is not None:
+                self.spawn(chat.close())
+            self._event(BufferClosed(buffer.name))
             return
         from navigator_plugin_irc.settings import settings
 

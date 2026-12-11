@@ -268,6 +268,14 @@ class Session:
             await asyncio.gather(task, return_exceptions=True)
 
     @property
+    def local_address(self) -> str:
+        """This end's address on the server's connection -- what a DCC offer names, unless the settings say."""
+        if self._writer is None:
+            return ""
+        found = self._writer.get_extra_info("sockname")
+        return str(found[0]) if found else ""
+
+    @property
     def running(self) -> bool:
         return self._task is not None and not self._task.done()
 
