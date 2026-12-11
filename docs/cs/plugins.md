@@ -39,6 +39,7 @@ moduly* na konci obsahu nápovědy.
 | `preview` | *Editor > Nastavení > Rozdělený náhled*: Zobrazit text Markdown nebo HTML vykreslený vedle sebe |
 | `lsp` | *Editor > Jazykový server*: Otevřít text na jazykovém serveru, který pro něj určuje lsp.ini |
 | `api` | *Nástroje > Zásuvné moduly > Klient API*: požadavky HTTP odesílané a uchovávané tak jako v Bruno, s prostředími a historií; import z Postmanu, OpenAPI a cURL |
+| `irc` | *Nástroje > Zásuvné moduly > Klient IRC*: IRC tak, jak jím mluví mIRC, karta pro každý kanál a soukromý rozhovor, se záznamy a přenosy souborů přes DCC |
 | `projects` | *Soubor > Projekty*: strom složky vedle editoru, její soubory na kartách |
 | `processes`, `services` | Seznam procesů a monitor systému; služby systému |
 | `git`, `vcs` | Log, commity a větve gitu; stavová písmena pro git, Mercurial, Subversion a Jujutsu |

@@ -1,0 +1,350 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "เชื่อมต่อ IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "เครือข่าย(~N~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "หรือเซิร์ฟเวอร์ที่ไม่ได้บันทึก:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "เซิร์ฟเวอร์(~S~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "ชื่อเล่น(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "IRC(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "เข้าแชนเนล คุยกับชื่อเล่น และการเชื่อมต่อของเครือข่าย"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "เข้าร่วม(~J~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "เปิดการคุยส่วนตัว(~Q~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "ชื่อเล่น(~N~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "ไม่อยู่(~A~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "รายการแชนเนล(~H~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "ปิดแท็บ(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "แท็บถัดไป(~X~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "แท็บก่อนหน้า(~P~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "คุยกับชื่อเล่น(~U~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "Whois ชื่อเล่น(~W~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "เชื่อมต่อใหม่(~R~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "ตัดการเชื่อมต่อ(~I~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "เครือข่าย"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "ชื่อเครือข่าย(~N~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "เซิร์ฟเวอร์(~S~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "ชื่อเล่นสำรอง(~A~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "ชื่อผู้ใช้(~U~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "ชื่อจริง(~R~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SASL(~L~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "บัญชี(~O~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "ใบรับรอง(~C~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "รหัสผ่านเซิร์ฟเวอร์(~P~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "รหัสผ่าน SASL(~W~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "รหัสผ่าน NickServ(~V~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "เข้าร่วมอัตโนมัติ(~J~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "คำสั่ง(~M~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "ยืนยันตัวกับ NickServ(~D~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "เชื่อมต่อเมื่อเริ่ม(~T~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "เครือข่าย IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "เครือข่าย(~N~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "เพิ่ม(~A~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "แก้ไข(~E~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "ลบ(~R~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "ชื่อเล่น(~N~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "ข้อความเมื่อออก(~Q~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "คำที่เน้น(~H~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "รูปแบบเวลา(~T~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "จำนวนบรรทัดที่เก็บ(~K~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "แสดงสี mIRC(~C~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "ส่งเสียงเมื่อมีการเน้น(~B~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "แจ้งเตือนเมื่อมีการเน้น(~O~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "บันทึกทุกแท็บ(~L~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "เชื่อมต่อเมื่อเริ่ม(~S~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "ไดเรกทอรีดาวน์โหลด(~D~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "พอร์ต DCC(~P~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "ที่อยู่ DCC(~A~)"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "การรับส่ง DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "ส่งทาง IRC DCC(~D~)..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "เชื่อมต่อเครือข่าย IRC ก่อน"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "ส่งทาง IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "ชื่อเล่นที่จะส่ง {file} ให้(~N~)"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "ไคลเอนต์ IRC(~R~)"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "ส่งทาง IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "เชื่อมต่อ(~C~)..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "เชื่อมต่อเครือข่ายที่บันทึกไว้ หรือเซิร์ฟเวอร์ที่พิมพ์"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "เครือข่าย(~N~)..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "เครือข่ายที่บันทึกไว้: เซิร์ฟเวอร์ ชื่อเล่น รหัสผ่าน แชนเนล"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "การรับส่ง(~T~)"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "ไฟล์ที่รับและส่งทาง DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "เข้าแชนเนล"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "เปิดการคุยส่วนตัว"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "เปลี่ยนชื่อเล่น"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "ปิดแท็บ IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "ไม่อยู่"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "เชื่อมต่อใหม่"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "ตัดการเชื่อมต่อ"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "รายการแชนเนล"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "แท็บ IRC ถัดไป"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "แท็บ IRC ก่อนหน้า"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "คุยกับชื่อเล่น"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois ชื่อเล่น"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "รหัสผ่าน SASL(~S~)"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "รหัสผ่าน NickServ(~N~)"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "อ่าน networks.toml ไม่ได้: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "ไม่ได้อยู่ในแชนเนล: ระบุชื่อแชนเนล"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "วิธีใช้: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "นี่คือสถานะของเครือข่าย: เข้าแชนเนลหรือเปิดการคุยส่วนตัวเพื่อสนทนา"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ไม่มีที่บันทึกไว้)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(ไม่มีหัวข้อ)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "บรรทัดจากบันทึก"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "แชนเนล (และคีย์)(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "ชื่อเล่นใหม่(~N~)"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "ข้อความ(~M~)"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "ตัดการเชื่อมต่อแล้ว"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "ยังไม่เชื่อมต่อ"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "แชตไม่ได้เชื่อมต่อ"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "ส่ง DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "ไม่ได้อยู่ในแชนเนล"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "กำลังคุยกับ {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "มีข้อความเน้นรออยู่"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "ไม่อยู่"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "แชตสิ้นสุดแล้ว"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "ไฟล์ที่จะส่งให้ {nick}(~F~)"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "ออกจาก {network} หรือไม่"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "หน่วง {seconds} วินาที"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "สิ้นสุดรายการแชนเนล"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["อีก {n} รายการด้านล่าง"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "ยังมีด้านล่าง"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "รหัสผ่านเก็บไว้ใน keyring ของเดสก์ท็อป"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "ไม่มี keyring: จะถามรหัสผ่านทุกครั้ง"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "ชื่อว่างเปล่า"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "มีเครือข่ายชื่อนี้อยู่แล้ว"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "ไม่ได้ตั้งเซิร์ฟเวอร์"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "ยังไม่มีที่บันทึกไว้: เพิ่ม... เพื่อตั้งค่า"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "ไม่มีเซิร์ฟเวอร์"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "ไม่มีแชนเนล"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "เครือข่ายใหม่"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "ชื่อเล่นเริ่มต้น"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} ออกจากแชนเนลแล้ว"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} ออกจาก IRC แล้ว"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "ตอนนี้คุณใช้ชื่อ {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} เปลี่ยนชื่อเป็น {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} เปลี่ยนหัวข้อเป็น: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} ตั้งโหมด {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} เชิญคุณเข้า {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} ขอ CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "ออกแล้ว"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "ไม่ได้ตั้งเซิร์ฟเวอร์ให้ {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "กำลังเชื่อมต่อ {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "จะเชื่อมต่อใหม่ใน {seconds} วินาที"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "เซิร์ฟเวอร์ปิดการเชื่อมต่อ"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "เข้าสู่ระบบ SASL ไม่สำเร็จ: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "คุณเข้า {channel} แล้ว"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) เข้ามาแล้ว"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} เข้ามาแล้ว"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "คุณออกจาก {channel} แล้ว"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "คุณถูก {nick} เตะออก ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} ถูก {nick} เตะออก ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "คำตอบ CTCP {command} จาก {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "เชื่อมต่อ {server} ไม่ได้: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "การเชื่อมต่อขาด: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "ส่ง CTCP {command} ถึง {nick} แล้ว"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "เซิร์ฟเวอร์ไม่ตอบมา {seconds} วินาที"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "หัวข้อ: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "โหมด: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} ไม่อยู่: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "ส่งการขึ้นบรรทัดใหม่ไม่ได้"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "ไคลเอนต์ IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} จาก {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "รอ"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "กำลังเชื่อมต่อ"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "เสร็จ"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "ล้มเหลว"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "ยกเลิกแล้ว"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "ไม่ระบุขนาด"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "กำลังรับ {file} จาก {nick} ลงใน {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "เสนอ {file} ({size}) ให้ {nick} แล้ว"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "เสนอแชต DCC ให้ {nick} แล้ว"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} ส่ง DCC ที่ไคลเอนต์นี้ไม่รู้จัก: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "ปฏิเสธ {file} จาก {nick} แล้ว"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "ถูกปฏิเสธ: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "ขอให้ {nick} ส่ง {file} ต่อจาก {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "รับ {file} จาก {nick} แล้ว: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "ส่ง {file} ให้ {nick} แล้ว"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC กับ {nick} ล้มเหลว: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} เสนอ {file} ({size}) รับหรือไม่"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "ไม่มีโฟลเดอร์สำหรับรับ: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} เสนอแชต DCC รับหรือไม่"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "แชต DCC กับ {nick} ล้มเหลว: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "ส่ง {file} ไม่ได้: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del ยกเลิกการรับส่งที่เคอร์เซอร์"

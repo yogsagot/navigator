@@ -1,0 +1,350 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Conectare la IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~R~ețea"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Sau un server nepăstrat:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~P~seudonim"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Intrare pe canale, discuții cu pseudonime și conexiunea rețelei"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "In~t~rare..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Desc~h~idere discuție..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~P~seudonim..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~A~bsent"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~L~ista canalelor"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Închidere ~f~ilă"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Fila ~u~rmătoare"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Fila ant~e~rioară"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~D~iscuție privată"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois pseudonim"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "~R~econectare"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Dec~o~nectare"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Rețea"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~N~ume rețea"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~ervere"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Pseudonime alternat~i~ve"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Nume ~u~tilizator"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Nume ~r~eal"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "C~o~nt"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~ertificat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Parolă ser~v~er"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Parolă S~A~SL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Parolă Nic~k~Serv"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Intrare au~t~omată"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Co~m~enzi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "I~d~entificare la NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Conectar~e~ la pornire"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Rețele IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~R~ețele"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~A~dăugare..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~E~ditare..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "Ș~t~ergere"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~P~seudonim"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Mesaj la ~i~eșire"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Cuvinte ~e~vidențiate"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "Formatul ~o~rei"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "~L~inii păstrate"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Afișare ~c~ulori mIRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~ip la evidențiere"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~N~otificare la evidențiere"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~J~urnal pentru fiecare filă"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Conectare la ~s~tart"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~D~irector de descărcare"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "Por~t~uri DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "~A~dresă DCC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Transferuri DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Trimitere prin IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Conectați-vă mai întâi la o rețea IRC"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Trimitere prin IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~P~seudonimul căruia i se trimite {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Client I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Trimitere prin IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~C~onectare..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "O rețea păstrată sau un server introdus, la care se conectează"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~R~ețele..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Rețelele păstrate: servere, pseudonime, parole, canale"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~T~ransferuri"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Fișierele DCC primite și trimise"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Intrare pe canal"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Deschidere discuție privată"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Schimbare pseudonim"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Închidere filă IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Absent"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Reconectare"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Deconectare"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Lista canalelor"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Fila IRC următoare"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Fila IRC anterioară"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Discuție privată"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois pseudonim"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Parolă ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Parolă ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml nu poate fi citit: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Nu sunteți pe un canal: numiți unul"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Utilizare: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Aceasta e starea rețelei: intrați pe un canal sau deschideți o discuție privată ca să vorbiți"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(nimic păstrat)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(fără subiect)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Linii din jurnal"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~C~anal (și cheie)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "Pseudonim ~n~ou"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~M~esaj"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Deconectat"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Neconectat"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Discuția nu e conectată"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Trimitere DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Nu sunteți pe canal"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Discuție cu {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "O evidențiere așteaptă"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "absent"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Discuția s-a încheiat"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~ișierul de trimis lui {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Părăsiți {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "întârziere {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Sfârșitul listei de canale"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["încă {n} mai jos", "încă {n} mai jos", "încă {n} mai jos"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "mai sunt mai jos"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Parolele sunt păstrate în portcheiul desktopului"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Fără portchei: parolele sunt cerute de fiecare dată"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Numele e gol"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Există deja o rețea cu acest nume"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Niciun server nu e setat"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Nimic păstrat încă: Adăugare... configurează una"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "fără server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "fără canal"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Rețea nouă"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "pseudonimul implicit"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} a plecat"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} a ieșit"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Acum sunteți cunoscut ca {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} este acum cunoscut ca {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} a schimbat subiectul în: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} setează modul {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} vă invită pe {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} a cerut CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Plec"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Niciun server setat pentru {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Conectare la {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Reconectare în {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Serverul a închis conexiunea"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Autentificarea SASL a eșuat: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Ați intrat pe {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) a intrat"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} a intrat"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Ați părăsit {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "Ați fost dat afară de {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} a fost dat afară de {nick} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Răspuns CTCP {command} de la {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Nu s-a putut conecta la {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Conexiunea s-a pierdut: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} trimis lui {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Niciun răspuns de la server de {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Subiect: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Moduri: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} e absent: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Un sfârșit de linie nu poate fi trimis"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Client IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} din {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "în așteptare"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "conectare"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "gata"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "eșuat"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "anulat"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "mărime nespecificată"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Se primește {file} de la {nick} în {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "S-a oferit {file} ({size}) lui {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "S-a oferit o discuție DCC lui {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} a trimis un DCC necunoscut acestui client: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "S-a refuzat {file} de la {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Refuzat: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "I s-a cerut lui {nick} să continue {file} de la {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "S-a primit {file} de la {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "S-a trimis {file} lui {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC cu {nick} a eșuat: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} oferă {file} ({size}). Acceptați?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Niciun dosar în care să se primească: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} oferă o discuție DCC. Acceptați?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Discuția DCC cu {nick} a eșuat: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} nu poate fi trimis: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del anulează transferul de sub cursor"

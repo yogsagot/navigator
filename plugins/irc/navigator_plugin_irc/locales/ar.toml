@@ -1,0 +1,350 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "الاتصال بـ IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "ال~ش~بكة"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "أو خادم غير محفوظ:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "ال~خ~ادم"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "الل~ق~ب"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "الانضمام إلى القنوات، والتحدث مع الألقاب، واتصال الشبكة"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "ا~ن~ضمام..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "فتح محادثة ~خ~اصة..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "اللق~ب~..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "غا~ئ~ب"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "قائمة ال~ق~نوات"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "إغلاق ال~ل~سان"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "اللسان ال~ت~الي"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "اللسان ال~س~ابق"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~م~حادثة لقب"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois للقب"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "إعا~د~ة الاتصال"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "قطع الات~ص~ال"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "الشبكة"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~ا~سم الشبكة"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "ال~خ~وادم"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "ألقاب ب~د~يلة"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "اسم ال~م~ستخدم"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "الاسم ال~ح~قيقي"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "الح~س~اب"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "ال~ش~هادة"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "~ك~لمة مرور الخادم"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "كلمة مرور ~S~ASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "كلمة مرور ~N~ickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "انضمام ~ت~لقائي"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "ا~ل~أوامر"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "التعريف لدى NickSer~v~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "الاتصال عند ال~ب~دء"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "شبكات IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "ال~ش~بكات"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "إ~ض~افة..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~ت~حرير..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "إ~ز~الة"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "ال~ل~قب"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "رسالة ال~خ~روج"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "كلمات ال~ت~مييز"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~ص~يغة الوقت"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "الأسطر ال~م~حفوظة"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "عرض ألوان ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~ج~رس عند التمييز"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~إ~شعار عند التمييز"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~س~جل لكل لسان"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "الاتصال عند ال~ب~دء"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~د~ليل التنزيلات"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "م~ن~افذ DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "~ع~نوان DCC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "عمليات نقل DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "إرسال عبر IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "اتصل بشبكة IRC أولا"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "إرسال عبر IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "ال~ل~قب الذي يُرسل إليه {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "عميل I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "إرسال عبر IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "ا~ت~صال..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "شبكة محفوظة، أو خادم مكتوب، للاتصال به"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "ال~ش~بكات..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "الشبكات المحفوظة: الخوادم، الألقاب، كلمات المرور، القنوات"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "عمليات ال~ن~قل"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "الملفات المستلمة والمرسلة عبر DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "الانضمام إلى قناة"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "فتح محادثة خاصة"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "تغيير اللقب"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "إغلاق لسان IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "غائب"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "إعادة الاتصال"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "قطع الاتصال"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "قائمة القنوات"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "لسان IRC التالي"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "لسان IRC السابق"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "محادثة لقب"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois للقب"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "كلمة مرور ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "كلمة مرور ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "تعذرت قراءة networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "لست في قناة: سمِّ واحدة"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "الاستخدام: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "هذه حالة الشبكة: انضم إلى قناة أو افتح محادثة خاصة للتحدث"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(لا شيء محفوظ)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(لا موضوع)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "أسطر من السجل"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "ال~ق~ناة (والمفتاح)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "اللقب ال~ج~ديد"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "ال~ر~سالة"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "غير متصل"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "غير متصل"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "المحادثة غير متصلة"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "إرسال DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "لست في القناة"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "محادثة مع {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "تمييز بانتظارك"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "غائب"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "انتهت المحادثة"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "ال~م~لف المرسل إلى {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "مغادرة {network}؟"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "تأخر {seconds} ث"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "نهاية قائمة القنوات"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} أدناه", "واحد آخر أدناه", "اثنان آخران أدناه", "{n} أخرى أدناه", "{n} أخرى أدناه", "{n} أخرى أدناه"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "المزيد أدناه"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "تُحفظ كلمات المرور في حلقة مفاتيح سطح المكتب"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "لا توجد حلقة مفاتيح: تُطلب كلمات المرور في كل مرة"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "الاسم فارغ"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "توجد شبكة بهذا الاسم بالفعل"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "لم يُحدد أي خادم"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "لا شيء محفوظ بعد: إضافة... تُعد واحدة"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "لا خادم"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "لا قناة"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "شبكة جديدة"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "اللقب الافتراضي"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "غادر {nick}"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "خرج {nick}"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "أصبح لقبك الآن {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "أصبح {old} الآن {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "غيّر {nick} الموضوع إلى: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "يضبط {nick} الوضع {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "يدعوك {nick} إلى {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "طلب {nick} CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "مغادرة"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "لم يُحدد خادم للشبكة {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "جارٍ الاتصال بـ {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "إعادة الاتصال بعد {seconds} ث"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "أغلق الخادم الاتصال"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "فشل تسجيل الدخول عبر SASL: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "انضممت إلى {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "انضم {nick} ({who})"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "انضم {nick}"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "غادرت {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "طردك {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "طرد {nick} {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "رد CTCP {command} من {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "تعذر الاتصال بـ {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "انقطع الاتصال: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "أُرسل CTCP {command} إلى {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "لا رد من الخادم منذ {seconds} ث"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "الموضوع: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "الأوضاع: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} غائب: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "لا يمكن إرسال فاصل أسطر"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "عميل IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} من {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "انتظار"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "جارٍ الاتصال"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "تم"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "فشل"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "أُلغي"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "الحجم غير مذكور"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "استلام {file} من {nick} إلى {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "عُرض {file} ({size}) على {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "عُرضت محادثة DCC على {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "أرسل {nick} طلب DCC لا يعرفه هذا العميل: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "رُفض {file} من {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "رُفض: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "طُلب من {nick} متابعة {file} من {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "استُلم {file} من {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "أُرسل {file} إلى {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "فشل DCC مع {nick}: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "يعرض {nick} الملف {file} ({size}). قبوله؟"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "لا مجلد للاستلام فيه: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "يعرض {nick} محادثة DCC. قبولها؟"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "فشلت محادثة DCC مع {nick}: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "لا يمكن إرسال {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del يلغي النقل الموجود تحت المؤشر"

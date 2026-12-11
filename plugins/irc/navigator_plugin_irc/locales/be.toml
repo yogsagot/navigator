@@ -1,0 +1,350 @@
+[meta]
+name = "Беларуская"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Далучэнне да IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~С~етка"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Або незахаваны сервер:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "Се~р~вер"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~Н~ік"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Уваход у каналы, размовы з нікамі і далучэнне да сеткі"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~У~вайсці ў канал..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Адкрыць пры~в~ат..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~Н~ік..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~А~дышоў"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~С~піс каналаў"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Закрыць укла~д~ку"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Нас~т~упная ўкладка"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "~П~апярэдняя ўкладка"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Прыват з ні~к~ам"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois ніка"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Пе~р~ападлучыць"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Ад~л~учыць"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Сетка"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~І~мя сеткі"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~С~ервёры"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~З~апасныя нікі"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~К~арыстальнік"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Са~п~раўднае імя"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~У~ліковы запіс"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Се~р~тыфікат"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Пароль серв~е~ра"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Пароль ~S~ASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Пароль ~N~ickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Аўта~д~алучэнне"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "К~а~манды"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Ідэнты~ф~ікацыя ў NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Далу~ч~ацца пры запуску"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Сеткі IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~С~еткі"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "Д~а~даць..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "З~м~яніць..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "Выда~л~іць"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~Н~ік"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Паведамленне пры ~в~ыхадзе"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Словы пад~с~веткі"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~Ф~армат часу"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Захоўваць ~р~адкоў"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Колеры ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~З~ванок пры падсветцы"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~А~павяшчаць пры падсветцы"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~Ж~урнал кожнай укладкі"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Далучацца пры запуск~у~"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~К~аталог спамповак"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "Пор~т~ы DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "Адрас ~D~CC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Перадачы DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Адправіць праз IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Спачатку далучыцеся да сеткі IRC"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Адправіць праз IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~Н~ік, каму адправіць {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC-~к~ліент"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Адправіць праз IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~Д~алучыцца..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Далучэнне да захаванай сеткі або ўведзенага сервера"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~С~еткі..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Захаваныя сеткі: серверы, нікі, паролі, каналы"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~П~ерадачы"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Файлы, атрыманыя і адпраўленыя праз DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Увайсці ў канал"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Адкрыць прыват"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Змяніць нік"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Закрыць укладку IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Адышоў"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Перападлучыць"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Адлучыць"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Спіс каналаў"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Наступная ўкладка IRC"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Папярэдняя ўкладка IRC"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Прыват з нікам"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois ніка"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Пароль ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Пароль ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "Не ўдаецца прачытаць networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Па-за каналам: назавіце канал"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Выкарыстанне: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Гэта статус сеткі: каб гаварыць, увайдзіце ў канал або адкрыйце прыват"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(нічога не захавана)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(няма тэмы)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Радкі з журнала"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~К~анал (і ключ)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~Н~овы нік"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~П~аведамленне"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Адлучана"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Не злучана"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Чат не далучаны"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Адпраўка DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Не ў канале"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Размова з {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Ёсць непрачытаная падсветка"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "адышоў"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Чат скончаны"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~Ф~айл для адпраўкі {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Пакінуць {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "затрымка {seconds} с"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Канец спісу каналаў"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["яшчэ {n} ніжэй", "яшчэ {n} ніжэй", "яшчэ {n} ніжэй"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "яшчэ ніжэй"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Паролі захоўваюцца ў сховішчы ключоў стала"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Няма сховішча ключоў: паролі пытаюцца кожны раз"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Імя пустое"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Сетка з такім імем ужо ёсць"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Сервер не зададзены"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Пакуль нічога не захавана: Дадаць... стварае сетку"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "няма сервера"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "няма канала"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Новая сетка"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "нік па змаўчанні"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} выйшаў"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} пакінуў IRC"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Цяпер вы {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} цяпер {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} змяніў тэму на: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} усталёўвае рэжым {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} запрашае вас у {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} запытаў CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Сыходжу"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Для {network} не зададзены сервер"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Далучэнне да {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Паўторнае далучэнне праз {seconds} с"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Сервер закрыў злучэнне"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Уваход SASL не ўдаўся: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Вы ўвайшлі ў {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) увайшоў"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} увайшоў"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Вы выйшлі з {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} выкінуў вас ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} выкінуў {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Адказ CTCP {command} ад {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Не ўдалося далучыцца да {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Злучэнне страчана: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} адпраўлены {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Сервер не адказвае {seconds} с"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Тэма: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Рэжымы: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} адышоў: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Разрыў радка нельга адправіць"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC-кліент"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} з {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "чаканне"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "далучэнне"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "гатова"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "памылка"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "скасавана"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "памер не пазначаны"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Прыём {file} ад {nick} у {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) прапанаваны {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "DCC-чат прапанаваны {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} даслаў DCC, невядомы гэтаму кліенту: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} ад {nick} адхілены"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Адхілена: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "У {nick} запытаны працяг {file} з {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} атрыманы ад {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} адпраўлены {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC з {nick} не ўдаўся: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} прапануе {file} ({size}). Прыняць?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Няма каталога для прыёму: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} прапануе DCC-чат. Прыняць?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC-чат з {nick} не ўдаўся: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Не ўдаецца адправіць {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del скасоўвае перадачу пад курсорам"

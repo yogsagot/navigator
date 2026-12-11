@@ -81,7 +81,7 @@ class NetworkDialog(Dialog, _Component):
 
         self.network_name.y = 1    # network_dialog.nml:18
         self.network_name.label_text = _bind(    # network_dialog.nml:22
-            lambda _o: _tr('~N~ame'),
+            lambda _o: _tr('Network ~n~ame'),
             yielding=True,
         )
         self.network_name.label_width = 18    # network_dialog.nml:23

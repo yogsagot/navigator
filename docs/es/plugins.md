@@ -39,6 +39,7 @@ instale uno desde [el catálogo](#el-catálogo) o con `nav plugin install ID`. U
 | `preview` | *Editor > Opciones > Vista previa dividida*: Mostrar un texto Markdown o HTML representado junto a sí mismo |
 | `lsp` | *Editor > Servidor de lenguaje*: Abrir el texto en el servidor de lenguaje que lsp.ini indica para él |
 | `api` | *Utilidades > Complementos > Cliente API*: peticiones HTTP enviadas y guardadas como las guarda Bruno, con entornos e historial; importación de Postman, OpenAPI y cURL |
+| `irc` | *Utilidades > Complementos > Cliente IRC*: IRC al modo de mIRC, una pestaña por canal y por conversación privada, con registros y transferencias de archivos por DCC |
 | `projects` | *Archivo > Proyectos*: el árbol de una carpeta junto al editor, sus archivos en pestañas |
 | `processes`, `services` | La lista de procesos y el monitor del sistema; los servicios del sistema |
 | `git`, `vcs` | El registro, los commits y las ramas de git; letras de estado para git, Mercurial, Subversion y Jujutsu |

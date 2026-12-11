@@ -1,0 +1,350 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Σύνδεση σε IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~Δ~ίκτυο"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Ή ένας μη αποθηκευμένος διακομιστής:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "Δια~κ~ομιστής"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~Ψ~ευδώνυμο"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Είσοδος σε κανάλια, συνομιλία με ψευδώνυμα και η σύνδεση του δικτύου"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "Εί~σ~οδος..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Άνοι~γ~μα συνομιλίας..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~Ψ~ευδώνυμο..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~Α~πών"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Λίστα ~κ~αναλιών"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Κλείσιμο καρ~τ~έλας"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Επόμ~ε~νη καρτέλα"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "~Π~ροηγούμενη καρτέλα"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~Ι~διωτική συνομιλία"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois ψευδωνύμου"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Επανασύ~ν~δεση"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Αποσύν~δ~εση"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Δίκτυο"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Όνο~μ~α δικτύου"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "Δια~κ~ομιστές"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~Ε~ναλλακτικά ψευδώνυμα"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Όνομα ~χ~ρήστη"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Π~ρ~αγματικό όνομα"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~Λ~ογαριασμός"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Πιστο~π~οιητικό"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Κωδικός ~δ~ιακομιστή"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Κωδικός ~S~ASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Κωδικός Nic~k~Serv"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "~Α~υτόματη είσοδος"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Ε~ν~τολές"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~Τ~αυτοποίηση στο NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "~Σ~ύνδεση στην έναρξη"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Δίκτυα IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~Δ~ίκτυα"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "Π~ρ~οσθήκη..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~Ε~πεξ..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "Α~φ~αίρεση"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~Ψ~ευδώνυμο"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Μήνυμα ~ε~ξόδου"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Λέξεις ε~π~ισήμανσης"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~Μ~ορφή ώρας"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "~Γ~ραμμές που κρατούνται"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Χρώματα ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "Ή~χ~ος σε επισήμανση"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Ε~ι~δοποίηση σε επισήμανση"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~Κ~αταγραφή κάθε καρτέλας"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "~Σ~ύνδεση στην έναρξη"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Κατάλογος ~λ~ήψεων"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "~Θ~ύρες DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "~Δ~ιεύθυνση DCC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Μεταφορές DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Αποστολή με IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Συνδεθείτε πρώτα σε ένα δίκτυο IRC"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Αποστολή με IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~Ψ~ευδώνυμο παραλήπτη του {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Πελάτης I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Αποστολή με IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~Σ~ύνδεση..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Ένα αποθηκευμένο δίκτυο ή ένας πληκτρολογημένος διακομιστής, για σύνδεση"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~Δ~ίκτυα..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Τα αποθηκευμένα δίκτυα: διακομιστές, ψευδώνυμα, κωδικοί, κανάλια"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~Μ~εταφορές"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Τα αρχεία DCC που λήφθηκαν και στάλθηκαν"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Είσοδος σε κανάλι"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Άνοιγμα ιδιωτικής συνομιλίας"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Αλλαγή ψευδωνύμου"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Κλείσιμο καρτέλας IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Απών"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Επανασύνδεση"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Αποσύνδεση"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Λίστα καναλιών"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Επόμενη καρτέλα IRC"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Προηγούμενη καρτέλα IRC"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Ιδιωτική συνομιλία"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois ψευδωνύμου"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Κωδικός ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Κωδικός ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "Το networks.toml δεν διαβάζεται: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Δεν είστε σε κανάλι: δώστε ένα"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Χρήση: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Αυτή είναι η κατάσταση του δικτύου: μπείτε σε κανάλι ή ανοίξτε ιδιωτική συνομιλία για να μιλήσετε"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(κανένα αποθηκευμένο)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(χωρίς θέμα)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Γραμμές από το αρχείο καταγραφής"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~Κ~ανάλι (και κλειδί)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~Ν~έο ψευδώνυμο"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~Μ~ήνυμα"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Αποσυνδέθηκε"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Δεν είναι συνδεδεμένο"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Η συνομιλία δεν είναι συνδεδεμένη"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Αποστολή DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Δεν είστε στο κανάλι"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Συνομιλία με {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Μια επισήμανση περιμένει"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "απών"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Η συνομιλία τελείωσε"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~Α~ρχείο για αποστολή σε {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Αποχώρηση από {network};"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "καθυστέρηση {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Τέλος της λίστας καναλιών"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["ακόμη {n} παρακάτω", "ακόμη {n} παρακάτω"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "κι άλλα παρακάτω"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Οι κωδικοί φυλάσσονται στην κλειδοθήκη της επιφάνειας εργασίας"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Χωρίς κλειδοθήκη: οι κωδικοί ζητούνται κάθε φορά"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Το όνομα είναι κενό"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Υπάρχει ήδη δίκτυο με αυτό το όνομα"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Δεν έχει οριστεί διακομιστής"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Κανένα ακόμη: η Προσθήκη... ορίζει ένα"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "χωρίς διακομιστή"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "χωρίς κανάλι"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Νέο δίκτυο"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "το προεπιλεγμένο ψευδώνυμο"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "Ο {nick} έφυγε"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "Ο {nick} αποσυνδέθηκε"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Είστε πλέον γνωστός ως {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "Ο {old} είναι πλέον γνωστός ως {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "Ο {nick} άλλαξε το θέμα σε: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "Ο {nick} ορίζει λειτουργία {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "Ο {nick} σας προσκαλεί στο {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "Ο {nick} ζήτησε CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Φεύγω"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Δεν έχει οριστεί διακομιστής για το {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Σύνδεση με {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Νέα σύνδεση σε {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Ο διακομιστής έκλεισε τη σύνδεση"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Η σύνδεση SASL απέτυχε: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Μπήκατε στο {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "Ο {nick} ({who}) μπήκε"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "Ο {nick} μπήκε"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Βγήκατε από το {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "Σας απέβαλε ο {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "Ο {nick} απέβαλε τον {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Απάντηση CTCP {command} από {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Αδύνατη η σύνδεση με {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Η σύνδεση χάθηκε: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} στάλθηκε σε {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Καμία απάντηση από τον διακομιστή για {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Θέμα: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Λειτουργίες: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "Ο {nick} είναι απών: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Αλλαγή γραμμής δεν μπορεί να σταλεί"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Πελάτης IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} από {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "σε αναμονή"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "σύνδεση"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "ολοκληρώθηκε"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "απέτυχε"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "ακυρώθηκε"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "άγνωστο μέγεθος"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Λήψη {file} από {nick} στο {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Προσφέρθηκε το {file} ({size}) στον {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Προσφέρθηκε συνομιλία DCC στον {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "Ο {nick} έστειλε DCC άγνωστο σε αυτόν τον πελάτη: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Απορρίφθηκε το {file} από {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Απορρίφθηκε: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Ζητήθηκε από τον {nick} να συνεχίσει το {file} από {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Λήφθηκε το {file} από {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Στάλθηκε το {file} στον {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "Το DCC με {nick} απέτυχε: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "Ο {nick} προσφέρει το {file} ({size}). Αποδοχή;"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Κανένας φάκελος για λήψη: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "Ο {nick} προσφέρει συνομιλία DCC. Αποδοχή;"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Η συνομιλία DCC με {nick} απέτυχε: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Αδύνατη η αποστολή του {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Το Del ακυρώνει τη μεταφορά κάτω από τον δρομέα"

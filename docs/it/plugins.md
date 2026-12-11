@@ -39,6 +39,7 @@ alla fine dell'indice della Guida.
 | `preview` | *Editor > Opzioni > Anteprima affiancata*: Mostra un testo Markdown o HTML reso accanto a sé |
 | `lsp` | *Editor > Language server*: Apre il testo sul language server che lsp.ini indica per esso |
 | `api` | *Utilità > Plugin > Client API*: richieste HTTP inviate e conservate come fa Bruno, con ambienti e cronologia; importazione da Postman, OpenAPI e cURL |
+| `irc` | *Utilità > Plugin > Client IRC*: IRC come lo parla mIRC, una scheda per ogni canale e conversazione privata, con log e trasferimenti di file via DCC |
 | `projects` | *File > Progetti*: l'albero di una cartella accanto all'editor, i suoi file in schede |
 | `processes`, `services` | L'elenco dei processi e il monitor di sistema; i servizi del sistema |
 | `git`, `vcs` | Il log, i commit e i branch di git; le lettere di stato per git, Mercurial, Subversion e Jujutsu |

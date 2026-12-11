@@ -135,7 +135,7 @@ class IrcPlugin(Plugin):
         host.register_window_kind("network", IrcWindow, save_window, make_window)
 
     async def start(self, app: Any) -> None:
-        menu = self.host.add_menu_submenu(app.shell.menu.utilities, tr("~I~RC client"))
+        menu = self.host.add_menu_submenu(app.shell.menu.utilities, tr("I~R~C client"))
         for caption, command, tooltip in (
                 (tr("~C~onnect..."), ConnectIrc, tr("A network kept, or a server typed in, connected to")),
                 (tr("~N~etworks..."), EditNetworks, tr("The networks kept: servers, nicks, passwords, channels")),

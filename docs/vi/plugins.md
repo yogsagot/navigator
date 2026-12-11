@@ -38,6 +38,7 @@ dưới *Plugin* ở cuối mục lục của Trợ giúp.
 | `preview` | *Soạn thảo > Tùy chọn > Xem trước song song*: Hiện văn bản Markdown hoặc HTML đã kết xuất bên cạnh |
 | `lsp` | *Soạn thảo > Máy chủ ngôn ngữ*: Mở văn bản trên máy chủ ngôn ngữ mà lsp.ini chỉ định cho nó |
 | `api` | *Tiện ích > Các plugin > Trình khách API*: các yêu cầu HTTP được gửi và giữ theo cách của Bruno, có môi trường và lịch sử; nhập từ Postman, OpenAPI và cURL |
+| `irc` | *Tiện ích > Các plugin > Ứng dụng IRC*: IRC theo cách của mIRC, mỗi kênh và cuộc trò chuyện riêng một thẻ, có nhật ký và truyền tệp DCC |
 | `projects` | *Tệp > Dự án*: cây của một thư mục bên cạnh trình soạn thảo, các tệp của nó trong các thẻ |
 | `processes`, `services` | Danh sách tiến trình và trình theo dõi hệ thống; các dịch vụ của hệ thống |
 | `git`, `vcs` | Nhật ký, commit và nhánh của git; chữ cái trạng thái cho git, Mercurial, Subversion và Jujutsu |

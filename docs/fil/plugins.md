@@ -40,6 +40,7 @@ nakalista ang manual nito sa ilalim ng *Mga plugin* sa dulo ng mga nilalaman ng 
 | `preview` | *Editor > Mga opsyon > Hating silip*: Ipakita nang naka-render ang Markdown o HTML na teksto sa tabi nito |
 | `lsp` | *Editor > Language server*: Buksan ang teksto sa language server na itinakda ng lsp.ini para dito |
 | `api` | *Mga Utility > Mga plugin > API client*: mga HTTP request na ipinapadala at iniimbak gaya ng pag-iimbak ng Bruno, may mga environment at kasaysayan; ini-import ang Postman, OpenAPI at cURL |
+| `irc` | *Mga Utility > Mga plugin > IRC client*: IRC gaya ng pakikipag-usap ng mIRC, isang tab para sa bawat channel at pribadong usapan, may mga log at DCC file transfer |
 | `projects` | *File > Mga proyekto*: ang puno ng isang folder sa tabi ng editor, ang mga file nito sa mga tab |
 | `processes`, `services` | Ang listahan ng mga proseso at ang system monitor; ang mga serbisyo ng system |
 | `git`, `vcs` | Log, mga commit at mga branch ng git; mga titik ng katayuan para sa git, Mercurial, Subversion at Jujutsu |

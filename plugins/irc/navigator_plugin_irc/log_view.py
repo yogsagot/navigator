@@ -20,7 +20,7 @@ from dataclasses import dataclass
 from typing import Any
 
 from navkit.bidi import display_width
-from navkit.i18n import tr
+from navkit.i18n import tr, tr_n
 from navkit.screen import Surface
 from navkit.style import Style
 from navml.widgets.dialog.list_viewer import ListViewer
@@ -284,6 +284,7 @@ class MessageLog(ListViewer):
     def render(self, surface: Surface) -> None:
         super().render(surface)
         if not self.following and self.height:
-            text = " " + (tr("{n} more below").format(n=self.unseen) if self.unseen else tr("more below")) + " "
+            text = " " + (tr_n("{n} more below", "{n} more below", self.unseen) if self.unseen
+                          else tr("more below")) + " "
             surface.draw_text(max(0, self.inner_width - display_width(text)), self.height - 1, text,
                               self.part_style("more"))

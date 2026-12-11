@@ -1,0 +1,350 @@
+[meta]
+name = "Македонски"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Поврзи се на IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~М~режа"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Или незачуван сервер:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~С~ервер"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~П~рекар"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Влез во канали, разговарај со прекари и врската на мрежата"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~В~лези..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Отвори раз~г~овор..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~П~рекар..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~О~тсутен"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Листа на ~к~анали"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Затвори ~ј~азичок"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~С~леден јазичок"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "П~р~етходен јазичок"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Пр~и~ватен разговор"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois прекар"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Пов~т~орно поврзи"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Пр~е~кини врска"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Мрежа"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~И~ме на мрежата"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~С~ервери"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~А~лтернативни прекари"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~К~орисничко име"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~В~истинско име"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Сме~т~ка"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "С~е~ртификат"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "~Л~озинка за сервер"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Ло~з~инка за SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Лозинка за Nic~k~Serv"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Автоматско вле~г~ување"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "К~о~манди"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~Н~ајави се на NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Поврзи при по~ч~еток"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC мрежи"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~М~режи"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~Д~одај..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~У~реди..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~О~тстрани"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~П~рекар"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Порака при из~л~ез"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Зборови за ис~т~акнување"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~Ф~ормат на времето"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Зачувани ~р~едови"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Прикажи mIRC ~б~ои"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~З~вонче при истакнување"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~И~звести при истакнување"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~Д~невник за секој јазичок"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Поврзи при по~ч~еток"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Дире~к~ториум за преземања"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC п~о~рти"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC ~а~дреса"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC преноси"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Испрати преку IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Прво поврзете се на IRC мрежа"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Испрати преку IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~П~рекар на кој се праќа {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C клиент"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Испрати преку IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "П~о~врзи..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Зачувана мрежа или внесен сервер, на кој се поврзува"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~М~режи..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Зачуваните мрежи: сервери, прекари, лозинки, канали"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~П~реноси"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC датотеките примени и испратени"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Влези во канал"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Отвори приватен разговор"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Промени прекар"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Затвори IRC јазичок"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Отсутен"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Повторно поврзи"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Прекини врска"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Листа на канали"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Следен IRC јазичок"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Претходен IRC јазичок"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Приватен разговор"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois прекар"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Лозинка за ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Лозинка за ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml не може да се прочита: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Не сте во канал: наведете еден"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Употреба: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Ова е статусот на мрежата: влезете во канал или отворете приватен разговор за да зборувате"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ништо зачувано)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(без тема)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Редови од дневникот"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~К~анал (и клуч)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~Н~ов прекар"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~П~орака"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Исклучено"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Не е поврзано"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Разговорот не е поврзан"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC праќање"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Не сте во каналот"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Разговор со {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Чека истакнување"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "отсутен"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Разговорот заврши"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~Д~атотека за праќање на {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Да се напушти {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "доцнење {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Крај на листата на канали"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["уште {n} подолу", "уште {n} подолу"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "уште подолу"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Лозинките се чуваат во прстенот на клучеви на работната површина"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Нема прстен на клучеви: лозинките се бараат секој пат"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Името е празно"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Веќе постои мрежа со тоа име"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Не е зададен сервер"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Сè уште ништо: Додај... поставува една"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "нема сервер"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "нема канал"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Нова мрежа"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "стандардниот прекар"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} излезе"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} се исклучи"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Сега сте познати како {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} сега е познат како {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} ја смени темата во: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} поставува режим {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} ве поканува во {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} побара CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Заминувам"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Не е зададен сервер за {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Поврзување со {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Повторно поврзување за {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Серверот ја затвори врската"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL најавата не успеа: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Влеговте во {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) влезе"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} влезе"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Го напуштивте {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} ве исфрли ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} го исфрли {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command} одговор од {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Не може да се поврзе со {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Врската е изгубена: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} испратено до {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Нема одговор од серверот веќе {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Тема: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Режими: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} е отсутен: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Прекин на ред не може да се испрати"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC клиент"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} од {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "чека"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "се поврзува"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "готово"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "неуспешно"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "откажано"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "големината не е кажана"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Се прима {file} од {nick} во {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Понудено {file} ({size}) на {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Понуден DCC разговор на {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} испрати DCC што овој клиент не го знае: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Одбиено {file} од {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Одбиено: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Побарано од {nick} да продолжи со {file} од {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Примено {file} од {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Испратено {file} на {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC со {nick} не успеа: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} нуди {file} ({size}). Да се прифати?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Нема папка за примање: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} нуди DCC разговор. Да се прифати?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC разговорот со {nick} не успеа: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} не може да се испрати: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del го откажува преносот под курсорот"

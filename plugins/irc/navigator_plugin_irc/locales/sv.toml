@@ -1,0 +1,350 @@
+[meta]
+name = "Svenska"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Anslut till IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~N~ätverk"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Eller en server som inte sparats:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "Sm~e~knamn"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Gå med i kanaler, prata med smeknamn och nätverkets anslutning"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~G~å med..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Öppn~a~ privat samtal..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~S~meknamn..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~B~orta"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~K~anallista"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Stäng ~f~lik"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~N~ästa flik"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Föreg~å~ende flik"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~P~rata med smeknamn"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois smeknamn"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Anslut ~i~gen"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Kopp~l~a från"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Nätverk"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Nätverks~n~amn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~ervrar"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Al~t~ernativa smeknamn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Anv~ä~ndarnamn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~R~iktigt namn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "K~o~nto"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~ertifikat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Serverlösenor~d~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL-l~ö~senord"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~-lösenord"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Gå med ~a~utomatiskt"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Ko~m~mandon"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~I~dentifiera hos NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Anslut vid ~u~ppstart"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC-nätverk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~N~ätverk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "Lä~g~g till..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~R~edigera..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~T~a bort"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~S~meknamn"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~A~vslutsmeddelande"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~M~arkeringsord"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~T~idsformat"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Sparade ra~d~er"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Visa mIRC-~f~ärger"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "Si~g~nal vid markering"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Av~i~sera vid markering"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Logga varje fli~k~"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Anslut vid ~u~ppstart"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Ned~l~addningskatalog"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC-~p~ortar"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC-adr~e~ss"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC-överföringar"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Skicka med IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Anslut till ett IRC-nätverk först"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Skicka med IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~S~meknamn att skicka {file} till"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C-klient"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Skicka med IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~A~nslut..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Ett sparat nätverk, eller en inskriven server, att ansluta till"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~N~ätverk..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "De sparade nätverken: servrar, smeknamn, lösenord, kanaler"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "Ö~v~erföringar"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Filerna som tagits emot och skickats med DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Gå med i kanal"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Öppna privat samtal"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Byt smeknamn"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Stäng IRC-flik"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Borta"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Anslut igen"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Koppla från"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanallista"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Nästa IRC-flik"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Föregående IRC-flik"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Prata med smeknamn"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois smeknamn"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL-lösenord"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ-lösenord"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml kan inte läsas: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Inte i en kanal: ange en"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Använd: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Det här är nätverkets status: gå med i en kanal eller öppna ett privat samtal för att prata"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(inga sparade)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(inget ämne)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Rader från loggen"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anal (och nyckel)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~ytt smeknamn"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~M~eddelande"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Frånkopplad"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Inte ansluten"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Chatten är inte ansluten"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC-sändning"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Inte i kanalen"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Pratar med {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "En markering väntar"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "borta"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Chatten har avslutats"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~il att skicka till {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Lämna {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "fördröjning {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Slut på kanallistan"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} till nedanför", "{n} till nedanför"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "mer nedanför"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Lösenorden sparas i skrivbordets nyckelring"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Ingen nyckelring: lösenorden efterfrågas varje gång"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Namnet är tomt"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Det finns redan ett nätverk med det namnet"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Ingen server är angiven"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Inga sparade än: Lägg till... skapar ett"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "ingen server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "ingen kanal"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Nytt nätverk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "standardsmeknamnet"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} har lämnat"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} har avslutat"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Du heter nu {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} heter nu {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} ändrade ämnet till: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} sätter läge {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} bjuder in dig till {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} bad om CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Går"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Ingen server är angiven för {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Ansluter till {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Ansluter igen om {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Servern stängde anslutningen"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL-inloggningen misslyckades: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Du har gått med i {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) har gått med"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} har gått med"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Du har lämnat {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "Du sparkades ut av {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} sparkades ut av {nick} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command}-svar från {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Kunde inte ansluta till {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Anslutningen förlorades: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} skickat till {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Inget svar från servern på {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Ämne: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Lägen: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} är borta: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "En radbrytning kan inte skickas"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC-klient"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} av {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "väntar"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "ansluter"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "klar"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "misslyckades"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "avbruten"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "storlek ej angiven"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Tar emot {file} från {nick} till {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Erbjöd {file} ({size}) till {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Erbjöd en DCC-chatt till {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} skickade en DCC som den här klienten inte känner till: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Nekade {file} från {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Nekad: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Bad {nick} att fortsätta med {file} från {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Tog emot {file} från {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Skickade {file} till {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC med {nick} misslyckades: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} erbjuder {file} ({size}). Ta emot den?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Ingen mapp att ta emot i: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} erbjuder en DCC-chatt. Ta emot den?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC-chatt med {nick} misslyckades: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Kan inte skicka {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del avbryter överföringen under markören"

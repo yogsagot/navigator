@@ -38,6 +38,7 @@ Tudi te vtičnike pišejo avtorji Navigatorja, vendar niso del Navigatorjevih pa
 | `preview` | *Editor > Možnosti > Predogled ob strani*: Prikaži besedilo Markdown ali HTML izrisano ob njem |
 | `lsp` | *Editor > Jezikovni strežnik*: Odpri besedilo na jezikovnem strežniku, ki ga zanj določa lsp.ini |
 | `api` | *Orodja > Vtičniki > Odjemalec API*: zahteve HTTP, poslane in hranjene tako, kot jih hrani Bruno, z okolji in zgodovino; uvoz iz Postmana, OpenAPI in cURL |
+| `irc` | *Orodja > Vtičniki > Odjemalec IRC*: IRC tako, kot ga govori mIRC, zavihek za vsak kanal in zasebni pogovor, z dnevniki in prenosom datotek prek DCC |
 | `projects` | *Datoteka > Projekti*: drevo mape ob urejevalniku, njene datoteke v zavihkih |
 | `processes`, `services` | Seznam procesov in nadzornik sistema; storitve sistema |
 | `git`, `vcs` | Dnevnik, uveljavitve in veje gita; črke stanja za git, Mercurial, Subversion in Jujutsu |

@@ -38,6 +38,7 @@ no fim do sumário da Ajuda.
 | `preview` | *Editor > Opções > Pré-visualização ao lado*: Mostrar um texto Markdown ou HTML renderizado ao lado dele |
 | `lsp` | *Editor > Servidor de linguagem*: Abrir o texto no servidor de linguagem que o lsp.ini indica para ele |
 | `api` | *Utilitários > Plugins > Cliente API*: requisições HTTP enviadas e guardadas como o Bruno as guarda, com ambientes e histórico; importação de Postman, OpenAPI e cURL |
+| `irc` | *Utilitários > Plugins > Cliente IRC*: IRC como o mIRC o fala, uma aba para cada canal e conversa privada, com registros e transferências de arquivos por DCC |
 | `projects` | *Arquivo > Projetos*: a árvore de uma pasta ao lado do editor, os arquivos dela em abas |
 | `processes`, `services` | A lista de processos e o monitor do sistema; os serviços do sistema |
 | `git`, `vcs` | O log, os commits e os branches do git; letras de estado para git, Mercurial, Subversion e Jujutsu |

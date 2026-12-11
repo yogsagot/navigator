@@ -1,0 +1,350 @@
+[meta]
+name = "Oʻzbekcha"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "IRC ga ulanish"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~T~armoq"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Yoki saqlanmagan server:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "T~a~xallus"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Kanallarga qoʻshilish, taxalluslar bilan suhbat va tarmoq ulanishi"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "Q~o~ʻshilish..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Shaxsiy suhbat o~c~hish..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~T~axallus..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~B~and"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~K~anallar roʻyxati"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "~V~araqni yopish"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Keyin~g~i varaq"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "O~l~dingi varaq"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Taxallus bilan ~s~uhbat"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "Taxallus ~W~hois"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Qayta ~u~lanish"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "U~z~ish"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Tarmoq"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Tarmoq ~n~omi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~erverlar"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~Z~axira taxalluslar"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~F~oydalanuvchi nomi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~H~aqiqiy ism"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "His~o~b"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Se~r~tifikat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Server ~p~aroli"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL parol~i~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~ paroli"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Avto~q~oʻshilish"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~B~uyruqlar"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "NickServ-da ~t~asdiqlanish"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Ishga tushganda ~u~lanish"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC tarmoqlari"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "Tar~m~oqlar"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~Q~oʻshish..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~T~ahrir..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~O~lib tashlash"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "T~a~xallus"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~C~hiqish xabari"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Ajratiladigan ~s~oʻzlar"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~V~aqt formati"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Saqlanadigan ~q~atorlar"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC ~r~anglarini koʻrsatish"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "Ajratishda ~o~voz"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Ajratishda ~b~ildirish"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Har varaq ~j~urnali"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "~I~shga tushganda ulanish"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~Y~uklab olish jildi"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~p~ortlari"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC ~m~anzili"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC uzatmalari"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "IRC ~D~CC orqali yuborish..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Avval IRC tarmogʻiga ulaning"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "IRC DCC orqali yuborish -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "{file} yuboriladigan ~t~axallus"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C mijoz"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "IRC DCC orqali yuborish"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "Ula~n~ish..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Saqlangan tarmoq yoki kiritilgan serverga ulanish"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~T~armoqlar..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Saqlangan tarmoqlar: serverlar, taxalluslar, parollar, kanallar"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~U~zatmalar"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC orqali olingan va yuborilgan fayllar"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Kanalga qoʻshilish"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Shaxsiy suhbat ochish"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Taxallusni oʻzgartirish"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC varagʻini yopish"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Band"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Qayta ulanish"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Uzish"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanallar roʻyxati"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Keyingi IRC varagʻi"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Oldingi IRC varagʻi"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Taxallus bilan suhbat"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Taxallus Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL paroli"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ paroli"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml oʻqib boʻlmadi: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Kanalda emassiz: kanalni ayting"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Foydalanish: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Bu tarmoq holati: suhbatlashish uchun kanalga qoʻshiling yoki shaxsiy suhbat oching"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(hech narsa saqlanmagan)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(mavzu yoʻq)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Jurnaldan qatorlar"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anal (va kalit)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~Y~angi taxallus"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~X~abar"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Uzildi"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Ulanmagan"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Chat ulanmagan"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC yuborish"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Kanalda emassiz"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "{nick} bilan suhbat"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Ajratilgan xabar kutmoqda"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "band"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Chat tugadi"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "{nick} ga yuboriladigan ~f~ayl"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network} dan chiqilsinmi?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "kechikish {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Kanallar roʻyxati oxiri"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["pastda yana {n} ta", "pastda yana {n} ta"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "pastda yana bor"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Parollar ish stolining kalitlar omborida saqlanadi"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Kalitlar ombori yoʻq: parollar har safar soʻraladi"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Nom boʻsh"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Bunday nomli tarmoq allaqachon bor"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Server koʻrsatilmagan"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Hali hech narsa saqlanmagan: Qoʻshish... yangisini yaratadi"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "server yoʻq"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "kanal yoʻq"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Yangi tarmoq"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "standart taxallus"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} chiqib ketdi"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} tarmoqdan chiqdi"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Endi siz {nick}siz"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} endi {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} mavzuni oʻzgartirdi: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} {modes} rejimini oʻrnatdi"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} sizni {channel} ga taklif qilmoqda"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} CTCP {command} soʻradi"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Ketyapman"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network} uchun server koʻrsatilmagan"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "{server} ga ulanmoqda..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "{seconds} s dan keyin qayta ulanish"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Server ulanishni yopdi"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL kirish bajarilmadi: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Siz {channel} ga qoʻshildingiz"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) qoʻshildi"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} qoʻshildi"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Siz {channel} dan chiqdingiz"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} sizni haydab chiqardi ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} {target} ni haydab chiqardi ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "{nick} dan CTCP {command} javobi: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "{server} ga ulanib boʻlmadi: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Ulanish uzildi: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} {nick} ga yuborildi"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Server {seconds} s javob bermayapti"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Mavzu: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Rejimlar: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} band: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Qator uzilishini yuborib boʻlmaydi"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC mijoz"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} / {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "kutmoqda"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "ulanmoqda"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "tayyor"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "bajarilmadi"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "bekor qilindi"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "hajmi aytilmagan"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{file} {nick} dan {path} ga qabul qilinmoqda"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) {nick} ga taklif qilindi"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "{nick} ga DCC chat taklif qilindi"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} bu mijozga notanish DCC yubordi: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{nick} dan {file} rad etildi"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Rad etildi: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} dan {file} ni {size} dan davom ettirish soʻraldi"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} {nick} dan qabul qilindi: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} {nick} ga yuborildi"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "{nick} bilan DCC bajarilmadi: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} {file} ({size}) taklif qilmoqda. Qabul qilinsinmi?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Qabul qilish uchun jild yoʻq: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} DCC chat taklif qilmoqda. Qabul qilinsinmi?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "{nick} bilan DCC chat bajarilmadi: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} ni yuborib boʻlmaydi: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del kursor ostidagi uzatmani bekor qiladi"

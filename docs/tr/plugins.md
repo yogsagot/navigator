@@ -39,6 +39,7 @@ sonunda *Eklentiler* altında listelenir.
 | `preview` | *Editör > Ayarlar > Yan önizleme*: Markdown ya da HTML metni yanında işlenmiş göster |
 | `lsp` | *Editör > Dil sunucusu*: Metni lsp.ini'nin onun için belirttiği dil sunucusunda aç |
 | `api` | *Araçlar > Eklentiler > API istemcisi*: Bruno gibi gönderilen ve tutulan HTTP istekleri, ortamlar ve geçmişle; Postman, OpenAPI ve cURL içe aktarma |
+| `irc` | *Araçlar > Eklentiler > IRC istemcisi*: mIRC gibi konuşulan IRC, her kanal ve özel sohbet için bir sekme, günlükler ve DCC dosya aktarımlarıyla |
 | `projects` | *Dosya > Projeler*: düzenleyicinin yanında bir klasörün ağacı, dosyaları sekmelerde |
 | `processes`, `services` | Süreç listesi ve sistem izleyicisi; sistemin hizmetleri |
 | `git`, `vcs` | git'in günlüğü, commit'leri ve dalları; git, Mercurial, Subversion ve Jujutsu için durum harfleri |

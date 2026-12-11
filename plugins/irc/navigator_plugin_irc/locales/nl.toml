@@ -1,0 +1,350 @@
+[meta]
+name = "Nederlands"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Verbinden met IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~N~etwerk"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Of een niet bewaarde server:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "N~i~ck"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Kanalen betreden, met nicks praten, en de verbinding van het netwerk"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~B~etreden..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Privégesprek op~e~nen..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~N~ick..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~A~fwezig"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~K~analenlijst"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Tabblad s~l~uiten"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Volgend ~t~abblad"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "V~o~rig tabblad"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~P~rivé met nick"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois van nick"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Opnie~u~w verbinden"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Verbinding ~v~erbreken"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Netwerk"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~N~etwerknaam"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~ervers"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~A~lternatieve nicks"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Ge~b~ruikersnaam"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~E~chte naam"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Acc~o~unt"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~ertificaat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Server~w~achtwoord"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL-wac~h~twoord"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~-wachtwoord"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Auto-~j~oin"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Op~d~rachten"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Identificeren bij NickSe~r~v"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Verbinden bij s~t~art"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC-netwerken"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~N~etwerken"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~T~oevoegen..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~B~ewerken..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "Ve~r~wijderen"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~N~ick"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~Q~uit-bericht"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Markeer~w~oorden"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~T~ijdnotatie"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Bewaarde ~r~egels"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC-~k~leuren tonen"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~el bij markering"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~M~elding bij markering"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~L~og per tabblad"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Verbinden bij ~s~tart"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~D~ownloadmap"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC-~p~oorten"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC-~a~dres"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC-overdrachten"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Via IRC-~D~CC sturen..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Verbind eerst met een IRC-netwerk"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Via IRC-DCC sturen -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~N~ick om {file} naar te sturen"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C-client"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Via IRC-DCC sturen"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~V~erbinden..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Verbinden met een bewaard netwerk of een ingetypte server"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~N~etwerken..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "De bewaarde netwerken: servers, nicks, wachtwoorden, kanalen"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~O~verdrachten"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "De via DCC ontvangen en verzonden bestanden"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Kanaal betreden"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Privégesprek openen"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Nick wijzigen"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC-tabblad sluiten"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Afwezig"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Opnieuw verbinden"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Verbinding verbreken"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanalenlijst"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Volgend IRC-tabblad"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Vorig IRC-tabblad"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Privé met nick"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois van nick"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL-wachtwoord"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ-wachtwoord"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml kan niet worden gelezen: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Niet in een kanaal: noem er een"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Gebruik: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Dit is de status van het netwerk: betreed een kanaal of open een privégesprek om te praten"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(geen bewaard)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(geen onderwerp)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Regels uit het log"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anaal (en sleutel)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~ieuwe nick"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~B~ericht"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Verbroken"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Niet verbonden"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "De chat is niet verbonden"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC-verzending"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Niet in het kanaal"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "In gesprek met {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Er wacht een markering"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "afwezig"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "De chat is beëindigd"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~B~estand om naar {nick} te sturen"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network} verlaten?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "lag {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Einde van de kanalenlijst"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["nog {n} hieronder", "nog {n} hieronder"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "meer hieronder"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Wachtwoorden staan in de sleutelbos van het bureaublad"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Geen sleutelbos: wachtwoorden worden elke keer gevraagd"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "De naam is leeg"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Er is al een netwerk met die naam"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Er is geen server ingesteld"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Nog geen bewaard: Toevoegen... maakt er een"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "geen server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "geen kanaal"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Nieuw netwerk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "de standaardnick"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} is vertrokken"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} is gestopt"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "U heet nu {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} heet nu {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} wijzigde het onderwerp in: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} zet modus {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} nodigt u uit in {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} vroeg om CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Ik ga"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Er is geen server ingesteld voor {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Verbinden met {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Opnieuw verbinden over {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "De server heeft de verbinding gesloten"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL-aanmelding mislukt: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "U hebt {channel} betreden"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) is binnengekomen"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} is binnengekomen"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "U hebt {channel} verlaten"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "U bent verwijderd door {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} is verwijderd door {nick} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP-{command}-antwoord van {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Kan niet verbinden met {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "De verbinding is verbroken: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} naar {nick} gestuurd"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Al {seconds} s geen antwoord van de server"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Onderwerp: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Modi: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} is afwezig: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Een regeleinde kan niet worden verzonden"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC-client"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} van {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "wacht"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "verbinden"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "klaar"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "mislukt"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "geannuleerd"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "grootte onbekend"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{file} van {nick} ontvangen in {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) aangeboden aan {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "DCC-chat aangeboden aan {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} stuurde een DCC die deze client niet kent: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} van {nick} geweigerd"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Geweigerd: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} gevraagd {file} vanaf {size} te hervatten"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} ontvangen van {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} naar {nick} gestuurd"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC met {nick} mislukt: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} biedt {file} ({size}) aan. Accepteren?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Geen map om in te ontvangen: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} biedt een DCC-chat aan. Accepteren?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC-chat met {nick} mislukt: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Kan {file} niet sturen: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del breekt de overdracht onder de cursor af"

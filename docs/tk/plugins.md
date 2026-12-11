@@ -39,6 +39,7 @@ mazmunynyň ahyrynda *Plaginler* aşagynda sanalýar.
 | `preview` | *Redaktor > Parametrler > Deslapky görnüş ýanynda*: Markdown ýa-da HTML tekstini işlenen görnüşde ýanynda görkezmek |
 | `lsp` | *Redaktor > Dil serweri*: Teksti lsp.ini-niň onuň üçin görkezýän dil serwerinde açmak |
 | `api` | *Gurallar > Plaginler > API müşderisi*: Bruno ýaly iberilýän we saklanýan HTTP soraglary, gurşawlar we taryh bilen; Postman, OpenAPI we cURL importy |
+| `irc` | *Gurallar > Plaginler > IRC müşderi*: mIRC ýaly IRC, her kanal we şahsy söhbet üçin bir bölüm, žurnallar we DCC faýl geçirişleri bilen |
 | `projects` | *Faýl > Taslamalar*: redaktoryň ýanynda bukjanyň agajy, onuň faýllary goýmalarda |
 | `processes`, `services` | Prosesleriň sanawy we ulgam monitory; ulgamyň hyzmatlary |
 | `git`, `vcs` | git-iň žurnaly, commit-leri we şahalary; git, Mercurial, Subversion we Jujutsu üçin ýagdaý harplary |

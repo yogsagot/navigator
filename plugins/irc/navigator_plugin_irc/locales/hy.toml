@@ -1,0 +1,350 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Միանալ IRC-ին"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~Ց~անց"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Կամ չպահված սերվեր՝"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~Ս~երվեր"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~Մ~ականուն"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Միանալ ալիքներին, զրուցել մականունների հետ և ցանցի կապը"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~Մ~իանալ..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Բաց~ե~լ մասնավոր զրույց..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "Մա~կ~անուն..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~Բ~ացակա"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Ալ~ի~քների ցանկ"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Փակել ներ~դ~իրը"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~Հ~աջորդ ներդիր"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "~Ն~ախորդ ներդիր"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~Զ~րուցել մականվան հետ"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "Մականվան ~W~hois"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "~Վ~երամիանալ"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~Ա~նջատել"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Ցանց"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~Ց~անցի անուն"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~Ս~երվերներ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~Պ~ահեստային մականուններ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~Օ~գտատիրոջ անուն"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Ի~ր~ական անուն"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Հա~շ~իվ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~Վ~կայագիր"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Սերվերի ~գ~աղտնաբառ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL գաղ~տ~նաբառ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~ գաղտնաբառ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "~Ի~նքնամիացում"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~Հ~րամաններ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~Ն~ույնականացում NickServ-ում"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Միանալ մեկնար~կ~ին"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC ցանցեր"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~Ց~անցեր"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~Ա~վելացնել..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~Խ~մբագրել..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~Հ~եռացնել"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~Մ~ականուն"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~Ե~լքի հաղորդագրություն"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~Ը~նդգծման բառեր"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~Ժ~ամի ձևաչափ"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Պահվող ~տ~ողեր"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Ցույց տալ mIRC ~գ~ույները"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~Զ~անգ ընդգծման դեպքում"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~Ծ~անուցել ընդգծման դեպքում"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~Լ~ոգ ամեն ներդիրի համար"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Մ~ի~անալ մեկնարկին"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~Ն~երբեռնումների թղթապանակ"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~պ~որտեր"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC ~հ~ասցե"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC փոխանցումներ"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Ուղարկել IRC ~D~CC-ով..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Նախ միացեք IRC ցանցին"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Ուղարկել IRC DCC-ով -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~Մ~ականուն, ում ուղարկել {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC ~հ~աճախորդ"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Ուղարկել IRC DCC-ով"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~Մ~իանալ..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Պահված ցանց կամ մուտքագրված սերվեր, որին միանալ"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~Ց~անցեր..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Պահված ցանցեր՝ սերվերներ, մականուններ, գաղտնաբառեր, ալիքներ"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~Փ~ոխանցումներ"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC-ով ստացված և ուղարկված ֆայլերը"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Միանալ ալիքին"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Բացել մասնավոր զրույց"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Փոխել մականունը"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Փակել IRC ներդիրը"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Բացակա"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Վերամիանալ"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Անջատել"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Ալիքների ցանկ"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Հաջորդ IRC ներդիր"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Նախորդ IRC ներդիր"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Զրուցել մականվան հետ"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Մականվան Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL գաղտնաբառ"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ գաղտնաբառ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml-ը հնարավոր չէ կարդալ՝ {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Ալիքում չեք՝ նշեք ալիքը"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Օգտագործում՝ /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Սա ցանցի վիճակն է՝ զրուցելու համար միացեք ալիքի կամ բացեք մասնավոր զրույց"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ոչինչ պահված չէ)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(թեմա չկա)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Տողեր լոգից"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~Ա~լիք (և բանալի)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~Ն~որ մականուն"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~Հ~աղորդագրություն"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Անջատված է"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Միացված չէ"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Զրույցը միացված չէ"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC ուղարկում"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Ալիքում չեք"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Զրույց {nick}-ի հետ"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Ընդգծում է սպասում"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "բացակա"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Զրույցն ավարտվեց"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~Ֆ~այլ՝ {nick}-ին ուղարկելու"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Լքե՞լ {network}-ը"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "ուշացում {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Ալիքների ցանկի վերջ"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["ևս {n} ներքևում", "ևս {n} ներքևում"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "ևս ներքևում"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Գաղտնաբառերը պահվում են աշխատասեղանի բանալիների պահոցում"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Բանալիների պահոց չկա՝ գաղտնաբառերը հարցվում են ամեն անգամ"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Անունը դատարկ է"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Այդ անունով ցանց արդեն կա"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Սերվեր նշված չէ"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Դեռ ոչինչ պահված չէ՝ Ավելացնել...-ը կստեղծի"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "սերվեր չկա"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "ալիք չկա"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Նոր ցանց"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "լռելյայն մականունը"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick}-ը հեռացավ"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick}-ը դուրս եկավ"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Այժմ դուք {nick} եք"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old}-ն այժմ {new} է"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick}-ը փոխեց թեման՝ {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick}-ը սահմանում է {modes} ռեժիմ"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick}-ը ձեզ հրավիրում է {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick}-ը խնդրեց CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Հեռանում եմ"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network}-ի համար սերվեր նշված չէ"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Միանում է {server}-ին..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Կրկին միացում {seconds} s-ից"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Սերվերը փակեց կապը"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL մուտքը ձախողվեց՝ {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Դուք միացաք {channel}-ին"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick}-ը ({who}) միացավ"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick}-ը միացավ"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Դուք լքեցիք {channel}-ը"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick}-ը ձեզ վտարեց ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick}-ը վտարեց {target}-ին ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command} պատասխան {nick}-ից՝ {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Չհաջողվեց միանալ {server}-ին՝ {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Կապը կորավ՝ {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} ուղարկվեց {nick}-ին"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Սերվերը չի պատասխանում {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Թեմա՝ {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Ռեժիմներ՝ {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick}-ը բացակա է՝ {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Տողադարձ հնարավոր չէ ուղարկել"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC հաճախորդ"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done}՝ {total}-ից"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "սպասում է"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "միանում է"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "ավարտված"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "ձախողված"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "չեղարկված"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "չափը նշված չէ"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{file}-ը ստացվում է {nick}-ից {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) առաջարկվեց {nick}-ին"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "DCC զրույց առաջարկվեց {nick}-ին"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick}-ն ուղարկեց այս հաճախորդին անհայտ DCC՝ {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file}-ը {nick}-ից մերժվեց"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Մերժված է՝ {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick}-ին խնդրվեց շարունակել {file}-ը {size}-ից"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file}-ը ստացվեց {nick}-ից՝ {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file}-ը ուղարկվեց {nick}-ին"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC {nick}-ի հետ ձախողվեց՝ {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick}-ն առաջարկում է {file} ({size})։ Ընդունե՞լ"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Ստանալու թղթապանակ չկա՝ {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick}-ն առաջարկում է DCC զրույց։ Ընդունե՞լ"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC զրույցը {nick}-ի հետ ձախողվեց՝ {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Հնարավոր չէ ուղարկել {file}-ը՝ {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del-ը չեղարկում է կուրսորի տակ գտնվող փոխանցումը"

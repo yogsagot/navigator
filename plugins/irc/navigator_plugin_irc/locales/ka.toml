@@ -1,0 +1,350 @@
+[meta]
+name = "ქართული"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "IRC-თან დაკავშირება"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~ქ~სელი"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "ან შეუნახავი სერვერი:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~ს~ერვერი"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~მ~ეტსახელი"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "არხებში შესვლა, საუბარი მეტსახელებთან და ქსელთან კავშირი"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~შ~ესვლა..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "~პ~ირადი საუბრის გახსნა..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~მ~ეტსახელი..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "გას~უ~ლი"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~ა~რხების სია"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "~ჩ~ანართის დახურვა"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "შემდ~ე~გი ჩანართი"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "~წ~ინა ჩანართი"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "მეტსახელთან ~ს~აუბარი"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "მეტსახელის ~W~hois"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "~ხ~ელახლა დაკავშირება"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~გ~ათიშვა"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "ქსელი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~ქ~სელის სახელი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~ს~ერვერები"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~რ~ეზერვული მეტსახელები"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "მ~ო~მხმარებელი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~ნ~ამდვილი სახელი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~ა~ნგარიში"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "სერ~ტ~იფიკატი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "სერვერის ~პ~აროლი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL პაროლ~ი~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~ პაროლი"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "ავტო-~შ~ესვლა"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~ბ~რძანებები"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "ა~ვ~ტორიზაცია NickServ-ზე"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "~გ~აშვებისას დაკავშირება"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC ქსელები"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~ქ~სელები"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~დ~ამატება..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~რ~ედაქტ..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~წ~აშლა"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~მ~ეტსახელი"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~გ~ასვლის შეტყობინება"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "გამოსაყოფი ~ს~იტყვები"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~დ~როის ფორმატი"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "შენახული ~ხ~აზები"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC ~ფ~ერების ჩვენება"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~ზ~არი გამოყოფისას"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~შ~ეტყობინება გამოყოფისას"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~ჟ~ურნალი ყოველ ჩანართზე"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "გაშვებისას და~კ~ავშირება"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~ჩ~ამოტვირთვის საქაღალდე"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~პ~ორტები"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC მის~ა~მართი"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC გადაცემები"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "IRC DCC-ით ~გ~აგზავნა..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "ჯერ დაუკავშირდით IRC ქსელს"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "IRC DCC-ით გაგზავნა -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~მ~ეტსახელი, ვისაც გაეგზავნება {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC ~კ~ლიენტი"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "IRC DCC-ით გაგზავნა"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~დ~აკავშირება..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "შენახული ქსელი ან აკრეფილი სერვერი, რომელსაც უკავშირდება"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~ქ~სელები..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "შენახული ქსელები: სერვერები, მეტსახელები, პაროლები, არხები"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~გ~ადაცემები"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC-ით მიღებული და გაგზავნილი ფაილები"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "არხში შესვლა"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "პირადი საუბრის გახსნა"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "მეტსახელის შეცვლა"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC ჩანართის დახურვა"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "გასული"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "ხელახლა დაკავშირება"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "გათიშვა"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "არხების სია"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "შემდეგი IRC ჩანართი"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "წინა IRC ჩანართი"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "მეტსახელთან საუბარი"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "მეტსახელის Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL პაროლი"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ პაროლი"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml ვერ წაიკითხა: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "არხში არ ხართ: დაასახელეთ არხი"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "გამოყენება: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "ეს ქსელის მდგომარეობაა: სასაუბროდ შედით არხში ან გახსენით პირადი საუბარი"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(არაფერია შენახული)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(თემა არ არის)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "ხაზები ჟურნალიდან"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~ა~რხი (და გასაღები)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~ა~ხალი მეტსახელი"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~შ~ეტყობინება"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "გათიშულია"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "დაკავშირებული არ არის"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "ჩატი არ არის დაკავშირებული"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC გაგზავნა"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "არხში არ ხართ"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "საუბარი {nick}-თან"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "გამოყოფილი შეტყობინება გელოდებათ"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "გასული"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "ჩატი დასრულდა"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~ფ~აილი {nick}-ისთვის გასაგზავნად"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "დავტოვო {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "დაყოვნება {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "არხების სიის დასასრული"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["კიდევ {n} ქვემოთ", "კიდევ {n} ქვემოთ"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "კიდევ ქვემოთ"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "პაროლები ინახება სამუშაო მაგიდის გასაღებების საცავში"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "გასაღებების საცავი არ არის: პაროლები ყოველ ჯერზე მოითხოვება"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "სახელი ცარიელია"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "ასეთი სახელის ქსელი უკვე არსებობს"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "სერვერი მითითებული არ არის"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "ჯერ არაფერია შენახული: დამატება... შექმნის ახალს"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "სერვერი არ არის"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "არხი არ არის"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "ახალი ქსელი"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "ნაგულისხმევი მეტსახელი"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} წავიდა"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} გავიდა"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "ახლა თქვენ ხართ {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} ახლა არის {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick}-მა თემა შეცვალა: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} აყენებს რეჟიმს {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} გიწვევთ {channel}-ში"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick}-მა მოითხოვა CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "მივდივარ"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network}-ისთვის სერვერი მითითებული არ არის"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "უკავშირდება {server}-ს..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "ხელახლა დაკავშირება {seconds} s-ში"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "სერვერმა კავშირი დახურა"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL შესვლა ვერ მოხერხდა: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "თქვენ შეხვედით {channel}-ში"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) შემოვიდა"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} შემოვიდა"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "თქვენ დატოვეთ {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick}-მა გაგაგდოთ ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick}-მა გააგდო {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command} პასუხი {nick}-ისგან: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "{server}-თან დაკავშირება ვერ მოხერხდა: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "კავშირი დაიკარგა: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} გაეგზავნა {nick}-ს"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "სერვერი არ პასუხობს {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "თემა: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "რეჟიმები: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} გასულია: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "ხაზის გადატანის გაგზავნა შეუძლებელია"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC კლიენტი"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} / {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "ელოდება"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "უკავშირდება"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "დასრულდა"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "ვერ მოხერხდა"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "გაუქმდა"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "ზომა უცნობია"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{file}-ის მიღება {nick}-ისგან {path}-ში"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) შეეთავაზა {nick}-ს"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "DCC ჩატი შეეთავაზა {nick}-ს"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick}-მა გამოგზავნა ამ კლიენტისთვის უცნობი DCC: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} {nick}-ისგან უარყოფილია"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "უარყოფილია: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick}-ს ეთხოვა {file}-ის გაგრძელება {size}-დან"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} მიღებულია {nick}-ისგან: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} გაეგზავნა {nick}-ს"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC {nick}-თან ვერ მოხერხდა: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} გთავაზობთ {file} ({size}). მივიღო?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "მისაღები საქაღალდე არ არის: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} გთავაზობთ DCC ჩატს. მივიღო?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC ჩატი {nick}-თან ვერ მოხერხდა: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} ვერ გაიგზავნა: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del აუქმებს კურსორის ქვეშ მყოფ გადაცემას"

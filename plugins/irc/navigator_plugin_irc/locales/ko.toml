@@ -1,0 +1,350 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "IRC에 연결"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "네트워크(~N~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "또는 저장하지 않은 서버:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "서버(~S~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "닉네임(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "IRC(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "채널 참여, 닉네임과 대화, 네트워크 연결"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "참여(~J~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "개인 대화 열기(~Q~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "닉네임(~N~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "자리 비움(~A~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "채널 목록(~H~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "탭 닫기(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "다음 탭(~X~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "이전 탭(~P~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "닉네임과 대화(~U~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "닉네임 Whois(~W~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "다시 연결(~R~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "연결 끊기(~I~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "네트워크"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "네트워크 이름(~N~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "서버(~S~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "대체 닉네임(~A~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "사용자 이름(~U~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "실명(~R~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SASL(~L~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "계정(~O~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "인증서(~C~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "서버 암호(~P~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL 암호(~W~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickServ 암호(~V~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "자동 참여(~J~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "명령(~M~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "NickServ에 인증(~D~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "시작할 때 연결(~T~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC 네트워크"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "네트워크(~N~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "추가(~A~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "편집(~E~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "제거(~R~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "닉네임(~N~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "종료 메시지(~Q~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "강조 단어(~H~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "시간 표시 형식(~T~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "보관할 줄 수(~K~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC 색 표시(~C~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "강조 시 벨(~B~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "강조 시 알림(~O~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "탭마다 로그(~L~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "시작할 때 연결(~S~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "다운로드 디렉터리(~D~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC 포트(~P~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC 주소(~A~)"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC 전송"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "IRC DCC로 보내기(~D~)..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "먼저 IRC 네트워크에 연결하십시오"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "IRC DCC로 보내기 -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "{file}을(를) 받을 닉네임(~N~)"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC 클라이언트(~R~)"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "IRC DCC로 보내기"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "연결(~C~)..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "저장한 네트워크나 입력한 서버에 연결합니다"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "네트워크(~N~)..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "저장한 네트워크: 서버, 닉네임, 암호, 채널"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "전송(~T~)"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC로 받고 보낸 파일"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "채널 참여"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "개인 대화 열기"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "닉네임 바꾸기"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC 탭 닫기"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "자리 비움"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "다시 연결"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "연결 끊기"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "채널 목록"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "다음 IRC 탭"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "이전 IRC 탭"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "닉네임과 대화"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "닉네임 Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "SASL 암호(~S~)"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "NickServ 암호(~N~)"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml을 읽을 수 없습니다: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "채널에 있지 않습니다: 채널을 지정하십시오"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "사용법: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "네트워크의 상태 창입니다: 대화하려면 채널에 참여하거나 개인 대화를 여십시오"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(저장된 것 없음)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(주제 없음)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "로그의 줄"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "채널 (및 키)(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "새 닉네임(~N~)"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "메시지(~M~)"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "연결 끊김"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "연결 안 됨"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "채팅이 연결되어 있지 않습니다"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC 보내기"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "채널에 있지 않습니다"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "{nick}와(과) 대화 중"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "읽지 않은 강조가 있습니다"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "자리 비움"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "채팅이 끝났습니다"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "{nick}에게 보낼 파일(~F~)"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network}에서 나가시겠습니까?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "지연 {seconds}초"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "채널 목록 끝"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["아래에 {n}개 더"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "아래에 더 있음"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "암호는 데스크톱 키링에 보관됩니다"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "키링 없음: 매번 암호를 묻습니다"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "이름이 비어 있습니다"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "같은 이름의 네트워크가 이미 있습니다"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "서버가 설정되지 않았습니다"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "아직 저장된 것이 없습니다: 추가...로 설정합니다"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "서버 없음"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "채널 없음"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "새 네트워크"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "기본 닉네임"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick}님이 나갔습니다"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick}님이 종료했습니다"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "이제 닉네임이 {nick}입니다"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old}님의 닉네임이 {new}(으)로 바뀌었습니다"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick}님이 주제를 바꿨습니다: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick}님이 모드 {modes} 설정"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick}님이 {channel}에 초대합니다"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick}님이 CTCP {command}을(를) 요청했습니다"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "나갑니다"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network}에 서버가 설정되지 않았습니다"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "{server}에 연결 중..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "{seconds}초 후 다시 연결합니다"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "서버가 연결을 닫았습니다"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL 로그인 실패: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "{channel}에 참여했습니다"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick}님 ({who}) 참여"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick}님 참여"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "{channel}에서 나갔습니다"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick}님이 당신을 강퇴했습니다 ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick}님이 {target}님을 강퇴했습니다 ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "{nick}님의 CTCP {command} 응답: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "{server}에 연결할 수 없습니다: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "연결이 끊어졌습니다: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "{nick}님에게 CTCP {command} 보냄"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "서버가 {seconds}초 동안 응답하지 않습니다"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "주제: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "모드: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick}님은 자리 비움: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "줄 바꿈은 보낼 수 없습니다"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC 클라이언트"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} / {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "대기 중"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "연결 중"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "완료"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "실패"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "취소됨"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "크기 알 수 없음"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{nick}님에게서 {file}을(를) {path}(으)로 받는 중"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{nick}님에게 {file} ({size}) 제안함"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "{nick}님에게 DCC 채팅 제안함"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick}님이 이 클라이언트가 모르는 DCC를 보냈습니다: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{nick}님의 {file} 거부함"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "거부됨: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick}님에게 {file}을(를) {size}부터 이어 보내도록 요청함"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{nick}님에게서 {file} 받음: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{nick}님에게 {file} 보냄"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "{nick}님과의 DCC 실패: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick}님이 {file} ({size})을(를) 보내려 합니다. 받으시겠습니까?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "받을 폴더가 없습니다: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick}님이 DCC 채팅을 제안합니다. 수락하시겠습니까?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "{nick}님과의 DCC 채팅 실패: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file}을(를) 보낼 수 없습니다: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del은 커서 위치의 전송을 취소합니다"

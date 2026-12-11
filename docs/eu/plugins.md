@@ -41,6 +41,7 @@ aurkibidearen amaieran agertzen da, *Osagarriak* atalean.
 | `preview` | *Editorea > Aukerak > Aurrebista zatitua*: Erakutsi Markdown edo HTML testua landuta bere ondoan |
 | `lsp` | *Editorea > Hizkuntza-zerbitzaria*: Ireki testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian |
 | `api` | *Tresnak > Osagarriak > API bezeroa*: Brunok bezala bidali eta gordetako HTTP eskaerak, inguruneekin eta historiarekin; Postman, OpenAPI eta cURL inportazioak |
+| `irc` | *Tresnak > Osagarriak > IRC bezeroa*: IRC mIRCek bezala, fitxa bat kanal eta elkarrizketa pribatu bakoitzeko, egunkariekin eta DCC fitxategi-transferentziekin |
 | `projects` | *Fitxategia > Proiektuak*: karpeta baten zuhaitza editorearen ondoan, bere fitxategiak fitxetan |
 | `processes`, `services` | Prozesuen zerrenda eta sistemaren monitorea; sistemaren zerbitzuak |
 | `git`, `vcs` | git-en egunkaria, commit-ak eta adarrak; egoera-letrak git, Mercurial, Subversion eta Jujutsu-rentzat |

@@ -1,0 +1,350 @@
+[meta]
+name = "Latviešu"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Pieslēgties IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~T~īkls"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Vai serveris, kas nav saglabāts:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erveris"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "Se~g~vārds"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "I~R~C"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Pievienoties kanāliem, runāt ar segvārdiem un tīkla savienojums"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~P~ievienoties..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Atvērt privāt~u~ sarunu..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~S~egvārds..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "Pr~o~m"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~K~anālu saraksts"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Aizvērt ci~l~ni"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~N~ākamā cilne"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "I~e~priekšējā cilne"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~R~unāt ar segvārdu"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois segvārdam"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Pieslēgties ~v~ēlreiz"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "A~t~vienot"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Tīkls"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Tīkla ~n~osaukums"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~erveri"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Re~z~erves segvārdi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Lie~t~otājvārds"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Īst~a~is vārds"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~K~onts"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Se~r~tifikāts"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Servera ~p~arole"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL par~o~le"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Ni~c~kServ parole"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Pievienoties ~u~zreiz"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Koman~d~as"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~I~dentificēties NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Pieslēgties startē~j~ot"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC tīkli"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~T~īkli"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~P~ievienot..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~R~ediģēt..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~N~oņemt"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~S~egvārds"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~I~ziešanas ziņa"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Iz~c~elšanas vārdi"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~L~aika formāts"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Glabā~t~ās rindas"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Rādīt mIRC ~k~rāsas"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~Z~vans izcelšanas brīdī"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Pazi~ņ~ot izcelšanas brīdī"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Ž~u~rnāls katrai cilnei"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Pieslēgties startē~j~ot"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Lejupielāžu ~d~irektorija"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~p~orti"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC adr~e~se"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC pārsūtīšanas"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Sūtīt ar IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Vispirms pieslēdzieties IRC tīklam"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Sūtīt ar IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~S~egvārds, kam sūtīt {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C klients"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Sūtīt ar IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~P~ieslēgties..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Saglabāts tīkls vai ierakstīts serveris, kuram pieslēgties"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~T~īkli..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Saglabātie tīkli: serveri, segvārdi, paroles, kanāli"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "Pār~s~ūtīšanas"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Ar DCC saņemtie un nosūtītie faili"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Pievienoties kanālam"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Atvērt privātu sarunu"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Mainīt segvārdu"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Aizvērt IRC cilni"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Prom"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Pieslēgties vēlreiz"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Atvienot"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanālu saraksts"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Nākamā IRC cilne"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Iepriekšējā IRC cilne"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Runāt ar segvārdu"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois segvārdam"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL parole"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ parole"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml nevar nolasīt: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Nav kanālā: nosauciet kanālu"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Lietojums: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Šis ir tīkla statuss: lai runātu, pievienojieties kanālam vai atveriet privātu sarunu"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(neviens nav saglabāts)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(nav tēmas)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Rindas no žurnāla"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anāls (un atslēga)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~J~aunais segvārds"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~Z~iņa"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Atvienots"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Nav pieslēgts"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Tērzēšana nav savienota"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC sūtīšana"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Nav kanālā"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Saruna ar {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Gaida izcelta rinda"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "prom"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Tērzēšana ir beigusies"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~ails, ko sūtīt {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Pamest {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "aizture {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Kanālu saraksta beigas"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["vēl {n} zemāk", "vēl {n} zemāk", "vēl {n} zemāk"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "vēl zemāk"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Paroles glabājas darbvirsmas atslēgu glabātuvē"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Nav atslēgu glabātuves: paroles tiek prasītas katru reizi"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Nosaukums ir tukšs"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Tīkls ar tādu nosaukumu jau ir"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Nav norādīts neviens serveris"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Vēl neviens nav saglabāts: Pievienot... iestata jaunu"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "nav servera"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "nav kanāla"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Jauns tīkls"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "noklusētais segvārds"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} aizgāja"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} izgāja"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Tagad jūs esat {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} tagad ir {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} nomainīja tēmu uz: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} iestata režīmu {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} aicina jūs uz {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} prasīja CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Aizeju"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Tīklam {network} nav norādīts serveris"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Pieslēdzas {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Atkārtota pieslēgšanās pēc {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Serveris aizvēra savienojumu"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL pieteikšanās neizdevās: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Jūs pievienojāties {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) pievienojās"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} pievienojās"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Jūs pametāt {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} jūs izmeta ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} izmeta {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command} atbilde no {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Neizdevās pieslēgties {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Savienojums zuda: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} nosūtīts {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Serveris neatbild {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Tēma: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Režīmi: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} ir prom: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Rindas pārnesumu nevar nosūtīt"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC klients"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} no {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "gaida"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "pieslēdzas"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "pabeigts"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "neizdevās"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "atcelts"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "izmērs nav norādīts"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Saņem {file} no {nick} uz {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) piedāvāts {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "DCC tērzēšana piedāvāta {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} nosūtīja šim klientam nezināmu DCC: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} no {nick} atteikts"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Atteikts: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} lūgts turpināt {file} no {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} saņemts no {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} nosūtīts {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC ar {nick} neizdevās: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} piedāvā {file} ({size}). Pieņemt?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Nav mapes, kur saņemt: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} piedāvā DCC tērzēšanu. Pieņemt?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC tērzēšana ar {nick} neizdevās: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Nevar nosūtīt {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del atceļ pārsūtīšanu zem kursora"

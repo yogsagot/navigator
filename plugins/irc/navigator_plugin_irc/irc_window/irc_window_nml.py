@@ -236,7 +236,7 @@ class IrcWindow(Window, _Component):
         _w1.text = _bind(lambda _o: _tr('~J~oin...'), yielding=True)    # irc_window.nml:104
         _w1.command = JoinChannel    # irc_window.nml:104
 
-        _w2.text = _bind(lambda _o: _tr('~Q~uery...'), yielding=True)    # irc_window.nml:105
+        _w2.text = _bind(lambda _o: _tr('Open ~q~uery...'), yielding=True)    # irc_window.nml:105
         _w2.command = OpenQuery    # irc_window.nml:105
 
         _w3.text = _bind(lambda _o: _tr('~N~ick...'), yielding=True)    # irc_window.nml:106
@@ -269,7 +269,7 @@ class IrcWindow(Window, _Component):
         _w14.text = _bind(lambda _o: _tr('~R~econnect'), yielding=True)    # irc_window.nml:117
         _w14.command = Reconnect    # irc_window.nml:117
 
-        _w15.text = _bind(lambda _o: _tr('~D~isconnect'), yielding=True)    # irc_window.nml:118
+        _w15.text = _bind(lambda _o: _tr('D~i~sconnect'), yielding=True)    # irc_window.nml:118
         _w15.command = Disconnect    # irc_window.nml:118
 
         _w16.text = _bind(lambda _o: _tr('C~l~ose'), yielding=True)    # irc_window.nml:119

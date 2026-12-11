@@ -1,0 +1,350 @@
+[meta]
+name = "Dansk"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Forbind til IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~N~etværk"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Eller en server, der ikke er gemt:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~K~aldenavn"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Deltag i kanaler, snak med kaldenavne og netværkets forbindelse"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~D~eltag..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "~Å~bn privat samtale..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~K~aldenavn..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~V~æk"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "K~a~nalliste"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Luk ~f~anen"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~N~æste fane"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "F~o~rrige fane"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~S~nak med kaldenavn"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois kaldenavn"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Forbind ~i~gen"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Af~b~ryd forbindelse"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Netværk"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Netværks~n~avn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~ervere"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~A~lternative kaldenavne"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~B~rugernavn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~R~igtigt navn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "K~o~nto"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~ertifikat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Serveradgangsko~d~e"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL-adgangskod~e~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~-adgangskode"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Deltag a~u~tomatisk"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Ko~m~mandoer"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~I~dentificér hos NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Forbind ved s~t~art"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC-netværk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~N~etværk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~T~ilføj..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~R~edigér..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~F~jern"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~K~aldenavn"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~A~fslutningsbesked"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~F~remhævningsord"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~T~idsformat"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Gemte ~l~injer"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Vis mIRC-farv~e~r"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~ip ved fremhævning"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~G~iv besked ved fremhævning"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Log hver fa~n~e"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Forbind ved ~s~tart"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Download~m~appe"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC-~p~orte"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC-a~d~resse"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC-overførsler"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Send med IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Forbind først til et IRC-netværk"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Send med IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~K~aldenavn, {file} skal sendes til"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C-klient"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Send med IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~F~orbind..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Et gemt netværk eller en indtastet server at forbinde til"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~N~etværk..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "De gemte netværk: servere, kaldenavne, adgangskoder, kanaler"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "O~v~erførsler"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Filerne modtaget og sendt med DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Deltag i kanal"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Åbn privat samtale"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Skift kaldenavn"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Luk IRC-fanen"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Væk"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Forbind igen"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Afbryd forbindelse"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanalliste"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Næste IRC-fane"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Forrige IRC-fane"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Snak med kaldenavn"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois kaldenavn"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL-adgangskode"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ-adgangskode"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml kan ikke læses: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Ikke i en kanal: angiv en"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Brug: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Dette er netværkets status: deltag i en kanal eller åbn en privat samtale for at snakke"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ingen gemt)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(intet emne)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Linjer fra loggen"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anal (og nøgle)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~yt kaldenavn"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~B~esked"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Afbrudt"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Ikke forbundet"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Chatten er ikke forbundet"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC-afsendelse"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Ikke i kanalen"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Snakker med {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "En fremhævning venter"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "væk"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Chatten er slut"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~il, der skal sendes til {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Forlad {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "forsinkelse {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Slut på kanallisten"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} mere nedenfor", "{n} mere nedenfor"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "mere nedenfor"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Adgangskoder gemmes i skrivebordets nøglering"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Ingen nøglering: der spørges efter adgangskoder hver gang"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Navnet er tomt"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Der findes allerede et netværk med det navn"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Ingen server er angivet"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Ingen gemt endnu: Tilføj... opretter et"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "ingen server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "ingen kanal"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Nyt netværk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "standardkaldenavnet"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} er gået"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} har afsluttet"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Du hedder nu {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} hedder nu {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} ændrede emnet til: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} sætter tilstand {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} inviterer dig til {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} bad om CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Går"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Ingen server er angivet for {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Forbinder til {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Forbinder igen om {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Serveren lukkede forbindelsen"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL-login mislykkedes: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Du deltager nu i {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) er kommet"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} er kommet"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Du har forladt {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "Du blev smidt ud af {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} blev smidt ud af {nick} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command}-svar fra {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Kunne ikke forbinde til {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Forbindelsen blev afbrudt: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} sendt til {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Intet svar fra serveren i {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Emne: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Tilstande: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} er væk: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Et linjeskift kan ikke sendes"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC-klient"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} af {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "venter"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "forbinder"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "færdig"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "mislykkedes"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "annulleret"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "størrelse ikke oplyst"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Modtager {file} fra {nick} i {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Tilbød {file} ({size}) til {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Tilbød en DCC-chat til {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} sendte en DCC, denne klient ikke kender: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Afviste {file} fra {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Afvist: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Bad {nick} fortsætte med {file} fra {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Modtog {file} fra {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Sendte {file} til {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC med {nick} mislykkedes: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} tilbyder {file} ({size}). Modtag den?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Ingen mappe at modtage i: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} tilbyder en DCC-chat. Tag imod den?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC-chat med {nick} mislykkedes: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Kan ikke sende {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del annullerer overførslen under markøren"

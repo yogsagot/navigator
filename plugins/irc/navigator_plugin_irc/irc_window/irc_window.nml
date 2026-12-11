@@ -102,7 +102,7 @@ IrcWindow(Window):
         id: irc_menu
         tooltip: "Join channels, talk to nicks, and the network's connection"
         MenuItem: text='~J~oin...', command=JoinChannel
-        MenuItem: text='~Q~uery...', command=OpenQuery
+        MenuItem: text='Open ~q~uery...', command=OpenQuery
         MenuItem: text='~N~ick...', command=ChangeNick
         MenuItem: text='~A~way', command=ToggleAway
         MenuItem: text='C~h~annel list', command=ChannelList
@@ -115,5 +115,5 @@ IrcWindow(Window):
         MenuItem: text='~W~hois nick', command=WhoisNick
         MenuLine:
         MenuItem: text='~R~econnect', command=Reconnect
-        MenuItem: text='~D~isconnect', command=Disconnect
+        MenuItem: text='D~i~sconnect', command=Disconnect
         MenuItem: text='C~l~ose', command=CloseWindow

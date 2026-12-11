@@ -1,0 +1,350 @@
+[meta]
+name = "Filipino"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Kumonekta sa IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~N~etwork"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "O server na hindi nakatago:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "N~i~ck"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Sumali sa channel, makipag-usap sa mga nick, at ang koneksyon ng network"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~S~umali..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "~B~uksan ang usapan..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~N~ick..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~W~ala"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Listahan ng ~c~hannel"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Isara ang t~a~b"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Susunod na ~t~ab"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Na~k~araang tab"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Pribadong ~u~sapan"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "W~h~ois ng nick"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Kumonekta mu~l~i"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~D~iskonekta"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Network"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~P~angalan ng network"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~erver"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~A~lternatibong nick"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Us~e~r name"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~T~unay na pangalan"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Acc~o~unt"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~ertificate"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Pass~w~ord ng server"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Passwo~r~d ng SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Password ng NickSer~v~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Awtomatikong su~m~ali"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Mga ~u~tos"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Ma~g~pakilala sa NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Kumo~n~ekta sa pagsisimula"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Mga IRC network"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "Mga ~n~etwork"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~I~dagdag..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "I-~e~dit..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~A~lisin"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~N~ick"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Mensahe sa pag-~q~uit"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Mga salitang ~h~ighlight"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~O~ras na ipinapakita"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Linyang ~i~tinatago"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Ipakita ang kulay ng ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~ell sa highlight"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~A~bisuhan sa highlight"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "I-~l~og ang bawat tab"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Kumonekta sa pag~s~isimula"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~D~irektoryo ng download"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "Mga ~p~ort ng DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "Address ng DC~C~"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Mga DCC transfer"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Ipadala sa IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Kumonekta muna sa isang IRC network"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Ipadala sa IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~N~ick na padadalhan ng {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C client"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Ipadala sa IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~K~umonekta..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Isang nakatagong network, o itinipang server, na kokonektahan"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "Mga ~n~etwork..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Mga nakatagong network: server, nick, password, channel"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "Mga ~t~ransfer"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Mga DCC file na natanggap at naipadala"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Sumali sa channel"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Magbukas ng pribadong usapan"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Palitan ang nick"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Isara ang IRC tab"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Wala"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Kumonekta muli"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Diskonekta"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Listahan ng channel"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Susunod na IRC tab"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Nakaraang IRC tab"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Pribadong usapan"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois ng nick"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Password ng ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Password ng ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "Hindi mabasa ang networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Wala sa channel: magbanggit ng isa"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Gamit: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Ito ang status ng network: sumali sa channel o magbukas ng pribadong usapan para makipag-usap"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(walang nakatago)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(walang topic)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Mga linya mula sa log"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~C~hannel (at key)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "Ba~g~ong nick"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~M~ensahe"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Nadiskonekta"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Hindi nakakonekta"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Hindi nakakonekta ang chat"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Pagpapadala ng DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Wala sa channel"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Kausap si {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "May highlight na naghihintay"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "wala"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Natapos na ang chat"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~ile na ipapadala kay {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Umalis sa {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "lag {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Dulo ng listahan ng channel"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} pa sa ibaba", "{n} pa sa ibaba"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "may iba pa sa ibaba"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Nakatago ang mga password sa keyring ng desktop"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Walang keyring: itinatanong ang mga password sa bawat pagkakataon"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Walang laman ang pangalan"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "May network na sa pangalang iyan"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Walang server na nakatakda"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Wala pang nakatago: ang Idagdag... ang magse-set up"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "walang server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "walang channel"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Bagong network"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "ang default na nick"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "Umalis si {nick}"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "Nag-quit si {nick}"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Kilala ka na ngayon bilang {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "Kilala na ngayon si {old} bilang {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "Pinalitan ni {nick} ang topic ng: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "Itinakda ni {nick} ang mode {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "Iniimbitahan ka ni {nick} sa {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "Humingi si {nick} ng CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Aalis na"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Walang server na nakatakda para sa {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Kumokonekta sa {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Kokonekta muli sa loob ng {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Isinara ng server ang koneksyon"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Nabigo ang SASL login: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Sumali ka sa {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "Sumali si {nick} ({who})"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "Sumali si {nick}"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Umalis ka sa {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "Na-kick ka ni {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "Na-kick ni {nick} si {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Sagot sa CTCP {command} mula kay {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Hindi makakonekta sa {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Nawala ang koneksyon: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "Naipadala ang CTCP {command} kay {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Walang sagot mula sa server sa loob ng {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Topic: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Mga mode: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "Wala si {nick}: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Hindi maipadala ang line break"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC client"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} sa {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "naghihintay"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "kumokonekta"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "tapos"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "nabigo"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "kinansela"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "hindi sinabi ang laki"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Tinatanggap ang {file} mula kay {nick} papunta sa {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Inalok ang {file} ({size}) kay {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Inalok ng DCC chat si {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "Nagpadala si {nick} ng DCC na hindi kilala ng client na ito: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Tinanggihan ang {file} mula kay {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Tinanggihan: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Hiniling kay {nick} na ituloy ang {file} mula sa {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Natanggap ang {file} mula kay {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Naipadala ang {file} kay {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "Nabigo ang DCC kay {nick}: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "Inaalok ni {nick} ang {file} ({size}). Tanggapin?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Walang folder na tatanggap: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "Nag-aalok si {nick} ng DCC chat. Tanggapin?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Nabigo ang DCC chat kay {nick}: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Hindi maipadala ang {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Kinakansela ng Del ang transfer sa ilalim ng cursor"

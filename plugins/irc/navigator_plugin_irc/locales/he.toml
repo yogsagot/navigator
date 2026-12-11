@@ -1,0 +1,350 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "התחבר ל-IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~ר~שת"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "או שרת שלא נשמר:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~ש~רת"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~כ~ינוי"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "הצטרפות לערוצים, שיחה עם כינויים, וחיבור הרשת"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~ה~צטרף..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "~פ~תח שיחה פרטית..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~כ~ינוי..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~ל~א נמצא"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "רשימת ~ע~רוצים"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "סגור כר~ט~יסייה"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "כרטיסייה ~ב~אה"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "כרטיסייה ~ק~ודמת"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~ש~יחה עם כינוי"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois לכינוי"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "התחבר ~מ~חדש"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~נ~תק"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "רשת"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "ש~ם~ הרשת"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~ש~רתים"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "כינויים ח~ל~ופיים"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "שם מש~ת~מש"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "שם א~מ~יתי"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~ח~שבון"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~א~ישור"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "סיסמת ש~ר~ת"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "~ס~יסמת SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "סיסמת ~N~ickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "הצטרפות או~ט~ומטית"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~פ~קודות"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~ז~הה מול NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "התחבר ב~ה~פעלה"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "רשתות IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~ר~שתות"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "ה~ו~סף..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~ע~רוך..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "ה~ס~ר"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~כ~ינוי"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "הודעת ~י~ציאה"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "מילות ~ה~דגשה"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "תבנית ~ז~מן"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "שורות ~נ~שמרות"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "הצג צבעי ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~צ~לצול בהדגשה"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "התר~א~ה בהדגשה"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "יומן לכל כ~ר~טיסייה"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "ה~ת~חבר בהפעלה"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "תיקיית הור~ד~ות"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "~פ~ורטי DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "כתו~ב~ת DCC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "העברות DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "שלח ב-IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "התחבר תחילה לרשת IRC"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "שליחה ב-IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~כ~ינוי לשליחת {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "לקוח I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "שליחה ב-IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~ה~תחבר..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "רשת שמורה, או שרת שהוקלד, להתחברות"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~ר~שתות..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "הרשתות השמורות: שרתים, כינויים, סיסמאות, ערוצים"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "ה~ע~ברות"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "הקבצים שהתקבלו ונשלחו ב-DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "הצטרפות לערוץ"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "פתיחת שיחה פרטית"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "שינוי כינוי"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "סגירת כרטיסיית IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "לא נמצא"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "התחברות מחדש"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "נתק"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "רשימת ערוצים"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "כרטיסיית IRC הבאה"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "כרטיסיית IRC הקודמת"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "שיחה עם כינוי"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois לכינוי"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "סיסמת ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "סיסמת ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "לא ניתן לקרוא את networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "לא בערוץ: ציין ערוץ"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "שימוש: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "זהו מצב הרשת: הצטרף לערוץ או פתח שיחה פרטית כדי לדבר"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(אין שמורים)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(אין נושא)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "שורות מהיומן"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~ע~רוץ (ומפתח)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "כינוי ~ח~דש"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "ה~ו~דעה"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "מנותק"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "לא מחובר"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "הצ'אט אינו מחובר"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "שליחת DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "לא בערוץ"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "שיחה עם {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "הדגשה ממתינה"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "לא נמצא"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "הצ'אט הסתיים"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~ק~ובץ לשליחה אל {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "לעזוב את {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "השהיה {seconds} ש'"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "סוף רשימת הערוצים"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["עוד אחד למטה", "עוד שניים למטה", "עוד {n} למטה"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "עוד למטה"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "הסיסמאות נשמרות במחזיק המפתחות של שולחן העבודה"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "אין מחזיק מפתחות: הסיסמאות נשאלות בכל פעם"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "השם ריק"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "כבר קיימת רשת בשם זה"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "לא הוגדר שרת"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "אין עדיין שמורים: הוסף... מגדיר אחד"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "אין שרת"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "אין ערוץ"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "רשת חדשה"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "כינוי ברירת המחדל"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} עזב"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} יצא"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "כעת אתה ידוע כ-{nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} ידוע כעת כ-{new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} שינה את הנושא ל: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} קובע מצב {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} מזמין אותך ל-{channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} ביקש CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "עוזב"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "לא הוגדר שרת עבור {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "מתחבר אל {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "מתחבר שוב בעוד {seconds} ש'"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "השרת סגר את החיבור"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "כניסת SASL נכשלה: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "הצטרפת אל {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) הצטרף"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} הצטרף"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "עזבת את {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "הוצאת על ידי {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} הוצא על ידי {nick} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "תשובת CTCP {command} מאת {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "לא ניתן להתחבר אל {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "החיבור אבד: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} נשלח אל {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "אין תשובה מהשרת כבר {seconds} ש'"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "נושא: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "מצבים: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} לא נמצא: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "לא ניתן לשלוח מעבר שורה"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "לקוח IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} מתוך {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "ממתין"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "מתחבר"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "הושלם"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "נכשל"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "בוטל"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "הגודל לא צוין"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "מקבל את {file} מאת {nick} אל {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "הוצע {file} ({size}) אל {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "הוצע צ'אט DCC אל {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} שלח DCC שלקוח זה אינו מכיר: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} מאת {nick} נדחה"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "נדחה: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "התבקש {nick} להמשיך את {file} מ-{size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} התקבל מאת {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} נשלח אל {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC עם {nick} נכשל: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} מציע את {file} ({size}). לקבל?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "אין תיקייה לקבלה: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} מציע צ'אט DCC. לקבל?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "צ'אט DCC עם {nick} נכשל: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "לא ניתן לשלוח את {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del מבטל את ההעברה שתחת הסמן"

@@ -39,6 +39,7 @@ kohdassa *Laajennukset* ohjeen sisällysluettelon lopussa.
 | `preview` | *Muokkaa > Valinnat > Jaettu esikatselu*: Näytä Markdown- tai HTML-teksti esitettynä itsensä vieressä |
 | `lsp` | *Muokkaa > Kielipalvelimen työkalut*: Avaa teksti kielipalvelimelle, jonka lsp.ini sille nimeää |
 | `api` | *Työkalut > Laajennukset > API-asiakas*: HTTP-pyynnöt lähetettyinä ja säilytettyinä Brunon tapaan, ympäristöineen ja historioineen; Postman-, OpenAPI- ja cURL-tuonti |
+| `irc` | *Työkalut > Laajennukset > IRC-asiakas*: IRC niin kuin mIRC sitä puhuu, välilehti jokaiselle kanavalle ja yksityiskeskustelulle, lokeineen ja DCC-tiedostonsiirtoineen |
 | `projects` | *Tiedosto > Projektit*: kansion puu muokkaimen vieressä, sen tiedostot välilehdillä |
 | `processes`, `services` | Prosessiluettelo ja järjestelmän valvonta; järjestelmän palvelut |
 | `git`, `vcs` | gitin loki, commitit ja haarat; tilakirjaimet gitille, Mercurialille, Subversionille ja Jujutsulle |

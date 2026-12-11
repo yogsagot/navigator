@@ -1,0 +1,350 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Connecta a IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~X~arxa"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "O un servidor no desat:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~ervidor"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "So~b~renom"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "I~R~C"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Entra a canals, parla amb sobrenoms, i la connexió de la xarxa"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~E~ntra..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Con~v~ersa privada..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "S~o~brenom..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~A~bsent"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~L~lista de canals"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Tan~c~a la pestanya"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Pestanya ~s~egüent"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Pestanya a~n~terior"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Parla en ~p~rivat"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois del sobrenom"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "~R~econnecta"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~D~esconnecta"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Xarxa"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~N~om de la xarxa"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~ervidors"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Sobrenoms ~a~lternatius"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Nom d'~u~suari"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Nom ~r~eal"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~C~ompte"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "C~e~rtificat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Contrasenya ser~v~idor"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Contrasen~y~a SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Contrasenya Nic~k~Serv"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Entra au~t~omàticament"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~O~rdres"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "I~d~entifica't a NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Connecta en ~i~niciar"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Xarxes IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~X~arxes"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "A~f~egeix..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "E~d~ita..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~E~limina"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "S~o~brenom"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~M~issatge de sortida"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Paraules re~s~saltades"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "Format de l'~h~ora"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Línies ~g~uardades"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "~C~olors de mIRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~runzit en ressaltar"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~N~otifica en ressaltar"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Regis~t~re per pestanya"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Connecta en ~i~niciar"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~D~irectori de baixades"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "~P~orts DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "~A~dreça DCC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Transferències DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Envia per IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Connecteu-vos primer a una xarxa IRC"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Envia per IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~S~obrenom a qui enviar {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Client I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Envia per IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~C~onnecta..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Connecta a una xarxa desada o a un servidor escrit"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~X~arxes..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Les xarxes desades: servidors, sobrenoms, contrasenyes, canals"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~T~ransferències"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Els fitxers rebuts i enviats per DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Entra a un canal"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Obre una conversa privada"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Canvia el sobrenom"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Tanca la pestanya IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Absent"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Reconnecta"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Desconnecta"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Llista de canals"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Pestanya IRC següent"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Pestanya IRC anterior"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Parla en privat"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois del sobrenom"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Contrasenya ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Contrasenya ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "No es pot llegir networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "No sou en cap canal: indiqueu-ne un"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Ús: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Aquest és l'estat de la xarxa: entreu a un canal o obriu una conversa privada per parlar"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(cap de desada)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(sense tema)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Línies del registre"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~C~anal (i clau)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~ou sobrenom"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~M~issatge"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Desconnectat"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Sense connexió"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "El xat no està connectat"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Enviament DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "No sou al canal"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Parlant amb {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Hi ha un ressaltat esperant"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "absent"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "El xat ha acabat"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~itxer per enviar a {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Voleu sortir de {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "retard {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Final de la llista de canals"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} més a sota", "{n} més a sota"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "més a sota"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Les contrasenyes es desen a l'anell de claus de l'escriptori"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "No hi ha anell de claus: les contrasenyes es demanen cada vegada"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "El nom és buit"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Ja hi ha una xarxa amb aquest nom"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "No s'ha indicat cap servidor"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Encara no n'hi ha cap: Afegeix... en crea una"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "sense servidor"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "sense canal"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Xarxa nova"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "el sobrenom per defecte"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} ha marxat"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} ha sortit"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Ara sou {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} ara és {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} ha canviat el tema a: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} posa el mode {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} us convida a {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} ha demanat CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Me'n vaig"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "No s'ha indicat cap servidor per a {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "S'està connectant a {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Es tornarà a connectar d'aquí a {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "El servidor ha tancat la connexió"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Ha fallat l'inici de sessió SASL: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Heu entrat a {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) ha entrat"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} ha entrat"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Heu sortit de {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} us ha expulsat ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} ha expulsat {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Resposta CTCP {command} de {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "No s'ha pogut connectar a {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "S'ha perdut la connexió: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} enviat a {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "El servidor no respon des de fa {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Tema: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Modes: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} és absent: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "No es pot enviar un salt de línia"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Client IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} de {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "en espera"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "connectant"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "fet"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "ha fallat"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "cancel·lat"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "mida no indicada"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "S'està rebent {file} de {nick} a {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "S'ha ofert {file} ({size}) a {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "S'ha ofert un xat DCC a {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} ha enviat un DCC que aquest client no coneix: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "S'ha rebutjat {file} de {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Rebutjat: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "S'ha demanat a {nick} que continuï {file} des de {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "S'ha rebut {file} de {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "S'ha enviat {file} a {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "Ha fallat el DCC amb {nick}: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} ofereix {file} ({size}). L'accepteu?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "No hi ha cap carpeta on rebre: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} ofereix un xat DCC. L'accepteu?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Ha fallat el xat DCC amb {nick}: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "No es pot enviar {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del cancel·la la transferència sota el cursor"

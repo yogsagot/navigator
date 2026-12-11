@@ -26,6 +26,7 @@ Nivîskarên Navigator van pêvekan jî dinivîsin, lê ew ne beşek ji pakêtê
 | `preview` | *Edîtor > Vebijark > Pêşdîtina parvekirî*: Nivîsa Markdown an HTML amadekirî li kêleka xwe nîşan bide |
 | `lsp` | *Edîtor > Pêşkêşkarê zimên*: Nivîsê li ser pêşkêşkarê zimên ê ku lsp.ini jê re dide nasîn veke |
 | `api` | *Amûr > Pêvek > Klîentê API*: Daxwazên HTTP ku têne şandin û wek Bruno têne parastin, bi jîngeh û dîrokê; îthalkirina Postman, OpenAPI û cURL |
+| `irc` | *Amûr > Pêvek > Klîentê IRC*: IRC wek ku mIRC diaxive, rûpelek ji bo her kanal û axaftina taybet, bi tomar û veguhastina pelan bi DCC |
 | `projects` | *Pel > Proje*: dara peldankekê li tenişta edîtorê, pelên wê di taban de |
 | `processes`, `services` | Lîsteya pêvajoyan û çavdêriya pergalê; xizmetên pergalê |
 | `git`, `vcs` | Qeyd, commit û şaxên git; tîpên rewşê ji bo git, Mercurial, Subversion û Jujutsu |

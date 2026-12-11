@@ -39,6 +39,7 @@ tartalomjegyzékének végén, a *Bővítmények* alatt szerepel.
 | `preview` | *Szerkesztés > Beállítások > Osztott előnézet*: Markdown- vagy HTML-szöveg megjelenítve önmaga mellett |
 | `lsp` | *Szerkesztés > Nyelvi kiszolgáló*: A szöveg megnyitása azon a nyelvi kiszolgálón, amelyet az lsp.ini megad hozzá |
 | `api` | *Eszközök > Bővítmények > API-kliens*: HTTP-kérések küldése és tárolása a Bruno módján, környezetekkel és előzményekkel; Postman, OpenAPI és cURL importálása |
+| `irc` | *Eszközök > Bővítmények > IRC-kliens*: IRC az mIRC módján, lap minden csatornának és privát beszélgetésnek, naplókkal és DCC-fájlátvitellel |
 | `projects` | *Fájl > Projektek*: egy mappa fája a szerkesztő mellett, fájljai füleken |
 | `processes`, `services` | A folyamatlistát és a rendszerfigyelőt; a rendszer szolgáltatásait |
 | `git`, `vcs` | A git naplóját, commitjait és ágait; állapotbetűket a git, a Mercurial, a Subversion és a Jujutsu számára |

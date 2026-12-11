@@ -1,0 +1,350 @@
+[meta]
+name = "繁體中文"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "連線到 IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "網路(~N~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "或未儲存的伺服器:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "伺服器(~S~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "暱稱(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "IRC(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "加入頻道、與暱稱交談，以及網路的連線"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "加入(~J~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "開啟私訊(~Q~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "暱稱(~N~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "離開(~A~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "頻道清單(~H~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "關閉標籤頁(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "下一標籤頁(~X~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "上一標籤頁(~P~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "私訊暱稱(~U~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "Whois 暱稱(~W~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "重新連線(~R~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "中斷連線(~I~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "網路"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "網路名稱(~N~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "伺服器(~S~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "備用暱稱(~A~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "使用者名稱(~U~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "真實姓名(~R~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SASL(~L~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "帳號(~O~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "憑證(~C~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "伺服器密碼(~P~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL 密碼(~W~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickServ 密碼(~V~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "自動加入(~J~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "命令(~M~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "向 NickServ 認證(~D~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "啟動時連線(~T~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC 網路"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "網路(~N~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "新增(~A~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "編輯(~E~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "移除(~R~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "暱稱(~N~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "離線訊息(~Q~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "醒目提示詞(~H~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "時間顯示為(~T~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "保留行數(~K~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "顯示 mIRC 色彩(~C~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "醒目提示時響鈴(~B~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "醒目提示時通知(~O~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "每個標籤頁記錄日誌(~L~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "啟動時連線(~S~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "下載目錄(~D~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC 連接埠(~P~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC 位址(~A~)"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC 傳輸"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "透過 IRC DCC 傳送(~D~)..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "請先連線到 IRC 網路"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "透過 IRC DCC 傳送 -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "接收 {file} 的暱稱(~N~)"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC 用戶端(~R~)"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "透過 IRC DCC 傳送"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "連線(~C~)..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "連線到已儲存的網路或輸入的伺服器"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "網路(~N~)..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "已儲存的網路: 伺服器、暱稱、密碼、頻道"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "傳輸(~T~)"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "透過 DCC 接收和傳送的檔案"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "加入頻道"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "開啟私訊"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "變更暱稱"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "關閉 IRC 標籤頁"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "離開"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "重新連線"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "中斷連線"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "頻道清單"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "下一 IRC 標籤頁"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "上一 IRC 標籤頁"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "私訊暱稱"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois 暱稱"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "SASL 密碼(~S~)"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "NickServ 密碼(~N~)"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "無法讀取 networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "不在頻道中: 請指定一個頻道"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "用法: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "這是網路的狀態視窗: 要交談請加入頻道或開啟私訊"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(未儲存)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(無主題)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "日誌中的行"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "頻道 (和金鑰)(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "新暱稱(~N~)"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "訊息(~M~)"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "已中斷連線"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "未連線"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "聊天未連線"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC 傳送"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "不在頻道中"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "正在與 {nick} 交談"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "有未讀的醒目提示"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "離開"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "聊天已結束"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "傳送給 {nick} 的檔案(~F~)"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "離開 {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "延遲 {seconds} 秒"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "頻道清單結束"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["下面還有 {n} 項"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "下面還有"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "密碼儲存在桌面的金鑰環中"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "沒有金鑰環: 每次都會詢問密碼"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "名稱為空"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "已有同名的網路"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "未設定伺服器"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "尚未儲存: 用 新增... 設定一個"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "無伺服器"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "無頻道"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "新網路"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "預設暱稱"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} 已離開"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} 已離線"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "你的暱稱現在是 {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} 的暱稱現在是 {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} 將主題改為: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} 設定模式 {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} 邀請你加入 {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} 要求 CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "離開"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network} 未設定伺服器"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "正在連線到 {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "{seconds} 秒後重新連線"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "伺服器關閉了連線"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL 登入失敗: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "你已加入 {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) 已加入"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} 已加入"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "你已離開 {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "你被 {nick} 踢出 ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} 被 {nick} 踢出 ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "來自 {nick} 的 CTCP {command} 回覆: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "無法連線到 {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "連線已中斷: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "已向 {nick} 傳送 CTCP {command}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "伺服器 {seconds} 秒無回應"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "主題: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "模式: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} 已離開: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "無法傳送換行"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC 用戶端"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} / {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "等待中"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "連線中"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "完成"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "失敗"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "已取消"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "大小未知"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "正在從 {nick} 接收 {file} 到 {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "已向 {nick} 提供 {file} ({size})"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "已向 {nick} 發起 DCC 聊天"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} 傳送了本用戶端不認識的 DCC: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "已拒絕來自 {nick} 的 {file}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "被拒絕: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "已請求 {nick} 從 {size} 處繼續 {file}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "已從 {nick} 接收 {file}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "已將 {file} 傳送給 {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "與 {nick} 的 DCC 失敗: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} 傳來 {file} ({size})。接受嗎?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "沒有接收檔案的資料夾: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} 發起 DCC 聊天。接受嗎?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "與 {nick} 的 DCC 聊天失敗: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "無法傳送 {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del 取消游標處的傳輸"

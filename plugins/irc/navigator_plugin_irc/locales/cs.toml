@@ -1,0 +1,350 @@
+[meta]
+name = "Čeština"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Připojit k IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~S~íť"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Nebo neuložený server:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "Se~r~ver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~P~řezdívka"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Vstup do kanálů, rozhovory s přezdívkami a připojení k síti"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~V~stoupit do kanálu..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Soukr~o~mý rozhovor..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~P~řezdívka..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~N~epřítomen"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~S~eznam kanálů"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Zavřít ~k~artu"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "D~a~lší karta"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "P~ř~edchozí karta"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~R~ozhovor s přezdívkou"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois přezdívky"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Znovu připo~j~it"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Odpoj~i~t"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Síť"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~N~ázev sítě"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~ervery"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Ná~h~radní přezdívky"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~U~živatelské jméno"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Skut~e~čné jméno"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Ú~č~et"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~ertifikát"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Heslo se~r~veru"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Heslo S~A~SL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Heslo Nic~k~Serv"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Automaticky ~v~stoupit"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Příka~z~y"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~I~dentifikovat u NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Připojit při star~t~u"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Sítě IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~S~ítě"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "Přid~a~t..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~U~pravit..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "O~d~stranit"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~P~řezdívka"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Zpráva při ~o~dchodu"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Slova ke ~z~výraznění"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~F~ormát času"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Uc~h~ovat řádků"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Barvy ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "Zvo~n~ek při zvýraznění"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Upozo~r~nit při zvýraznění"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Záznam ~k~aždé karty"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Připojit při ~s~tartu"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~A~dresář stahování"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "Por~t~y DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "Adresa ~D~CC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Přenosy DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Odeslat přes IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Nejprve se připojte k síti IRC"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Odeslat přes IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~P~řezdívka, komu poslat {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Klient I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Odeslat přes IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "Připo~j~it..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Připojení k uložené síti nebo zadanému serveru"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~S~ítě..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Uložené sítě: servery, přezdívky, hesla, kanály"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~P~řenosy"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Soubory přijaté a odeslané přes DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Vstoupit do kanálu"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Otevřít soukromý rozhovor"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Změnit přezdívku"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Zavřít kartu IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Nepřítomen"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Znovu připojit"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Odpojit"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Seznam kanálů"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Další karta IRC"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Předchozí karta IRC"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Rozhovor s přezdívkou"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois přezdívky"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Heslo ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Heslo ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml nelze přečíst: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Mimo kanál: zadejte kanál"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Použití: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Toto je stav sítě: chcete-li mluvit, vstupte do kanálu nebo otevřete soukromý rozhovor"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(nic neuloženo)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(bez tématu)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Řádky ze záznamu"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anál (a klíč)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~ová přezdívka"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~Z~práva"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Odpojeno"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Nepřipojeno"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Chat není připojen"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Odeslání DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Není v kanálu"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Rozhovor s {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Čeká zvýraznění"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "pryč"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Chat skončil"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~S~oubor k odeslání {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Opustit {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "prodleva {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Konec seznamu kanálů"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["ještě {n} níže", "ještě {n} níže", "ještě {n} níže"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "další níže"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Hesla jsou uložena v klíčence pracovní plochy"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Žádná klíčenka: hesla se zadávají pokaždé"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Název je prázdný"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Síť s tímto názvem už existuje"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Není zadán žádný server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Zatím nic neuloženo: Přidat... vytvoří síť"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "bez serveru"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "bez kanálu"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Nová síť"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "výchozí přezdívka"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} odešel"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} opustil IRC"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Nyní jste {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} je nyní {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} změnil téma na: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} nastavuje režim {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} vás zve do {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} požádal o CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Odcházím"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Pro {network} není zadán server"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Připojování k {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Nové připojení za {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Server ukončil spojení"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Přihlášení SASL selhalo: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Vstoupili jste do {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) vstoupil"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} vstoupil"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Opustili jste {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} vás vyhodil ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} vyhodil {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Odpověď CTCP {command} od {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Nelze se připojit k {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Spojení bylo ztraceno: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} odesláno {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Server neodpovídá {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Téma: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Režimy: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} je pryč: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Konec řádku nelze odeslat"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Klient IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} z {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "čeká"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "připojování"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "hotovo"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "selhalo"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "zrušeno"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "velikost neuvedena"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Přijímá se {file} od {nick} do {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) nabídnut {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Chat DCC nabídnut {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} poslal DCC, které tento klient nezná: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} od {nick} odmítnut"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Odmítnuto: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} požádán o pokračování {file} od {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} přijat od {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} odeslán {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC s {nick} selhalo: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} nabízí {file} ({size}). Přijmout?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Není složka pro příjem: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} nabízí chat DCC. Přijmout?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Chat DCC s {nick} selhal: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Nelze odeslat {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del zruší přenos pod kurzorem"

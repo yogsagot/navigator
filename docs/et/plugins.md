@@ -39,6 +39,7 @@ Ka neid lisamooduleid kirjutavad Navigatori autorid, kuid need ei kuulu Navigato
 | `preview` | *Redigeeri > Valikud > Jagatud eelvaade*: Näita Markdown- või HTML-teksti renderdatuna enda kõrval |
 | `lsp` | *Redigeeri > Keeleserver*: Ava tekst keeleserveris, mille lsp.ini sellele määrab |
 | `api` | *Tööriistad > Pluginad > API klient*: HTTP-päringud, mida saadetakse ja hoitakse nagu Brunos, keskkondade ja ajalooga; Postmani, OpenAPI ja cURL-i import |
+| `irc` | *Tööriistad > Pluginad > IRC klient*: IRC nii, nagu mIRC seda räägib, kaart igale kanalile ja privaatvestlusele, logide ja DCC-failiülekannetega |
 | `projects` | *Fail > Projektid*: kausta puu redaktori kõrval, selle failid sakkidel |
 | `processes`, `services` | Protsesside loend ja süsteemimonitor; süsteemi teenused |
 | `git`, `vcs` | giti logi, kommitid ja harud; olekutähed giti, Mercuriali, Subversioni ja Jujutsu jaoks |

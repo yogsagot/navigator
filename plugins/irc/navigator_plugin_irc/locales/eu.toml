@@ -1,0 +1,350 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Konektatu IRCra"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~S~area"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Edo gorde gabeko zerbitzari bat:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~Z~erbitzaria"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~E~zizena"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Sartu kanaletan, hitz egin ezizenekin eta sarearen konexioa"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~S~artu..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Ireki e~l~karrizketa..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~E~zizena..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~K~anpoan"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Kanalen ~z~errenda"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Itxi ~f~itxa"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~H~urrengo fitxa"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "~A~urreko fitxa"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Elkarrizketa ~p~ribatua"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois ezizena"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Be~r~riro konektatu"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~D~eskonektatu"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Sarea"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Sarearen ~i~zena"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~Z~erbitzariak"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Or~d~ezko ezizenak"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "E~r~abiltzaile-izena"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~B~enetako izena"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~K~ontua"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Zi~u~rtagiria"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Zerbitzariaren ~p~asahitza"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL pa~s~ahitza"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~ pasahitza"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Sartu ~a~utomatikoki"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "K~o~mandoak"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Identifika~t~u NickServ-en"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Konektatu ~h~astean"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC sareak"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~S~areak"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~G~ehitu..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "Ed~i~tatu..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~K~endu"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~E~zizena"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Irteera-~m~ezua"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~N~abarmentzeko hitzak"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~O~rduaren formatua"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Gordetako ~l~erroak"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Erakutsi mIRC ~k~oloreak"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~T~xirrina nabarmentzean"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~J~akinarazi nabarmentzean"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Fitxa bakoitzaren e~g~unkaria"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Konektatu ~h~astean"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~D~eskargen direktorioa"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~a~takak"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC helb~i~dea"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC transferentziak"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Bidali IRC ~D~CC bidez..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Konektatu lehenik IRC sare batera"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Bidali IRC DCC bidez -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "{file} jasoko duen ~e~zizena"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C bezeroa"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Bidali IRC DCC bidez"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~K~onektatu..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Gordetako sare bat edo idatzitako zerbitzari bat, konektatzeko"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~S~areak..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Gordetako sareak: zerbitzariak, ezizenak, pasahitzak, kanalak"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~T~ransferentziak"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC bidez jaso eta bidalitako fitxategiak"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Sartu kanalean"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Ireki elkarrizketa pribatua"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Aldatu ezizena"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Itxi IRC fitxa"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Kanpoan"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Berriro konektatu"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Deskonektatu"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanalen zerrenda"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Hurrengo IRC fitxa"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Aurreko IRC fitxa"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Elkarrizketa pribatua"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois ezizena"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL pasahitza"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ pasahitza"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "Ezin da networks.toml irakurri: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Ez zaude kanal batean: eman baten izena"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Erabilera: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Hau sarearen egoera da: hitz egiteko, sartu kanal batean edo ireki elkarrizketa pribatu bat"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ezer gordeta ez)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(gairik ez)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Egunkariko lerroak"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anala (eta gakoa)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "Ezizen ~b~erria"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~M~ezua"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Deskonektatuta"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Konektatu gabe"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Txata ez dago konektatuta"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC bidalketa"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Ez zaude kanalean"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "{nick}(r)ekin hizketan"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Nabarmentze bat zain dago"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "kanpoan"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Txata amaitu da"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "{nick}(r)i bidaltzeko ~f~itxategia"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network} utzi?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "atzerapena {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Kanalen zerrendaren amaiera"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} gehiago behean", "{n} gehiago behean"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "gehiago behean"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Pasahitzak mahaigainaren gako-sortan gordetzen dira"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Gako-sortarik ez: pasahitzak aldi bakoitzean eskatzen dira"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Izena hutsik dago"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Badago izen hori duen sare bat"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Ez da zerbitzaririk ezarri"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Ezer gordeta oraindik: Gehitu... aukerak bat sortzen du"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "zerbitzaririk ez"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "kanalik ez"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Sare berria"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "ezizen lehenetsia"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} irten da"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} deskonektatu da"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Orain {nick} zara"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} orain {new} da"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick}(e)k gaia aldatu du: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick}(e)k {modes} modua ezarri du"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick}(e)k {channel} kanalera gonbidatzen zaitu"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick}(e)k CTCP {command} eskatu du"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Banoa"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Ez da zerbitzaririk ezarri {network} sarerako"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "{server} zerbitzarira konektatzen..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Berriro konektatuko da {seconds} s barru"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Zerbitzariak konexioa itxi du"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL saio-hasierak huts egin du: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "{channel} kanalean sartu zara"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) sartu da"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} sartu da"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "{channel} kanaletik irten zara"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick}(e)k bota zaitu ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick}(e)k {target} bota du ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command} erantzuna {nick}(r)engandik: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Ezin izan da {server} zerbitzarira konektatu: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Konexioa galdu da: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} bidali zaio {nick}(r)i"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Zerbitzariak ez du erantzun {seconds} s-tan"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Gaia: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Moduak: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} kanpoan dago: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Ezin da lerro-jauzirik bidali"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC bezeroa"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done}/{total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "zain"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "konektatzen"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "eginda"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "huts egin du"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "bertan behera"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "tamaina esan gabe"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{file} jasotzen {nick}(r)engandik {path}(e)n"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) eskaini zaio {nick}(r)i"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "DCC txat bat eskaini zaio {nick}(r)i"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick}(e)k bezero honek ezagutzen ez duen DCC bat bidali du: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{nick}(r)en {file} ukatu da"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Ukatua: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick}(r)i eskatu zaio {file} {size}(e)tik jarraitzeko"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} jaso da {nick}(r)engandik: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} bidali zaio {nick}(r)i"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "{nick}(r)ekin DCCak huts egin du: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick}(e)k {file} ({size}) eskaintzen du. Onartu?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Ez dago jasotzeko karpetarik: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick}(e)k DCC txat bat eskaintzen du. Onartu?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "{nick}(r)ekin DCC txatak huts egin du: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Ezin da {file} bidali: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del-ek kurtsorearen azpiko transferentzia bertan behera uzten du"

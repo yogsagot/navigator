@@ -39,6 +39,7 @@ moduly* na konci obsahu Pomocníka.
 | `preview` | *Editor > Možnosti > Náhľad vedľa*: Zobraziť text Markdown alebo HTML vykreslený vedľa neho |
 | `lsp` | *Editor > Jazykový server*: Otvoriť text na jazykovom serveri, ktorý preň určuje lsp.ini |
 | `api` | *Nástroje > Zásuvné moduly > Klient API*: požiadavky HTTP odosielané a uchovávané tak ako v Bruno, s prostrediami a históriou; import z Postmanu, OpenAPI a cURL |
+| `irc` | *Nástroje > Zásuvné moduly > Klient IRC*: IRC tak, ako ním hovorí mIRC, karta pre každý kanál a súkromný rozhovor, so záznamami a prenosmi súborov cez DCC |
 | `projects` | *Súbor > Projekty*: strom priečinka vedľa editora, jeho súbory na kartách |
 | `processes`, `services` | Zoznam procesov a monitor systému; služby systému |
 | `git`, `vcs` | Log, commity a vetvy gitu; stavové písmená pre git, Mercurial, Subversion a Jujutsu |

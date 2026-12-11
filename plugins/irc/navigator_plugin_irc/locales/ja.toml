@@ -1,0 +1,350 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "IRC に接続"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "ネットワーク(~N~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "または保存していないサーバー:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "サーバー(~S~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "ニック(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "IRC(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "チャンネルへの参加、ニックとの会話、ネットワークの接続"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "参加(~J~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "個人会話を開く(~Q~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "ニック(~N~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "離席(~A~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "チャンネル一覧(~H~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "タブを閉じる(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "次のタブ(~X~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "前のタブ(~P~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "ニックと会話(~U~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "ニックを Whois(~W~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "再接続(~R~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "切断(~I~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "ネットワーク"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "ネットワーク名(~N~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "サーバー(~S~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "予備のニック(~A~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "ユーザー名(~U~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "本名(~R~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SASL(~L~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "アカウント(~O~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "証明書(~C~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "サーバーのパスワード(~P~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL パスワード(~W~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickServ パスワード(~V~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "自動参加(~J~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "コマンド(~M~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "NickServ に認証(~D~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "起動時に接続(~T~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC ネットワーク"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "ネットワーク(~N~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "追加(~A~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "編集(~E~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "削除(~R~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "ニック(~N~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "終了メッセージ(~Q~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "強調する語(~H~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "時刻の表示形式(~T~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "保持する行数(~K~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC の色を表示(~C~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "強調時にベル(~B~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "強調時に通知(~O~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "タブごとにログ(~L~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "起動時に接続(~S~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "ダウンロード先(~D~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ポート(~P~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC アドレス(~A~)"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC 転送"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "IRC DCC で送信(~D~)..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "先に IRC ネットワークに接続してください"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "IRC DCC で送信 -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "{file} を送るニック(~N~)"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC クライアント(~R~)"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "IRC DCC で送信"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "接続(~C~)..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "保存したネットワーク、または入力したサーバーに接続します"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "ネットワーク(~N~)..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "保存したネットワーク: サーバー、ニック、パスワード、チャンネル"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "転送(~T~)"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC で受信・送信したファイル"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "チャンネルに参加"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "個人会話を開く"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "ニックを変更"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC タブを閉じる"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "離席"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "再接続"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "切断"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "チャンネル一覧"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "次の IRC タブ"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "前の IRC タブ"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "ニックと会話"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "ニックを Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "SASL パスワード(~S~)"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "NickServ パスワード(~N~)"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml を読み込めません: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "チャンネルにいません: チャンネルを指定してください"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "使い方: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "ここはネットワークのステータスです: 会話するにはチャンネルに参加するか個人会話を開いてください"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(保存なし)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(トピックなし)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "ログからの行"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "チャンネル (とキー)(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "新しいニック(~N~)"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "メッセージ(~M~)"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "切断されました"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "未接続"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "チャットは接続されていません"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC 送信"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "チャンネルにいません"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "{nick} と会話中"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "未読の強調があります"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "離席中"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "チャットは終了しました"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "{nick} に送るファイル(~F~)"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network} から離れますか?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "遅延 {seconds} 秒"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "チャンネル一覧の終わり"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["下にあと {n} 件"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "下にまだあります"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "パスワードはデスクトップのキーリングに保存されます"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "キーリングがありません: パスワードは毎回尋ねます"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "名前が空です"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "その名前のネットワークは既にあります"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "サーバーが設定されていません"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "まだ保存されていません: 追加... で設定します"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "サーバーなし"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "チャンネルなし"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "新しいネットワーク"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "既定のニック"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} が退出しました"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} が終了しました"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "あなたのニックは {nick} になりました"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} のニックは {new} になりました"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} がトピックを変更しました: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} がモード {modes} を設定しました"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} が {channel} に招待しています"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} が CTCP {command} を要求しました"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "退出します"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network} にサーバーが設定されていません"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "{server} に接続中..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "{seconds} 秒後に再接続します"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "サーバーが接続を閉じました"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL ログインに失敗しました: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "{channel} に参加しました"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) が参加しました"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} が参加しました"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "{channel} から退出しました"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} にキックされました ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} は {nick} にキックされました ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "{nick} からの CTCP {command} 応答: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "{server} に接続できませんでした: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "接続が切れました: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} を {nick} に送信しました"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "サーバーから {seconds} 秒応答がありません"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "トピック: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "モード: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} は離席中です: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "改行は送信できません"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC クライアント"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} / {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "待機中"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "接続中"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "完了"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "失敗"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "取り消し"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "サイズ不明"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{nick} から {file} を {path} に受信中"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) を {nick} に提供しました"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "{nick} に DCC チャットを提供しました"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} がこのクライアントの知らない DCC を送りました: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{nick} からの {file} を拒否しました"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "拒否されました: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} に {file} を {size} から続けるよう依頼しました"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{nick} から {file} を受信しました: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} を {nick} に送信しました"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "{nick} との DCC に失敗しました: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} が {file} ({size}) を送ろうとしています。受け取りますか?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "受信先のフォルダがありません: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} が DCC チャットを申し込んでいます。受けますか?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "{nick} との DCC チャットに失敗しました: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} を送信できません: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del でカーソル位置の転送を取り消します"

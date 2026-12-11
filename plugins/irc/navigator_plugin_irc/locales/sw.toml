@@ -1,0 +1,350 @@
+[meta]
+name = "Kiswahili"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Unganisha na IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~M~tandao"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Au seva isiyohifadhiwa:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~eva"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "Laka~b~u"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "I~R~C"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Jiunge na chaneli, ongea na lakabu, na muunganisho wa mtandao"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~J~iunge..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Fungua ~m~azungumzo..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~L~akabu..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~S~ipo"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Orodha ya ~c~haneli"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Funga ~k~ichupo"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Kichupo kif~u~atacho"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Kichupo cha ~n~yuma"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~O~ngea na lakabu"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois ya lakabu"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Unganisha ~t~ena"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "T~e~nganisha"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Mtandao"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Jina la ~m~tandao"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~eva"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Lakabu ~z~a akiba"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~J~ina la mtumiaji"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Jina ~h~alisi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Akau~n~ti"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~C~heti"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Nen~o~siri la seva"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "Nenos~i~ri la SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Nenosiri la NickSer~v~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Jiunge ~k~iotomatiki"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~A~mri"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Ji~t~ambulishe kwa NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "~U~nganisha mwanzoni"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Mitandao ya IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~M~itandao"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~O~ngeza..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~H~ariri..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "On~d~oa"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "Laka~b~u"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~U~jumbe wa kutoka"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Maneno ya ~k~uangazia"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~M~uundo wa saa"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Mistari ~i~nayohifadhiwa"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Onyesha ~r~angi za mIRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "Kenge~l~e ikiangaziwa"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~A~rifu ikiangaziwa"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Kumbukumbu ya kila ki~c~hupo"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Unganisha mwanz~o~ni"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~F~olda ya vipakuliwa"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "~P~oti za DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "Anwani ya ~D~CC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Uhamisho wa DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Tuma kwa IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Unganisha na mtandao wa IRC kwanza"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Tuma kwa IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~L~akabu ya kutumia {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Mteja wa I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Tuma kwa IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~U~nganisha..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Mtandao uliohifadhiwa, au seva iliyoandikwa, ya kuunganisha"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~M~itandao..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Mitandao iliyohifadhiwa: seva, lakabu, manenosiri, chaneli"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~H~amisho"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Faili zilizopokelewa na kutumwa kwa DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Jiunge na chaneli"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Fungua mazungumzo ya faragha"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Badilisha lakabu"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Funga kichupo cha IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Sipo"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Unganisha tena"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Tenganisha"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Orodha ya chaneli"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Kichupo kifuatacho cha IRC"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Kichupo cha nyuma cha IRC"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Ongea na lakabu"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois ya lakabu"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Nenosiri la ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Nenosiri la ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml haiwezi kusomwa: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Hauko kwenye chaneli: taja moja"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Matumizi: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Hii ni hali ya mtandao: jiunge na chaneli au fungua mazungumzo ya faragha ili kuongea"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(hakuna kilichohifadhiwa)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(hakuna mada)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Mistari kutoka kwenye kumbukumbu"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~C~haneli (na ufunguo)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "Lakabu ~m~pya"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~U~jumbe"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Imetenganishwa"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Haijaunganishwa"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Gumzo halijaunganishwa"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Kutuma kwa DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Hauko kwenye chaneli"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Unaongea na {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Kuna ujumbe ulioangaziwa unasubiri"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "sipo"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Gumzo limeisha"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~aili ya kumtumia {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Uondoke {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "ucheleweshaji {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Mwisho wa orodha ya chaneli"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} zaidi chini", "{n} zaidi chini"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "zaidi chini"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Manenosiri huhifadhiwa kwenye keyring ya eneo-kazi"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Hakuna keyring: manenosiri huulizwa kila mara"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Jina ni tupu"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Tayari kuna mtandao wenye jina hilo"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Hakuna seva iliyowekwa"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Hakuna kilichohifadhiwa bado: Ongeza... huunda kimoja"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "hakuna seva"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "hakuna chaneli"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Mtandao mpya"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "lakabu chaguo-msingi"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} ameondoka"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} ametoka"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Sasa unajulikana kama {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} sasa anajulikana kama {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} amebadilisha mada kuwa: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} ameweka hali {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} anakualika kwenye {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} ameomba CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Naondoka"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Hakuna seva iliyowekwa kwa {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Inaunganisha na {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Itaunganisha tena baada ya {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Seva imefunga muunganisho"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Kuingia kwa SASL kumeshindwa: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Umejiunga na {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) amejiunga"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} amejiunga"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Umeondoka {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} amekufukuza ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} amemfukuza {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Jibu la CTCP {command} kutoka {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Imeshindwa kuunganisha na {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Muunganisho umepotea: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} imetumwa kwa {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Hakuna jibu kutoka kwa seva kwa {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Mada: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Hali: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} hayupo: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Kivunja mstari hakiwezi kutumwa"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Mteja wa IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} kati ya {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "inasubiri"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "inaunganisha"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "imekamilika"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "imeshindwa"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "imeghairiwa"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "ukubwa haujatajwa"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Inapokea {file} kutoka {nick} kwenda {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) imetolewa kwa {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Gumzo la DCC limetolewa kwa {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} ametuma DCC ambayo mteja huyu haijui: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} kutoka {nick} imekataliwa"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Imekataliwa: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} ameombwa kuendelea na {file} kutoka {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} imepokelewa kutoka {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} imetumwa kwa {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC na {nick} imeshindwa: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} anatoa {file} ({size}). Ukubali?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Hakuna folda ya kupokelea: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} anatoa gumzo la DCC. Ukubali?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Gumzo la DCC na {nick} limeshindwa: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Haiwezi kutuma {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del hughairi uhamisho ulio chini ya kishale"

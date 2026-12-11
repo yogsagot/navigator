@@ -39,6 +39,7 @@ di hujung kandungan Bantuan.
 | `preview` | *Editor > Pilihan > Pratonton berpisah*: Paparkan teks Markdown atau HTML dengan render di sebelahnya |
 | `lsp` | *Editor > Pelayan bahasa*: Buka teks pada pelayan bahasa yang dinamakan oleh lsp.ini untuknya |
 | `api` | *Utiliti > Pemalam > Klien API*: permintaan HTTP dihantar dan disimpan seperti Bruno menyimpannya, dengan persekitaran dan sejarah; import daripada Postman, OpenAPI dan cURL |
+| `irc` | *Utiliti > Pemalam > Klien IRC*: IRC seperti mIRC menggunakannya, satu tab untuk setiap saluran dan sembang peribadi, dengan log dan pemindahan fail DCC |
 | `projects` | *Fail > Projek*: pepohon sesuatu folder di sebelah editor, failnya dalam tab |
 | `processes`, `services` | Senarai proses dan pemantau sistem; perkhidmatan sistem |
 | `git`, `vcs` | Log, commit dan cabang git; huruf status untuk git, Mercurial, Subversion dan Jujutsu |

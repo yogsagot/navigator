@@ -1,0 +1,350 @@
+[meta]
+name = "Íslenska"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Tengjast IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~N~et"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Eða þjónn sem er ekki vistaður:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~Þ~jónn"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~G~ælunafn"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Ganga í rásir, spjalla við gælunöfn og tenging netsins"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~G~anga í rás..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Opna ~e~inkaspjall..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "Gæl~u~nafn..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~F~jarverandi"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~R~ásalisti"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Loka fli~p~a"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~N~æsti flipi"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "F~y~rri flipi"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~S~pjalla við gælunafn"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois gælunafn"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Tengjast ~a~ftur"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Af~t~engja"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Net"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "N~a~fn nets"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~Þ~jónar"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Varag~æ~lunöfn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~N~otandanafn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~R~étt nafn"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "A~ð~gangur"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "S~k~ilríki"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Lyk~i~lorð þjóns"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL-l~y~kilorð"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~-lykilorð"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Ganga s~j~álfkrafa í"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~S~kipanir"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Auðk~e~nna hjá NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "~T~engjast við ræsingu"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC-net"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~N~et"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~B~æta við..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "B~r~eyta..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~F~jarlægja"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~G~ælunafn"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~K~veðjuskilaboð"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~M~erkingarorð"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~T~ímasnið"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "~V~istaðar línur"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Sýna mIRC-~l~iti"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~jalla við merkingu"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Tilkynn~a~ við merkingu"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Skrá hvern ~f~lipa"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Tengjast við ræ~s~ingu"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~N~iðurhalsmappa"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC-g~á~ttir"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC-v~i~stfang"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC-flutningar"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Senda með IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Tengstu fyrst IRC-neti"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Senda með IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~G~ælunafn sem fær {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C-biðlari"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Senda með IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~T~engjast..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Vistað net, eða innsleginn þjónn, til að tengjast"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~N~et..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Vistuð net: þjónar, gælunöfn, lykilorð, rásir"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~F~lutningar"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Skrár mótteknar og sendar með DCC"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Ganga í rás"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Opna einkaspjall"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Breyta gælunafni"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Loka IRC-flipa"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Fjarverandi"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Tengjast aftur"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Aftengja"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Rásalisti"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Næsti IRC-flipi"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Fyrri IRC-flipi"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Spjalla við gælunafn"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois gælunafn"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL-lykilorð"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ-lykilorð"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "Ekki er hægt að lesa networks.toml: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Ekki á rás: nefndu eina"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Notkun: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Þetta er staða netsins: gakktu í rás eða opnaðu einkaspjall til að spjalla"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ekkert vistað)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(ekkert umræðuefni)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Línur úr annálnum"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~R~ás (og lykill)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~ýtt gælunafn"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~S~kilaboð"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Aftengt"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Ekki tengt"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Spjallið er ekki tengt"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC-sending"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Ekki á rásinni"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Spjall við {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Merking bíður"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "fjarverandi"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Spjallinu er lokið"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~S~krá sem {nick} fær"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Yfirgefa {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "töf {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Endir rásalistans"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} til viðbótar fyrir neðan", "{n} til viðbótar fyrir neðan"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "meira fyrir neðan"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Lykilorð eru geymd í lyklakippu skjáborðsins"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Engin lyklakippa: beðið er um lykilorð í hvert sinn"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Nafnið er tómt"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Það er þegar til net með þessu nafni"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Enginn þjónn er tilgreindur"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Ekkert vistað enn: Bæta við... setur eitt upp"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "enginn þjónn"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "engin rás"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Nýtt net"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "sjálfgefna gælunafnið"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} er farinn"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} hætti"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Þú heitir nú {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} heitir nú {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} breytti umræðuefninu í: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} setur ham {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} býður þér á {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} bað um CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Farinn"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Enginn þjónn er tilgreindur fyrir {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Tengist {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Tengist aftur eftir {seconds} s"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Þjónninn lokaði tengingunni"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL-innskráning mistókst: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Þú ert kominn á {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) er kominn"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} er kominn"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Þú hefur yfirgefið {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} sparkaði þér út ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} sparkaði {target} út ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command}-svar frá {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Ekki tókst að tengjast {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Tengingin rofnaði: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} sent til {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Ekkert svar frá þjóninum í {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Umræðuefni: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Hamir: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} er fjarverandi: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Ekki er hægt að senda línuskil"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC-biðlari"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} af {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "bíður"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "tengist"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "lokið"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "mistókst"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "hætt við"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "stærð ekki gefin upp"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Tek á móti {file} frá {nick} í {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Bauð {nick} {file} ({size})"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Bauð {nick} DCC-spjall"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} sendi DCC sem þessi biðlari þekkir ekki: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Hafnaði {file} frá {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Hafnað: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Bað {nick} að halda áfram með {file} frá {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Tók á móti {file} frá {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Sendi {file} til {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC við {nick} mistókst: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} býður {file} ({size}). Taka við?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Engin mappa til að taka á móti í: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} býður DCC-spjall. Taka við?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC-spjall við {nick} mistókst: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Ekki hægt að senda {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del hættir við flutninginn undir bendlinum"

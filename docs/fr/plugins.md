@@ -39,6 +39,7 @@ figure sous *Plugins* à la fin du sommaire de l'aide.
 | `preview` | *Éditeur > Options > Aperçu divisé*: Afficher un texte Markdown ou HTML mis en forme à côté de lui-même |
 | `lsp` | *Éditeur > Commandes du serveur de langage*: Ouvrir le texte sur le serveur de langage que lsp.ini lui attribue |
 | `api` | *Utilitaires > Plugins > Client API* : des requêtes HTTP envoyées et conservées à la manière de Bruno, avec environnements et historique ; import de Postman, OpenAPI et cURL |
+| `irc` | *Utilitaires > Plugins > Client IRC* : IRC à la manière de mIRC, un onglet par canal et par discussion privée, avec journaux et transferts de fichiers DCC |
 | `projects` | *Fichier > Projets* : l'arborescence d'un dossier à côté de l'éditeur, ses fichiers dans des onglets |
 | `processes`, `services` | La liste des processus et le moniteur système ; les services du système |
 | `git`, `vcs` | Le journal, les commits et les branches de git ; les lettres d'état pour git, Mercurial, Subversion et Jujutsu |

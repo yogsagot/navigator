@@ -33,7 +33,7 @@ under the tabs is the channel's topic, or the server and its lag in the status.
 | `Alt+1`...`Alt+9` | The tab of that number |
 | `Ctrl+W` | Close the tab: a channel is left, a query forgotten; on the status, the window is closed |
 
-Each tab keeps what was half typed in it. The window's *IRC* menu has *Join...*, *Query...*, *Nick...*, *Away*,
+Each tab keeps what was half typed in it. The window's *IRC* menu has *Join...*, *Open query...*, *Nick...*, *Away*,
 *Channel list*, the tabs, *Query nick* and *Whois nick* for the nick under the list's cursor, *Reconnect*,
 *Disconnect* and *Close*; `Enter` on a nick in the list opens a query with them. Closing a connected window asks
 first, then leaves the network with the quit message.

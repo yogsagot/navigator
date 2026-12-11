@@ -39,6 +39,7 @@ Navigators upphovspersoner skriver också dessa tillägg, men de ingår inte i N
 | `preview` | *Editor > Alternativ > Förhandsvisning bredvid*: Visa en Markdown- eller HTML-text renderad bredvid sig själv |
 | `lsp` | *Editor > Språkserver*: Öppna texten i den språkserver som lsp.ini anger för den |
 | `api` | *Verktyg > Insticksprogram > API-klient*: HTTP-begäranden som skickas och sparas så som Bruno sparar dem, med miljöer och historik; import från Postman, OpenAPI och cURL |
+| `irc` | *Verktyg > Insticksprogram > IRC-klient*: IRC som mIRC talar det, en flik för varje kanal och privat samtal, med loggar och filöverföringar via DCC |
 | `projects` | *Fil > Projekt*: en mapps träd bredvid redigeraren, dess filer i flikar |
 | `processes`, `services` | Processlistan och systemövervakaren; systemets tjänster |
 | `git`, `vcs` | gits logg, incheckningar och grenar; statusbokstäver för git, Mercurial, Subversion och Jujutsu |

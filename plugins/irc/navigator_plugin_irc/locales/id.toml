@@ -1,0 +1,350 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Sambungkan ke IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~J~aringan"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Atau server yang tidak disimpan:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "N~i~ck"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Masuk kanal, mengobrol dengan nick, dan sambungan jaringan"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~M~asuk kanal..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Buka obrolan p~r~ibadi..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~N~ick..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "Per~g~i"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~D~aftar kanal"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Tutup t~a~b"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Tab ~b~erikutnya"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Tab ~s~ebelumnya"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~O~brolan pribadi"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois nick"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Sambung ~u~lang"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~P~utuskan"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Jaringan"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "~N~ama jaringan"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~erver"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Nick ~c~adangan"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Nama pen~g~guna"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Nama ~a~sli"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "Ak~u~n"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Se~r~tifikat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Kata sandi ser~v~er"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "~K~ata sandi SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Ka~t~a sandi NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Masuk ~o~tomatis"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~P~erintah"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "I~d~entifikasi ke NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Sambungkan saat ~m~ulai"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Jaringan IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~J~aringan"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "T~a~mbah..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~E~dit..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~H~apus"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~N~ick"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Pesan ~k~eluar"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Kata ~s~orotan"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "Format ~w~aktu"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Baris ~d~isimpan"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Tampilkan warna ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~B~unyi saat disorot"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "N~o~tifikasi saat disorot"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~L~og tiap tab"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Sambungkan saat m~u~lai"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Direktori undu~h~an"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "~P~ort DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "Alamat D~C~C"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Transfer DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Kirim lewat IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Sambungkan ke jaringan IRC dulu"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Kirim lewat IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~N~ick penerima {file}"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Klien I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Kirim lewat IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~S~ambungkan..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Jaringan yang disimpan, atau server yang diketik, untuk disambungkan"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~J~aringan..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Jaringan yang disimpan: server, nick, kata sandi, kanal"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~T~ransfer"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Berkas DCC yang diterima dan dikirim"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Masuk kanal"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Buka obrolan pribadi"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Ganti nick"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Tutup tab IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Pergi"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Sambung ulang"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Putuskan"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Daftar kanal"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Tab IRC berikutnya"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Tab IRC sebelumnya"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Obrolan pribadi"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois nick"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Kata sandi ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Kata sandi ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml tidak dapat dibaca: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Tidak di kanal: sebutkan satu"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Pakai: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Ini status jaringan: masuk kanal atau buka obrolan pribadi untuk mengobrol"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(tidak ada yang disimpan)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(tanpa topik)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Baris dari log"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anal (dan kunci)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~N~ick baru"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~P~esan"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Terputus"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Tidak tersambung"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Obrolan tidak tersambung"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Kirim DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Tidak di kanal"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Mengobrol dengan {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Ada sorotan menunggu"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "pergi"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Obrolan telah berakhir"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~B~erkas untuk dikirim ke {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Tinggalkan {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "jeda {seconds} d"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Akhir daftar kanal"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["{n} lagi di bawah"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "masih ada di bawah"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Kata sandi disimpan di keyring desktop"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Tidak ada keyring: kata sandi ditanyakan setiap kali"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Nama kosong"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Sudah ada jaringan dengan nama itu"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Belum ada server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Belum ada yang disimpan: Tambah... membuatnya"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "tanpa server"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "tanpa kanal"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Jaringan baru"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "nick bawaan"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} telah keluar kanal"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} telah keluar"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Anda sekarang dikenal sebagai {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} sekarang dikenal sebagai {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} mengubah topik menjadi: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} menetapkan mode {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} mengundang Anda ke {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} meminta CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Pergi"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Belum ada server untuk {network}"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Menyambung ke {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Menyambung lagi dalam {seconds} d"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Server menutup sambungan"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Login SASL gagal: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Anda masuk ke {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) telah masuk"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} telah masuk"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Anda keluar dari {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "Anda ditendang oleh {nick} ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{target} ditendang oleh {nick} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Balasan CTCP {command} dari {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Tidak dapat menyambung ke {server}: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Sambungan terputus: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} dikirim ke {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Tidak ada jawaban dari server selama {seconds} d"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Topik: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Mode: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} sedang pergi: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Pemisah baris tidak dapat dikirim"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Klien IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} dari {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "menunggu"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "menyambung"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "selesai"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "gagal"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "dibatalkan"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "ukuran tidak disebut"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Menerima {file} dari {nick} ke {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) ditawarkan ke {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Obrolan DCC ditawarkan ke {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} mengirim DCC yang tidak dikenal klien ini: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} dari {nick} ditolak"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Ditolak: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} diminta melanjutkan {file} dari {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} diterima dari {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} dikirim ke {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC dengan {nick} gagal: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} menawarkan {file} ({size}). Terima?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Tidak ada folder untuk menerima: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} menawarkan obrolan DCC. Terima?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Obrolan DCC dengan {nick} gagal: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "Tidak dapat mengirim {file}: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del membatalkan transfer di bawah kursor"

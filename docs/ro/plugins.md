@@ -40,6 +40,7 @@ sfârșitul cuprinsului Ajutorului.
 | `preview` | *Editare > Opțiuni > Previzualizare alăturată*: Afișarea unui text Markdown sau HTML randat alături de el |
 | `lsp` | *Editare > Server de limbaj*: Deschide textul pe serverul de limbaj pe care lsp.ini îl numește pentru el |
 | `api` | *Utilitare > Pluginuri > Client API*: Cereri HTTP trimise și păstrate cum le păstrează Bruno, cu medii și istoric; Postman, OpenAPI și cURL importate |
+| `irc` | *Utilitare > Pluginuri > Client IRC*: IRC vorbit cum îl vorbește mIRC, o filă pentru fiecare canal și discuție privată, cu jurnale și transferuri de fișiere DCC |
 | `projects` | *Fișier > Proiecte*: arborele unui dosar lângă editor, fișierele sale în file |
 | `processes`, `services` | Lista de procese și monitorul de sistem; serviciile sistemului |
 | `git`, `vcs` | Istoricul, commit-urile și ramurile git; litere de stare pentru git, Mercurial, Subversion și Jujutsu |

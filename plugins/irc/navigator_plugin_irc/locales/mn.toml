@@ -1,0 +1,350 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "IRC-д холбогдох"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~С~үлжээ"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Эсвэл хадгалаагүй сервер:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "Се~р~вер"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~Х~оч"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Сувагт нэгдэх, хочтой ярих, сүлжээний холболт"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~Н~эгдэх..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Хуви~й~н яриа нээх..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "Х~о~ч..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~Э~згүй"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Сув~г~ийн жагсаалт"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Ху~у~дас хаах"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~Д~араагийн хуудас"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "~Ө~мнөх хуудас"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "Хочтой ~я~рих"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "Хочийн ~W~hois"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Да~х~ин холбогдох"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~С~алгах"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Сүлжээ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Сүлжээний ~н~эр"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~С~ерверүүд"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Нөөц х~о~ч"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Хэ~р~эглэгчийн нэр"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~Ж~инхэнэ нэр"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~Б~үртгэл"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "~Г~эрчилгээ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Серверийн нууц ~ү~г"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL н~у~уц үг"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickSer~v~ нууц үг"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Авто~м~атаар нэгдэх"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~Т~ушаалууд"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "NickServ-д т~а~ниулах"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "~Э~хлэхэд холбогдох"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC сүлжээнүүд"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~С~үлжээнүүд"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~Н~эмэх..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~З~асах..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~Х~асах"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~Х~оч"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~Г~арах мессеж"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~Т~одруулах үгс"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~Ц~агийн хэлбэр"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Хадгалах ~м~өр"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC ~ө~нгө харуулах"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "Тодруулгад хо~н~х"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Тодруулгад мэ~д~эгдэх"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "Хуудас бүрийн ~л~ог"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "~Э~хлэхэд холбогдох"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Т~а~тах хавтас"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~п~ортууд"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC ха~я~г"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC дамжуулалт"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "IRC DCC-ээр ~и~лгээх..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Эхлээд IRC сүлжээнд холбогдоно уу"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "IRC DCC-ээр илгээх -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "{file}-г илгээх ~х~оч"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC ~к~лиент"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "IRC DCC-ээр илгээх"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "Хо~л~богдох..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Хадгалсан сүлжээ эсвэл бичсэн серверт холбогдох"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~С~үлжээнүүд..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Хадгалсан сүлжээнүүд: сервер, хоч, нууц үг, суваг"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~Д~амжуулалт"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC-ээр хүлээн авсан ба илгээсэн файлууд"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Сувагт нэгдэх"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Хувийн яриа нээх"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Хоч солих"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC хуудас хаах"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Эзгүй"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Дахин холбогдох"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Салгах"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Сувгийн жагсаалт"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Дараагийн IRC хуудас"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Өмнөх IRC хуудас"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Хочтой ярих"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Хочийн Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL нууц үг"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ нууц үг"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml уншиж чадсангүй: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Сувагт байхгүй: сувгаа нэрлэнэ үү"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Хэрэглээ: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Энэ бол сүлжээний төлөв: ярихын тулд сувагт нэгдэх эсвэл хувийн яриа нээнэ үү"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(хадгалсан зүйл алга)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(сэдэв алга)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Логийн мөрүүд"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~С~уваг (ба түлхүүр)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~Ш~инэ хоч"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~М~эссеж"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Салсан"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Холбогдоогүй"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Чат холбогдоогүй байна"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC илгээлт"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Сувагт байхгүй"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "{nick}-тэй ярьж байна"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Тодруулга хүлээж байна"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "эзгүй"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Чат дууссан"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "{nick}-д илгээх ~ф~айл"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network}-с гарах уу?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "саатал {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Сувгийн жагсаалтын төгсгөл"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["доор дахиад {n}", "доор дахиад {n}"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "доор дахиад бий"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Нууц үгс ажлын талбарын түлхүүрийн санд хадгалагдана"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Түлхүүрийн сан алга: нууц үгийг тухай бүр асууна"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Нэр хоосон байна"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Ийм нэртэй сүлжээ аль хэдийн байна"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Сервер заагаагүй байна"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Одоогоор хадгалсан зүйл алга: Нэмэх... шинийг үүсгэнэ"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "сервер алга"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "суваг алга"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Шинэ сүлжээ"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "үндсэн хоч"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} гарлаа"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} холбоогоо таслав"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Та одоо {nick} боллоо"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} одоо {new} боллоо"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} сэдвийг өөрчлөв: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} горим {modes} тогтоов"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} таныг {channel}-д урьж байна"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} CTCP {command} хүсэв"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Явлаа"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network}-д сервер заагаагүй байна"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "{server}-т холбогдож байна..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "{seconds} s-ийн дараа дахин холбогдоно"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Сервер холболтыг хаалаа"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL нэвтрэлт амжилтгүй: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Та {channel}-д нэгдлээ"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) нэгдлээ"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} нэгдлээ"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Та {channel}-с гарлаа"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} таныг хөөлөө ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} {target}-г хөөлөө ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "{nick}-с CTCP {command} хариу: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "{server}-т холбогдож чадсангүй: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Холболт тасарлаа: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} {nick}-д илгээгдлээ"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Серверээс {seconds} s хариу алга"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Сэдэв: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Горим: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} эзгүй байна: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Мөр шилжилт илгээх боломжгүй"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC клиент"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{total}-с {done}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "хүлээж байна"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "холбогдож байна"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "дууссан"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "амжилтгүй"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "цуцалсан"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "хэмжээ заагаагүй"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{nick}-с {file}-г {path}-д хүлээн авч байна"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size})-г {nick}-д санал болгов"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "{nick}-д DCC чат санал болгов"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} энэ клиентийн мэдэхгүй DCC илгээв: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{nick}-с ирсэн {file}-г татгалзав"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Татгалзав: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick}-с {file}-г {size}-с үргэлжлүүлэхийг хүсэв"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{nick}-с {file} хүлээн авав: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file}-г {nick}-д илгээв"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "{nick}-тэй DCC амжилтгүй: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} {file} ({size}) санал болгож байна. Хүлээн авах уу?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Хүлээн авах хавтас алга: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} DCC чат санал болгож байна. Хүлээн авах уу?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "{nick}-тэй DCC чат амжилтгүй: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file}-г илгээж чадсангүй: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del курсорын доорх дамжуулалтыг цуцална"

@@ -1,0 +1,350 @@
+[meta]
+name = "Тоҷикӣ"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Пайваст ба IRC"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~Ш~абака"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Ё сервере, ки нигоҳ дошта нашудааст:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~С~ервер"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~Л~ақаб"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Ҳамроҳ шудан ба каналҳо, сӯҳбат бо лақабҳо ва пайвасти шабака"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~Ҳ~амроҳ шудан..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Сӯҳбати ~х~усусӣ..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~Л~ақаб..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~Ғ~оиб"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "Рӯйхати ~к~аналҳо"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Пӯшидани ~в~арақа"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "Варақаи ~н~авбатӣ"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Варақаи ~қ~облӣ"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~С~ӯҳбат бо лақаб"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois-и лақаб"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "~А~з нав пайваст"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "~Ҷ~удо кардан"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Шабака"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Н~о~ми шабака"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~С~ерверҳо"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "Лақабҳои ~и~хтиёрӣ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "Номи ~к~орбар"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "Номи ~в~оқеӣ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "~Ҳ~исоб"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Се~р~тификат"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "~П~ароли сервер"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "П~а~роли SASL"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Пароли NickSer~v~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Ҳамроҳшавии ~х~удкор"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "~Ф~армонҳо"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "~Ш~иносоӣ дар NickServ"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Пайваст ҳангоми о~ғ~оз"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "Шабакаҳои IRC"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~Ш~абакаҳо"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "И~л~ова..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~Т~аҳрир..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~Н~ест кардан"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~Л~ақаб"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "Паёми ~б~аромад"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "Калимаҳои ~т~аъкид"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~Ш~акли вақт"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "~С~атрҳои нигоҳдошта"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Рангҳои ~m~IRC"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~З~анг ҳангоми таъкид"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "~Э~ълон ҳангоми таъкид"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "~Ж~урнали ҳар варақа"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Пайваст ҳангоми ~о~ғоз"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "~Ҷ~узвдони боргирӣ"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "~П~ортҳои DCC"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "Суроғаи ~D~CC"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "Интиқолҳои DCC"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Фиристодан бо IRC ~D~CC..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Аввал ба шабакаи IRC пайваст шавед"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Фиристодан бо IRC DCC -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~Л~ақабе, ки {file} ба он фиристода шавад"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "Мизоҷи I~R~C"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Фиристодан бо IRC DCC"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~П~айваст..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Шабакаи нигоҳдошта ё сервери воридшуда барои пайваст"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~Ш~абакаҳо..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Шабакаҳои нигоҳдошта: серверҳо, лақабҳо, паролҳо, каналҳо"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "~И~нтиқолҳо"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "Файлҳои бо DCC гирифташуда ва фиристодашуда"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Ҳамроҳ шудан ба канал"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Кушодани сӯҳбати хусусӣ"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Иваз кардани лақаб"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Пӯшидани варақаи IRC"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Ғоиб"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Аз нав пайваст"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Ҷудо кардан"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Рӯйхати каналҳо"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Варақаи навбатии IRC"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Варақаи қаблии IRC"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Сӯҳбат бо лақаб"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois-и лақаб"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "Пароли ~S~ASL"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "Пароли ~N~ickServ"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml хонда намешавад: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Дар канал нестед: яке номбар кунед"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Истифода: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "Ин ҳолати шабака аст: барои сӯҳбат ба канал ҳамроҳ шавед ё сӯҳбати хусусӣ кушоед"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(ҳеҷ чиз нигоҳ дошта нашудааст)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(мавзӯъ нест)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Сатрҳо аз журнал"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~К~анал (ва калид)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "Лақаби ~н~ав"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~П~аём"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Ҷудо шуд"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Пайваст нест"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Чат пайваст нест"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "Фиристодани DCC"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Дар канал нестед"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Сӯҳбат бо {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Таъкиде интизор аст"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "ғоиб"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Чат анҷом ёфт"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~Ф~айл барои фиристодан ба {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network}-ро тарк кунед?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "таъхир {seconds} с"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Охири рӯйхати каналҳо"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["боз {n} дар поён", "боз {n} дар поён"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "боз дар поён"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Паролҳо дар калидсози мизи корӣ нигоҳ дошта мешаванд"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Калидсоз нест: паролҳо ҳар дафъа пурсида мешаванд"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Ном холӣ аст"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Шабака бо ин ном аллакай ҳаст"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Ягон сервер муайян нашудааст"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Ҳоло ҳеҷ чиз нигоҳ дошта нашудааст: Илова... якеро месозад"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "сервер нест"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "канал нест"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Шабакаи нав"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "лақаби пешфарз"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} рафт"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} баромад"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Акнун лақаби шумо {nick} аст"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} акнун {new} аст"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} мавзӯъро иваз кард: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} реҷаи {modes}-ро муқаррар мекунад"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} шуморо ба {channel} даъват мекунад"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} CTCP {command} пурсид"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Меравам"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Барои {network} сервер муайян нашудааст"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Пайваст ба {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Пайвасти дубора пас аз {seconds} с"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Сервер пайвастро пӯшид"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "Вуруди SASL ноком шуд: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Шумо ба {channel} ҳамроҳ шудед"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) ҳамроҳ шуд"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} ҳамроҳ шуд"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Шумо {channel}-ро тарк кардед"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} шуморо берун кард ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} {target}-ро берун кард ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "Ҷавоби CTCP {command} аз {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Ба {server} пайваст нашуд: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Пайваст гум шуд: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} ба {nick} фиристода шуд"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Сервер {seconds} с боз ҷавоб намедиҳад"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Мавзӯъ: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Реҷаҳо: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} ғоиб аст: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Гузариши сатрро фиристодан мумкин нест"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "Мизоҷи IRC"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} аз {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "интизорӣ"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "пайваст шуда истодааст"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "тайёр"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "ноком шуд"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "бекор шуд"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "андоза нагуфта шуд"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Гирифтани {file} аз {nick} ба {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{file} ({size}) ба {nick} пешниҳод шуд"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Чати DCC ба {nick} пешниҳод шуд"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} DCC-е фиристод, ки ин мизоҷ намедонад: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{file} аз {nick} рад шуд"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Рад шуд: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Аз {nick} хоҳиш шуд, ки {file}-ро аз {size} идома диҳад"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{file} аз {nick} гирифта шуд: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} ба {nick} фиристода шуд"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC бо {nick} ноком шуд: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} {file} ({size}) пешниҳод мекунад. Қабул кунед?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Ҷузвдон барои гирифтан нест: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} чати DCC пешниҳод мекунад. Қабул кунед?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "Чати DCC бо {nick} ноком шуд: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} фиристода намешавад: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del интиқоли зери курсорро бекор мекунад"

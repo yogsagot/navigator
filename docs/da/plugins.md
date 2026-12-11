@@ -38,6 +38,7 @@ Navigators forfattere skriver også disse udvidelser, men de er ikke en del af N
 | `preview` | *Editor > Indstillinger > Delt forhåndsvisning*: Vis en Markdown- eller HTML-tekst gengivet ved siden af sig selv |
 | `lsp` | *Editor > Sprogserver*: Åbn teksten på den sprogserver, lsp.ini nævner for den |
 | `api` | *Værktøjer > Plugins > API-klient*: HTTP-anmodninger sendt og gemt, sådan som Bruno gemmer dem, med miljøer og historik; import fra Postman, OpenAPI og cURL |
+| `irc` | *Værktøjer > Plugins > IRC-klient*: IRC, som mIRC taler det, en fane til hver kanal og privat samtale, med logge og filoverførsler via DCC |
 | `projects` | *Fil > Projekter*: en mappes træ ved siden af editoren, dens filer i faneblade |
 | `processes`, `services` | Proceslisten og systemovervågningen; systemets tjenester |
 | `git`, `vcs` | gits log, commits og grene; statusbogstaver for git, Mercurial, Subversion og Jujutsu |

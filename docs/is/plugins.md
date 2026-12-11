@@ -41,6 +41,7 @@ Höfundar Navigator skrifa líka þessar viðbætur, en þær eru ekki hluti af 
 | `preview` | *Ritill > Valkostir > Skipt forskoðun*: Sýna Markdown- eða HTML-texta unninn við hlið sér |
 | `lsp` | *Ritill > Tungumálaþjónn*: Opna textann á tungumálaþjóninum sem lsp.ini tilgreinir fyrir hann |
 | `api` | *Tól > Viðbætur > API-biðlari*: HTTP-beiðnir sendar og geymdar eins og Bruno geymir þær, með umhverfum og ferli; innflutningur úr Postman, OpenAPI og cURL |
+| `irc` | *Tól > Viðbætur > IRC-biðlari*: IRC eins og mIRC talar það, flipi fyrir hverja rás og hvert einkaspjall, með annálum og skráaflutningi um DCC |
 | `projects` | *Skrá > Verkefni*: tré möppu við hlið ritilsins, skrár hennar í flipum |
 | `processes`, `services` | Ferlalistanum og kerfisvaktinni; þjónustum kerfisins |
 | `git`, `vcs` | Annál, innfærslum og greinum git; stöðustöfum fyrir git, Mercurial, Subversion og Jujutsu |

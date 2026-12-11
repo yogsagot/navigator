@@ -39,6 +39,7 @@ mundarijasining oxirida *Plaginlar* ostida koʻrsatiladi.
 | `preview` | *Muharrir > Parametrlar > Yonma-yon oldindan koʻrish*: Markdown yoki HTML matnini yonida ishlangan holda koʻrsatish |
 | `lsp` | *Muharrir > Til serveri*: Matnni lsp.ini u uchun ko'rsatgan til serverida ochish |
 | `api` | *Yordamchi dasturlar > Plaginlar > API mijozi*: Bruno kabi yuboriladigan va saqlanadigan HTTP soʻrovlari, muhitlar va tarix bilan; Postman, OpenAPI va cURL importi |
+| `irc` | *Yordamchi dasturlar > Plaginlar > IRC mijoz*: mIRC kabi IRC, har bir kanal va shaxsiy suhbat uchun varaq, jurnallar va DCC fayl uzatmalari bilan |
 | `projects` | *Fayl > Loyihalar*: muharrir yonida jild daraxti, uning fayllari varaqlarda |
 | `processes`, `services` | Jarayonlar roʻyxati va tizim monitori; tizim xizmatlari |
 | `git`, `vcs` | git jurnali, commitlari va tarmoqlari; git, Mercurial, Subversion va Jujutsu uchun holat harflari |

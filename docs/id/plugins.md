@@ -40,6 +40,7 @@ pasang dari [katalog](#katalog) atau dengan `nav plugin install ID`. Setelah ter
 | `preview` | *Editor > Opsi > Pratinjau terpisah*: Tampilkan teks Markdown atau HTML dengan render di sampingnya |
 | `lsp` | *Editor > Server bahasa*: Buka teks di server bahasa yang disebut lsp.ini untuknya |
 | `api` | *Utilitas > Plugin > Klien API*: permintaan HTTP dikirim dan disimpan seperti Bruno menyimpannya, dengan lingkungan dan riwayat; impor dari Postman, OpenAPI, dan cURL |
+| `irc` | *Utilitas > Plugin > Klien IRC*: IRC seperti mIRC memakainya, satu tab untuk setiap kanal dan obrolan pribadi, dengan log dan transfer berkas DCC |
 | `projects` | *Berkas > Proyek*: pohon sebuah folder di samping editor, berkas-berkasnya dalam tab |
 | `processes`, `services` | Daftar proses dan monitor sistem; layanan-layanan sistem |
 | `git`, `vcs` | Log, commit, dan branch git; huruf status untuk git, Mercurial, Subversion, dan Jujutsu |

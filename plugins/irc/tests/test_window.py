@@ -108,7 +108,7 @@ def test_connect_from_the_menu_with_a_server_typed_in(tmp_path):
     from navigator_plugin_irc.connect_dialog import ConnectDialog
 
     async def body(app, server):
-        await through_menu(app, "Plu~g~ins", "~I~RC client", "~C~onnect...")
+        await through_menu(app, "Plu~g~ins", "I~R~C client", "~C~onnect...")
         await until(lambda: isinstance(app.modal, ConnectDialog))
         app.modal.server.value = f"127.0.0.1:{server.port}"
         app.modal.nick.value = "tester"
@@ -293,7 +293,7 @@ def test_the_networks_box_writes_the_file_and_the_keyring(tmp_path, keyring):
         from navigator_plugin_irc import networks
         from navigator_plugin_irc.settings import data_folder
 
-        await through_menu(app, "Plu~g~ins", "~I~RC client", "~N~etworks...")
+        await through_menu(app, "Plu~g~ins", "I~R~C client", "~N~etworks...")
         await until(lambda: isinstance(app.modal, NetworksDialog))
         await click(app, app.modal.add_button)
         await until(lambda: isinstance(app.modal, NetworkDialog))

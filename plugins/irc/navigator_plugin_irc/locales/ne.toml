@@ -1,0 +1,350 @@
+[meta]
+name = "नेपाली"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "IRC मा जोड्नुहोस्"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "नेटवर्क(~N~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "वा नराखिएको सर्भर:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "सर्भर(~S~)"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "निक(~I~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "~I~RC"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "च्यानलमा सामेल हुनुहोस्, निकहरूसँग कुरा गर्नुहोस्, र नेटवर्कको जडान"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "सामेल(~J~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "निजी कुराकानी खोल्नुहोस्(~Q~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "निक(~N~)..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "टाढा(~A~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "च्यानल सूची(~H~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "ट्याब बन्द(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "अर्को ट्याब(~X~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "अघिल्लो ट्याब(~P~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "निकसँग कुरा(~U~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "निकको Whois(~W~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "फेरि जोड्नुहोस्(~R~)"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "विच्छेद(~I~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "नेटवर्क"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "नेटवर्कको नाम(~N~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "सर्भरहरू(~S~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "वैकल्पिक निक(~A~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "प्रयोगकर्ता नाम(~U~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "वास्तविक नाम(~R~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "खाता(~O~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "प्रमाणपत्र(~C~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "सर्भर पासवर्ड(~P~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "SASL पासवर्ड(~W~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "NickServ पासवर्ड(~V~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "स्वतः सामेल(~J~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "आदेशहरू(~M~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "NickServ मा परिचय(~D~)"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "सुरुमा जोड्ने(~T~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC नेटवर्कहरू"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "नेटवर्कहरू(~N~)"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "थप्नुहोस्(~A~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "सम्पादन(~E~)..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "हटाउनुहोस्(~R~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "निक(~N~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "बाहिरिने सन्देश(~Q~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "हाइलाइट शब्द(~H~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "समयको ढाँचा(~T~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "राखिने लाइन(~K~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "mIRC रङ देखाउने(~C~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "हाइलाइटमा घण्टी(~B~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "हाइलाइटमा सूचना(~O~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "हरेक ट्याबको लग(~L~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "सुरुमा जोड्ने(~S~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "डाउनलोड फोल्डर(~D~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC पोर्ट(~P~)"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC ठेगाना(~A~)"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC स्थानान्तरण"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "IRC DCC बाट पठाउनुहोस्(~D~)..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "पहिले कुनै IRC नेटवर्कमा जोड्नुहोस्"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "IRC DCC बाट पठाउनुहोस् -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "{file} पठाउने निक(~N~)"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "IRC क्लाइन्ट(~R~)"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "IRC DCC बाट पठाउनुहोस्"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "जोड्नुहोस्(~C~)..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "राखिएको नेटवर्क वा टाइप गरिएको सर्भरमा जोड्नुहोस्"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "नेटवर्कहरू(~N~)..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "राखिएका नेटवर्क: सर्भर, निक, पासवर्ड, च्यानल"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "स्थानान्तरण(~T~)"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC बाट प्राप्त र पठाइएका फाइलहरू"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "च्यानलमा सामेल"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "निजी कुराकानी खोल्नुहोस्"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "निक बदल्नुहोस्"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "IRC ट्याब बन्द"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "टाढा"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "फेरि जोड्नुहोस्"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "विच्छेद"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "च्यानल सूची"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "अर्को IRC ट्याब"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "अघिल्लो IRC ट्याब"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "निकसँग कुरा"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "निकको Whois"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "SASL पासवर्ड(~S~)"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "NickServ पासवर्ड(~N~)"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml पढ्न सकिँदैन: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "कुनै च्यानलमा छैन: एउटा नाम दिनुहोस्"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "प्रयोग: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "यो नेटवर्कको स्थिति हो: कुरा गर्न च्यानलमा सामेल हुनुहोस् वा निजी कुराकानी खोल्नुहोस्"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(केही राखिएको छैन)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(विषय छैन)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "लगका लाइनहरू"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "च्यानल (र कुञ्जी)(~C~)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "नयाँ निक(~N~)"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "सन्देश(~M~)"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "विच्छेद भयो"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "जोडिएको छैन"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "च्याट जोडिएको छैन"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC पठाइ"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "च्यानलमा छैन"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "{nick} सँग कुराकानी"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "एउटा हाइलाइट पर्खिरहेको छ"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "टाढा"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "च्याट सकियो"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "{nick} लाई पठाउने फाइल(~F~)"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "{network} छोड्ने?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "ढिलाइ {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "च्यानल सूचीको अन्त्य"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["तल थप {n}", "तल थप {n}"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "तल थप"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "पासवर्डहरू डेस्कटपको किरिङमा राखिन्छन्"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "किरिङ छैन: पासवर्ड हरेक पटक सोधिन्छ"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "नाम खाली छ"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "त्यो नामको नेटवर्क पहिल्यै छ"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "कुनै सर्भर तोकिएको छैन"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "अहिलेसम्म केही राखिएको छैन: थप्नुहोस्... ले एउटा बनाउँछ"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "सर्भर छैन"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "च्यानल छैन"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "नयाँ नेटवर्क"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "पूर्वनिर्धारित निक"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} गए"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} बाहिरिए"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "तपाईं अब {nick} हुनुहुन्छ"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} अब {new} हो"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} ले विषय बदले: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} ले मोड {modes} राखे"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} ले तपाईंलाई {channel} मा बोलाउँछन्"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} ले CTCP {command} मागे"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "जाँदैछु"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "{network} का लागि कुनै सर्भर तोकिएको छैन"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "{server} मा जोडिँदै..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "{seconds} s मा फेरि जोडिँदै"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "सर्भरले जडान बन्द गर्‍यो"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL लगइन असफल: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "तपाईं {channel} मा सामेल हुनुभयो"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) सामेल भए"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} सामेल भए"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "तपाईंले {channel} छोड्नुभयो"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} ले तपाईंलाई निकाले ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} ले {target} लाई निकाले ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "{nick} बाट CTCP {command} जवाफ: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "{server} मा जोड्न सकिएन: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "जडान टुट्यो: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} {nick} लाई पठाइयो"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "{seconds} s देखि सर्भरबाट जवाफ छैन"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "विषय: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "मोड: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} टाढा छन्: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "लाइन ब्रेक पठाउन सकिँदैन"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC क्लाइन्ट"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{total} मध्ये {done}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "पर्खँदै"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "जोडिँदै"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "सकियो"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "असफल"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "रद्द"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "आकार भनिएको छैन"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "{nick} बाट {file} {path} मा प्राप्त हुँदै"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "{nick} लाई {file} ({size}) प्रस्ताव गरियो"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "{nick} लाई DCC च्याट प्रस्ताव गरियो"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} ले यो क्लाइन्टले नचिन्ने DCC पठाए: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "{nick} को {file} अस्वीकार गरियो"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "अस्वीकार: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "{nick} लाई {file} {size} बाट जारी राख्न भनियो"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "{nick} बाट {file} प्राप्त: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "{file} {nick} लाई पठाइयो"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "{nick} सँग DCC असफल: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} ले {file} ({size}) दिन्छन्। स्वीकार्ने?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "प्राप्त गर्ने फोल्डर छैन: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} ले DCC च्याट प्रस्ताव गर्छन्। स्वीकार्ने?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "{nick} सँग DCC च्याट असफल: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} पठाउन सकिँदैन: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del ले कर्सरमुनिको स्थानान्तरण रद्द गर्छ"

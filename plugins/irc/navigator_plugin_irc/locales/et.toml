@@ -1,0 +1,350 @@
+[meta]
+name = "Eesti"
+
+[strings]
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:11, navigator_plugin_irc/actions.py:13
+"Connect to IRC" = "Ühenda IRC-ga"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:21
+"~N~etwork" = "~V~õrk"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:30
+"Or a server not kept:" = "Või salvestamata server:"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:38
+"~S~erver" = "~S~erver"
+# navigator_plugin_irc/connect_dialog/connect_dialog.nml:48, navigator_plugin_irc/network_dialog/network_dialog.nml:40
+"N~i~ck" = "~H~üüdnimi"
+# navigator_plugin_irc/irc_window/irc_window.nml:21, navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135 ...
+"IRC" = "IRC"
+# navigator_plugin_irc/irc_window/irc_window.nml:101
+"~I~RC" = "I~R~C"
+# navigator_plugin_irc/irc_window/irc_window.nml:103
+"Join channels, talk to nicks, and the network's connection" = "Kanalitega liitumine, vestlus hüüdnimedega ja võrguühendus"
+# navigator_plugin_irc/irc_window/irc_window.nml:104
+"~J~oin..." = "~L~iitu..."
+# navigator_plugin_irc/irc_window/irc_window.nml:105
+"Open ~q~uery..." = "Ava ~p~rivaatvestlus..."
+# navigator_plugin_irc/irc_window/irc_window.nml:106
+"~N~ick..." = "~H~üüdnimi..."
+# navigator_plugin_irc/irc_window/irc_window.nml:107
+"~A~way" = "~E~emal"
+# navigator_plugin_irc/irc_window/irc_window.nml:108
+"C~h~annel list" = "~K~analite loend"
+# navigator_plugin_irc/irc_window/irc_window.nml:110
+"~C~lose tab" = "Sulge k~a~art"
+# navigator_plugin_irc/irc_window/irc_window.nml:111
+"Ne~x~t tab" = "~J~ärgmine kaart"
+# navigator_plugin_irc/irc_window/irc_window.nml:112
+"~P~revious tab" = "Eel~m~ine kaart"
+# navigator_plugin_irc/irc_window/irc_window.nml:114
+"Q~u~ery nick" = "~V~estle hüüdnimega"
+# navigator_plugin_irc/irc_window/irc_window.nml:115
+"~W~hois nick" = "~W~hois hüüdnimele"
+# navigator_plugin_irc/irc_window/irc_window.nml:117
+"~R~econnect" = "Ühenda ~u~uesti"
+# navigator_plugin_irc/irc_window/irc_window.nml:118
+"D~i~sconnect" = "Ka~t~kesta ühendus"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:12, navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"Network" = "Võrk"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:22
+"Network ~n~ame" = "Võrgu ~n~imi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:31
+"~S~ervers" = "~S~erverid"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:49
+"~A~lternate nicks" = "~V~aruhüüdnimed"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:58
+"~U~ser name" = "~K~asutajanimi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:67, navigator_plugin_irc/settings_page/settings_page.nml:31
+"~R~eal name" = "~T~egelik nimi"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:75
+"SAS~L~" = "SAS~L~"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:84
+"Acc~o~unt" = "K~o~nto"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:93
+"~C~ertificate" = "Se~r~tifikaat"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:102
+"Server ~p~assword" = "Serveri ~p~arool"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:111
+"SASL pass~w~ord" = "S~A~SL parool"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:120
+"NickSer~v~ password" = "Ni~c~kServ parool"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:129
+"Auto-~j~oin" = "Automaatl~i~itumine"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:138
+"Co~m~mands" = "Käs~u~d"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"I~d~entify to NickServ" = "Tuvasta ~e~nd NickServis"
+# navigator_plugin_irc/network_dialog/network_dialog.nml:147
+"Connect at s~t~art" = "Ühenda käivitu~m~isel"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:13, navigator_plugin_irc/actions.py:19, navigator_plugin_irc/clients.py:160
+"IRC networks" = "IRC-võrgud"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:22
+"~N~etworks" = "~V~õrgud"
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:34
+"~A~dd..." = "~L~isa..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:43
+"~E~dit..." = "~M~uuda..."
+# navigator_plugin_irc/networks_dialog/networks_dialog.nml:52
+"~R~emove" = "~E~emalda"
+# navigator_plugin_irc/settings_page/settings_page.nml:22, navigator_plugin_irc/irc_window/irc_window.py:461
+"~N~ick" = "~H~üüdnimi"
+# navigator_plugin_irc/settings_page/settings_page.nml:40
+"~Q~uit message" = "~L~ahkumissõnum"
+# navigator_plugin_irc/settings_page/settings_page.nml:49
+"~H~ighlight words" = "~E~siletõstusõnad"
+# navigator_plugin_irc/settings_page/settings_page.nml:58
+"~T~ime shown as" = "~A~ja vorming"
+# navigator_plugin_irc/settings_page/settings_page.nml:67
+"Lines ~k~ept" = "Hoitavad ~r~ead"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Show mIRC ~c~olours" = "Näita mIRC ~v~ärve"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~B~ell on a highlight" = "~K~õll esiletõstul"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"N~o~tify on a highlight" = "Teav~i~ta esiletõstul"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"~L~og each tab" = "L~o~gi iga kaart"
+# navigator_plugin_irc/settings_page/settings_page.nml:79
+"Connect at ~s~tart" = "Ühenda käivitu~m~isel"
+# navigator_plugin_irc/settings_page/settings_page.nml:87
+"~D~ownload directory" = "Allalaa~d~imiste kataloog"
+# navigator_plugin_irc/settings_page/settings_page.nml:96
+"DCC ~p~orts" = "DCC ~p~ordid"
+# navigator_plugin_irc/settings_page/settings_page.nml:105
+"DCC ~a~ddress" = "DCC aadre~s~s"
+# navigator_plugin_irc/transfers_window/transfers_window.nml:11, navigator_plugin_irc/actions.py:97
+"DCC transfers" = "DCC ülekanded"
+# navigator_plugin_irc/__init__.py:98
+"Send by IRC ~D~CC..." = "Saada IRC ~D~CC-ga..."
+# navigator_plugin_irc/__init__.py:77
+"Connect to an IRC network first" = "Ühenda esmalt IRC-võrguga"
+# navigator_plugin_irc/__init__.py:81
+"Send by IRC DCC -- {network}" = "Saada IRC DCC-ga -- {network}"
+# navigator_plugin_irc/__init__.py:82
+"~N~ick to send {file} to" = "~H~üüdnimi, kellele {file} saata"
+# navigator_plugin_irc/__init__.py:138
+"I~R~C client" = "I~R~C klient"
+# navigator_plugin_irc/__init__.py:77, navigator_plugin_irc/actions.py:104
+"Send by IRC DCC" = "Saada IRC DCC-ga"
+# navigator_plugin_irc/__init__.py:140
+"~C~onnect..." = "~Ü~henda..."
+# navigator_plugin_irc/__init__.py:140
+"A network kept, or a server typed in, connected to" = "Salvestatud võrk või sisestatud server, millega ühendada"
+# navigator_plugin_irc/__init__.py:141
+"~N~etworks..." = "~V~õrgud..."
+# navigator_plugin_irc/__init__.py:141
+"The networks kept: servers, nicks, passwords, channels" = "Salvestatud võrgud: serverid, hüüdnimed, paroolid, kanalid"
+# navigator_plugin_irc/__init__.py:142
+"~T~ransfers" = "Ü~l~ekanded"
+# navigator_plugin_irc/__init__.py:142
+"The DCC files received and sent" = "DCC-ga saadud ja saadetud failid"
+# navigator_plugin_irc/actions.py:25, navigator_plugin_irc/irc_window/irc_window.py:456
+"Join channel" = "Liitu kanaliga"
+# navigator_plugin_irc/actions.py:31, navigator_plugin_irc/irc_window/irc_window.py:461
+"Open query" = "Ava privaatvestlus"
+# navigator_plugin_irc/actions.py:37, navigator_plugin_irc/irc_window/irc_window.py:467
+"Change nick" = "Muuda hüüdnime"
+# navigator_plugin_irc/actions.py:43
+"Close IRC tab" = "Sulge IRC kaart"
+# navigator_plugin_irc/actions.py:49, navigator_plugin_irc/commands.py:300, navigator_plugin_irc/irc_window/irc_window.py:475 ...
+"Away" = "Eemal"
+# navigator_plugin_irc/actions.py:55
+"Reconnect" = "Ühenda uuesti"
+# navigator_plugin_irc/actions.py:61
+"Disconnect" = "Katkesta ühendus"
+# navigator_plugin_irc/actions.py:67
+"Channel list" = "Kanalite loend"
+# navigator_plugin_irc/actions.py:73
+"Next IRC tab" = "Järgmine IRC kaart"
+# navigator_plugin_irc/actions.py:79
+"Previous IRC tab" = "Eelmine IRC kaart"
+# navigator_plugin_irc/actions.py:85
+"Query nick" = "Vestle hüüdnimega"
+# navigator_plugin_irc/actions.py:91
+"Whois nick" = "Whois hüüdnimele"
+# navigator_plugin_irc/clients.py:47
+"~S~ASL password" = "~S~ASL parool"
+# navigator_plugin_irc/clients.py:47
+"~N~ickServ password" = "~N~ickServ parool"
+# navigator_plugin_irc/clients.py:112, navigator_plugin_irc/clients.py:135
+"networks.toml can not be read: {why}" = "networks.toml ei saa lugeda: {why}"
+# navigator_plugin_irc/commands.py:225
+"Not in a channel: name one" = "Pole kanalis: nimeta kanal"
+# navigator_plugin_irc/commands.py:202
+"Use: /{command} {arguments}" = "Kasutus: /{command} {arguments}"
+# navigator_plugin_irc/commands.py:220, navigator_plugin_irc/commands.py:229
+"This is the network's status: join a channel or open a query to talk" = "See on võrgu olek: vestlemiseks liitu kanaliga või ava privaatvestlus"
+# navigator_plugin_irc/connect_dialog/connect_dialog.py:20
+"(none kept)" = "(midagi pole salvestatud)"
+# navigator_plugin_irc/irc_window/irc_window.py:199
+"IRC: {network} ({nick})" = "IRC: {network} ({nick})"
+# navigator_plugin_irc/irc_window/irc_window.py:207
+"(no topic)" = "(teema puudub)"
+# navigator_plugin_irc/irc_window/irc_window.py:352
+"Lines from the log" = "Read logist"
+# navigator_plugin_irc/irc_window/irc_window.py:456
+"~C~hannel (and key)" = "~K~anal (ja võti)"
+# navigator_plugin_irc/irc_window/irc_window.py:467
+"~N~ew nick" = "~U~us hüüdnimi"
+# navigator_plugin_irc/irc_window/irc_window.py:475
+"~M~essage" = "~T~eade"
+# navigator_plugin_irc/irc_window/irc_window.py:491
+"Disconnected" = "Ühendus katkestatud"
+# navigator_plugin_irc/irc_window/irc_window.py:85
+"IRC {network}" = "IRC {network}"
+# navigator_plugin_irc/irc_window/irc_window.py:213, navigator_plugin_irc/session.py:508
+"Not connected" = "Pole ühendatud"
+# navigator_plugin_irc/irc_window/irc_window.py:389
+"The chat is not connected" = "Vestlus pole ühendatud"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"DCC send" = "DCC saatmine"
+# navigator_plugin_irc/irc_window/irc_window.py:209
+"Not in the channel" = "Pole kanalis"
+# navigator_plugin_irc/irc_window/irc_window.py:211
+"Talking with {nick}" = "Vestlus kasutajaga {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:194
+"A highlight is waiting" = "Esiletõst ootab"
+# navigator_plugin_irc/irc_window/irc_window.py:218
+"away" = "eemal"
+# navigator_plugin_irc/irc_window/irc_window.py:370
+"The chat has ended" = "Vestlus on lõppenud"
+# navigator_plugin_irc/irc_window/irc_window.py:408
+"~F~ile to send to {nick}" = "~F~ail, mida saata kasutajale {nick}"
+# navigator_plugin_irc/irc_window/irc_window.py:66
+"Leave {network}?" = "Lahkuda võrgust {network}?"
+# navigator_plugin_irc/irc_window/irc_window.py:216
+"lag {seconds} s" = "viivitus {seconds} s"
+# navigator_plugin_irc/irc_window/irc_window.py:134
+"End of the channel list" = "Kanalite loendi lõpp"
+# navigator_plugin_irc/log_view.py:287
+"{n} more below" = ["veel {n} allpool", "veel {n} allpool"]
+# navigator_plugin_irc/log_view.py:288
+"more below" = "veel allpool"
+# navigator_plugin_irc/network_dialog/network_dialog.py:47
+"Passwords are kept in the desktop's keyring" = "Paroole hoitakse töölaua võtmerõngas"
+# navigator_plugin_irc/network_dialog/network_dialog.py:48
+"No keyring: passwords are asked for each time" = "Võtmerõngast pole: paroole küsitakse iga kord"
+# navigator_plugin_irc/network_dialog/network_dialog.py:54
+"The name is empty" = "Nimi on tühi"
+# navigator_plugin_irc/network_dialog/network_dialog.py:56
+"There is a network by that name already" = "Selle nimega võrk on juba olemas"
+# navigator_plugin_irc/network_dialog/network_dialog.py:58
+"No server is set" = "Ühtegi serverit pole määratud"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:43
+"None kept yet: Add... sets one up" = "Veel midagi pole salvestatud: Lisa... seab ühe üles"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:45
+"no server" = "server puudub"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:46
+"no channel" = "kanal puudub"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:58
+"New network" = "Uus võrk"
+# navigator_plugin_irc/networks_dialog/networks_dialog.py:47
+"the default nick" = "vaikimisi hüüdnimi"
+# navigator_plugin_irc/session.py:796
+"{nick} has left" = "{nick} lahkus"
+# navigator_plugin_irc/session.py:819
+"{nick} has quit" = "{nick} väljus"
+# navigator_plugin_irc/session.py:834
+"You are now known as {nick}" = "Sinu hüüdnimi on nüüd {nick}"
+# navigator_plugin_irc/session.py:838
+"{old} is now known as {new}" = "{old} on nüüd {new}"
+# navigator_plugin_irc/session.py:857
+"{nick} changed the topic to: {text}" = "{nick} muutis teemaks: {text}"
+# navigator_plugin_irc/session.py:883, navigator_plugin_irc/session.py:866
+"{nick} sets mode {modes}" = "{nick} seab režiimi {modes}"
+# navigator_plugin_irc/session.py:897
+"{nick} invites you to {channel}" = "{nick} kutsub sind kanalile {channel}"
+# navigator_plugin_irc/session.py:931
+"{nick} asked for CTCP {command}" = "{nick} küsis CTCP {command}"
+# navigator_plugin_irc/session.py:258
+"Leaving" = "Lahkun"
+# navigator_plugin_irc/session.py:285
+"No server is set for {network}" = "Võrgule {network} pole serverit määratud"
+# navigator_plugin_irc/session.py:293
+"Connecting to {server}..." = "Ühendumine serveriga {server}..."
+# navigator_plugin_irc/session.py:309
+"Connecting again in {seconds} s" = "Uus ühendumine {seconds} s pärast"
+# navigator_plugin_irc/session.py:365
+"The server closed the connection" = "Server sulges ühenduse"
+# navigator_plugin_irc/session.py:573
+"-> {target}: {text}" = "-> {target}: {text}"
+# navigator_plugin_irc/session.py:650
+"SASL login failed: {why}" = "SASL-sisselogimine ebaõnnestus: {why}"
+# navigator_plugin_irc/session.py:773
+"You have joined {channel}" = "Liitusid kanaliga {channel}"
+# navigator_plugin_irc/session.py:781
+"{nick} ({who}) has joined" = "{nick} ({who}) liitus"
+# navigator_plugin_irc/session.py:782
+"{nick} has joined" = "{nick} liitus"
+# navigator_plugin_irc/session.py:792
+"You have left {channel}" = "Lahkusid kanalilt {channel}"
+# navigator_plugin_irc/session.py:808
+"You were kicked by {nick} ({reason})" = "{nick} viskas sind välja ({reason})"
+# navigator_plugin_irc/session.py:812
+"{target} was kicked by {nick} ({reason})" = "{nick} viskas välja {target} ({reason})"
+# navigator_plugin_irc/session.py:939
+"CTCP {command} reply from {nick}: {text}" = "CTCP {command} vastus kasutajalt {nick}: {text}"
+# navigator_plugin_irc/session.py:297
+"Could not connect to {server}: {why}" = "Serveriga {server} ei saanud ühendust: {why}"
+# navigator_plugin_irc/session.py:361
+"The connection was lost: {why}" = "Ühendus katkes: {why}"
+# navigator_plugin_irc/session.py:518
+"CTCP {command} sent to {nick}" = "CTCP {command} saadeti kasutajale {nick}"
+# navigator_plugin_irc/session.py:352
+"No answer from the server for {seconds} s" = "Server pole vastanud {seconds} s"
+# navigator_plugin_irc/session.py:708
+"Topic: {text}" = "Teema: {text}"
+# navigator_plugin_irc/session.py:736
+"Modes: {modes}" = "Režiimid: {modes}"
+# navigator_plugin_irc/session.py:739
+"{nick} is away: {text}" = "{nick} on eemal: {text}"
+# navigator_plugin_irc/session.py:550
+"A line break can not be sent" = "Reavahetust ei saa saata"
+# navigator_plugin_irc/settings.py:23
+"IRC client" = "IRC klient"
+# navigator_plugin_irc/transfer_list.py:25
+"{done} of {total}" = "{done} / {total}"
+# navigator_plugin_irc/transfer_list.py:16
+"waiting" = "ootab"
+# navigator_plugin_irc/transfer_list.py:16
+"connecting" = "ühendub"
+# navigator_plugin_irc/transfer_list.py:16
+"done" = "valmis"
+# navigator_plugin_irc/transfer_list.py:16
+"failed" = "ebaõnnestus"
+# navigator_plugin_irc/transfer_list.py:17
+"cancelled" = "katkestatud"
+# navigator_plugin_irc/transfers.py:157
+"size not said" = "suurus teadmata"
+# navigator_plugin_irc/transfers.py:188
+"Receiving {file} from {nick} into {path}" = "Vastuvõtt: {file} kasutajalt {nick} kausta {path}"
+# navigator_plugin_irc/transfers.py:252
+"Offered {file} ({size}) to {nick}" = "Pakuti {file} ({size}) kasutajale {nick}"
+# navigator_plugin_irc/transfers.py:264
+"Offered a DCC chat to {nick}" = "Pakuti DCC-vestlust kasutajale {nick}"
+# navigator_plugin_irc/transfers.py:134
+"{nick} sent a DCC this client does not know: {text}" = "{nick} saatis DCC, mida see klient ei tunne: {text}"
+# navigator_plugin_irc/transfers.py:160
+"Refused {file} from {nick}" = "Keelduti failist {file} kasutajalt {nick}"
+# navigator_plugin_irc/transfers.py:172
+"Refused: {why}" = "Keelduti: {why}"
+# navigator_plugin_irc/transfers.py:181
+"Asked {nick} to go on with {file} from {size}" = "Paluti kasutajal {nick} jätkata faili {file} kohast {size}"
+# navigator_plugin_irc/transfers.py:119
+"Received {file} from {nick}: {size}" = "Saadi {file} kasutajalt {nick}: {size}"
+# navigator_plugin_irc/transfers.py:122
+"Sent {file} to {nick}" = "Saadeti {file} kasutajale {nick}"
+# navigator_plugin_irc/transfers.py:124, navigator_plugin_irc/transfers.py:195
+"DCC with {nick} failed: {why}" = "DCC kasutajaga {nick} ebaõnnestus: {why}"
+# navigator_plugin_irc/transfers.py:150
+"DCC" = "DCC"
+# navigator_plugin_irc/transfers.py:158
+"{nick} offers {file} ({size}). Accept it?" = "{nick} pakub faili {file} ({size}). Kas võtta vastu?"
+# navigator_plugin_irc/transfers.py:168
+"No folder to receive into: {why}" = "Pole kausta, kuhu vastu võtta: {why}"
+# navigator_plugin_irc/transfers.py:227
+"{nick} offers a DCC chat. Accept it?" = "{nick} pakub DCC-vestlust. Kas võtta vastu?"
+# navigator_plugin_irc/transfers.py:233, navigator_plugin_irc/transfers.py:261
+"DCC chat with {nick} failed: {why}" = "DCC-vestlus kasutajaga {nick} ebaõnnestus: {why}"
+# navigator_plugin_irc/transfers.py:246
+"Can not send {file}: {why}" = "{file} ei saa saata: {why}"
+# navigator_plugin_irc/transfers_window/transfers_window.py:21
+"Del cancels the transfer under the cursor" = "Del katkestab kursori all oleva ülekande"

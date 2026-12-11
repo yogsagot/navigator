@@ -39,6 +39,7 @@ eines aus [dem Katalog](#der-katalog) oder mit `nav plugin install ID`. Nach der
 | `preview` | *Editor > Optionen > Geteilte Vorschau*: Einen Markdown- oder HTML-Text neben sich selbst aufbereitet zeigen |
 | `lsp` | *Editor > Sprachserver*: Den Text beim Sprachserver öffnen, den lsp.ini dafür nennt |
 | `api` | *Extras > Plugins > API-Client*: HTTP-Anfragen, gesendet und gespeichert wie in Bruno, mit Umgebungen und Verlauf; Postman, OpenAPI und cURL importiert |
+| `irc` | *Extras > Plugins > IRC-Client*: IRC so, wie mIRC es spricht, ein Reiter für jeden Kanal und jede Query, mit Logs und DCC-Dateiübertragungen |
 | `projects` | *Datei > Projekte*: der Baum eines Ordners neben dem Editor, seine Dateien in Registerkarten |
 | `processes`, `services` | Die Prozessliste und der Systemmonitor; die Dienste des Systems |
 | `git`, `vcs` | Log, Commits und Zweige von git; Statusbuchstaben für git, Mercurial, Subversion und Jujutsu |
