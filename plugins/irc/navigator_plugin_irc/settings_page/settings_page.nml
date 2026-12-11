@@ -1,0 +1,79 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.masked_field import MaskedField
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > IRC client: ``[plugin_irc]`` -- who the user is by
+#: default, and how the lines are shown, kept and announced.  A page a
+#: plugin adds (``host.register_settings_page``); each control says what it edits.
+IrcSettingsPage(SettingsPage):
+    class help_topic: "plugin_irc/README.md"
+    class section_name: "plugin_irc"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "IRC client"
+
+    Field:
+        id: nick
+        key: "nick"
+        x: 2
+        y: 1
+        width: 50
+        label_text: "~N~ick"
+        label_width: 18
+
+    Field:
+        id: realname
+        key: "realname"
+        x: 2
+        y: 2
+        width: 50
+        label_text: "~R~eal name"
+        label_width: 18
+
+    Field:
+        id: quit_message
+        key: "quit_message"
+        x: 2
+        y: 3
+        width: 50
+        label_text: "~Q~uit message"
+        label_width: 18
+
+    Field:
+        id: highlights
+        key: "highlights"
+        x: 2
+        y: 4
+        width: 50
+        label_text: "~H~ighlight words"
+        label_width: 18
+
+    Field:
+        id: timestamp
+        key: "timestamp"
+        x: 2
+        y: 5
+        width: 30
+        label_text: "~T~ime shown as"
+        label_width: 18
+
+    MaskedField:
+        id: scrollback
+        key: "scrollback"
+        x: 2
+        y: 6
+        width: 26
+        label_text: "Lines ~k~ept"
+        label_width: 18
+        mask: "999999"
+        page_keys: False
+
+    CheckBoxes:
+        id: switches
+        key: "OPTIONS"
+        x: 2
+        y: 8
+        width: 50
+        height: 5
+        items: ["Show mIRC ~c~olours", "~B~ell on a highlight", "N~o~tify on a highlight", "~L~og each tab", "Connect at ~s~tart"]

@@ -19,7 +19,7 @@ import tomllib
 from dataclasses import dataclass, field, fields
 from pathlib import Path
 
-__all__ = ["KINDS", "Network", "PREFIX", "SASL", "Server", "account", "load", "password", "put_password", "save"]
+__all__ = ["Changes", "Edited", "KINDS", "Network", "PREFIX", "SASL", "Server", "account", "load", "password", "put_password", "save"]
 
 #: What every keyring account the plugin keeps starts with.
 PREFIX = "plugin_irc"
@@ -82,6 +82,24 @@ class Network:
     def login(self) -> str:
         """The account SASL PLAIN and NickServ log in as."""
         return self.account or self.nick
+
+
+@dataclass
+class Edited:
+    """What the Network box gives back: the network, and its passwords by kind (``""`` none)."""
+
+    network: Network
+    passwords: dict[str, str] = field(default_factory=dict)
+
+
+@dataclass
+class Changes:
+    """What the Networks box gives back: the networks as left, each one's passwords by kind, and the names
+    removed (their passwords go too)."""
+
+    networks: list[Network]
+    passwords: dict[str, dict[str, str]] = field(default_factory=dict)
+    removed: list[str] = field(default_factory=list)
 
 
 def _value(value: object) -> str:

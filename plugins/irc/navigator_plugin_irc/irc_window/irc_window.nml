@@ -1,0 +1,119 @@
+from navml.commands import CloseWindow
+from navml.widgets.dialog.input_line import InputLine
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.tab_strip import TabStrip
+from navml.widgets.window import Window
+from navigator_plugin_irc.actions import ChangeNick, ChannelList, CloseTab, Disconnect, JoinChannel, NextBuffer, OpenQuery, PreviousBuffer, QueryNick, Reconnect, ToggleAway, WhoisNick
+from navigator_plugin_irc.log_view import MessageLog
+from navigator_plugin_irc.nick_list import NickList
+
+#: One IRC network (not DN's: a departure, asked for), as mIRC and HexChat
+#: show one: a tab for its status and each channel and query, the tab's
+#: lines with the channel's members beside them, and a line to type in.
+#: Enter sends what is typed -- words to the tab, or a ``/command`` --,
+#: Up and Down recall it, Tab completes a nick, a channel or a command;
+#: PgUp and PgDn scroll, Ctrl+Tab and Alt+1..9 change tabs, Ctrl+W closes one.
+IrcWindow(Window):
+    help_topic: "plugin_irc/README.md"
+    title: "IRC"
+
+    #: The tab shown.
+    property current: 0
+    #: Whether the tab shown is a channel: the nick list is beside the lines.
+    property channel_shown: False
+    #: The nick list's width, the divider before it included.
+    property nicks_width: 18
+    #: The prompt's width: the nick and ``> ``, set as the nick changes.
+    property prompt_width: 4
+
+    first_focus: root.entry
+
+    keys:
+        ctrl+tab: NextBuffer
+        ctrl+shift+tab: PreviousBuffer
+        ctrl+w: CloseTab
+
+    commands:
+        NextBuffer: root.step(1)
+        PreviousBuffer: root.step(-1)
+        CloseTab: root.close_tab()
+        JoinChannel: root.spawn(root.ask_join())
+        OpenQuery: root.spawn(root.ask_query())
+        ChangeNick: root.spawn(root.ask_nick())
+        ToggleAway: root.spawn(root.toggle_away())
+        Reconnect: root.reconnect()
+        Disconnect: root.spawn(root.disconnect())
+        ChannelList: root.list_channels()
+        QueryNick: root.query_nick()
+        WhoisNick: root.whois_nick()
+
+    local_menu: irc_menu
+
+    TabStrip:
+        id: tabs
+        x: 1
+        y: 1
+        width: max(0, parent.width - 2)
+        height: 1
+        current: root.current
+
+    #: The channel's topic, the query's nick, the status's server and lag.
+    StaticText:
+        id: topic
+        x: 1
+        y: 2
+        width: max(0, parent.width - 2)
+
+    MessageLog:
+        id: log
+        framed: False
+        x: 1
+        y: 3
+        width: max(0, parent.width - 2 - (root.nicks_width if root.channel_shown else 0))
+        height: max(0, parent.height - 5)
+
+    NickList:
+        id: nicks
+        framed: False
+        visible: root.channel_shown
+        x: parent.width - root.nicks_width
+        y: 3
+        width: max(0, root.nicks_width - 1)
+        height: max(0, parent.height - 5)
+
+    #: Who is typing: the nick, before the line.
+    StaticText:
+        id: prompt
+        x: 1
+        y: parent.height - 2
+        width: root.prompt_width
+
+    InputLine:
+        id: entry
+        x: 1 + root.prompt_width
+        y: parent.height - 2
+        width: max(0, parent.width - 2 - root.prompt_width)
+
+    #: The window's own menu on the bar after *File* while it is active, and its right-click menu.
+    SubMenu: text='~I~RC', after='File'
+        id: irc_menu
+        tooltip: "Join channels, talk to nicks, and the network's connection"
+        MenuItem: text='~J~oin...', command=JoinChannel
+        MenuItem: text='~Q~uery...', command=OpenQuery
+        MenuItem: text='~N~ick...', command=ChangeNick
+        MenuItem: text='~A~way', command=ToggleAway
+        MenuItem: text='C~h~annel list', command=ChannelList
+        MenuLine:
+        MenuItem: text='~C~lose tab', command=CloseTab, key='Ctrl-W'
+        MenuItem: text='Ne~x~t tab', command=NextBuffer, key='Ctrl-Tab'
+        MenuItem: text='~P~revious tab', command=PreviousBuffer, key='Ctrl-Shift-Tab'
+        MenuLine:
+        MenuItem: text='Q~u~ery nick', command=QueryNick
+        MenuItem: text='~W~hois nick', command=WhoisNick
+        MenuLine:
+        MenuItem: text='~R~econnect', command=Reconnect
+        MenuItem: text='~D~isconnect', command=Disconnect
+        MenuItem: text='C~l~ose', command=CloseWindow

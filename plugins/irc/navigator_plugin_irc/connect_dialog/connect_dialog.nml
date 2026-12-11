@@ -1,0 +1,49 @@
+from navml.widgets.dialog.choice_field import ChoiceField
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.static_text import StaticText
+
+#: Utilities > Plugins > IRC client > *Connect...*: a network kept, or a
+#: server typed in (``host``, ``host:6667``, ``host:+6697``) with a nick.
+ConnectDialog(Dialog):
+    modal_width: 64
+    modal_height: 12
+    title: "Connect to IRC"
+    help_topic: "plugin_irc/README.md"
+    buttons: "ok-cancel"
+
+    ChoiceField:
+        id: network
+        y: 1
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~N~etwork"
+        label_width: 10
+
+    StaticText:
+        id: or_note
+        y: 3
+        anchors:
+            left: 2
+            right: 2
+        text: "Or a server not kept:"
+
+    Field:
+        id: server
+        y: 4
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~S~erver"
+        label_width: 10
+        history_id: "plugin_irc_server"
+
+    Field:
+        id: nick
+        y: 5
+        anchors:
+            left: 2
+            right: 2
+        label_text: "N~i~ck"
+        label_width: 10

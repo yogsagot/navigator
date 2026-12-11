@@ -1,0 +1,155 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.choice_field import ChoiceField
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.static_text import StaticText
+
+#: One network as the user sets it up: where to connect, as whom, how to log
+#: in, what to join.  The passwords go to the keyring, never to the file.
+NetworkDialog(Dialog):
+    modal_width: 74
+    modal_height: 21
+    title: "Network"
+    help_topic: "plugin_irc/README.md"
+    buttons: "ok-cancel"
+
+    Field:
+        id: network_name
+        y: 1
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~N~ame"
+        label_width: 18
+
+    Field:
+        id: servers
+        y: 2
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~S~ervers"
+        label_width: 18
+
+    Field:
+        id: nick
+        y: 3
+        anchors:
+            left: 2
+            right: 2
+        label_text: "N~i~ck"
+        label_width: 18
+
+    Field:
+        id: alternates
+        y: 4
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~A~lternate nicks"
+        label_width: 18
+
+    Field:
+        id: user
+        y: 5
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~U~ser name"
+        label_width: 18
+
+    Field:
+        id: realname
+        y: 6
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~R~eal name"
+        label_width: 18
+
+    ChoiceField:
+        id: sasl
+        x: 2
+        y: 7
+        width: 34
+        label_text: "SAS~L~"
+        label_width: 18
+
+    Field:
+        id: account
+        x: 37
+        y: 7
+        anchors:
+            right: 2
+        label_text: "Acc~o~unt"
+        label_width: 9
+
+    Field:
+        id: certificate
+        y: 8
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~C~ertificate"
+        label_width: 18
+
+    Field:
+        id: server_password
+        y: 9
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Server ~p~assword"
+        label_width: 18
+
+    Field:
+        id: sasl_password
+        y: 10
+        anchors:
+            left: 2
+            right: 2
+        label_text: "SASL pass~w~ord"
+        label_width: 18
+
+    Field:
+        id: nickserv_password
+        y: 11
+        anchors:
+            left: 2
+            right: 2
+        label_text: "NickSer~v~ password"
+        label_width: 18
+
+    Field:
+        id: autojoin
+        y: 12
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Auto-~j~oin"
+        label_width: 18
+
+    Field:
+        id: connect_commands
+        y: 13
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Co~m~mands"
+        label_width: 18
+
+    CheckBoxes:
+        id: switches
+        x: 20
+        y: 14
+        width: 50
+        height: 2
+        items: ["I~d~entify to NickServ", "Connect at s~t~art"]
+
+    #: Where the passwords go, or that they can not be kept.
+    StaticText:
+        id: keyring_note
+        y: 16
+        anchors:
+            left: 2
+            right: 2

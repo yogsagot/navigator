@@ -8,7 +8,9 @@ import asyncio
 class FakeServer:
     """Accepts clients on ``127.0.0.1``; the latest one is the one :meth:`send` and :meth:`expect` talk to."""
 
-    def __init__(self) -> None:
+    def __init__(self, ssl_context=None) -> None:
+        #: TLS on the server's side, when given: what a client's ``tls`` connects to.
+        self.ssl_context = ssl_context
         self.port = 0
         self.clients = 0
         self.lines: list[str] = []
@@ -19,7 +21,7 @@ class FakeServer:
         self._arrived = asyncio.Event()
 
     async def __aenter__(self) -> FakeServer:
-        self._server = await asyncio.start_server(self._client, "127.0.0.1", 0)
+        self._server = await asyncio.start_server(self._client, "127.0.0.1", 0, ssl=self.ssl_context)
         self.port = self._server.sockets[0].getsockname()[1]
         return self
 

@@ -232,6 +232,10 @@ class Session:
     def listen(self, listener: Callable[[Event], None]) -> None:
         self._listeners.append(listener)
 
+    def unlisten(self, listener: Callable[[Event], None]) -> None:
+        if listener in self._listeners:
+            self._listeners.remove(listener)
+
     def _emit(self, event: Event) -> None:
         for listener in list(self._listeners):
             listener(event)
@@ -733,6 +737,10 @@ class Session:
             self._emit(ListEntry(done=True))
         elif code == 321:
             pass
+        elif code in (305, 306):  # back, away: the server's word on it
+            self.away = code == 306
+            self._line("", "info", message.text, time=when)
+            self._emit(StateChanged())
         else:
             params = message.params[1:] if message.params and self._is_me(message.param(0)) else message.params
             kind = "error" if 400 <= code < 600 else "info"

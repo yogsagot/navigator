@@ -526,3 +526,54 @@ async def _with_server(test):
     server = FakeServer()
     await server.__aenter__()
     await test(server)
+
+
+# -- TLS --------------------------------------------------------------------------------------------
+
+
+def _self_signed(folder):
+    """A certificate for 127.0.0.1 signed by itself, made with openssl: what a TLS test server serves."""
+    import shutil
+    import ssl
+    import subprocess
+
+    if shutil.which("openssl") is None:
+        import pytest
+
+        pytest.skip("openssl is not installed")
+    cert, key = folder / "cert.pem", folder / "key.pem"
+    subprocess.run(["openssl", "req", "-x509", "-newkey", "rsa:2048", "-nodes", "-keyout", str(key), "-out",
+                    str(cert), "-days", "1", "-subj", "/CN=127.0.0.1", "-addext", "subjectAltName=IP:127.0.0.1"],
+                   check=True, capture_output=True)
+    context = ssl.create_default_context(ssl.Purpose.CLIENT_AUTH)
+    context.load_cert_chain(cert, key)
+    return context
+
+
+def test_tls_connects_when_the_certificate_is_not_checked(tmp_path):
+    context = _self_signed(tmp_path)
+
+    async def main():
+        async with FakeServer(context) as server:
+            session = Session(Network("Test", [Server("127.0.0.1", server.port, tls=True, verify=False)], nick="me"),
+                              timing=QUICK)
+            session.start()
+            await logged_in(server, session)
+            assert session.registered
+            await session.stop()
+    asyncio.run(main())
+
+
+def test_tls_refuses_a_certificate_it_can_not_check(tmp_path):
+    context = _self_signed(tmp_path)
+
+    async def main():
+        async with FakeServer(context) as server:
+            session = Session(Network("Test", [Server("127.0.0.1", server.port, tls=True)], nick="me"),
+                              timing=QUICK)
+            watch = Watch(session)
+            session.start()
+            found = await watch.until(lambda e: isinstance(e, Line) and e.kind == "error")
+            assert "certificate" in found.text.lower() and not session.registered
+            await session.stop()
+    asyncio.run(main())
