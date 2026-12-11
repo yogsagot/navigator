@@ -38,6 +38,7 @@ Te wtyczki również piszą autorzy Navigatora, ale nie wchodzą one w skład pa
 | `dirsizes` | *Dysk > Rozmiary katalogów*: co zajmuje miejsce w katalogu |
 | `preview` | *Edytor > Opcje > Podgląd obok*: Pokaż tekst Markdown lub HTML wyrenderowany obok niego |
 | `lsp` | *Edytor > Serwer języka*: Otwórz tekst na serwerze języka, który wskazuje dla niego lsp.ini |
+| `api` | *Narzędzia > Wtyczki > Klient API*: żądania HTTP wysyłane i przechowywane tak jak w Bruno, ze środowiskami i historią; import z Postmana, OpenAPI i cURL |
 | `projects` | *Plik > Projekty*: drzewo folderu obok edytora, jego pliki w kartach |
 | `processes`, `services` | Lista procesów i monitor systemu; usługi systemu |
 | `git`, `vcs` | Historia, commity i gałęzie gita; litery stanu dla gita, Mercuriala, Subversion i Jujutsu |

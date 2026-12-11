@@ -39,6 +39,7 @@ apareix a *Connectors*, al final del sumari de l'Ajuda.
 | `dirsizes` | *Disc > Mida dels directoris*: què ocupa l'espai dins d'un directori |
 | `preview` | *Editor > Opcions > Visualització dividida*: Mostra un text Markdown o HTML processat al seu costat |
 | `lsp` | *Editor > Servidor de llenguatge*: Obre el text al servidor de llenguatge que lsp.ini hi indica |
+| `api` | *Utilitats > Connectors > Client de l'API*: peticions HTTP enviades i desades com ho fa Bruno, amb entorns i historial; importació de Postman, OpenAPI i cURL |
 | `projects` | *Fitxer > Projectes*: l'arbre d'una carpeta al costat de l'editor, els seus fitxers en pestanyes |
 | `processes`, `services` | La llista de processos i el monitor del sistema; els serveis del sistema |
 | `git`, `vcs` | El registre, les comissions i les branques de git; lletres d'estat per a git, Mercurial, Subversion i Jujutsu |

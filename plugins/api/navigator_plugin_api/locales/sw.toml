@@ -1,0 +1,242 @@
+[meta]
+name = "Kiswahili"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Kipengee"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~T~hamani"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~I~natumwa"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~O~ngeza"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~H~ariri"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~F~uta"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~W~asha/zima"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Mazingira"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~M~azingira"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "Mp~y~"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~B~adili jina"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~O~ndoa"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~V~igezo"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Historia ya API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~C~huja"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~S~afisha"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "Histo~r~ia"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Fungua, tazama na futa kile ambacho mteja wa API alituma"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "Fungua ~o~mbi"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "Tazama ~j~ibu"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Futa ~k~ipengee"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~S~afisha historia"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Ombi"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~binu"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~T~uma"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "Ma~z~ingira"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Vigezo vya URL"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Vichwa"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Mwili"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~A~ina"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Uthibitishaji"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~H~ali"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Vigezo"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Jibu"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Vichwa vya jibu"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~O~mbi"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Tuma, hifadhi na tazama ombi na jibu lake"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~S~imamisha"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~H~ifadhi"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "T~a~zama jibu"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "~J~ibu kama mti"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Hifadhi jibu ~k~ama..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Nakili kama c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Ombi, vigezo vyake vikiwa vimejazwa, kama amri ya curl kwenye ubao wa kunakili"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~M~azingira..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Mazingira ya mkusanyiko na vigezo vyake"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~F~uata uelekezaji upya"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~K~agua vyeti"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter kwenye faili ya .bru huifungua"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~M~uda wa kusubiri, sekunde"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Mwili mkubwa ~z~aidi kusomwa, baiti"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~H~istoria huhifadhi"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Ombi jipya"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Leta cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Hakuna paneli iliyo kwenye folda ya diski"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Leta mkusanyiko wa Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Leta OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["Ombi {n} limeletwa kwenye {name}", "Maombi {n} yameletwa kwenye {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Imenakiliwa kama cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Folda ya paneli haiko kwenye mkusanyiko wowote (hakuna bruno.json juu yake)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Mbinu"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Mteja wa AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~binu (maombi ya .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "Ombi ~j~ipya..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Ombi kwenye folda ya paneli, likifunguliwa katika mteja wa API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "Leta c~U~RL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Mstari wa amri ya curl, ukifunguliwa kama ombi jipya"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Leta ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Mkusanyiko wa Postman (v2.1) uliofanywa mkusanyiko kwenye folda ya paneli"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Leta ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Hati ya OpenAPI 3 (JSON au YAML) iliyofanywa mkusanyiko kwenye folda ya paneli"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Mazingira ya mkusanyiko wa paneli"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~H~istoria..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Kile ambacho mteja wa API alituma, kipya zaidi kwanza"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Nakili kama cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Tuma ombi"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Simamisha ombi"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Hifadhi ombi"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Tazama jibu"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Jibu kama mti"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Hifadhi jibu"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Fungua ombi"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Futa kipengee"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Safisha historia"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~S~iri: huhifadhiwa kwenye keyring, si kwenye faili"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Jina ni tupu"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Ongeza"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Hariri"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Siri {key} ya {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Thamani ya siri huhifadhiwa kwenye keyring, kamwe si kwenye faili za mkusanyiko"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Hakuna keyring: thamani ya siri haihifadhiwi -- iweke kwenye .env ya mkusanyiko"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Mazingira -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Mazingira mapya"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Badili jina la mazingira"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Jina la mazingira haliwezi kuwa na / wala kuanza na nukta"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Tayari kuna mazingira yenye jina hilo"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["Ombi {n}", "Maombi {n}"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Hakuna jibu: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Futa kila ombi lililohifadhiwa kwenye historia?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Fungua katika mteja wa ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter hutuma ombi"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Hifadhi jibu kama"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Ombi hili haliko kwenye mkusanyiko wowote"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Hifadhi ombi kama"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Inatuma {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Imesimamishwa"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "imekatizwa"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["Uelekezaji upya {n}", "Uelekezaji upya {n}"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Jibu si JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Imekataliwa"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Imehifadhiwa {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Haijawekwa: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Imeshindwa: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Haiwezi kuandika {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Ombi limebadilishwa. Lihifadhiwe?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Mteja wa API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "Uelekezaji upya {n}"

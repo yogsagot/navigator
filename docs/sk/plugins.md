@@ -38,6 +38,7 @@ moduly* na konci obsahu Pomocníka.
 | `dirsizes` | *Disk > Veľkosti adresárov*: čo zaberá miesto pod adresárom |
 | `preview` | *Editor > Možnosti > Náhľad vedľa*: Zobraziť text Markdown alebo HTML vykreslený vedľa neho |
 | `lsp` | *Editor > Jazykový server*: Otvoriť text na jazykovom serveri, ktorý preň určuje lsp.ini |
+| `api` | *Nástroje > Zásuvné moduly > Klient API*: požiadavky HTTP odosielané a uchovávané tak ako v Bruno, s prostrediami a históriou; import z Postmanu, OpenAPI a cURL |
 | `projects` | *Súbor > Projekty*: strom priečinka vedľa editora, jeho súbory na kartách |
 | `processes`, `services` | Zoznam procesov a monitor systému; služby systému |
 | `git`, `vcs` | Log, commity a vetvy gitu; stavové písmená pre git, Mercurial, Subversion a Jujutsu |

@@ -1,0 +1,242 @@
+[meta]
+name = "Oʻzbekcha"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Yozuv"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~Q~iymat"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~Y~uboriladi"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~Q~oʻshish"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~T~ahrir"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~O~ʻchirish"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~Y~oqish/oʻchirish"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Muhitlar"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~M~uhitlar"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "Yan~g~i"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~N~omlash"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "Olib ~t~ashlash"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "Oʻ~z~garuvchilar"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API tarixi"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "F~i~ltr"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "To~z~alash"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "Tari~x~"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "API mijozi yuborgan narsani ochish, koʻrish va oʻchirish"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "Soʻrovni ~o~chish"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "Javobni ~k~oʻrish"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Yozuvni oʻ~c~hirish"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "Tarixni ~t~ozalash"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Soʻrov"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~U~sul"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "U~R~L"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~Y~uborish"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~M~uhit"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametrlar"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Sarlavhalar"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Tana"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~T~uri"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Autentifikatsiya"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~R~ejim"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Oʻzgaruvchilar"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Javob"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Javob sarlavhalari"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~S~oʻrov"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Soʻrovni yuborish, saqlash va uning javobini koʻrish"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~T~oʻxtatish"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "Saql~a~sh"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Javobni ~k~oʻrish"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Javob ~d~araxt koʻrinishida"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Javobni ~b~oshqacha saqlash..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "c~U~RL sifatida nusxalash"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Soʻrov, oʻzgaruvchilari toʻldirilgan holda, almashinuv buferida curl buyrugʻi sifatida"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~M~uhitlar..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Toʻplamning muhitlari va ularning oʻzgaruvchilari"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Qayta ~y~oʻnaltirishlarga ergashish"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~S~ertifikatlarni tekshirish"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = ".bru faylida ~E~nter uni ochadi"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~K~utish vaqti, soniya"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Oʻqiladigan eng katta ~t~ana, bayt"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "Tarix~d~a saqlanadi"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Yangi soʻrov"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "cURL import qilish"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Hech bir panel diskdagi jildda emas"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Postman toʻplamini import qilish"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "OpenAPI import qilish"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} ta soʻrov {name} ga import qilindi", "{n} ta soʻrov {name} ga import qilindi"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "cURL sifatida nusxalandi"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Panel jildi hech bir toʻplamda emas (undan yuqorida bruno.json yoʻq)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Usul"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~ mijozi"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~U~sul (.bru soʻrovlari)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~Y~angi soʻrov..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Panel jildidagi soʻrov, API mijozida ochiladi"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "c~U~RL import qilish..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl buyruq qatori, yangi soʻrov sifatida ochiladi"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "~P~ostman import qilish..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman toʻplami (v2.1), panel jildida toʻplamga aylantiriladi"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "~O~penAPI import qilish..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3 hujjati (JSON yoki YAML), panel jildida toʻplamga aylantiriladi"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Panel toʻplamining muhitlari"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "Tari~x~..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "API mijozi nima yubordi, eng yangisi birinchi"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "cURL sifatida nusxalash"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Soʻrovni yuborish"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Soʻrovni toʻxtatish"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Soʻrovni saqlash"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Javobni koʻrish"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Javob daraxt koʻrinishida"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Javobni saqlash"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Soʻrovni ochish"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Yozuvni oʻchirish"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Tarixni tozalash"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~M~axfiy: faylda emas, kalitlar omborida saqlanadi"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Nom boʻsh"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Qoʻshish"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Tahrir"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name} maxfiy qiymati {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Maxfiy qiymat kalitlar omborida saqlanadi, hech qachon toʻplam fayllarida emas"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Kalitlar ombori yoʻq: maxfiy qiymat saqlanmaydi -- uni toʻplamning .env fayliga yozing"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Muhitlar -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Yangi muhit"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Muhitni qayta nomlash"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Muhit nomida / boʻlishi yoki u nuqta bilan boshlanishi mumkin emas"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Bunday nomli muhit allaqachon bor"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} ta soʻrov", "{n} ta soʻrov"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Javob yoʻq: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Tarixda saqlangan barcha soʻrovlar oʻchirilsinmi?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "~A~PI mijozida ochish"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter soʻrovni yuboradi"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Javobni boshqacha saqlash"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Bu soʻrov hech bir toʻplamda emas"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Soʻrovni boshqacha saqlash"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "{method} {url} yuborilmoqda..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Toʻxtatildi"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "qisqartirildi"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} ta qayta yoʻnaltirish", "{n} ta qayta yoʻnaltirish"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Javob JSON emas"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Rad etildi"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "{path} saqlandi"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Belgilanmagan: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Bajarilmadi: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} ni yozib boʻlmaydi: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Soʻrov oʻzgartirildi. Saqlansinmi?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API mijozi"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} ta qayta yoʻnaltirish"

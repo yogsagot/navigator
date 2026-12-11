@@ -40,6 +40,7 @@ kutoka [katalogi](#katalogi) au kwa `nav plugin install ID`. Ikishasakinishwa, m
 | `dirsizes` | *Diski > Ukubwa wa folda*: kinachochukua nafasi ndani ya folda |
 | `preview` | *Kihariri > Chaguo > Onyesho lililogawanywa*: Onyesha maandishi ya Markdown au HTML yakiwa yametolewa kando yake |
 | `lsp` | *Kihariri > Seva ya lugha*: Fungua maandishi kwenye seva ya lugha ambayo lsp.ini inaitaja kwa ajili yake |
+| `api` | *Vifaa > Programu-jalizi > Mteja wa API*: maombi ya HTTP yanayotumwa na kuhifadhiwa kama Bruno anavyofanya, pamoja na mazingira na historia; kuleta Postman, OpenAPI na cURL |
 | `projects` | *Faili > Miradi*: mti wa folda kando ya kihariri, faili zake katika vichupo |
 | `processes`, `services` | Orodha ya michakato na kifuatiliaji cha mfumo; huduma za mfumo |
 | `git`, `vcs` | Kumbukumbu, commit na matawi ya git; herufi za hali kwa git, Mercurial, Subversion na Jujutsu |

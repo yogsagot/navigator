@@ -1,0 +1,242 @@
+[meta]
+name = "বাংলা"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "এন্ট্রি"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "মান(~L~)"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "পাঠানো হবে(~S~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "যোগ(~A~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "বদল(~E~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "মুছুন(~D~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "বদলান(~G~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "পরিবেশ"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "পরিবেশ(~E~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "নতুন(~W~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "নাম বদল(~M~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "সরান(~V~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "চলক(~R~)"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API ইতিহাস"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "ফিল্টার(~F~)"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "মুছে ফেলুন(~C~)"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "ইতিহাস(~H~)"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "API ক্লায়েন্ট যা পাঠিয়েছে তা খুলুন, দেখুন ও মুছুন"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "অনুরোধ খুলুন(~O~)"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "প্রতিক্রিয়া দেখুন(~V~)"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "এন্ট্রি মুছুন(~D~)"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "ইতিহাস মুছে ফেলুন(~C~)"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "অনুরোধ"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "পদ্ধতি(~M~)"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "পাঠান(~S~)"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "পরিবেশ(~V~)"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "প্যারামিটার"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "হেডার"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "বডি"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "ধরন(~K~)"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "প্রমাণীকরণ"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "মোড(~O~)"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "চলক"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "প্রতিক্রিয়া"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "প্রতিক্রিয়ার হেডার"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "অনুরোধ(~R~)"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "অনুরোধ ও তার প্রতিক্রিয়া পাঠান, সংরক্ষণ করুন ও দেখুন"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "থামুন(~P~)"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "সংরক্ষণ(~V~)"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "প্রতিক্রিয়া দেখুন(~R~)"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "প্রতিক্রিয়া ট্রি হিসেবে(~T~)"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "প্রতিক্রিয়া এভাবে সংরক্ষণ(~A~)..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "cURL হিসেবে কপি(~U~)"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "অনুরোধ, চলকগুলো বসিয়ে, ক্লিপবোর্ডে একটি curl কমান্ড হিসেবে"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "পরিবেশ(~E~)..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "সংকলনের পরিবেশ ও তাদের চলক"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "রিডাইরেক্ট অনুসরণ(~F~)"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "সার্টিফিকেট যাচাই(~C~)"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = ".bru ফাইলে Enter সেটি খোলে(~E~)"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "সময়সীমা, সেকেন্ড(~T~)"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "সর্বোচ্চ বডি পড়া, বাইট(~B~)"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "ইতিহাসে থাকে(~H~)"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "নতুন অনুরোধ"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "cURL আমদানি"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "কোনো প্যানেল ডিস্কের ডিরেক্টরিতে নেই"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Postman সংকলন আমদানি"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "OpenAPI আমদানি"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n}টি অনুরোধ {name}-এ আমদানি হয়েছে", "{n}টি অনুরোধ {name}-এ আমদানি হয়েছে"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "cURL হিসেবে কপি হয়েছে"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "প্যানেলের ডিরেক্টরি কোনো সংকলনে নেই (তার ওপরে কোনো bruno.json নেই)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "পদ্ধতি"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "API ক্লায়েন্ট(~I~)"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "পদ্ধতি (.bru অনুরোধ)(~M~)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "নতুন অনুরোধ(~N~)..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "প্যানেলের ডিরেক্টরিতে একটি অনুরোধ, API ক্লায়েন্টে খোলা"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "cURL আমদানি(~I~)..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "একটি curl কমান্ড লাইন, নতুন অনুরোধ হিসেবে খোলা"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Postman আমদানি(~P~)..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "একটি Postman সংকলন (v2.1), প্যানেলের ডিরেক্টরিতে সংকলন হিসেবে তৈরি"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "OpenAPI আমদানি(~O~)..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "একটি OpenAPI 3 নথি (JSON বা YAML), প্যানেলের ডিরেক্টরিতে সংকলন হিসেবে তৈরি"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "প্যানেলের সংকলনের পরিবেশ"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "ইতিহাস(~H~)..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "API ক্লায়েন্ট যা পাঠিয়েছে, নতুনটি আগে"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "cURL হিসেবে কপি"
+# navigator_plugin_api/commands.py:19
+"Send request" = "অনুরোধ পাঠান"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "অনুরোধ থামান"
+# navigator_plugin_api/commands.py:31
+"Save request" = "অনুরোধ সংরক্ষণ"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "প্রতিক্রিয়া দেখুন"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "প্রতিক্রিয়া ট্রি হিসেবে"
+# navigator_plugin_api/commands.py:49
+"Save response" = "প্রতিক্রিয়া সংরক্ষণ"
+# navigator_plugin_api/commands.py:95
+"Open request" = "অনুরোধ খুলুন"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "এন্ট্রি মুছুন"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "ইতিহাস মুছে ফেলুন"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "গোপন: কীরিং-এ রাখা হয়, ফাইলে নয়(~C~)"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "নাম খালি"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "যোগ"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "সম্পাদনা"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name}-এর গোপন {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "গোপন মান কীরিং-এ রাখা হয়, কখনো সংকলনের ফাইলে নয়"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "কীরিং নেই: গোপন মান রাখা হয় না -- সেটি সংকলনের .env-এ রাখুন"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "পরিবেশ -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "নতুন পরিবেশ"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "পরিবেশের নাম বদল"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "পরিবেশের নামে / থাকতে পারে না, আর তা বিন্দু দিয়ে শুরু হতে পারে না"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "ওই নামের পরিবেশ আগেই আছে"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n}টি অনুরোধ", "{n}টি অনুরোধ"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "কোনো উত্তর নেই: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "ইতিহাসে রাখা সব অনুরোধ মুছবেন?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "API ক্লায়েন্টে খুলুন(~A~)"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter অনুরোধ পাঠায়"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "প্রতিক্রিয়া এভাবে সংরক্ষণ"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "এই অনুরোধ কোনো সংকলনে নেই"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "অনুরোধ এভাবে সংরক্ষণ"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "{method} {url} পাঠানো হচ্ছে..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "থামানো"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "কেটে ছোট করা"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n}টি রিডাইরেক্ট", "{n}টি রিডাইরেক্ট"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "প্রতিক্রিয়া JSON নয়"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "প্রত্যাখ্যাত"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "{path} সংরক্ষিত"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "সেট করা নেই: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "ব্যর্থ: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} লেখা যায়নি: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "অনুরোধ বদলানো হয়েছে। সংরক্ষণ করবেন?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API ক্লায়েন্ট"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n}টি রিডাইরেক্ট"

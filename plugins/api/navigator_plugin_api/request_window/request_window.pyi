@@ -28,7 +28,7 @@ import json
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qsl
-from navkit.i18n import tr
+from navkit.i18n import tr, tr_n
 from navkit.reactive import effect
 from navml.background import Background, Outcome
 from navml.widgets.dialog.dialog import Dialog

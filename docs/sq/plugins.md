@@ -38,6 +38,7 @@ njërën nga [katalogu](#katalogu) ose me `nav plugin install ID`. Pasi instaloh
 | `dirsizes` | *Disku > Madhësia e dosjeve*: çfarë e zë hapësirën nën një dosje |
 | `preview` | *Redaktuesi > Opsione > Parapamje anësore*: Shfaq një tekst Markdown ose HTML të përpunuar pranë tij |
 | `lsp` | *Redaktuesi > Serveri i gjuhës*: Hap tekstin në serverin e gjuhës që lsp.ini cakton për të |
+| `api` | *Mjetet > Shtojcat > Klienti API*: Kërkesa HTTP të dërguara dhe të mbajtura ashtu si i mban Bruno, me mjedise dhe historik; importim nga Postman, OpenAPI dhe cURL |
 | `projects` | *Skedari > Projektet*: pema e një dosjeje pranë redaktorit, skedarët e saj në skeda |
 | `processes`, `services` | Lista e proceseve dhe monitori i sistemit; shërbimet e sistemit |
 | `git`, `vcs` | Regjistri, commit-et dhe degët e git; shkronja gjendjeje për git, Mercurial, Subversion dhe Jujutsu |

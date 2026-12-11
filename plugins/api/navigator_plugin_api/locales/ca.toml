@@ -1,0 +1,242 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Entrada"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~V~alor"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~E~nvia"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~A~fegeix"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "E~d~ita"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "Suprimei~x~"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~C~ommuta"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Entorns"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~E~ntorns"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "N~o~u"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~R~eanomena"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~T~reu"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~V~ariables"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Historial de l'API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~F~iltre"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "Ne~t~eja"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~H~istorial"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Obre, mostra i suprimeix el que ha enviat el client API"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~O~bre la petició"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~M~ostra la resposta"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~S~uprimeix l'entrada"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~N~eteja l'historial"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Petició"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~ètode"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "En~v~ia"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~E~ntorn"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Paràmetres"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Capçaleres"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Cos"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~T~ipus"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Autenticació"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "M~o~de"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Variables"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Resposta"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Capçaleres de la resposta"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~P~etició"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Envia, desa i mostra la petició i la seva resposta"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~A~tura"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~D~esa"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "~M~ostra la resposta"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Resposta en a~r~bre"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Desa la resposta ~c~om a..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Copia com a c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "La petició, amb les variables substituïdes, com a ordre curl al porta-retalls"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~E~ntorns..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Els entorns de la col·lecció i les seves variables"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Segueix les ~r~edireccions"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~C~omprova els certificats"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter sobre un fitxer .bru l'obre"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~T~emps d'espera, segons"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~M~àxim de cos llegit, bytes"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "L'~h~istorial conserva"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Petició nova"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Importa cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Cap plafó no és en un directori del disc"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Importa una col·lecció de Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Importa OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} petició importada a {name}", "{n} peticions importades a {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Copiat com a cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "El directori del plafó no és en cap col·lecció (no hi ha cap bruno.json a sobre)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Mètode"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Client de l'AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~ètode (peticions .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~N~ova petició..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Una petició al directori del plafó, oberta al client API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~I~mporta cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Una línia d'ordres curl, oberta com a petició nova"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Importa ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Una col·lecció de Postman (v2.1) convertida en col·lecció al directori del plafó"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Importa ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Un document OpenAPI 3 (JSON o YAML) convertit en col·lecció al directori del plafó"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Els entorns de la col·lecció del plafó"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~H~istorial..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "El que ha enviat el client API, el més recent primer"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Copia com a cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Envia la petició"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Atura la petició"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Desa la petició"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Mostra la resposta"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Resposta en arbre"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Desa la resposta"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Obre la petició"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Suprimeix l'entrada"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Neteja l'historial"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "Se~c~ret: a l'anell de claus, no al fitxer"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "El nom és buit"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Afegeix"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Edita"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Secret {key} de {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "El valor d'un secret es desa a l'anell de claus, mai als fitxers de la col·lecció"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "No hi ha anell de claus: el valor d'un secret no es desa -- poseu-lo al .env de la col·lecció"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Entorns -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Entorn nou"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Reanomena l'entorn"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "El nom d'un entorn no pot contenir / ni començar amb un punt"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Ja hi ha un entorn amb aquest nom"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} petició", "{n} peticions"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Sense resposta: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Suprimir totes les peticions desades a l'historial?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Obre al client de l'~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter envia la petició"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Desa la resposta com a"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Aquesta petició no és en cap col·lecció"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Desa la petició com a"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "S'està enviant {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Aturat"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "truncat"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} redirecció", "{n} redireccions"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "La resposta no és JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Refusat"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "S'ha desat {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Sense definir: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Ha fallat: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "No es pot escriure {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "La petició s'ha modificat. La deseu?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Client de l'API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} redireccions"

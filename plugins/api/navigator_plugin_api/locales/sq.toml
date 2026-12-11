@@ -1,0 +1,242 @@
+[meta]
+name = "Shqip"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Hyrje"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~V~lera"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~D~ërgo"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~S~hto"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~R~edakto"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~F~shi"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~N~dërro"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Mjediset"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~M~jediset"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "E ~r~e"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "Ri~e~mërto"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~H~iq"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~V~ariablat"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Historiku i API-së"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~F~iltri"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~P~astro"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~H~istoriku"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Hap, shiko dhe fshi atë që dërgoi klienti API"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~H~ap kërkesën"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~S~hiko përgjigjen"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~F~shi hyrjen"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~P~astro historikun"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Kërkesa"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~etoda"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~D~ërgo"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "M~j~edisi"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametrat"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Krerët"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Trupi"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~L~loji"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Vërtetimi"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~M~ënyra"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Variablat"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Përgjigja"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Krerët e përgjigjes"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~K~ërkesa"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Dërgo, ruaj dhe shiko kërkesën dhe përgjigjen e saj"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~N~dalo"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~R~uaj"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Shiko ~p~ërgjigjen"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Përgjigja si p~e~më"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Ruaj përgjigjen ~s~i..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Kopjo si c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Kërkesa, me variablat e plotësuara, si komandë curl në kujtesë"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~M~jediset..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Mjediset e koleksionit dhe variablat e tyre"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Ndiq ~r~idrejtimet"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~K~ontrollo certifikatat"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter mbi një skedar .bru e hap"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~A~fati, sekonda"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~T~rupi më i madh i lexuar, bajte"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~H~istoriku mban"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Kërkesë e re"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Importo cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Asnjë panel nuk është në një dosje në disk"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Importo koleksion Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Importo OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} kërkesë u importua në {name}", "{n} kërkesa u importuan në {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "U kopjua si cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Dosja e panelit nuk është në asnjë koleksion (asnjë bruno.json mbi të)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Metoda"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Klienti AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~etoda (kërkesat .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~K~ërkesë e re..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Një kërkesë në dosjen e panelit, e hapur në klientin API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "Importo ~c~URL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Një rresht komande curl, i hapur si kërkesë e re"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Importo ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Një koleksion Postman (v2.1) i kthyer në koleksion në dosjen e panelit"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Importo ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Një dokument OpenAPI 3 (JSON ose YAML) i kthyer në koleksion në dosjen e panelit"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Mjediset e koleksionit të panelit"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~H~istoriku..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Çfarë dërgoi klienti API, më të rejat së pari"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Kopjo si cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Dërgo kërkesën"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Ndalo kërkesën"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Ruaj kërkesën"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Shiko përgjigjen"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Përgjigja si pemë"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Ruaj përgjigjen"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Hap kërkesën"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Fshi hyrjen"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Pastro historikun"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~S~ekret: në mbajtësen e çelësave, jo në skedar"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Emri është bosh"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Shto"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Redakto"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Sekreti {key} i {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Vlera e një sekreti mbahet në mbajtësen e çelësave, kurrë në skedarët e koleksionit"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Pa mbajtëse çelësash: vlera e një sekreti nuk mbahet -- vendose në .env të koleksionit"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Mjediset -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Mjedis i ri"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Riemërto mjedisin"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Emri i një mjedisi nuk mund të përmbajë / ose të fillojë me pikë"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Ka tashmë një mjedis me këtë emër"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} kërkesë", "{n} kërkesa"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Asnjë përgjigje: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Të fshihen të gjitha kërkesat e mbajtura në historik?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Hap në klientin ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter e dërgon kërkesën"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Ruaj përgjigjen si"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Kjo kërkesë nuk është në asnjë koleksion"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Ruaj kërkesën si"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Po dërgohet {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "U ndal"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "e shkurtuar"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} ridrejtim", "{n} ridrejtime"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Përgjigja nuk është JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "U refuzua"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "U ruajt {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Të pacaktuara: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Dështoi: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} nuk shkruhet: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Kërkesa është ndryshuar. Të ruhet?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Klienti API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} ridrejtime"

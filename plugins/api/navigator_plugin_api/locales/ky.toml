@@ -1,0 +1,242 @@
+[meta]
+name = "Кыргызча"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Жазуу"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~М~аани"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~Ж~өнөтүлөт"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~К~ошуу"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "Т~ү~зөтүү"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~Ө~чүрүү"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~А~лмаштыруу"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Чөйрөлөр"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~Ч~өйрөлөр"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~Ж~аңы"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~А~тын өзгөртүү"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "Ал~ы~п салуу"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "Ө~з~гөрмөлөр"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API тарыхы"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~Ч~ыпка"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "Т~а~залоо"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~Т~арых"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "API кардары жөнөткөндү ачуу, көрүү жана өчүрүү"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "Суроону ~а~чуу"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "Жоопту ~к~өрүү"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Жазууну ~ө~чүрүү"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "Тарыхты ~т~азалоо"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Суроо"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~М~етод"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "Жө~н~өтүү"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~Ч~өйрө"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Параметрлер"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Аталыштар"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Тулку"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~Т~үрү"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Аутентификация"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~Р~ежим"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Өзгөрмөлөр"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Жооп"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Жооптун аталыштары"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "Су~р~оо"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Суроону жөнөтүү, сактоо жана аны жана анын жообун көрүү"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~Т~октотуу"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~С~актоо"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Жоопту ~к~өрүү"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Жооп д~а~рак катары"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Жоопту ~б~ашкача сактоо..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "c~U~RL катары көчүрүү"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Өзгөрмөлөрү толтурулган суроо, curl буйругу катары алмашуу буферинде"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~Ч~өйрөлөр..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Жыйнактын чөйрөлөрү жана алардын өзгөрмөлөрү"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Кайра ~б~агыттоолорго өтүү"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~С~ертификаттарды текшерүү"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter .bru файлында аны ачат"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~К~үтүү убактысы, секунд"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Окулуучу эң чоң ~т~улку, байт"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "Тарых с~а~ктайт"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Жаңы суроо"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "cURL импорттоо"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Бир да панел дисктеги папкада эмес"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Postman жыйнагын импорттоо"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "OpenAPI импорттоо"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} суроо {name} ичине импорттолду", "{n} суроо {name} ичине импорттолду"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "cURL катары көчүрүлдү"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Панелдин папкасы эч бир жыйнакта эмес (анын үстүндө bruno.json жок)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Метод"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~ кардары"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~М~етод (.bru суроолору)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~Ж~аңы суроо..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Панелдин папкасындагы суроо, API кардарында ачылат"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "cURL ~и~мпорттоо..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl буйрук сабы, жаңы суроо катары ачылат"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "~P~ostman импорттоо..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman жыйнагы (v2.1), панелдин папкасында жыйнакка айланат"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "~O~penAPI импорттоо..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3 документи (JSON же YAML), панелдин папкасында жыйнакка айланат"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Панелдин жыйнагынын чөйрөлөрү"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~Т~арых..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "API кардары жөнөткөн нерселер, эң жаңысы биринчи"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "cURL катары көчүрүү"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Суроону жөнөтүү"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Суроону токтотуу"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Суроону сактоо"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Жоопту көрүү"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Жооп дарак катары"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Жоопту сактоо"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Суроону ачуу"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Жазууну өчүрүү"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Тарыхты тазалоо"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~К~упуя: файлда эмес, ачкычтар топтомунда сакталат"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Аты бош"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Кошуу"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Түзөт"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name} купуясы {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Купуянын мааниси ачкычтар топтомунда сакталат, жыйнактын файлдарында эч качан"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Ачкычтар топтому жок: купуянын мааниси сакталбайт -- аны жыйнактын .env файлына жазыңыз"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Чөйрөлөр -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Жаңы чөйрө"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Чөйрөнүн атын өзгөртүү"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Чөйрөнүн атында / болбойт жана ал чекит менен башталбайт"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Мындай аттагы чөйрө бар"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} суроо", "{n} суроо"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Жооп жок: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Тарыхта сакталган бардык суроолорду өчүрөсүзбү?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "~A~PI кардарында ачуу"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter суроону жөнөтөт"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Жоопту башкача сактоо"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Бул суроо эч бир жыйнакта эмес"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Суроону башкача сактоо"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "{method} {url} жөнөтүлүүдө..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Токтотулду"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "кыскартылды"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} кайра багыттоо", "{n} кайра багыттоо"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Жооп JSON эмес"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Четке кагылды"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "{path} сакталды"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Коюлган эмес: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Ишке ашкан жок: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} жазууга болбойт: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Суроо өзгөртүлдү. Сактайсызбы?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API кардары"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} кайра багыттоо"

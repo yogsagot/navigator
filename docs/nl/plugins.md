@@ -38,6 +38,7 @@ een uit [de catalogus](#de-catalogus) of met `nav plugin install ID`. Na install
 | `dirsizes` | *Schijf > Mapgroottes*: wat de ruimte onder een map inneemt |
 | `preview` | *Editor > Opties > Gesplitst voorbeeld*: Een Markdown- of HTML-tekst opgemaakt naast zichzelf tonen |
 | `lsp` | *Editor > Taalserver*: De tekst openen op de taalserver die lsp.ini ervoor noemt |
+| `api` | *Hulpmiddelen > Plugins > API-client*: HTTP-verzoeken verstuurd en bewaard zoals Bruno ze bewaart, met omgevingen en geschiedenis; Postman, OpenAPI en cURL geïmporteerd |
 | `projects` | *Bestand > Projecten*: de boom van een map naast de editor, de bestanden ervan in tabbladen |
 | `processes`, `services` | De proceslijst en de systeemmonitor; de services van het systeem |
 | `git`, `vcs` | Het log, de commits en de branches van git; statusletters voor git, Mercurial, Subversion en Jujutsu |

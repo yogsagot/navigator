@@ -1,0 +1,242 @@
+[meta]
+name = "Slovenščina"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Vnos"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~V~rednost"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~P~ošlji"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~D~odaj"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~U~redi"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "Iz~b~riši"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~P~reklopi"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Okolja"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~O~kolja"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~N~ovo"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "Pre~i~menuj"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "Odst~r~ani"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~S~premenljivke"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Zgodovina API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "P~o~čisti"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~Z~godovina"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Odpri, poglej in izbriši, kar je poslal odjemalec API"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~O~dpri zahtevo"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~P~oglej odziv"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Izbriši ~v~nos"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "Počisti ~z~godovino"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Zahteva"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~etoda"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~P~ošlji"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~O~kolje"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametri"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Glave"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Telo"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~V~rsta"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Overjanje"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~N~ačin"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Spremenljivke"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Odziv"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Glave odziva"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~Z~ahteva"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Pošlji, shrani in poglej zahtevo in njen odziv"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "Us~t~avi"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~S~hrani"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Poglej o~d~ziv"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Odziv kot d~r~evo"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Shrani odziv ~k~ot..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Kopiraj kot c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Zahteva z izpolnjenimi spremenljivkami kot ukaz curl v odložišču"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "Okolj~a~..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Okolja kolekcije in njihove spremenljivke"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Sledi p~r~eusmeritvam"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~P~reveri potrdila"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter na datoteki .bru jo odpre"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "Ča~s~ovna omejitev, sekund"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Največje prebrano ~t~elo, bajtov"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~Z~godovina hrani"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Nova zahteva"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Uvozi cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Nobena plošča ni v mapi na disku"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Uvozi kolekcijo Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Uvozi OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} zahteva uvožena v {name}", "{n} zahtevi uvoženi v {name}", "{n} zahteve uvožene v {name}", "{n} zahtev uvoženih v {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Kopirano kot cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Mapa plošče ni v nobeni kolekciji (nad njo ni bruno.json)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Metoda"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Odjemalec AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~etoda (zahteve .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~N~ova zahteva..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Zahteva v mapi plošče, odprta v odjemalcu API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~U~vozi cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Ukazna vrstica curl, odprta kot nova zahteva"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Uvozi ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Kolekcija Postman (v2.1), spremenjena v kolekcijo v mapi plošče"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Uvozi ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Dokument OpenAPI 3 (JSON ali YAML), spremenjen v kolekcijo v mapi plošče"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Okolja kolekcije plošče"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~Z~godovina..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Kar je poslal odjemalec API, najnovejše najprej"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Kopiraj kot cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Pošlji zahtevo"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Ustavi zahtevo"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Shrani zahtevo"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Poglej odziv"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Odziv kot drevo"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Shrani odziv"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Odpri zahtevo"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Izbriši vnos"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Počisti zgodovino"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~S~krivnost: hrani se v zbirki ključev, ne v datoteki"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Ime je prazno"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Dodaj"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Uredi"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Skrivnost {key} okolja {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Vrednost skrivnosti se hrani v zbirki ključev, nikoli v datotekah kolekcije"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Ni zbirke ključev: vrednost skrivnosti se ne hrani -- vpišite jo v .env kolekcije"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Okolja -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Novo okolje"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Preimenuj okolje"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Ime okolja ne sme vsebovati / ali se začeti s piko"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Okolje s tem imenom že obstaja"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} zahteva", "{n} zahtevi", "{n} zahteve", "{n} zahtev"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Ni odgovora: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Izbrisati vse zahteve, shranjene v zgodovini?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Odpri v odjemalcu ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter pošlje zahtevo"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Shrani odziv kot"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Ta zahteva ni v nobeni kolekciji"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Shrani zahtevo kot"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Pošiljanje {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Ustavljeno"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "prirezano"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} preusmeritev", "{n} preusmeritvi", "{n} preusmeritve", "{n} preusmeritev"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Odziv ni JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Zavrnjeno"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Shranjeno {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Ni nastavljeno: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Neuspešno: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Ni mogoče zapisati {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Zahteva je bila spremenjena. Jo shranim?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Odjemalec API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "Preusmeritve: {n}"

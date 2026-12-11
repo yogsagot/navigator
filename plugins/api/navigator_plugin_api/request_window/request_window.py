@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qsl
 
-from navkit.i18n import tr
+from navkit.i18n import tr, tr_n
 from navkit.reactive import effect
 from navml.background import Background, Outcome
 from navml.widgets.dialog.dialog import Dialog
@@ -288,7 +288,7 @@ class RequestWindow(Window):
         if response.truncated:
             parts.append(tr("cut short"))
         if response.redirects:
-            parts.append(tr("{n} redirects").format(n=response.redirects))
+            parts.append(tr_n("{n} redirect", "{n} redirects", response.redirects))
         self.status.text = " · ".join(parts)
         body = response.body
         pretty = send.pretty_json(body) if "json" in response.content_type else None

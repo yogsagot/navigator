@@ -1,0 +1,242 @@
+[meta]
+name = "Tiếng Việt"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Mục"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~G~iá trị"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "Gử~i~"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~T~hêm"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~S~ửa"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~X~óa"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~B~ật/tắt"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Môi trường"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "Môi t~r~ường"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~M~ới"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "Đổi ~t~ên"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~G~ỡ bỏ"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~B~iến"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Lịch sử API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "Lọ~c~"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "Xóa ~h~ết"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~L~ịch sử"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Mở, xem và xóa những gì trình khách API đã gửi"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~M~ở yêu cầu"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "X~e~m phản hồi"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~X~óa mục"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "Xóa lịc~h~ sử"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Yêu cầu"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~P~hương thức"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "Gử~i~"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~M~ôi trường"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Tham số"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Tiêu đề"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Thân"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~L~oại"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Xác thực"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~C~hế độ"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Biến"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Phản hồi"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Tiêu đề phản hồi"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~Y~êu cầu"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Gửi, lưu và xem yêu cầu cùng phản hồi của nó"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~D~ừng"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~L~ưu"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "X~e~m phản hồi"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Phản hồi dạng câ~y~"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Lưu ~p~hản hồi thành..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Chép dạng c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Yêu cầu, đã điền các biến, dưới dạng lệnh curl trong bộ nhớ tạm"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~M~ôi trường..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Các môi trường của bộ sưu tập và biến của chúng"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~T~heo chuyển hướng"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~K~iểm tra chứng chỉ"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter trên tệp .bru sẽ mở nó"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "Thời gian ~c~hờ, giây"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Phần thân đọc tối đa, ~b~yte"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~L~ịch sử giữ"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Yêu cầu mới"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Nhập cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Không panel nào đang ở thư mục trên đĩa"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Nhập bộ sưu tập Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Nhập OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["Đã nhập {n} yêu cầu vào {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Đã chép dạng cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Thư mục của panel không thuộc bộ sưu tập nào (không có bruno.json phía trên)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Phương thức"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Trình khách AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~P~hương thức (yêu cầu .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~Y~êu cầu mới..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Một yêu cầu trong thư mục của panel, mở trong trình khách API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~N~hập cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Một dòng lệnh curl, mở thành yêu cầu mới"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Nhập ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Một bộ sưu tập Postman (v2.1) chuyển thành bộ sưu tập trong thư mục của panel"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Nhập ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Một tài liệu OpenAPI 3 (JSON hoặc YAML) chuyển thành bộ sưu tập trong thư mục của panel"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Các môi trường của bộ sưu tập chứa panel"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~L~ịch sử..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Những gì trình khách API đã gửi, mới nhất trước"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Chép dạng cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Gửi yêu cầu"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Dừng yêu cầu"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Lưu yêu cầu"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Xem phản hồi"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Phản hồi dạng cây"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Lưu phản hồi"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Mở yêu cầu"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Xóa mục"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Xóa lịch sử"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~B~í mật: giữ trong keyring, không phải trong tệp"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Tên để trống"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Thêm"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Sửa"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Bí mật {key} của {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Giá trị của bí mật được giữ trong keyring, không bao giờ trong các tệp của bộ sưu tập"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Không có keyring: giá trị của bí mật không được giữ -- hãy đặt nó vào .env của bộ sưu tập"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Môi trường -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Môi trường mới"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Đổi tên môi trường"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Tên môi trường không được chứa / hay bắt đầu bằng dấu chấm"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Đã có môi trường mang tên đó"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} yêu cầu"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Không có phản hồi: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Xóa mọi yêu cầu được giữ trong lịch sử?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Mở trong trình khách ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter gửi yêu cầu"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Lưu phản hồi thành"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Yêu cầu này không thuộc bộ sưu tập nào"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Lưu yêu cầu thành"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Đang gửi {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Đã dừng"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "bị cắt ngắn"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} lần chuyển hướng"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Phản hồi không phải JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Bị từ chối"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Đã lưu {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Chưa đặt: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Thất bại: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Không thể ghi {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Yêu cầu đã bị thay đổi. Lưu nó?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Trình khách API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} lần chuyển hướng"

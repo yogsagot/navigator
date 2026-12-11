@@ -38,6 +38,7 @@ fra [katalogen](#katalogen) eller med `nav plugin install ID`. Når det er insta
 | `dirsizes` | *Disk > Mappestørrelser*: hva som tar plassen under en mappe |
 | `preview` | *Editor > Innstillinger > Delt forhåndsvisning*: Vis en Markdown- eller HTML-tekst gjengitt ved siden av seg selv |
 | `lsp` | *Editor > Språkserver*: Åpne teksten på språkserveren lsp.ini angir for den |
+| `api` | *Verktøy > Utvidelser > API-klient*: HTTP-forespørsler sendt og lagret slik Bruno lagrer dem, med miljøer og historikk; import fra Postman, OpenAPI og cURL |
 | `projects` | *Fil > Prosjekter*: treet til en mappe ved siden av redigereren, filene i faner |
 | `processes`, `services` | Prosesslisten og systemovervåkeren; systemets tjenester |
 | `git`, `vcs` | gits logg, innsjekkinger og grener; statusbokstaver for git, Mercurial, Subversion og Jujutsu |

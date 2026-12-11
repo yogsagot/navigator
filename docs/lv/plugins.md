@@ -37,6 +37,7 @@ palīdzības satura beigās.
 | `dirsizes` | *Disks > Direktoriju izmēri*: kas aizņem vietu direktorijā |
 | `preview` | *Redaktors > Iestatījumi > Dalīts priekšskatījums*: Rādīt Markdown vai HTML tekstu atveidotu blakus pašam |
 | `lsp` | *Redaktors > Valodas serveris*: Atvērt tekstu valodas serverī, ko tam nosaka lsp.ini |
+| `api` | *Rīki > Spraudņi > API klients*: HTTP pieprasījumi, nosūtīti un glabāti tāpat kā Bruno, ar vidēm un vēsturi; Postman, OpenAPI un cURL imports |
 | `projects` | *Fails > Projekti*: mapes koks blakus redaktoram, tās faili cilnēs |
 | `processes`, `services` | Procesu sarakstu un sistēmas monitoru; sistēmas servisus |
 | `git`, `vcs` | git žurnālu, komitus un zarus; statusa burtus git, Mercurial, Subversion un Jujutsu |

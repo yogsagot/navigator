@@ -1,0 +1,242 @@
+[meta]
+name = "Čeština"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Záznam"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~H~odnota"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~O~desílat"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "Př~i~dat"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~E~ditovat"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "O~d~stranit"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~P~řepnout"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Prostředí"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~P~rostředí"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~V~ytvořit"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "Přej~m~enovat"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "Ode~b~rat"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "P~r~oměnné"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Historie API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~F~iltr"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "Vy~m~azat"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~H~istorie"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Otevřít, zobrazit a odstranit to, co klient API odeslal"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~O~tevřít požadavek"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "Zo~b~razit odpověď"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "O~d~stranit záznam"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~V~ymazat historii"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Požadavek"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~etoda"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~O~deslat"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "Pro~s~tředí"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametry"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Hlavičky"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Tělo"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~D~ruh"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Ověření"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~R~ežim"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Proměnné"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Odpověď"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Hlavičky odpovědi"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~P~ožadavek"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Odeslat, uložit a zobrazit požadavek a jeho odpověď"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "Za~s~tavit"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~U~ložit"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Zo~b~razit odpověď"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Odpověď jako s~t~rom"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Uložit odpověď ~j~ako..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "~K~opírovat jako cURL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Požadavek s dosazenými proměnnými jako příkaz curl ve schránce"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "P~r~ostředí..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Prostředí kolekce a jejich proměnné"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~N~ásledovat přesměrování"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~K~ontrolovat certifikáty"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter na souboru .bru jej otevře"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~Č~asový limit, sekundy"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Největší čtené ~t~ělo, bajty"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~H~istorie uchovává"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Nový požadavek"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Import cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Žádný panel nezobrazuje adresář na disku"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Import kolekce Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Import OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} požadavek importován do {name}", "{n} požadavky importovány do {name}", "{n} požadavků importováno do {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Zkopírováno jako cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Adresář panelu nepatří do žádné kolekce (nad ním není bruno.json)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Metoda"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Klient AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~etoda (požadavky .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~N~ový požadavek..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Požadavek v adresáři panelu, otevřený v klientu API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~I~mportovat cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Příkazový řádek curl otevřený jako nový požadavek"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Importovat ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Kolekce Postman (v2.1) převedená na kolekci v adresáři panelu"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Importovat ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Dokument OpenAPI 3 (JSON nebo YAML) převedený na kolekci v adresáři panelu"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Prostředí kolekce panelu"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~H~istorie..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Co klient API odeslal, nejnovější první"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Kopírovat jako cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Odeslat požadavek"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Zastavit požadavek"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Uložit požadavek"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Zobrazit odpověď"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Odpověď jako strom"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Uložit odpověď"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Otevřít požadavek"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Odstranit záznam"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Vymazat historii"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~T~ajné: uloženo v klíčence, ne v souboru"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Název je prázdný"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Přidat"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Uprav"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name}, tajná hodnota {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Tajná hodnota se ukládá do klíčenky, nikdy do souborů kolekce"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Žádná klíčenka: tajná hodnota se neuloží -- zapište ji do .env kolekce"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Prostředí -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Nové prostředí"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Přejmenovat prostředí"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Název prostředí nesmí obsahovat / ani začínat tečkou"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Prostředí s tímto názvem už existuje"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} požadavek", "{n} požadavky", "{n} požadavků"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Žádná odpověď: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Odstranit všechny požadavky uložené v historii?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Otevřít v klientu ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter odešle požadavek"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Uložit odpověď jako"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Tento požadavek nepatří do žádné kolekce"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Uložit požadavek jako"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Odesílání {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Zastaveno"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "zkráceno"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} přesměrování", "{n} přesměrování", "{n} přesměrování"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Odpověď není JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Odmítnuto"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Uloženo {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Nenastaveno: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Selhalo: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Nelze zapsat {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Požadavek byl změněn. Uložit jej?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Klient API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "Přesměrování: {n}"

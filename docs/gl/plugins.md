@@ -39,6 +39,7 @@ un desde o [catálogo](#o-catálogo) ou con `nav plugin install ID`. Unha vez in
 | `dirsizes` | *Disco > Tamaño dos directorios*: que ocupa o espazo dentro dun directorio |
 | `preview` | *Editor > Opcións > Vista previa dividida*: Mostrar un texto Markdown ou HTML procesado ao seu carón |
 | `lsp` | *Editor > Servidor de linguaxe*: Abrir o texto no servidor de linguaxe que lsp.ini indica para el |
+| `api` | *Utilidades > Complementos > Cliente API*: peticións HTTP enviadas e gardadas como as garda Bruno, con contornos e historial; importación de Postman, OpenAPI e cURL |
 | `projects` | *Ficheiro > Proxectos*: a árbore dun cartafol ao lado do editor, os seus ficheiros en lapelas |
 | `processes`, `services` | A lista de procesos e o monitor do sistema; os servizos do sistema |
 | `git`, `vcs` | O rexistro, as remisións e as ramas de git; letras de estado para git, Mercurial, Subversion e Jujutsu |

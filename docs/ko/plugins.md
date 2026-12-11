@@ -35,6 +35,7 @@
 | `dirsizes` | *디스크 > 디렉터리 크기*: 디렉터리 아래에서 무엇이 공간을 차지하는지 |
 | `preview` | *편집기 > 옵션 > 분할 미리 보기*: Markdown 또는 HTML 텍스트를 렌더링하여 옆에 표시 |
 | `lsp` | *편집기 > 언어 서버*: lsp.ini가 지정한 언어 서버에서 텍스트 열기 |
+| `api` | *도구 > 플러그인 > API 클라이언트*: Bruno 방식으로 보내고 보관하는 HTTP 요청, 환경과 기록 포함; Postman, OpenAPI, cURL 가져오기 |
 | `projects` | *파일 > 프로젝트*: 편집기 옆에 폴더의 트리, 그 파일은 탭으로 |
 | `processes`, `services` | 프로세스 목록과 시스템 모니터, 시스템의 서비스 |
 | `git`, `vcs` | git의 로그, 커밋, 브랜치, 그리고 git, Mercurial, Subversion, Jujutsu의 상태 문자 |

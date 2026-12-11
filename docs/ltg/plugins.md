@@ -36,6 +36,7 @@ Navigator autori roksta ari itūs spraudņus, bet jī nav Navigator pakotņu da�
 | `dirsizes` | *Disks > Direktoreju lelumi*: kas aizjam vītu direktorejā |
 | `preview` | *Redaktors > Īstatejumi > Dalāts prīkšskots*: Ruodeit Markdown voi HTML tekstu atveiduotu blokus sev |
 | `lsp` | *Redaktors > Volūdys serveris*: Attaiseit tekstu volūdys serverī, kuru jam nūsoka lsp.ini |
+| `api` | *Reiki > Spraudni > API klients*: HTTP pīprasejumi, nūsyuteiti i globuoti taipat kai Bruno, ar vidim i viesturi; Postman, OpenAPI i cURL imports |
 | `projects` | *Fails > Projekti*: mapis kūks blokus redaktoram, jōs faili šķierkļūs |
 | `processes`, `services` | Procesu saroksts i sistemys monitors; sistemys servisi |
 | `git`, `vcs` | git žurnals, komiti i zori; statusa burti git, Mercurial, Subversion i Jujutsu |

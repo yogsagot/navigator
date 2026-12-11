@@ -1,0 +1,242 @@
+[meta]
+name = "Lietuvių"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Įrašas"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~R~eikšmė"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~S~iųsti"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~P~ridėti"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~K~eisti"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~Š~alinti"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "Pe~r~jungti"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Aplinkos"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~A~plinkos"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "Nauja~s~"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "P~e~rvadinti"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~P~ašalinti"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~K~intamieji"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API istorija"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~F~iltras"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~V~alyti"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~I~storija"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "To, ką išsiuntė API klientas, atvėrimas, peržiūra ir šalinimas"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~A~tverti užklausą"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~P~eržiūrėti atsaką"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~Š~alinti įrašą"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~V~alyti istoriją"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Užklausa"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~etodas"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~S~iųsti"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~A~plinka"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametrai"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Antraštės"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Turinys"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~T~ipas"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Tapatumo nustatymas"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~R~ežimas"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Kintamieji"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Atsakas"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Atsako antraštės"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "U~ž~klausa"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Užklausos siuntimas, įrašymas ir peržiūra kartu su jos atsaku"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "S~t~abdyti"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "Į~r~ašyti"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "~P~eržiūrėti atsaką"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Atsakas kaip ~m~edis"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Įrašyti ~a~tsaką kaip..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "~K~opijuoti kaip cURL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Užklausa su įrašytais kintamaisiais kaip curl komanda iškarpinėje"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "Ap~l~inkos..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Rinkinio aplinkos ir jų kintamieji"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Sekti ~p~eradresavimus"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "Tikrinti ~s~ertifikatus"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter ant .bru failo jį atveria"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~L~aukimo laikas, sekundės"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Didžiausias skaitomas ~t~urinys, baitai"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~I~storijoje laikoma"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Nauja užklausa"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Importuoti cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Nė vienas skydelis nerodo katalogo diske"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Importuoti Postman rinkinį"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Importuoti OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} užklausa importuota į {name}", "{n} užklausos importuotos į {name}", "{n} užklausų importuota į {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Nukopijuota kaip cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Skydelio katalogas nepriklauso jokiam rinkiniui (virš jo nėra bruno.json)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Metodas"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~ klientas"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~etodas (.bru užklausos)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~N~auja užklausa..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Užklausa skydelio kataloge, atverta API kliente"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~I~mportuoti cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl komandos eilutė, atverta kaip nauja užklausa"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Importuoti ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman rinkinys (v2.1), paverstas rinkiniu skydelio kataloge"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Importuoti ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3 dokumentas (JSON arba YAML), paverstas rinkiniu skydelio kataloge"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Skydelio rinkinio aplinkos"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "Is~t~orija..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Ką išsiuntė API klientas, naujausi pirmiau"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Kopijuoti kaip cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Siųsti užklausą"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Stabdyti užklausą"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Įrašyti užklausą"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Peržiūrėti atsaką"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Atsakas kaip medis"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Įrašyti atsaką"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Atverti užklausą"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Šalinti įrašą"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Valyti istoriją"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~P~aslaptis: laikoma raktinėje, ne faile"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Pavadinimas tuščias"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Pridėti"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Keisti"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Aplinkos {name} paslaptis {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Paslapties reikšmė laikoma raktinėje, niekada rinkinio failuose"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Nėra raktinės: paslapties reikšmė nelaikoma -- įrašykite ją į rinkinio .env"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Aplinkos -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Nauja aplinka"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Pervadinti aplinką"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Aplinkos pavadinime negali būti / ir jis negali prasidėti tašku"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Aplinka tokiu pavadinimu jau yra"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} užklausa", "{n} užklausos", "{n} užklausų"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Nėra atsako: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Šalinti visas istorijoje laikomas užklausas?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Atverti ~A~PI kliente"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter išsiunčia užklausą"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Įrašyti atsaką kaip"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Ši užklausa nepriklauso jokiam rinkiniui"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Įrašyti užklausą kaip"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Siunčiama {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Sustabdyta"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "nutraukta"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} peradresavimas", "{n} peradresavimai", "{n} peradresavimų"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Atsakas nėra JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Atmesta"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Įrašyta {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Nenustatyta: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Nepavyko: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Nepavyksta įrašyti {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Užklausa pakeista. Įrašyti ją?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API klientas"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "Peradresavimai: {n}"

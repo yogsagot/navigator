@@ -38,6 +38,7 @@ alla fine dell'indice della Guida.
 | `dirsizes` | *Disco > Dimensioni directory*: cosa occupa lo spazio sotto una directory |
 | `preview` | *Editor > Opzioni > Anteprima affiancata*: Mostra un testo Markdown o HTML reso accanto a sé |
 | `lsp` | *Editor > Language server*: Apre il testo sul language server che lsp.ini indica per esso |
+| `api` | *Utilità > Plugin > Client API*: richieste HTTP inviate e conservate come fa Bruno, con ambienti e cronologia; importazione da Postman, OpenAPI e cURL |
 | `projects` | *File > Progetti*: l'albero di una cartella accanto all'editor, i suoi file in schede |
 | `processes`, `services` | L'elenco dei processi e il monitor di sistema; i servizi del sistema |
 | `git`, `vcs` | Il log, i commit e i branch di git; le lettere di stato per git, Mercurial, Subversion e Jujutsu |

@@ -1,0 +1,242 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Tomar"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "N~i~rx"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~H~atî şandin"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~Z~êde bike"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~G~uhertin"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "J~ê~ bibe"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~V~eguherîne"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Jîngeh"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~J~îngeh"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "N~û~"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~N~av biguherîne"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~R~ake"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~G~uherbar"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Dîroka API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "Par~z~ûn"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~P~aqij bike"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~D~îrok"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Tiştên ku klîentê API şandine veke, bibîne û jê bibe"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "Daxwazê ~v~eke"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "Bersivê ~b~ibîne"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Tomarê ~j~ê bibe"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "Dîrokê ~p~aqij bike"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Daxwaz"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~R~êbaz"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~Ş~îne"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~J~îngeh"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametre"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Sernivîs"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Laş"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~C~ure"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Rastandin"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~A~wa"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Guherbar"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Bersiv"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Sernivîsên bersivê"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~D~axwaz"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Daxwazê bişîne, tomar bike û wê û bersiva wê bibîne"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~R~awestîne"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~T~omar bike"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Bersivê ~b~ibîne"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Bersiv wek d~a~r"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Bersivê tomar bike ~w~ekî..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Wekî c~U~RL kopî bike"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Daxwaz, bi guherbarên tijîkirî, wek fermana curl li ser panoyê"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~J~îngeh..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Jîngehên berhevokê û guherbarên wan"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~B~eralîkirinan bişopîne"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~S~ertîfîkayan kontrol bike"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter li ser pelê .bru wî vedike"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~M~ohlet, saniye"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~L~aşê herî mezin ê tê xwendin, bayt"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~D~îrok diparêze"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Daxwaza nû"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "cURL îthal bike"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Tu panel ne li ser peldankeke dîskê ye"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Berhevoka Postman îthal bike"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "OpenAPI îthal bike"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} daxwaz li {name} hat îthalkirin", "{n} daxwaz li {name} hatin îthalkirin"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Wek cURL hat kopîkirin"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Peldanka panelê di tu berhevokê de nîne (li jor wê bruno.json tune)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Rêbaz"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Klîentê AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~R~êbaz (daxwazên .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~D~axwaza nû..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Daxwazek di peldanka panelê de, di klîentê API de vekirî"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "cURL ~î~thal bike..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Rêza fermanê ya curl, wek daxwazeke nû vekirî"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "~P~ostman îthal bike..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Berhevokeke Postman (v2.1), di peldanka panelê de dibe berhevok"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "~O~penAPI îthal bike..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Belgeyeke OpenAPI 3 (JSON an YAML), di peldanka panelê de dibe berhevok"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Jîngehên berhevoka panelê"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "Dîro~k~..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Tiştên ku klîentê API şandine, ya herî nû pêşî"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Wekî cURL kopî bike"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Daxwazê bişîne"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Daxwazê rawestîne"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Daxwazê tomar bike"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Bersivê bibîne"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Bersiv wek dar"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Bersivê tomar bike"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Daxwazê veke"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Tomarê jê bibe"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Dîrokê paqij bike"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~N~epenî: di kilîtdankê de tê parastin, ne di pelê de"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Nav vala ye"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Zêde bike"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Guher."
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Nepeniya {key} ya {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Nirxa nepeniyekê di kilîtdankê de tê parastin, qet di pelên berhevokê de na"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Kilîtdank tune: nirxa nepeniyê nayê parastin -- wê têxe .env ya berhevokê"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Jîngeh -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Jîngeha nû"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Navê jîngehê biguherîne"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Navê jîngehê nikare / bihewîne an bi xalekê dest pê bike"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Jîngeheke bi wî navî jixwe heye"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} daxwaz", "{n} daxwaz"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Bersiv tune: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Hemû daxwazên di dîrokê de jê bibe?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Di klîentê ~A~PI de veke"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter daxwazê dişîne"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Bersivê tomar bike wekî"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Ev daxwaz di tu berhevokê de nîne"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Daxwazê tomar bike wekî"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "{method} {url} tê şandin..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Hat rawestandin"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "kurtkirî"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} beralîkirin", "{n} beralîkirin"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Bersiv ne JSON e"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Hat redkirin"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "{path} hat tomarkirin"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Nehatiye danîn: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Bi ser neket: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} nayê nivîsandin: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Daxwaz hat guhertin. Tomar bike?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Klîentê API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} beralîkirin"

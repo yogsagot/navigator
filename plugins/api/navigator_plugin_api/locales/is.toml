@@ -1,0 +1,242 @@
+[meta]
+name = "Íslenska"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Færsla"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~G~ildi"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~S~enda"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "Bæta ~v~ið"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~B~reyta"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "E~y~ða"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~S~kipta"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Umhverfi"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~U~mhverfi"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~N~ý"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~E~ndurnefna"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~F~jarlægja"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~B~reytur"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API-ferill"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~S~ía"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~H~reinsa"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~F~erill"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Opna, skoða og eyða því sem API-biðlarinn sendi"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "Opna ~b~eiðni"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~S~koða svar"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~E~yða færslu"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~H~reinsa feril"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Beiðni"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~A~ðferð"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~S~enda"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "U~m~hverfi"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Færibreytur"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Hausar"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Meginmál"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~T~egund"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Auðkenning"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~H~amur"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Breytur"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Svar"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Hausar svars"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~B~eiðni"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Senda, vista og skoða beiðnina og svarið við henni"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "S~t~öðva"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~V~ista"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Sk~o~ða svar"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Svar sem t~r~é"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Vista svar s~e~m..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Afrita sem c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Beiðnin, með breyturnar útfylltar, sem curl-skipun á klippiborðinu"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "U~m~hverfi..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Umhverfi safnsins og breytur þeirra"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Fylgja ~f~ramsendingum"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~A~thuga skilríki"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter á .bru-skrá opnar hana"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~T~ímamörk, sekúndur"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~S~tærsta meginmál lesið, bæti"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "Ferill ~g~eymir"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Ný beiðni"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Flytja inn cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Ekkert spjald er í möppu á diskinum"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Flytja inn Postman-safn"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Flytja inn OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} beiðni flutt inn í {name}", "{n} beiðnir fluttar inn í {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Afritað sem cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Mappa spjaldsins er ekki í neinu safni (engin bruno.json fyrir ofan hana)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Aðferð"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~-biðlari"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~A~ðferð (.bru-beiðnir)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~N~ý beiðni..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Beiðni í möppu spjaldsins, opnuð í API-biðlaranum"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "Flytja ~i~nn cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl-skipanalína, opnuð sem ný beiðni"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Flytja inn ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman-safn (v2.1) gert að safni í möppu spjaldsins"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Flytja inn ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3-skjal (JSON eða YAML) gert að safni í möppu spjaldsins"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Umhverfi safns spjaldsins"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~F~erill..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Það sem API-biðlarinn sendi, nýjast fyrst"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Afrita sem cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Senda beiðni"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Stöðva beiðni"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Vista beiðni"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Skoða svar"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Svar sem tré"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Vista svar"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Opna beiðni"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Eyða færslu"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Hreinsa feril"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~L~eynilegt: geymt í lyklakippu, ekki í skránni"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Nafnið er autt"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Bæta við"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Breyta"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Leyndarmálið {key} í {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Gildi leyndarmáls er geymt í lyklakippu, aldrei í skrám safnsins"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Engin lyklakippa: gildi leyndarmáls er ekki geymt -- settu það í .env safnsins"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Umhverfi -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Nýtt umhverfi"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Endurnefna umhverfi"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Nafn umhverfis má ekki innihalda / né byrja á punkti"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Það er þegar til umhverfi með þessu nafni"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} beiðni", "{n} beiðnir"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Ekkert svar: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Eyða öllum beiðnum sem geymdar eru í ferlinum?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Opna í ~A~PI-biðlara"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter sendir beiðnina"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Vista svar sem"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Þessi beiðni er ekki í neinu safni"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Vista beiðni sem"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Sendir {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Stöðvað"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "stytt"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} framsending", "{n} framsendingar"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Svarið er ekki JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Hafnað"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Vistað {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Ekki stillt: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Mistókst: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Ekki hægt að skrifa {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Beiðninni hefur verið breytt. Vista hana?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API-biðlari"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "Framsendingar: {n}"

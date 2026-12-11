@@ -38,6 +38,7 @@ bei *Įrankiai > Nuotolinis apvalkalas* punktai.
 | `dirsizes` | *Diskas > Katalogų dydžiai*: kas užima vietą kataloge |
 | `preview` | *Redaguoti > Parinktys > Padalyta peržiūra*: Rodyti Markdown ar HTML tekstą atvaizduotą šalia jo paties |
 | `lsp` | *Redaguoti > Kalbos serveris*: Teksto atvėrimas kalbos serveryje, kurį jam nurodo lsp.ini |
+| `api` | *Įrankiai > Papildiniai > API klientas*: HTTP užklausos, siunčiamos ir laikomos taip, kaip jas laiko Bruno, su aplinkomis ir istorija; Postman, OpenAPI ir cURL importas |
 | `projects` | *Failas > Projektai*: aplanko medis šalia redaktoriaus, jo failai kortelėse |
 | `processes`, `services` | Procesų sąrašą ir sistemos monitorių; sistemos tarnybas |
 | `git`, `vcs` | git žurnalą, įrašus ir šakas; būsenos raides git, Mercurial, Subversion ir Jujutsu |

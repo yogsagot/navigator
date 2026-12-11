@@ -1,0 +1,242 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Καταχώριση"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~Τ~ιμή"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~Α~ποστολή"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~Π~ροσθήκη"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "Επεξε~ρ~γ."
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~Δ~ιαγραφή"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "Ε~ν~αλλαγή"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Περιβάλλοντα"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~Π~εριβάλλοντα"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "Νέ~α~"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "Με~τ~ονομασία"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "Α~φ~αίρεση"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~Μ~εταβλητές"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Ιστορικό API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~Φ~ίλτρο"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "Κ~α~θαρισμός"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~Ι~στορικό"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Άνοιγμα, προβολή και διαγραφή όσων έστειλε ο πελάτης API"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "Άνοιγμα ~α~ιτήματος"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~Π~ροβολή απόκρισης"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~Δ~ιαγραφή καταχώρισης"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "Καθαρισμός ~ι~στορικού"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Αίτημα"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~Μ~έθοδος"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "Απο~σ~τολή"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~Π~εριβάλλον"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Παράμετροι"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Κεφαλίδες"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Σώμα"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~Τ~ύπος"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Πιστοποίηση"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~Λ~ειτουργία"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Μεταβλητές"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Απόκριση"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Κεφαλίδες απόκρισης"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~Α~ίτημα"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Αποστολή, αποθήκευση και προβολή του αιτήματος και της απόκρισής του"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~Τ~ερματισμός"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "Α~π~οθήκευση"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "Προβολή ~α~πόκρισης"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Απόκριση ως ~δ~έντρο"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Αποθήκευση απόκρισης ~ω~ς..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Αντιγραφή ως c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Το αίτημα, με συμπληρωμένες τις μεταβλητές, ως εντολή curl στο πρόχειρο"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "Περι~β~άλλοντα..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Τα περιβάλλοντα της συλλογής και οι μεταβλητές τους"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Ακολούθηση ~α~νακατευθύνσεων"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "Έλεγχος ~π~ιστοποιητικών"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "Το ~E~nter σε αρχείο .bru το ανοίγει"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~Χ~ρονικό όριο, δευτερόλεπτα"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Μέγιστο ~σ~ώμα ανάγνωσης, byte"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "Το ~ι~στορικό κρατά"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Νέο αίτημα"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Εισαγωγή cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Κανένα πλαίσιο δεν βρίσκεται σε κατάλογο του δίσκου"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Εισαγωγή συλλογής Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Εισαγωγή OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} αίτημα εισήχθη στη συλλογή {name}", "{n} αιτήματα εισήχθησαν στη συλλογή {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Αντιγράφηκε ως cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Ο κατάλογος του πλαισίου δεν ανήκει σε συλλογή (κανένα bruno.json από πάνω του)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Μέθοδος"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Πελάτης AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~Μ~έθοδος (αιτήματα .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~Ν~έο αίτημα..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Ένα αίτημα στον κατάλογο του πλαισίου, ανοιγμένο στον πελάτη API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "Εισαγωγή ~c~URL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Μια γραμμή εντολών curl, ανοιγμένη ως νέο αίτημα"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Εισαγωγή ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Μια συλλογή Postman (v2.1) ως συλλογή στον κατάλογο του πλαισίου"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Εισαγωγή ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Ένα έγγραφο OpenAPI 3 (JSON ή YAML) ως συλλογή στον κατάλογο του πλαισίου"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Τα περιβάλλοντα της συλλογής του πλαισίου"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~Ι~στορικό..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Όσα έστειλε ο πελάτης API, τα νεότερα πρώτα"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Αντιγραφή ως cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Αποστολή αιτήματος"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Τερματισμός αιτήματος"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Αποθήκευση αιτήματος"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Προβολή απόκρισης"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Απόκριση ως δέντρο"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Αποθήκευση απόκρισης"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Άνοιγμα αιτήματος"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Διαγραφή καταχώρισης"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Καθαρισμός ιστορικού"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "Μυ~σ~τικό: στην κλειδοθήκη, όχι στο αρχείο"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Το όνομα είναι κενό"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Προσθήκη"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Επεξ."
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Μυστικό {key} του {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Η τιμή ενός μυστικού φυλάσσεται στην κλειδοθήκη, ποτέ στα αρχεία της συλλογής"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Χωρίς κλειδοθήκη: η τιμή ενός μυστικού δεν φυλάσσεται -- βάλτε την στο .env της συλλογής"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Περιβάλλοντα -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Νέο περιβάλλον"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Μετονομασία περιβάλλοντος"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Το όνομα ενός περιβάλλοντος δεν μπορεί να περιέχει / ούτε να αρχίζει με τελεία"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Υπάρχει ήδη περιβάλλον με αυτό το όνομα"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} αίτημα", "{n} αιτήματα"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Καμία απόκριση: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Διαγραφή όλων των αιτημάτων του ιστορικού;"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Άνοιγμα στον πελάτη ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Το Ctrl+Enter στέλνει το αίτημα"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Αποθήκευση απόκρισης ως"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Αυτό το αίτημα δεν ανήκει σε συλλογή"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Αποθήκευση αιτήματος ως"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Αποστολή {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Διακόπηκε"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "περικομμένο"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} ανακατεύθυνση", "{n} ανακατευθύνσεις"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Η απόκριση δεν είναι JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Απορρίφθηκε"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Αποθηκεύτηκε {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Δεν ορίστηκαν: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Απέτυχε: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Δεν είναι δυνατή η εγγραφή του {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Το αίτημα άλλαξε. Να αποθηκευτεί;"
+# navigator_plugin_api/settings.py:16
+"API client" = "Πελάτης API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} ανακατευθύνσεις"

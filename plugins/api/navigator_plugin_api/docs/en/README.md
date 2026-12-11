@@ -66,7 +66,8 @@ file under the same name.
 
 Each request sent is kept with what it got back. *History...* lists them; the filter keeps the lines holding what is
 typed in it. `Enter` opens a request as it was sent, unsaved, its answer shown; `F3` shows the answer; `Del` deletes
-the entry. *Options > Clear histories* empties it too.
+the entry. *Clear History*, on the Startup page of *Options > Settings*, empties it at each start, as it does
+Navigator's own histories.
 
 ## In the panels
 

@@ -1,0 +1,242 @@
+[meta]
+name = "ქართული"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "ჩანაწერი"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~მ~ნიშვნ."
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~ი~გზავნება"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~დ~ამატება"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~რ~ედაქტ."
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~წ~აშლა"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~ჩ~ართ./გამორთ."
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "გარემოები"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~გ~არემოები"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~ა~ხალი"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "გადა~რ~ქმევა"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~მ~ოცილება"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~ც~ვლადები"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API ისტორია"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~ფ~ილტრი"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~გ~ასუფთავება"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~ი~სტორია"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "API კლიენტის გაგზავნილის გახსნა, ნახვა და წაშლა"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "მოთხოვნის ~გ~ახსნა"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "პასუხის ~ნ~ახვა"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "ჩანაწერის ~წ~აშლა"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "ისტორიის გა~ს~უფთავება"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "მოთხოვნა"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~მ~ეთოდი"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "გაგ~ზ~ავნა"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "გ~ა~რემო"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "პარამეტრები"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "სათაურები"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "სხეული"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~ტ~იპი"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "ავთენტიფიკაცია"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~რ~ეჟიმი"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "ცვლადები"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "პასუხი"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "პასუხის სათაურები"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "მ~ო~თხოვნა"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "მოთხოვნის გაგზავნა, შენახვა და მისი პასუხის ნახვა"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~გ~აჩერება"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "შე~ნ~ახვა"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "პ~ა~სუხის ნახვა"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "პასუხი ~ხ~ედ"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "~პ~ასუხის შენახვა როგორც..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "c~U~RL-ად კოპირება"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "მოთხოვნა, ცვლადებით შევსებული, curl ბრძანებად ბუფერში"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "გა~რ~ემოები..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "კოლექციის გარემოები და მათი ცვლადები"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~გ~ადამისამართებების მიყოლა"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~ს~ერტიფიკატების შემოწმება"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter .bru ფაილზე მას ხსნის"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~ლ~ოდინის დრო, წამი"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "წასაკითხი ~უ~დიდესი სხეული, ბაიტი"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~ი~სტორია ინახავს"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "ახალი მოთხოვნა"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "cURL-ის იმპორტი"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "არცერთი პანელი არ არის დისკის საქაღალდეზე"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Postman კოლექციის იმპორტი"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "OpenAPI-ის იმპორტი"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} მოთხოვნა იმპორტირდა {name}-ში", "{n} მოთხოვნა იმპორტირდა {name}-ში"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "დაკოპირდა cURL-ად"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "პანელის საქაღალდე არცერთ კოლექციაში არ არის (ზემოთ bruno.json არ არის)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "მეთოდი"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~ კლიენტი"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~მ~ეთოდი (.bru მოთხოვნები)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~ა~ხალი მოთხოვნა..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "მოთხოვნა პანელის საქაღალდეში, გახსნილი API კლიენტში"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "c~U~RL-ის იმპორტი..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl ბრძანების ხაზი, გახსნილი ახალ მოთხოვნად"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "~P~ostman-ის იმპორტი..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman კოლექცია (v2.1), ქცეული კოლექციად პანელის საქაღალდეში"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "~O~penAPI-ის იმპორტი..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3 დოკუმენტი (JSON ან YAML), ქცეული კოლექციად პანელის საქაღალდეში"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "პანელის კოლექციის გარემოები"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~ი~სტორია..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "რა გაგზავნა API კლიენტმა, უახლესი ჯერ"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "cURL-ად კოპირება"
+# navigator_plugin_api/commands.py:19
+"Send request" = "მოთხოვნის გაგზავნა"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "მოთხოვნის გაჩერება"
+# navigator_plugin_api/commands.py:31
+"Save request" = "მოთხოვნის შენახვა"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "პასუხის ნახვა"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "პასუხი ხედ"
+# navigator_plugin_api/commands.py:49
+"Save response" = "პასუხის შენახვა"
+# navigator_plugin_api/commands.py:95
+"Open request" = "მოთხოვნის გახსნა"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "ჩანაწერის წაშლა"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "ისტორიის გასუფთავება"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~ს~აიდუმლო: ინახება გასაღებების საცავში, არა ფაილში"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "სახელი ცარიელია"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "დამატება"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "რედაქტ."
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name}-ის საიდუმლო {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "საიდუმლოს მნიშვნელობა ინახება გასაღებების საცავში, არასოდეს კოლექციის ფაილებში"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "გასაღებების საცავი არ არის: საიდუმლოს მნიშვნელობა არ ინახება -- ჩაწერეთ კოლექციის .env-ში"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "გარემოები -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "ახალი გარემო"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "გარემოს გადარქმევა"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "გარემოს სახელი ვერ შეიცავს /-ს და ვერ დაიწყება წერტილით"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "ამ სახელის გარემო უკვე არსებობს"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} მოთხოვნა", "{n} მოთხოვნა"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "პასუხი არ არის: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "წავშალო ისტორიაში შენახული ყველა მოთხოვნა?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "~A~PI კლიენტში გახსნა"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter აგზავნის მოთხოვნას"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "პასუხის შენახვა როგორც"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "ეს მოთხოვნა არცერთ კოლექციაში არ არის"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "მოთხოვნის შენახვა როგორც"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "იგზავნება {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "გაჩერდა"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "შემოკლებულია"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} გადამისამართება", "{n} გადამისამართება"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "პასუხი JSON არ არის"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "უარყოფილია"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "შენახულია {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "არ არის მითითებული: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "ვერ მოხერხდა: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path}-ის ჩაწერა შეუძლებელია: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "მოთხოვნა შეიცვალა. შევინახო?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API კლიენტი"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} გადამისამართება"

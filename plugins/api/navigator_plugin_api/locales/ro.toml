@@ -1,0 +1,242 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Intrare"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~V~aloare"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~T~rimis"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~A~dăugare"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~E~ditare"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~Ș~tergere"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~C~omutare"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Medii"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~M~edii"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "N~o~u"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~R~edenumire"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "E~l~iminare"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~V~ariabile"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Istoric API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~F~iltru"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~G~olire"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~I~storic"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Deschiderea, vizualizarea și ștergerea a ceea ce a trimis clientul API"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~D~eschidere cerere"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~V~izualizare răspuns"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Ște~r~gere intrare"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~G~olire istoric"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Cerere"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~etodă"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~T~rimitere"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "M~e~diu"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parametri"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Antete"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Corp"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~T~ip"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Autentificare"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "M~o~d"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Variabile"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Răspuns"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Antetele răspunsului"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~C~erere"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Trimiterea, salvarea și vizualizarea cererii și a răspunsului ei"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~O~prire"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~S~alvare"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "~V~izualizare răspuns"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Răspuns ca ~a~rbore"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Salvare răspuns ~c~a..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Copiere ca c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Cererea, cu variabilele completate, ca o comandă curl în clipboard"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~M~edii..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Mediile colecției și variabilele lor"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~U~rmare redirecționări"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~V~erificare certificate"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter pe un fișier .bru îl deschide"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~T~imp limită, secunde"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~C~orp maxim citit, octeți"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~I~storicul păstrează"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Cerere nouă"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Import cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Niciun panou nu e pe un director de pe disc"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Import colecție Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Import OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} cerere importată în {name}", "{n} cereri importate în {name}", "{n} de cereri importate în {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Copiat ca cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Directorul panoului nu e în nicio colecție (niciun bruno.json deasupra lui)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Metodă"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Client AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~etodă (cereri .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "Cerere ~n~ouă..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "O cerere în directorul panoului, deschisă în clientul API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~I~mport cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "O linie de comandă curl, deschisă ca cerere nouă"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Import ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "O colecție Postman (v2.1) transformată în colecție în directorul panoului"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Import ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Un document OpenAPI 3 (JSON sau YAML) transformat în colecție în directorul panoului"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Mediile colecției panoului"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "I~s~toric..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Ce a trimis clientul API, cele mai noi întâi"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Copiere ca cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Trimitere cerere"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Oprire cerere"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Salvare cerere"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Vizualizare răspuns"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Răspuns ca arbore"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Salvare răspuns"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Deschidere cerere"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Ștergere intrare"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Golire istoric"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~S~ecret: păstrat în portchei, nu în fișier"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Numele e gol"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Adaugă"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Edit."
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Secretul {key} din {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Valoarea unui secret e păstrată în portchei, niciodată în fișierele colecției"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Fără portchei: valoarea unui secret nu e păstrată -- puneți-o în .env al colecției"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Medii -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Mediu nou"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Redenumire mediu"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Numele unui mediu nu poate conține / și nici începe cu punct"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Există deja un mediu cu acest nume"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} cerere", "{n} cereri", "{n} de cereri"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Niciun răspuns: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Ștergeți toate cererile păstrate în istoric?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Deschidere în client ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter trimite cererea"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Salvare răspuns ca"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Această cerere nu e în nicio colecție"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Salvare cerere ca"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Se trimite {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Oprit"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "trunchiat"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} redirecționare", "{n} redirecționări", "{n} de redirecționări"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Răspunsul nu e JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Refuzat"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Salvat {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Nesetate: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Eșuat: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} nu poate fi scris: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Cererea a fost modificată. O salvați?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Client API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} redirecționări"

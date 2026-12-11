@@ -63,7 +63,7 @@ class EntryDialog(Dialog, _Component):
 
         self.entry_value.y = 3    # entry_dialog.nml:26
         self.entry_value.label_text = _bind(    # entry_dialog.nml:30
-            lambda _o: _tr('~V~alue'),
+            lambda _o: _tr('Va~l~ue'),
             yielding=True,
         )
         self.entry_value.label_width = 8    # entry_dialog.nml:31

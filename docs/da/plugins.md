@@ -37,6 +37,7 @@ Navigators forfattere skriver også disse udvidelser, men de er ikke en del af N
 | `dirsizes` | *Disk > Mappestørrelser*: hvad der fylder under en mappe |
 | `preview` | *Editor > Indstillinger > Delt forhåndsvisning*: Vis en Markdown- eller HTML-tekst gengivet ved siden af sig selv |
 | `lsp` | *Editor > Sprogserver*: Åbn teksten på den sprogserver, lsp.ini nævner for den |
+| `api` | *Værktøjer > Plugins > API-klient*: HTTP-anmodninger sendt og gemt, sådan som Bruno gemmer dem, med miljøer og historik; import fra Postman, OpenAPI og cURL |
 | `projects` | *Fil > Projekter*: en mappes træ ved siden af editoren, dens filer i faneblade |
 | `processes`, `services` | Proceslisten og systemovervågningen; systemets tjenester |
 | `git`, `vcs` | gits log, commits og grene; statusbogstaver for git, Mercurial, Subversion og Jujutsu |

@@ -31,6 +31,7 @@
 | `dirsizes` | *磁碟 > 目錄大小*：目錄下是什麼佔用了空間 |
 | `preview` | *編輯器 > 選項 > 分割預覽*: 在 Markdown 或 HTML 文字旁顯示其渲染結果 |
 | `lsp` | *編輯器 > 語言伺服器*: 在 lsp.ini 為其指定的語言伺服器上開啟文字 |
+| `api` | *工具 > 外掛程式 > API 用戶端*：以 Bruno 的方式傳送與保存 HTTP 請求，附環境與歷史；可匯入 Postman、OpenAPI 和 cURL |
 | `projects` | *檔案 > 專案*：編輯器旁的資料夾樹，其檔案以分頁開啟 |
 | `processes`, `services` | 處理程序清單和系統監視器；系統的服務 |
 | `git`, `vcs` | git 的記錄、提交和分支；git、Mercurial、Subversion 和 Jujutsu 的狀態字母 |

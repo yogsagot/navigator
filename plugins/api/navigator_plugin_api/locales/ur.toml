@@ -1,0 +1,242 @@
+[meta]
+name = "اردو"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "اندراج"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~ق~در"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~ب~ھیجا جائے"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~ش~امل"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "ترم~ی~م"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~ح~ذف"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~ب~دلیں"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "ماحول"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~م~احول"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "ن~ی~ا"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~ن~ام بدلیں"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~ہ~ٹائیں"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "م~ت~غیرات"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API تاریخچہ"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~ف~لٹر"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~ص~اف"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~ت~اریخچہ"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "API کلائنٹ نے جو بھیجا اسے کھولیں، دیکھیں اور حذف کریں"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "درخواست ~ک~ھولیں"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "جواب ~د~یکھیں"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "اندراج ~ح~ذف"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "تاریخچہ ~ص~اف"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "درخواست"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~ط~ریقہ"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "بھ~ی~جیں"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~م~احول"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "پیرامیٹرز"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "ہیڈرز"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "باڈی"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~ق~سم"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "توثیق"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~ط~رز"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "متغیرات"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "جواب"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "جواب کے ہیڈرز"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~د~رخواست"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "درخواست بھیجیں، محفوظ کریں اور اسے اور اس کا جواب دیکھیں"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~ر~وکیں"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~م~حفوظ"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "جواب دی~ک~ھیں"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "جواب بطور در~خ~ت"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "~ج~واب بطور محفوظ..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "بطور c~U~RL نقل"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "درخواست، متغیرات بھر کر، curl کمانڈ کے طور پر کلپ بورڈ میں"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "م~ا~حول..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "مجموعے کے ماحول اور ان کے متغیرات"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "ری ڈائریکٹ کی ~پ~یروی"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~س~رٹیفکیٹ جانچیں"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter .bru فائل پر اسے کھولتا ہے"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~ٹ~ائم آؤٹ، سیکنڈ"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~ز~یادہ سے زیادہ پڑھی جانے والی باڈی، بائٹس"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~ت~اریخچہ رکھتا ہے"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "نئی درخواست"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "cURL درآمد"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "کوئی پینل ڈسک کی کسی ڈائریکٹری پر نہیں"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Postman مجموعہ درآمد"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "OpenAPI درآمد"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} درخواست {name} میں درآمد ہوئی", "{n} درخواستیں {name} میں درآمد ہوئیں"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "بطور cURL نقل ہو گیا"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "پینل کی ڈائریکٹری کسی مجموعے میں نہیں (اس کے اوپر bruno.json نہیں)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "طریقہ"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~ کلائنٹ"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~ط~ریقہ (.bru درخواستیں)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~ن~ئی درخواست..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "پینل کی ڈائریکٹری میں ایک درخواست، API کلائنٹ میں کھلی"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "cURL ~د~رآمد..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl کی کمانڈ لائن، نئی درخواست کے طور پر کھلی"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "~P~ostman درآمد..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman مجموعہ (v2.1)، پینل کی ڈائریکٹری میں مجموعہ بنا کر"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "~O~penAPI درآمد..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3 دستاویز (JSON یا YAML)، پینل کی ڈائریکٹری میں مجموعہ بنا کر"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "پینل کے مجموعے کے ماحول"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~ت~اریخچہ..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "API کلائنٹ نے جو بھیجا، نیا پہلے"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "بطور cURL نقل"
+# navigator_plugin_api/commands.py:19
+"Send request" = "درخواست بھیجیں"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "درخواست روکیں"
+# navigator_plugin_api/commands.py:31
+"Save request" = "درخواست محفوظ"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "جواب دیکھیں"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "جواب بطور درخت"
+# navigator_plugin_api/commands.py:49
+"Save response" = "جواب محفوظ"
+# navigator_plugin_api/commands.py:95
+"Open request" = "درخواست کھولیں"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "اندراج حذف"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "تاریخچہ صاف"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~ر~از: کی رنگ میں رکھا جاتا ہے، فائل میں نہیں"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "نام خالی ہے"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "شامل"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "ترمیم"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name} کا راز {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "راز کی قدر کی رنگ میں رکھی جاتی ہے، مجموعے کی فائلوں میں کبھی نہیں"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "کی رنگ نہیں: راز کی قدر نہیں رکھی جاتی -- اسے مجموعے کی .env میں رکھیں"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "ماحول -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "نیا ماحول"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "ماحول کا نام بدلیں"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "ماحول کے نام میں / نہیں ہو سکتا اور یہ نقطے سے شروع نہیں ہو سکتا"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "اس نام کا ماحول پہلے سے موجود ہے"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} درخواست", "{n} درخواستیں"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "کوئی جواب نہیں: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "تاریخچے میں رکھی ہر درخواست حذف کریں؟"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "~A~PI کلائنٹ میں کھولیں"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter درخواست بھیجتا ہے"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "جواب بطور محفوظ"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "یہ درخواست کسی مجموعے میں نہیں"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "درخواست بطور محفوظ"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "{method} {url} بھیجی جا رہی ہے..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "رک گیا"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "ادھورا"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} ری ڈائریکٹ", "{n} ری ڈائریکٹ"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "جواب JSON نہیں"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "مسترد"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "{path} محفوظ ہو گیا"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "مقرر نہیں: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "ناکام: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "{path} نہیں لکھا جا سکا: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "درخواست بدل گئی ہے۔ اسے محفوظ کریں؟"
+# navigator_plugin_api/settings.py:16
+"API client" = "API کلائنٹ"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} ری ڈائریکٹ"

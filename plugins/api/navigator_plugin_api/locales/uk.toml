@@ -1,0 +1,242 @@
+[meta]
+name = "Українська"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Запис"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "З~н~ачення"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~В~ідправляти"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~Д~одати"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "П~р~авка"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~В~илучити"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "~П~еремкнути"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Середовища"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~С~ередовища"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~Н~овий"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~П~ерейменувати"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "При~б~рати"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~З~мінні"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Історія API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~Ф~ільтр"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "О~ч~истити"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~І~сторія"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Відкрити, переглянути й вилучити те, що надіслав API-клієнт"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~В~ідкрити запит"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~П~ереглянути відповідь"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "Ви~л~учити запис"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "О~ч~истити історію"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Запит"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~М~етод"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~Н~адіслати"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~С~ередовище"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Параметри"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Заголовки"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Тіло"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~В~ид"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Автентифікація"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~Р~ежим"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Змінні"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Відповідь"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Заголовки відповіді"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~З~апит"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Надіслати, зберегти й переглянути запит і відповідь на нього"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "Пере~р~вати"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "З~б~ерегти"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "~П~ереглянути відповідь"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Відповідь ~д~еревом"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Зберегти відповідь ~я~к..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Копіювати як c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Запит із підставленими змінними як команда curl у буфері обміну"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~С~ередовища..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Середовища колекції та їхні змінні"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~П~ереходити за перенаправленнями"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "Перевіряти ~с~ертифікати"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter на файлі .bru відкриває його"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~Т~айм-аут, секунди"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "~Н~айбільше тіло для читання, байт"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~І~сторія зберігає"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Новий запит"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Імпорт cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Жодна панель не показує каталог на диску"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Імпорт колекції Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Імпорт OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} запит імпортовано в {name}", "{n} запити імпортовано в {name}", "{n} запитів імпортовано в {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Скопійовано як cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Каталог панелі не входить до жодної колекції (над ним немає bruno.json)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Метод"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~-клієнт"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~М~етод (запити .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~Н~овий запит..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Запит у каталозі панелі, відкритий в API-клієнті"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~І~мпорт cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Командний рядок curl, відкритий як новий запит"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Імпорт ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Колекція Postman (v2.1), перетворена на колекцію в каталозі панелі"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Імпорт ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Документ OpenAPI 3 (JSON або YAML), перетворений на колекцію в каталозі панелі"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Середовища колекції панелі"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "Іс~т~орія..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Що надіслав API-клієнт, найновіше спочатку"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Копіювати як cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Надіслати запит"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Перервати запит"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Зберегти запит"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Переглянути відповідь"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Відповідь деревом"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Зберегти відповідь"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Відкрити запит"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Вилучити запис"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Очистити історію"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~С~екрет: зберігається у сховищі ключів, а не у файлі"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Назва порожня"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Додати"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Ред."
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name}, секрет {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Значення секрету зберігається у сховищі ключів, ніколи у файлах колекції"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Немає сховища ключів: значення секрету не зберігається -- запишіть його в .env колекції"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Середовища -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Нове середовище"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Перейменувати середовище"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Назва середовища не може містити / або починатися з крапки"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Середовище з такою назвою вже є"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} запит", "{n} запити", "{n} запитів"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Немає відповіді: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Вилучити всі запити, що зберігаються в історії?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Відкрити в ~A~PI-клієнті"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter надсилає запит"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Зберегти відповідь як"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Цей запит не входить до жодної колекції"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Зберегти запит як"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Надсилання {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Зупинено"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "обрізано"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} перенаправлення", "{n} перенаправлення", "{n} перенаправлень"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Відповідь не у форматі JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Відмовлено"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Збережено: {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Не задано: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Помилка: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Не вдається записати {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Запит змінено. Зберегти його?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API-клієнт"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "Перенаправлень: {n}"

@@ -37,6 +37,7 @@ I ove dodatke pišu autori Navigatora, ali oni nisu dio paketa Navigatora: insta
 | `dirsizes` | *Disk > Veličine mapa*: što zauzima prostor u nekoj mapi |
 | `preview` | *Editor > Mogućnosti > Podijeljeni pregled*: Prikaži Markdown ili HTML tekst iscrtan pokraj samog sebe |
 | `lsp` | *Editor > Jezični poslužitelj*: Otvori tekst na jezičnom poslužitelju koji mu lsp.ini određuje |
+| `api` | *Alati > Dodaci > API klijent*: HTTP zahtjevi poslani i čuvani onako kako ih čuva Bruno, s okruženjima i poviješću; uvoz iz Postmana, OpenAPI-ja i cURL-a |
 | `projects` | *Datoteka > Projekti*: stablo mape pokraj uređivača, njezine datoteke u karticama |
 | `processes`, `services` | Popis procesa i nadzor sustava; usluge sustava |
 | `git`, `vcs` | Dnevnik, commitove i grane gita; slova stanja za git, Mercurial, Subversion i Jujutsu |

@@ -1,0 +1,242 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "条目"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "值(~L~)"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "发送(~S~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "添加(~A~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "编辑(~E~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "删除(~D~)"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "切换(~G~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "环境"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "环境(~E~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "新建(~W~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "重命名(~M~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "移除(~V~)"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "变量(~R~)"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API 历史"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "过滤(~F~)"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "清除(~C~)"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "历史(~H~)"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "打开、查看和删除 API 客户端发送过的内容"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "打开请求(~O~)"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "查看响应(~V~)"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "删除条目(~D~)"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "清除历史(~C~)"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "请求"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "方法(~M~)"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "URL(~U~)"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "发送(~S~)"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "环境(~V~)"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "参数"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "标头"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "正文"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "种类(~K~)"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "认证"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "模式(~O~)"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "变量"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "响应"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "响应标头"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "请求(~R~)"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "发送、保存并查看请求及其响应"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "停止(~P~)"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "保存(~V~)"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "查看响应(~R~)"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "以树显示响应(~T~)"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "响应另存为(~A~)..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "复制为 cURL(~U~)"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "将填入变量后的请求作为 curl 命令放到剪贴板"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "环境(~E~)..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "集合的环境及其变量"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "跟随重定向(~F~)"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "检查证书(~C~)"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "在 .bru 文件上按 Enter 打开它(~E~)"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "超时，秒(~T~)"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "最大读取正文，字节(~B~)"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "历史保留条数(~H~)"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "新建请求"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "导入 cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "没有面板位于磁盘上的目录"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "导入 Postman 集合"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "导入 OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["已将 {n} 个请求导入 {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "已复制为 cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "面板的目录不属于任何集合（其上没有 bruno.json）"
+# navigator_plugin_api/__init__.py:279
+"Method" = "方法"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "API 客户端(~I~)"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "方法（.bru 请求）(~M~)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "新建请求(~N~)..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "在面板的目录中新建请求，并在 API 客户端中打开"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "导入 cURL(~I~)..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "将一条 curl 命令行作为新请求打开"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "导入 Postman(~P~)..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "将 Postman 集合 (v2.1) 转为面板目录中的集合"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "导入 OpenAPI(~O~)..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "将 OpenAPI 3 文档（JSON 或 YAML）转为面板目录中的集合"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "面板所在集合的环境"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "历史(~H~)..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "API 客户端发送过的内容，最新的在前"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "复制为 cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "发送请求"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "停止请求"
+# navigator_plugin_api/commands.py:31
+"Save request" = "保存请求"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "查看响应"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "以树显示响应"
+# navigator_plugin_api/commands.py:49
+"Save response" = "保存响应"
+# navigator_plugin_api/commands.py:95
+"Open request" = "打开请求"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "删除条目"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "清除历史"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "机密：保存在密钥环中，而不是文件中(~C~)"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "名称为空"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "添加"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "编辑"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name} 的机密 {key}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "机密的值保存在密钥环中，从不写入集合的文件"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "没有密钥环：机密的值不会被保存 -- 请将其写入集合的 .env"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "环境 -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "新建环境"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "重命名环境"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "环境名称不能包含 /，也不能以点开头"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "已有同名的环境"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} 个请求"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "无应答: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "删除历史中保存的所有请求?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "在 API 客户端中打开(~A~)"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter 发送请求"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "响应另存为"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "此请求不属于任何集合"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "请求另存为"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "正在发送 {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "已停止"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "已截断"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} 次重定向"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "响应不是 JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "已拒绝"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "已保存 {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "未设置: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "失败: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "无法写入 {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "请求已被修改。保存吗?"
+# navigator_plugin_api/settings.py:16
+"API client" = "API 客户端"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} 次重定向"

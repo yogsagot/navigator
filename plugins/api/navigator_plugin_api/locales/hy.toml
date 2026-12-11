@@ -1,0 +1,242 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Գրառում"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "Ա~ր~ժեք"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~Ո~ւղարկվում է"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "Ա~վ~ելացնել"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~Խ~մբագրել"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "~Ջ~նջել"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "Միաց./~ա~նջատ."
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Միջավայրեր"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "~Մ~իջավայրեր"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "~Ն~որ"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~Վ~երանվանել"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "~Հ~եռացնել"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~Փ~ոփոխականներ"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "API պատմություն"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "~Զ~տիչ"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "~Մ~աքրել"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~Պ~ատմություն"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Բացել, դիտել և ջնջել այն, ինչ ուղարկել է API հաճախորդը"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~Բ~ացել հարցումը"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~Դ~իտել պատասխանը"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "~Ջ~նջել գրառումը"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~Մ~աքրել պատմությունը"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Հարցում"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "Մ~ե~թոդ"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~Ո~ւղարկել"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "Մ~ի~ջավայր"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Պարամետրեր"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Վերնագրեր"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Մարմին"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~Տ~եսակ"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Նույնականացում"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "~Ռ~եժիմ"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Փոփոխականներ"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Պատասխան"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Պատասխանի վերնագրեր"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "~Հ~արցում"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Ուղարկել, պահել և դիտել հարցումը և դրա պատասխանը"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~Կ~անգնեցնել"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "Պ~ա~հել"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "~Դ~իտել պատասխանը"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Պատասխանը ~ծ~առով"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Պահել ~պ~ատասխանը որպես..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Պատճենել որպես c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "Հարցումը՝ փոփոխականները լրացված, որպես curl հրաման սեղմատախտակում"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~Մ~իջավայրեր..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Հավաքածուի միջավայրերը և դրանց փոփոխականները"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "~Հ~ետևել վերահղումներին"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~Ս~տուգել վկայագրերը"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter-ը .bru ֆայլի վրա բացում է այն"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "Սպասման ~ժ~ամկետ, վայրկյան"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Կարդացվող ամենամեծ ~մ~արմինը, բայթ"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "~Պ~ատմությունը պահում է"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Նոր հարցում"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Ներմուծել cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Ոչ մի վահանակ սկավառակի թղթապանակում չէ"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Ներմուծել Postman հավաքածու"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Ներմուծել OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} հարցում ներմուծվեց {name}-ի մեջ", "{n} հարցում ներմուծվեց {name}-ի մեջ"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Պատճենվեց որպես cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "Վահանակի թղթապանակը ոչ մի հավաքածուում չէ (դրանից վեր bruno.json չկա)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Մեթոդ"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "AP~I~ հաճախորդ"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~Մ~եթոդ (.bru հարցումներ)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~Ն~որ հարցում..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Հարցում վահանակի թղթապանակում՝ բացված API հաճախորդում"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "Ներմուծել c~U~RL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "curl հրամանի տող՝ բացված որպես նոր հարցում"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Ներմուծել ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Postman հավաքածու (v2.1)՝ դարձված հավաքածու վահանակի թղթապանակում"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Ներմուծել ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "OpenAPI 3 փաստաթուղթ (JSON կամ YAML)՝ դարձված հավաքածու վահանակի թղթապանակում"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Վահանակի հավաքածուի միջավայրերը"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~Պ~ատմություն..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "Ինչ է ուղարկել API հաճախորդը, նորագույնը՝ առաջինը"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Պատճենել որպես cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Ուղարկել հարցումը"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Կանգնեցնել հարցումը"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Պահել հարցումը"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Դիտել պատասխանը"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Պատասխանը ծառով"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Պահել պատասխանը"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Բացել հարցումը"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Ջնջել գրառումը"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Մաքրել պատմությունը"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "~Գ~աղտնի՝ պահվում է բանալիների պահոցում, ոչ թե ֆայլում"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "Անունը դատարկ է"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Ավելացնել"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Փոխել"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "{name}-ի գաղտնի {key}՝ {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "Գաղտնիի արժեքը պահվում է բանալիների պահոցում, երբեք՝ հավաքածուի ֆայլերում"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Բանալիների պահոց չկա՝ գաղտնիի արժեքը չի պահվում -- գրեք այն հավաքածուի .env-ում"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Միջավայրեր -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Նոր միջավայր"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Վերանվանել միջավայրը"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "Միջավայրի անունը չի կարող պարունակել / կամ սկսվել կետով"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Այդ անունով միջավայր արդեն կա"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} հարցում", "{n} հարցում"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Պատասխան չկա՝ {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Ջնջե՞լ պատմությունում պահված բոլոր հարցումները"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Բացել ~A~PI հաճախորդում"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter-ը ուղարկում է հարցումը"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Պահել պատասխանը որպես"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Այս հարցումը ոչ մի հավաքածուում չէ"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Պահել հարցումը որպես"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Ուղարկվում է {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Կանգնեցված"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "կրճատված"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} վերահղում", "{n} վերահղում"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "Պատասխանը JSON չէ"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Մերժված"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Պահված է {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Նշված չէ՝ {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Ձախողված՝ {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Հնարավոր չէ գրել {path}-ը՝ {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "Հարցումը փոխվել է։ Պահե՞լ այն"
+# navigator_plugin_api/settings.py:16
+"API client" = "API հաճախորդ"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} վերահղում"

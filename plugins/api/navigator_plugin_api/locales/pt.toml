@@ -1,0 +1,242 @@
+[meta]
+name = "Português"
+
+[strings]
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:11
+"Entry" = "Entrada"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:30
+"Va~l~ue" = "~V~alor"
+# navigator_plugin_api/entry_dialog/entry_dialog.nml:39, navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"~S~ent" = "~E~nviar"
+# navigator_plugin_api/entry_pane/entry_pane.nml:21
+"~A~dd" = "~A~dicionar"
+# navigator_plugin_api/entry_pane/entry_pane.nml:31
+"~E~dit" = "~E~ditar"
+# navigator_plugin_api/entry_pane/entry_pane.nml:41
+"~D~elete" = "E~x~cluir"
+# navigator_plugin_api/entry_pane/entry_pane.nml:51
+"Tog~g~le" = "Al~t~ernar"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:15, navigator_plugin_api/__init__.py:191, navigator_plugin_api/commands.py:63 ...
+"Environments" = "Ambientes"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:24
+"~E~nvironments" = "Am~b~ientes"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:36
+"Ne~w~" = "Nov~a~"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:45
+"Rena~m~e" = "~R~enomear"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:54
+"Remo~v~e" = "Re~m~over"
+# navigator_plugin_api/environments_dialog/environments_dialog.nml:66
+"Va~r~iables" = "~V~ariáveis"
+# navigator_plugin_api/history_window/history_window.nml:19, navigator_plugin_api/commands.py:69, navigator_plugin_api/history_window/history_window.py:107
+"API history" = "Histórico de API"
+# navigator_plugin_api/history_window/history_window.nml:42
+"~F~ilter" = "Fi~l~tro"
+# navigator_plugin_api/history_window/history_window.nml:63
+"~C~lear" = "Lim~p~ar"
+# navigator_plugin_api/history_window/history_window.nml:81
+"~H~istory" = "~H~istórico"
+# navigator_plugin_api/history_window/history_window.nml:83
+"Open, look at and delete what the API client sent" = "Abrir, ver e excluir o que o cliente API enviou"
+# navigator_plugin_api/history_window/history_window.nml:84
+"~O~pen request" = "~A~brir requisição"
+# navigator_plugin_api/history_window/history_window.nml:85
+"~V~iew response" = "~V~er resposta"
+# navigator_plugin_api/history_window/history_window.nml:87
+"~D~elete entry" = "E~x~cluir entrada"
+# navigator_plugin_api/history_window/history_window.nml:88
+"~C~lear history" = "~L~impar histórico"
+# navigator_plugin_api/request_window/request_window.nml:31, navigator_plugin_api/request_window/request_window.py:168
+"Request" = "Requisição"
+# navigator_plugin_api/request_window/request_window.nml:64
+"~M~ethod" = "~M~étodo"
+# navigator_plugin_api/request_window/request_window.nml:73
+"~U~RL" = "~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:79, navigator_plugin_api/request_window/request_window.nml:224
+"~S~end" = "~E~nviar"
+# navigator_plugin_api/request_window/request_window.nml:93
+"En~v~ironment" = "~A~mbiente"
+# navigator_plugin_api/request_window/request_window.nml:115
+"Params" = "Parâmetros"
+# navigator_plugin_api/request_window/request_window.nml:119
+"Headers" = "Cabeçalhos"
+# navigator_plugin_api/request_window/request_window.nml:123
+"Body" = "Corpo"
+# navigator_plugin_api/request_window/request_window.nml:130
+"~K~ind" = "~T~ipo"
+# navigator_plugin_api/request_window/request_window.nml:155
+"Auth" = "Autenticação"
+# navigator_plugin_api/request_window/request_window.nml:162
+"M~o~de" = "M~o~do"
+# navigator_plugin_api/request_window/request_window.nml:175
+"Vars" = "Variáveis"
+# navigator_plugin_api/request_window/request_window.nml:196
+"Response" = "Resposta"
+# navigator_plugin_api/request_window/request_window.nml:208
+"Response headers" = "Cabeçalhos da resposta"
+# navigator_plugin_api/request_window/request_window.nml:221
+"~R~equest" = "Re~q~uisição"
+# navigator_plugin_api/request_window/request_window.nml:223
+"Send, save and look at the request and its response" = "Enviar, salvar e ver a requisição e a sua resposta"
+# navigator_plugin_api/request_window/request_window.nml:225
+"Sto~p~" = "~P~arar"
+# navigator_plugin_api/request_window/request_window.nml:226
+"Sa~v~e" = "~S~alvar"
+# navigator_plugin_api/request_window/request_window.nml:228
+"View ~r~esponse" = "~V~er resposta"
+# navigator_plugin_api/request_window/request_window.nml:229
+"Response as ~t~ree" = "Resposta como á~r~vore"
+# navigator_plugin_api/request_window/request_window.nml:230
+"Save response ~a~s..." = "Salvar resposta ~c~omo..."
+# navigator_plugin_api/request_window/request_window.nml:232, navigator_plugin_api/panel.py:74
+"Copy as c~U~RL" = "Copiar como c~U~RL"
+# navigator_plugin_api/request_window/request_window.nml:233
+"The request, its variables filled in, as a curl command on the clipboard" = "A requisição, com as variáveis preenchidas, como comando curl na área de transferência"
+# navigator_plugin_api/request_window/request_window.nml:234, navigator_plugin_api/__init__.py:294
+"~E~nvironments..." = "~A~mbientes..."
+# navigator_plugin_api/request_window/request_window.nml:235
+"The collection's environments and their variables" = "Os ambientes da coleção e as suas variáveis"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~F~ollow redirects" = "Seguir ~r~edirecionamentos"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~C~heck certificates" = "~V~erificar certificados"
+# navigator_plugin_api/settings_page/settings_page.nml:22
+"~E~nter on a .bru file opens it" = "~E~nter num arquivo .bru o abre"
+# navigator_plugin_api/settings_page/settings_page.nml:30
+"~T~imeout, seconds" = "~T~empo limite, segundos"
+# navigator_plugin_api/settings_page/settings_page.nml:41
+"Largest ~b~ody read, bytes" = "Corpo ~m~áximo lido, bytes"
+# navigator_plugin_api/settings_page/settings_page.nml:52
+"~H~istory keeps" = "O ~h~istórico guarda"
+# navigator_plugin_api/__init__.py:72, navigator_plugin_api/__init__.py:71, navigator_plugin_api/__init__.py:93 ...
+"New request" = "Nova requisição"
+# navigator_plugin_api/__init__.py:106, navigator_plugin_api/__init__.py:113, navigator_plugin_api/commands.py:57
+"Import cURL" = "Importar cURL"
+# navigator_plugin_api/__init__.py:57
+"No panel is on a directory on the disk" = "Nenhum painel está num diretório do disco"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:119
+"Import Postman collection" = "Importar coleção do Postman"
+# navigator_plugin_api/__init__.py:152, navigator_plugin_api/commands.py:125
+"Import OpenAPI" = "Importar OpenAPI"
+# navigator_plugin_api/__init__.py:174
+"{n} request imported into {name}" = ["{n} requisição importada em {name}", "{n} requisições importadas em {name}"]
+# navigator_plugin_api/__init__.py:226, navigator_plugin_api/request_window/request_window.py:326
+"Copied as cURL" = "Copiado como cURL"
+# navigator_plugin_api/__init__.py:190
+"The panel's directory is in no collection (no bruno.json above it)" = "O diretório do painel não está em nenhuma coleção (não há bruno.json acima dele)"
+# navigator_plugin_api/__init__.py:279
+"Method" = "Método"
+# navigator_plugin_api/__init__.py:286
+"AP~I~ client" = "Cliente AP~I~"
+# navigator_plugin_api/__init__.py:280
+"~M~ethod (.bru requests)" = "~M~étodo (requisições .bru)"
+# navigator_plugin_api/__init__.py:288
+"~N~ew request..." = "~N~ova requisição..."
+# navigator_plugin_api/__init__.py:288
+"A request in the panel's directory, opened in the API client" = "Uma requisição no diretório do painel, aberta no cliente API"
+# navigator_plugin_api/__init__.py:289
+"~I~mport cURL..." = "~I~mportar cURL..."
+# navigator_plugin_api/__init__.py:289
+"A curl command line, opened as a new request" = "Uma linha de comando curl, aberta como nova requisição"
+# navigator_plugin_api/__init__.py:290
+"Import ~P~ostman..." = "Importar ~P~ostman..."
+# navigator_plugin_api/__init__.py:291
+"A Postman collection (v2.1) made a collection in the panel's directory" = "Uma coleção do Postman (v2.1) convertida em coleção no diretório do painel"
+# navigator_plugin_api/__init__.py:292
+"Import ~O~penAPI..." = "Importar ~O~penAPI..."
+# navigator_plugin_api/__init__.py:293
+"An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory" = "Um documento OpenAPI 3 (JSON ou YAML) convertido em coleção no diretório do painel"
+# navigator_plugin_api/__init__.py:294
+"The environments of the panel's collection" = "Os ambientes da coleção do painel"
+# navigator_plugin_api/__init__.py:295
+"~H~istory..." = "~H~istórico..."
+# navigator_plugin_api/__init__.py:295
+"What the API client sent, newest first" = "O que o cliente API enviou, o mais recente primeiro"
+# navigator_plugin_api/__init__.py:223, navigator_plugin_api/commands.py:75
+"Copy as cURL" = "Copiar como cURL"
+# navigator_plugin_api/commands.py:19
+"Send request" = "Enviar requisição"
+# navigator_plugin_api/commands.py:25
+"Stop request" = "Parar requisição"
+# navigator_plugin_api/commands.py:31
+"Save request" = "Salvar requisição"
+# navigator_plugin_api/commands.py:37, navigator_plugin_api/commands.py:101
+"View response" = "Ver resposta"
+# navigator_plugin_api/commands.py:43
+"Response as tree" = "Resposta como árvore"
+# navigator_plugin_api/commands.py:49
+"Save response" = "Salvar resposta"
+# navigator_plugin_api/commands.py:95
+"Open request" = "Abrir requisição"
+# navigator_plugin_api/commands.py:107
+"Delete entry" = "Excluir entrada"
+# navigator_plugin_api/commands.py:113
+"Clear history" = "Limpar histórico"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:29
+"Se~c~ret: kept in the keyring, not the file" = "Se~g~redo: no chaveiro, não no arquivo"
+# navigator_plugin_api/entry_dialog/entry_dialog.py:45
+"The name is empty" = "O nome está vazio"
+# navigator_plugin_api/entry_pane/entry_pane.py:78
+"Add" = "Adicionar"
+# navigator_plugin_api/entry_pane/entry_pane.py:95
+"Edit" = "Editar"
+# navigator_plugin_api/environments.py:81
+"{name}'s secret {key}: {why}" = "Segredo {key} de {name}: {why}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:33
+"A secret's value is kept in the keyring, never in the collection's files" = "O valor de um segredo fica no chaveiro, nunca nos arquivos da coleção"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:35
+"No keyring: a secret's value is not kept -- put it in the collection's .env" = "Sem chaveiro: o valor de um segredo não é guardado -- coloque-o no .env da coleção"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:32
+"Environments -- {name}" = "Ambientes -- {name}"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:95
+"New environment" = "Novo ambiente"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:110
+"Rename environment" = "Renomear ambiente"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:84
+"An environment's name cannot hold / or start with a dot" = "O nome de um ambiente não pode conter / nem começar com um ponto"
+# navigator_plugin_api/environments_dialog/environments_dialog.py:88
+"There is an environment by that name already" = "Já existe um ambiente com esse nome"
+# navigator_plugin_api/history_window/history_window.py:61
+"{n} request" = ["{n} requisição", "{n} requisições"]
+# navigator_plugin_api/history_window/history_window.py:87
+"No answer: {why}" = "Sem resposta: {why}"
+# navigator_plugin_api/history_window/history_window.py:107
+"Delete every request kept in the history?" = "Excluir todas as requisições guardadas no histórico?"
+# navigator_plugin_api/panel.py:73
+"Open in ~A~PI client" = "Abrir no cliente ~A~PI"
+# navigator_plugin_api/request_window/request_window.py:88
+"Ctrl+Enter sends the request" = "Ctrl+Enter envia a requisição"
+# navigator_plugin_api/request_window/request_window.py:391
+"Save response as" = "Salvar resposta como"
+# navigator_plugin_api/request_window/request_window.py:336
+"This request is in no collection" = "Esta requisição não está em nenhuma coleção"
+# navigator_plugin_api/request_window/request_window.py:411
+"Save request as" = "Salvar requisição como"
+# navigator_plugin_api/request_window/request_window.py:247
+"Sending {method} {url}..." = "Enviando {method} {url}..."
+# navigator_plugin_api/request_window/request_window.py:257
+"Stopped" = "Parado"
+# navigator_plugin_api/request_window/request_window.py:289
+"cut short" = "truncado"
+# navigator_plugin_api/request_window/request_window.py:291
+"{n} redirect" = ["{n} redirecionamento", "{n} redirecionamentos"]
+# navigator_plugin_api/request_window/request_window.py:377
+"The response is not JSON" = "A resposta não é JSON"
+# navigator_plugin_api/request_window/request_window.py:435
+"Refused" = "Recusado"
+# navigator_plugin_api/request_window/request_window.py:444
+"Saved {path}" = "Salvo {path}"
+# navigator_plugin_api/request_window/request_window.py:265
+"Not set: {names}" = "Não definidas: {names}"
+# navigator_plugin_api/request_window/request_window.py:258
+"Failed: {why}" = "Falhou: {why}"
+# navigator_plugin_api/request_window/request_window.py:441
+"Cannot write {path}: {error}" = "Não é possível gravar {path}: {error}"
+# navigator_plugin_api/request_window/request_window.py:168
+"The request has been changed. Save it?" = "A requisição foi modificada. Salvar?"
+# navigator_plugin_api/settings.py:16
+"API client" = "Cliente API"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"{n} redirects" = "{n} redirecionamentos"

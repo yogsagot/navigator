@@ -31,6 +31,7 @@
 | `dirsizes` | *磁盘 > 目录大小*：目录下是什么占用了空间 |
 | `preview` | *编辑器 > 选项 > 分屏预览*: 在 Markdown 或 HTML 文本旁显示其渲染结果 |
 | `lsp` | *编辑器 > 语言服务器*: 在 lsp.ini 为其指定的语言服务器上打开文本 |
+| `api` | *工具 > 插件 > API 客户端*：以 Bruno 的方式发送和保存 HTTP 请求，带环境和历史；可导入 Postman、OpenAPI 和 cURL |
 | `projects` | *文件 > 项目*：编辑器旁边的文件夹树，其文件以标签页打开 |
 | `processes`, `services` | 进程列表和系统监视器；系统的服务 |
 | `git`, `vcs` | git 的日志、提交和分支；git、Mercurial、Subversion 和 Jujutsu 的状态字母 |

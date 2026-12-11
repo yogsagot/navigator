@@ -37,6 +37,7 @@ məzmununun sonunda *Plaginlər* altında göstərilir.
 | `dirsizes` | *Disk > Qovluq ölçüləri*: qovluğun altında yeri nə tutur |
 | `preview` | *Redaktor > Seçimlər > Bölünmüş önbaxış*: Markdown və ya HTML mətnini yanında işlənmiş göstər |
 | `lsp` | *Redaktor > Dil serveri*: Mətni lsp.ini-nin onun üçün adlandırdığı dil serverində aç |
+| `api` | *Utilitlər > Plaginlər > API müştərisi*: Bruno kimi göndərilən və saxlanan HTTP sorğuları, mühitlər və tarixçə ilə; Postman, OpenAPI və cURL idxalı |
 | `projects` | *Fayl > Layihələr*: redaktorun yanında qovluğun ağacı, faylları vərəqlərdə |
 | `processes`, `services` | Proseslərin siyahısı və sistem monitoru; sistemin xidmətləri |
 | `git`, `vcs` | git-in jurnalı, commit-ləri və budaqları; git, Mercurial, Subversion və Jujutsu üçün status hərfləri |
