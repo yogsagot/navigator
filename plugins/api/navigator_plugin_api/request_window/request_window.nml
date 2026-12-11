@@ -12,7 +12,7 @@ from navml.widgets.menu.sub_menu import SubMenu
 from navml.widgets.window import Window
 from navigator.widgets.editor.file_editor import FileEditor
 from navigator.widgets.viewer.file_viewer import FileViewer
-from navigator_plugin_api.commands import ResponseTree, SaveRequest, SaveResponse, SendRequest, StopRequest, ViewResponse
+from navigator_plugin_api.commands import CopyRequestCurl, EditEnvironments, ResponseTree, SaveRequest, SaveResponse, SendRequest, StopRequest, ViewResponse
 from navigator_plugin_api.entry_pane import EntryPane
 
 #: One request of the API client (not DN's: a departure, asked for), as
@@ -46,6 +46,8 @@ RequestWindow(Window):
         ViewResponse: root.view_response()
         ResponseTree: root.response_tree()
         SaveResponse: root.spawn(root.save_response())
+        CopyRequestCurl: root.spawn(root.copy_curl())
+        EditEnvironments: root.spawn(root.edit_environments())
 
     local_menu: request_menu
 
@@ -226,5 +228,10 @@ RequestWindow(Window):
         MenuItem: text='View ~r~esponse', command=ViewResponse, key='F3'
         MenuItem: text='Response as ~t~ree', command=ResponseTree, key='Shift-F3'
         MenuItem: text='Save response ~a~s...', command=SaveResponse, key='Shift-F2'
+        MenuLine:
+        MenuItem: text='Copy as c~U~RL', command=CopyRequestCurl
+            tooltip: "The request, its variables filled in, as a curl command on the clipboard"
+        MenuItem: text='~E~nvironments...', command=EditEnvironments
+            tooltip: "The collection's environments and their variables"
         MenuLine:
         MenuItem: text='~C~lose', command=CloseWindow

@@ -1,0 +1,83 @@
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.list_viewer import ListViewer
+from navml.widgets.dialog.static_text import StaticText
+from navigator_plugin_api.entry_pane import EntryPane
+
+#: A collection's environments (``environments/NAME.bru``) and each one's
+#: variables -- Bruno's environment settings.  A variable marked *Secret*
+#: has its value kept in the desktop's keyring, never in the file, which is
+#: meant for git: the file only names it under ``vars:secret``.
+EnvironmentsDialog(Dialog):
+    modal_width: 86
+    modal_height: 21
+    title: "Environments"
+    help_topic: "plugin_api/README.md"
+    buttons: "ok-cancel"
+
+    Label:
+        id: list_caption
+        x: 2
+        y: 1
+        width: 20
+        text: "~E~nvironments"
+        link: names
+
+    ListViewer:
+        id: names
+        x: 2
+        y: 2
+        width: 24
+        height: 10
+
+    Button:
+        id: new_button
+        text: "Ne~w~"
+        x: 2
+        y: 12
+        width: 11
+        height: 2
+        on_click: root.spawn(root.new_environment())
+
+    Button:
+        id: rename_button
+        text: "Rena~m~e"
+        x: 14
+        y: 12
+        width: 12
+        height: 2
+        on_click: root.spawn(root.rename_environment())
+
+    Button:
+        id: delete_button
+        text: "Remo~v~e"
+        x: 2
+        y: 14
+        width: 12
+        height: 2
+        on_click: root.remove_environment()
+
+    Label:
+        id: vars_caption
+        x: 28
+        y: 1
+        width: 30
+        text: "Va~r~iables"
+        link: variables
+
+    EntryPane:
+        id: variables
+        x: 28
+        y: 2
+        height: 12
+        anchors:
+            right: 2
+
+    #: Where secrets go, or that they cannot.
+    StaticText:
+        id: note
+        y: 16
+        anchors:
+            left: 2
+            right: 2

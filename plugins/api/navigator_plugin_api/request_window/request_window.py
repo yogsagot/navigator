@@ -40,6 +40,7 @@ from navigator.lib.viewer import MemorySource
 from navigator_plugin_api import collection, history, send
 from navigator_plugin_api.bru import BruFile, Entry
 from navigator_plugin_api.entry_pane import EntriesChanged
+from navigator_plugin_api.responses import human, response_name
 from navigator_plugin_api.request import AUTH_FIELDS, AUTH_MODES, BODY_KINDS, METHODS, TEXT_BODIES, Request, to_bru
 from navigator_plugin_api.settings import options, settings
 
@@ -51,26 +52,6 @@ NO_ENVIRONMENT = "-"
 BODY_TYPES = {"json": "json", "xml": "xml", "text": highlight.NONE}
 #: The environment last chosen in each collection, this session.
 CHOSEN: dict[str, str] = {}
-
-
-def human(size: int) -> str:
-    """*size* bytes as ``512 B``, ``4.2 KB``, ``1.3 MB``."""
-    value = float(size)
-    for unit in ("B", "KB", "MB", "GB"):
-        if value < 1024 or unit == "GB":
-            return f"{int(value)} {unit}" if unit == "B" else f"{value:.1f} {unit}"
-        value /= 1024
-    return f"{size} B"
-
-
-def response_name(response: send.Response) -> str:
-    """A name for the response's body that tells the viewer what it is."""
-    kind = response.content_type
-    for part, extension in (("json", "json"), ("html", "html"), ("xml", "xml"), ("markdown", "md"),
-                            ("yaml", "yaml"), ("csv", "csv"), ("javascript", "js"), ("css", "css")):
-        if part in kind:
-            return f"response.{extension}"
-    return "response.txt"
 
 
 class RequestWindow(Window):
@@ -317,6 +298,56 @@ class RequestWindow(Window):
         self.response_viewer.open(Path(name), source=MemorySource(body, name))
         self.response_headers.items = [f"{key}: {value}" for key, value in response.headers]
 
+    async def copy_curl(self) -> None:
+        """*Copy as cURL*: the request as it would go out -- variables filled in,
+        inherited headers and the auth added -- as a ``curl`` command on the clipboard."""
+        from navigator_plugin_api import auth, curl
+
+        app = self.application
+        if app is None:
+            return
+        request, environment = self.current_request(), self.chosen_environment()
+        prepared = await asyncio.to_thread(send.prepare, request, self.path, environment)
+        headers = list(prepared.headers)
+        query: list[tuple[str, str]] = []
+        try:
+            token = auth.TOKENS.get(auth.token_key(prepared.auth)) if prepared.auth_mode == "oauth2" else None
+            if prepared.auth_mode != "oauth2" or token is not None:
+                auth.apply(prepared.auth_mode, prepared.auth, headers, query, token=token)
+        except auth.AuthError:
+            pass
+        url = prepared.url
+        if query:
+            from urllib.parse import urlencode, urlsplit
+
+            url += ("&" if urlsplit(url).query else "?") + urlencode(query)
+        command = curl.export(request, url=url, headers=headers, body=prepared.content)
+        app.copy_to_clipboard(command)
+        self.status.text = tr("Copied as cURL")
+
+    async def edit_environments(self) -> None:
+        """*Environments*: the box on this request's collection; the choices read again after."""
+        from navigator_plugin_api.windows import edit_environments
+
+        app = self.application
+        if app is None:
+            return
+        if self.root is None:
+            self.status.text = tr("This request is in no collection")
+            return
+        if await edit_environments(app, self.root):
+            await self.reload_environments()
+
+    async def reload_environments(self) -> None:
+        """The collection's environments read again, the one chosen kept when it is still there."""
+        if self.root is None:
+            return
+        self.environments = await asyncio.to_thread(collection.environments, self.root)
+        chosen = self.environment.value
+        self.environment.choices = [NO_ENVIRONMENT, *(env.name for env in self.environments)]
+        names = {env.name for env in self.environments}
+        self.environment.value = chosen if chosen in names else NO_ENVIRONMENT
+
     # -- the response elsewhere ------------------------------------------------------------
 
     def _desktop(self) -> Any:
@@ -375,7 +406,8 @@ class RequestWindow(Window):
         if path is None:
             if app is None:
                 return False
-            box = EditLineDialog(str(Path.cwd() / "request.bru"), history="plugin_api_request")
+            folder = self.root or Path.cwd()
+            box = EditLineDialog(str(folder / "request.bru"), history="plugin_api_request")
             box.title = tr("Save request as")
             chosen = await box.execute(app)
             if not chosen:
@@ -415,4 +447,4 @@ class RequestWindow(Window):
         return True
 
 
-__all__ = ["CHOSEN", "NO_ENVIRONMENT", "RequestWindow", "human", "response_name"]
+__all__ = ["CHOSEN", "NO_ENVIRONMENT", "RequestWindow"]

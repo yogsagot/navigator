@@ -34,6 +34,9 @@ class EntryPane(TabPage):
         self._entries: list[Entry] = []
         #: What *Add* seeds a new line's name with, and what the box is titled.
         self.noun = ""
+        #: The names whose values are secret -- shown masked, the box asking
+        #: -- or None for a page whose lines cannot be (all but an environment's).
+        self.secrets: set[str] | None = None
 
     @property
     def entries(self) -> list[Entry]:
@@ -47,7 +50,10 @@ class EntryPane(TabPage):
 
     def _show(self) -> None:
         cursor = self.lines.cursor
-        self.lines.items = [f"{'' if entry.enabled else '~ '}{entry.key}: {entry.value}" for entry in self._entries]
+        secret = self.secrets or set()
+        self.lines.items = [f"{'' if entry.enabled else '~ '}{entry.key}: "
+                            f"{'•' * min(8, len(entry.value)) if entry.key in secret else entry.value}"
+                            for entry in self._entries]
         self.lines.cursor = min(cursor, max(0, len(self._entries) - 1))
 
     def _changed(self, entries: list[Entry], cursor: int | None = None) -> None:
@@ -69,10 +75,11 @@ class EntryPane(TabPage):
         app = self.application
         if app is None:
             return
-        box = EntryDialog(title=tr("Add"))
+        box = EntryDialog(title=tr("Add"), secret=False if self.secrets is not None else None)
         made = await box.execute(app)
         if made is None:
             return
+        self._mark_secret(made.key, box)
         at = (self.current + 1) if self.current is not None else len(self._entries)
         self._changed([*self._entries[:at], made, *self._entries[at:]], at)
         self.lines.focus()
@@ -84,13 +91,27 @@ class EntryPane(TabPage):
         app, index = self.application, self.current
         if app is None or index is None:
             return
-        changed = await EntryDialog(self._entries[index], title=tr("Edit")).execute(app)
+        old = self._entries[index]
+        box = EntryDialog(old, title=tr("Edit"),
+                          secret=(old.key in self.secrets) if self.secrets is not None else None)
+        changed = await box.execute(app)
         if changed is None:
             return
+        if self.secrets is not None:
+            self.secrets.discard(old.key)
+        self._mark_secret(changed.key, box)
         entries = self.entries
         entries[index] = changed
         self._changed(entries, index)
         self.lines.focus()
+
+    def _mark_secret(self, key: str, box: Any) -> None:
+        if self.secrets is None:
+            return
+        if box.is_secret:
+            self.secrets.add(key)
+        else:
+            self.secrets.discard(key)
 
     def delete_entry(self) -> None:
         """*Delete*: the line under the cursor."""

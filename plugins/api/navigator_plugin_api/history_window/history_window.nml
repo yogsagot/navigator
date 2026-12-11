@@ -1,0 +1,90 @@
+from navml.commands import CloseWindow
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.list_viewer import ListViewer
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+from navigator_plugin_api.commands import ClearHistory, DeleteHistoryEntry, OpenHistoryEntry, ViewHistoryResponse
+
+#: What the API client sent, newest first (not DN's: a departure, asked
+#: for): when, the method, the status, how long, the URL as sent.  The filter
+#: keeps the lines holding what is typed in it.  Enter opens the request as it
+#: was sent -- unsaved, its answer shown -- F3 shows the answer, Del deletes
+#: the entry, *Clear* every one.
+HistoryWindow(Window):
+    help_topic: "plugin_api/README.md"
+    title: "API history"
+
+    keys:
+        escape: CloseWindow
+        enter: OpenHistoryEntry
+        f3: ViewHistoryResponse
+        delete: DeleteHistoryEntry
+
+    #: The commands this component handles itself.
+    commands:
+        OpenHistoryEntry: root.spawn(root.open_entry())
+        ViewHistoryResponse: root.view_response()
+        DeleteHistoryEntry: root.delete_entry()
+        ClearHistory: root.spawn(root.clear())
+
+    local_menu: history_menu
+
+    Field:
+        id: filter
+        x: 2
+        y: 1
+        anchors:
+            right: 2
+        label_text: "~F~ilter"
+        label_width: 8
+
+    ListViewer:
+        id: entries
+        framed: False
+        anchors:
+            left: 1
+            right: 0
+            top: 2
+            bottom: 3
+
+    StaticText:
+        id: status
+        anchors:
+            left: 2
+            right: 26
+            bottom: 2
+
+    Button:
+        id: clear_button
+        text: "~C~lear"
+        width: 10
+        height: 2
+        anchors:
+            right: 13
+            bottom: 1
+        command: ClearHistory
+
+    Button:
+        id: close_button
+        text: "Close"
+        width: 10
+        height: 2
+        anchors:
+            right: 2
+            bottom: 1
+        on_click: root.request_close()
+
+    SubMenu: text='~H~istory', after='File'
+        id: history_menu
+        tooltip: "Open, look at and delete what the API client sent"
+        MenuItem: text='~O~pen request', command=OpenHistoryEntry, key='Enter'
+        MenuItem: text='~V~iew response', command=ViewHistoryResponse, key='F3'
+        MenuLine:
+        MenuItem: text='~D~elete entry', command=DeleteHistoryEntry, key='Del'
+        MenuItem: text='~C~lear history', command=ClearHistory
+        MenuLine:
+        MenuItem: text='C~l~ose', command=CloseWindow

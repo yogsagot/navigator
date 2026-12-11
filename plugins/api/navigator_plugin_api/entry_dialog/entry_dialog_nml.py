@@ -47,7 +47,7 @@ class EntryDialog(Dialog, _Component):
         self.enabled_box = CheckBoxes(parent=self)    # entry_dialog.nml:33
 
         self.modal_width = 64    # entry_dialog.nml:9
-        self.modal_height = 10    # entry_dialog.nml:10
+        self.modal_height = 11    # entry_dialog.nml:10
         self.title = _bind(lambda _o: _tr('Entry'), yielding=True)    # entry_dialog.nml:11
         self.help_topic = 'plugin_api/README.md'    # entry_dialog.nml:12
         self.buttons = 'ok-cancel'    # entry_dialog.nml:13

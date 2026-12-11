@@ -7,7 +7,7 @@ from navml.widgets.dialog.field import Field
 #: line is kept but not sent (Bruno's ``~``).
 EntryDialog(Dialog):
     modal_width: 64
-    modal_height: 10
+    modal_height: 11
     title: "Entry"
     help_topic: "plugin_api/README.md"
     buttons: "ok-cancel"

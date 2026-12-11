@@ -14,14 +14,29 @@ from navigator_plugin_api.bru import Entry
 class EntryDialog(Dialog):
     """One ``name: value`` line: its name, its value, whether it is sent."""
 
-    def __init__(self, entry: Entry | None = None, *, title: str = "", **kwargs: Any) -> None:
+    def __init__(self, entry: Entry | None = None, *, title: str = "", secret: bool | None = None,
+                 **kwargs: Any) -> None:
+        """*secret*: None for a line that cannot be secret; else whether it is,
+        a second box to say so (an environment's variable: its value kept in
+        the keyring, never in the file)."""
         super().__init__(**kwargs)
         entry = entry or Entry("", "")
         self.entry_name.value = entry.key
         self.entry_value.value = entry.value
-        self.enabled_box.value = 1 if entry.enabled else 0
+        if secret is None:
+            self.enabled_box.value = 1 if entry.enabled else 0
+        else:
+            self.enabled_box.items = [tr("~S~ent"), tr("Se~c~ret: kept in the keyring, not the file")]
+            self.enabled_box.height = 2
+            self.enabled_box.width = 50
+            self.enabled_box.value = (1 if entry.enabled else 0) | (2 if secret else 0)
         if title:
             self.title = title
+
+    @property
+    def is_secret(self) -> bool:
+        """Whether *Secret* is ticked."""
+        return bool(self.enabled_box.value & 2)
 
     def valid(self) -> bool:
         if self.entry_name.value.strip():

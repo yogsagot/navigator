@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from dataclasses import dataclass
+
 from navkit.commands import Command
 
 
@@ -47,5 +49,70 @@ class SaveResponse(Command):
     title = "Save response"
 
 
-__all__ = ["NewRequest", "ResponseTree", "SaveRequest", "SaveResponse", "SendRequest", "StopRequest",
-           "ViewResponse"]
+
+
+class ImportCurl(Command):
+    """Utilities > Plugins > API client > *Import cURL*: a ``curl`` command pasted, opened as a request."""
+
+    title = "Import cURL"
+
+
+class EditEnvironments(Command):
+    """Utilities > Plugins > API client > *Environments*: the collection's environments and their variables."""
+
+    title = "Environments"
+
+
+class ShowHistory(Command):
+    """Utilities > Plugins > API client > *History*: what was sent, newest first."""
+
+    title = "API history"
+
+
+class CopyRequestCurl(Command):
+    """The request window's *Copy as cURL*: the request, variables filled in, as a ``curl`` command."""
+
+    title = "Copy as cURL"
+
+
+@dataclass(frozen=True, slots=True)
+class OpenBru(Command):
+    """A panel's right-click *Open in API client* on a ``.bru`` file."""
+
+    path: str = ""
+
+
+@dataclass(frozen=True, slots=True)
+class CopyBruCurl(Command):
+    """A panel's right-click *Copy as cURL* on a ``.bru`` file: the request as written."""
+
+    path: str = ""
+
+
+class OpenHistoryEntry(Command):
+    """History's Enter: the request as it was sent, in a request window of its own, unsaved."""
+
+    title = "Open request"
+
+
+class ViewHistoryResponse(Command):
+    """History's F3: the answer it got, in a viewer window."""
+
+    title = "View response"
+
+
+class DeleteHistoryEntry(Command):
+    """History's Del: the entry under the cursor deleted."""
+
+    title = "Delete entry"
+
+
+class ClearHistory(Command):
+    """History's *Clear*: every entry deleted."""
+
+    title = "Clear history"
+
+
+__all__ = ["ClearHistory", "DeleteHistoryEntry", "OpenHistoryEntry", "ViewHistoryResponse",
+           "CopyBruCurl", "CopyRequestCurl", "EditEnvironments", "ImportCurl", "NewRequest", "OpenBru", "ResponseTree",
+           "SaveRequest", "SaveResponse", "SendRequest", "ShowHistory", "StopRequest", "ViewResponse"]

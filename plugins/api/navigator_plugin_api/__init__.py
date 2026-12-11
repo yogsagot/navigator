@@ -20,8 +20,8 @@ from navkit.i18n import tr
 
 from navigator.plugin import Plugin
 
-from navigator_plugin_api import collection
-from navigator_plugin_api.commands import NewRequest
+from navigator_plugin_api import collection, panel
+from navigator_plugin_api.commands import CopyBruCurl, EditEnvironments, ImportCurl, NewRequest, OpenBru, ShowHistory
 from navigator_plugin_api.history_entry import HistoryEntry
 from navigator_plugin_api.settings import ApiData, settings
 
@@ -93,6 +93,82 @@ async def new_request(app: Any, command: NewRequest) -> None:
     await open_request(app.shell.desktop, path)
 
 
+async def import_curl(app: Any, command: ImportCurl) -> None:
+    """*Import cURL*: a ``curl`` command pasted into a box, opened as a new request."""
+    from navigator.widgets.shell.edit_line_dialog import EditLineDialog
+
+    from navigator_plugin_api import curl
+    from navigator_plugin_api.windows import open_curl
+
+    box = EditLineDialog("curl ", history="plugin_api_curl")
+    box.title = tr("Import cURL")
+    text = await box.execute(app)
+    if not text or not text.strip():
+        return
+    try:
+        await open_curl(app.shell.desktop, text, _panel_folder(app))
+    except curl.CurlError as error:
+        app.shell.toast(str(error), title=tr("Import cURL"))
+
+
+def no_panel(app: Any, command: Any) -> str:
+    """Why a panel's command is greyed: no panel on a directory on the disk."""
+    return no_folder(app, command)
+
+
+async def edit_environments(app: Any, command: EditEnvironments) -> None:
+    """*Environments*: the box on the collection the active panel's directory is in."""
+    from navigator_plugin_api.windows import edit_environments as edit
+
+    folder = _panel_folder(app)
+    root = await asyncio.to_thread(collection.root_of, folder) if folder is not None else None
+    if root is None:
+        app.shell.toast(tr("The panel's directory is in no collection (no bruno.json above it)"),
+                        title=tr("Environments"))
+        return
+    await edit(app, root)
+
+
+async def show_history(app: Any, command: ShowHistory) -> None:
+    """*History*: what was sent, in a window -- the one open brought forward."""
+    from navigator_plugin_api.history_window import HistoryWindow
+
+    desktop = app.shell.desktop
+    for window in desktop.windows():
+        if isinstance(window, HistoryWindow):
+            window.reload()
+            desktop.activate(window)
+            return
+    desktop.open(HistoryWindow())
+
+
+async def open_bru_command(app: Any, command: OpenBru) -> None:
+    """A panel's right-click *Open in API client*."""
+    from navigator_plugin_api.windows import open_request
+
+    await open_request(app.shell.desktop, Path(command.path))
+
+
+async def copy_bru_curl(app: Any, command: CopyBruCurl) -> None:
+    """A panel's right-click *Copy as cURL*: the request as written, its variables left as they are."""
+    from navigator_plugin_api import curl
+
+    try:
+        request, _file = await asyncio.to_thread(collection.load, Path(command.path))
+    except (OSError, ValueError) as error:
+        app.shell.toast(str(error), title=tr("Copy as cURL"))
+        return
+    app.copy_to_clipboard(curl.export(request))
+    app.shell.toast(tr("Copied as cURL"), title=request.name)
+
+
+def history_cleared(call: Any) -> None:
+    """Options > *Clear histories*: the requests sent go too."""
+    from navigator_plugin_api import history
+
+    history.clear()
+
+
 def save_window(window: Any) -> dict[str, Any] | None:
     """What a saved desktop keeps of a request window: its file and environment; nothing for one never saved."""
     if window.path is None:
@@ -127,13 +203,31 @@ class ApiPlugin(Plugin):
         host.register_settings_page("settings", ApiSettingsPage, ApiData.name)
         host.register_opener("*.bru", open_bru)
         host.register_command(NewRequest, new_request, refusal=no_folder)
+        host.register_command(ImportCurl, import_curl)
+        host.register_command(EditEnvironments, edit_environments, refusal=no_panel)
+        host.register_command(ShowHistory, show_history)
+        host.register_command(OpenBru, open_bru_command)
+        host.register_command(CopyBruCurl, copy_bru_curl)
         host.register_window_kind("request", RequestWindow, save_window, make_window)
+        host.register_panel_annotator("method", panel.annotate)
+        host.register_panel_column("method", tr("Method"), 7, panel.column_text, default=False,
+                                   caption=tr("~M~ethod (.bru requests)"))
+        host.on("history.cleared", history_cleared)
 
     async def start(self, app: Any) -> None:
-        menu = self.host.add_menu_submenu(app.shell.menu.utilities, tr("~A~PI client"))
-        item = menu.add_item(tr("~N~ew request..."), NewRequest)
-        item.tooltip = tr("A request in the panel's directory, opened in the API client")
-        item.help_topic = f"{self.host.help_prefix}/README.md"
+        from navigator.widgets.manager.panel import Panel
+
+        menu = self.host.add_menu_submenu(app.shell.menu.utilities, tr("AP~I~ client"))
+        for caption, command, tooltip in (
+            (tr("~N~ew request..."), NewRequest, tr("A request in the panel's directory, opened in the API client")),
+            (tr("~I~mport cURL..."), ImportCurl, tr("A curl command line, opened as a new request")),
+            (tr("~E~nvironments..."), EditEnvironments, tr("The environments of the panel's collection")),
+            (tr("~H~istory..."), ShowHistory, tr("What the API client sent, newest first")),
+        ):
+            item = menu.add_item(caption, command)
+            item.tooltip = tooltip
+            item.help_topic = f"{self.host.help_prefix}/README.md"
+        self.host.contribute_context_menu(Panel, panel.add_to_panel_menu)
 
 
 __all__ = ["ApiPlugin", "make_window", "new_request", "open_bru", "save_window"]

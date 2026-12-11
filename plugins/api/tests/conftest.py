@@ -17,6 +17,11 @@ sys.path.insert(0, str(PROJECT))
 sys.path.insert(0, str(PROJECT.parent.parent))  # Navigator itself, from a checkout
 
 from navigator.testing import IDLE, Sandbox, Until, plugin_app, run_app  # noqa: E402,F401
+import navml  # noqa: E402
+
+# The tests import the package's components before the loader registers it (as it does when the plugin
+# loads): their markup halves spliced in from the first import.
+navml.register("navigator_plugin_api")
 
 
 @pytest.fixture(autouse=True)
