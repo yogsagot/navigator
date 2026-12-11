@@ -33,9 +33,15 @@ def sandbox(tmp_path_factory, monkeypatch):
         yield
 
 
+#: The collection's ``.env``: written by :func:`shop`, not kept in ``fixtures/`` -- the repository's
+#: ``.gitignore`` keeps every ``.env`` out of git, so a committed one would never reach a checkout.
+DOTENV = 'baseUrl=http://from-dotenv\nexport SHOP_KEY="k-123"\n# a comment\n'
+
+
 @pytest.fixture
 def shop(tmp_path) -> Path:
-    """A copy of ``fixtures/shop``, a collection to read and change."""
+    """A copy of ``fixtures/shop``, a collection to read and change, with its ``.env``."""
     target = tmp_path / "shop"
     shutil.copytree(FIXTURES / "shop", target)
+    (target / ".env").write_text(DOTENV)
     return target

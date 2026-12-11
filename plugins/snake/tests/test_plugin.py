@@ -47,6 +47,8 @@ def test_play_pause_and_the_best_score(tmp_path):
             row, col = g.snake[0]
             step = STEPS[g.direction]
             g.food = (row + step[0], col + step[1])  # one to eat, straight ahead: a score to keep
+            # The next piece off the snake's line to the wall: by chance on it, a second bite scored 20.
+            g.rng.choice = lambda free: next(cell for cell in free if cell[0] != row and cell[1] != col)
             g.step()
             while not g.over:
                 g.step()
