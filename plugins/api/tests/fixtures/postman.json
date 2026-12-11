@@ -1,0 +1,74 @@
+{
+  "info": {
+    "_postman_id": "1",
+    "name": "Store / Admin",
+    "description": "The store's admin API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {"type": "bearer", "bearer": [{"key": "token", "value": "{{token}}", "type": "string"}]},
+  "variable": [{"key": "baseUrl", "value": "https://store.example.com"}, {"key": "old", "value": "x", "disabled": true}],
+  "item": [
+    {
+      "name": "Products",
+      "auth": {"type": "apikey", "apikey": [{"key": "key", "value": "X-Api-Key"}, {"key": "value", "value": "{{apiKey}}"}, {"key": "in", "value": "header"}]},
+      "item": [
+        {
+          "name": "List products",
+          "request": {
+            "method": "GET",
+            "header": [{"key": "Accept", "value": "application/json"}, {"key": "X-Trace", "value": "1", "disabled": true}],
+            "url": {
+              "raw": "{{baseUrl}}/products?page=1&size=20",
+              "host": ["{{baseUrl}}"], "path": ["products"],
+              "query": [{"key": "page", "value": "1"}, {"key": "size", "value": "20"}, {"key": "sort", "value": "name", "disabled": true}]
+            }
+          }
+        },
+        {
+          "name": "Create product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {"mode": "raw", "raw": "{\"name\": \"Lamp\"}", "options": {"raw": {"language": "json"}}},
+            "url": "{{baseUrl}}/products",
+            "description": "Makes a product."
+          }
+        },
+        {
+          "name": "Get product",
+          "request": {
+            "method": "GET",
+            "auth": {"type": "noauth"},
+            "url": {"raw": "{{baseUrl}}/products/:id", "host": ["{{baseUrl}}"], "path": ["products", ":id"],
+                    "variable": [{"key": "id", "value": "7"}]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "auth": {"type": "basic", "basic": [{"key": "username", "value": "admin"}, {"key": "password", "value": "{{password}}"}]},
+        "body": {"mode": "urlencoded", "urlencoded": [{"key": "remember", "value": "yes"}, {"key": "debug", "value": "1", "disabled": true}]},
+        "url": "{{baseUrl}}/login"
+      }
+    },
+    {
+      "name": "Upload",
+      "request": {
+        "method": "PUT",
+        "body": {"mode": "formdata", "formdata": [{"key": "file", "type": "file", "src": "/tmp/a.png"}, {"key": "caption", "value": "hi", "type": "text"}]},
+        "url": "{{baseUrl}}/upload"
+      }
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "POST",
+        "body": {"mode": "graphql", "graphql": {"query": "{ products { id } }", "variables": "{\"n\": 3}"}},
+        "url": "{{baseUrl}}/graphql"
+      }
+    }
+  ]
+}

@@ -113,6 +113,18 @@ class ClearHistory(Command):
     title = "Clear history"
 
 
-__all__ = ["ClearHistory", "DeleteHistoryEntry", "OpenHistoryEntry", "ViewHistoryResponse",
+class ImportPostman(Command):
+    """Utilities > Plugins > API client > *Import Postman*: a Postman collection made a Bruno collection."""
+
+    title = "Import Postman collection"
+
+
+class ImportOpenApi(Command):
+    """Utilities > Plugins > API client > *Import OpenAPI*: an OpenAPI 3 document made a collection."""
+
+    title = "Import OpenAPI"
+
+
+__all__ = ["ImportOpenApi", "ImportPostman", "ClearHistory", "DeleteHistoryEntry", "OpenHistoryEntry", "ViewHistoryResponse",
            "CopyBruCurl", "CopyRequestCurl", "EditEnvironments", "ImportCurl", "NewRequest", "OpenBru", "ResponseTree",
            "SaveRequest", "SaveResponse", "SendRequest", "ShowHistory", "StopRequest", "ViewResponse"]

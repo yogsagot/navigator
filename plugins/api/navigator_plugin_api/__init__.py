@@ -16,12 +16,14 @@ import asyncio
 from pathlib import Path
 from typing import Any
 
-from navkit.i18n import tr
+from navkit.i18n import tr, tr_n
 
 from navigator.plugin import Plugin
 
 from navigator_plugin_api import collection, panel
-from navigator_plugin_api.commands import CopyBruCurl, EditEnvironments, ImportCurl, NewRequest, OpenBru, ShowHistory
+from navigator_plugin_api.commands import (
+    CopyBruCurl, EditEnvironments, ImportCurl, ImportOpenApi, ImportPostman, NewRequest, OpenBru, ShowHistory,
+)
 from navigator_plugin_api.history_entry import HistoryEntry
 from navigator_plugin_api.settings import ApiData, settings
 
@@ -109,6 +111,68 @@ async def import_curl(app: Any, command: ImportCurl) -> None:
         await open_curl(app.shell.desktop, text, _panel_folder(app))
     except curl.CurlError as error:
         app.shell.toast(str(error), title=tr("Import cURL"))
+
+
+#: What each importer reads, and the names a file of it usually has.
+IMPORTS = {
+    ImportPostman: ("postman", ("*.json",)),
+    ImportOpenApi: ("openapi", ("*.json", "*.yaml", "*.yml")),
+}
+
+
+def _cursor_file(app: Any, masks: tuple[str, ...]) -> Path | None:
+    """The file under the active panel's cursor, when it is on the disk and its name matches *masks*."""
+    import fnmatch
+
+    folder = _panel_folder(app)
+    manager = app.shell.active_manager
+    entry = manager.active_panel.selected if manager is not None and manager.active_panel is not None else None
+    if folder is None or entry is None or entry.is_dir:
+        return None
+    if not any(fnmatch.fnmatch(entry.name.lower(), mask) for mask in masks):
+        return None
+    return folder / entry.name
+
+
+async def import_collection(app: Any, command: Any) -> None:
+    """*Import Postman* or *Import OpenAPI*: the file -- the one under the cursor
+    when it looks like one, else named in a box -- read and made a collection
+    in a new folder of the panel's directory, the panel brought to it."""
+    from importlib import import_module
+
+    from navigator.lib.drives import Location
+    from navigator.widgets.shell.edit_line_dialog import EditLineDialog
+
+    from navigator_plugin_api.importers.write import write
+
+    kind, masks = IMPORTS[type(command)]
+    folder = _panel_folder(app)
+    if folder is None:
+        return
+    title = tr("Import Postman collection") if kind == "postman" else tr("Import OpenAPI")
+    seed = _cursor_file(app, masks)
+    box = EditLineDialog(str(seed) if seed is not None else str(folder) + "/", history=f"plugin_api_{kind}")
+    box.title = title
+    chosen = await box.execute(app)
+    if not chosen or not chosen.strip():
+        return
+    source = Path(chosen.strip()).expanduser()
+    importer = import_module(f"navigator_plugin_api.importers.{kind}")
+
+    def run() -> tuple[Path, int]:
+        tree = importer.load(source)
+        return write(tree, folder), tree.count()
+
+    try:
+        made, count = await asyncio.to_thread(run)
+    except (ValueError, OSError) as error:
+        app.shell.toast(str(error), title=title)
+        return
+    manager = app.shell.active_manager
+    if manager is not None:
+        manager.reload_landing(Location.of(made))
+    app.shell.toast(tr_n("{n} request imported into {name}", "{n} requests imported into {name}", count,
+                         name=made.name), title=title)
 
 
 def no_panel(app: Any, command: Any) -> str:
@@ -204,6 +268,8 @@ class ApiPlugin(Plugin):
         host.register_opener("*.bru", open_bru)
         host.register_command(NewRequest, new_request, refusal=no_folder)
         host.register_command(ImportCurl, import_curl)
+        host.register_command(ImportPostman, import_collection, refusal=no_folder)
+        host.register_command(ImportOpenApi, import_collection, refusal=no_folder)
         host.register_command(EditEnvironments, edit_environments, refusal=no_panel)
         host.register_command(ShowHistory, show_history)
         host.register_command(OpenBru, open_bru_command)
@@ -221,6 +287,10 @@ class ApiPlugin(Plugin):
         for caption, command, tooltip in (
             (tr("~N~ew request..."), NewRequest, tr("A request in the panel's directory, opened in the API client")),
             (tr("~I~mport cURL..."), ImportCurl, tr("A curl command line, opened as a new request")),
+            (tr("Import ~P~ostman..."), ImportPostman,
+             tr("A Postman collection (v2.1) made a collection in the panel's directory")),
+            (tr("Import ~O~penAPI..."), ImportOpenApi,
+             tr("An OpenAPI 3 document (JSON or YAML) made a collection in the panel's directory")),
             (tr("~E~nvironments..."), EditEnvironments, tr("The environments of the panel's collection")),
             (tr("~H~istory..."), ShowHistory, tr("What the API client sent, newest first")),
         ):

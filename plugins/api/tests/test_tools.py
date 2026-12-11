@@ -281,7 +281,8 @@ def test_the_menu_has_the_client_s_entries(shop):
         seen["items"] = [entry.text for entry in client.children]
 
     run_app(app, [Until(started), look])
-    assert seen["items"] == ["~N~ew request...", "~I~mport cURL...", "~E~nvironments...", "~H~istory..."]
+    assert seen["items"] == ["~N~ew request...", "~I~mport cURL...", "Import ~P~ostman...", "Import ~O~penAPI...",
+                             "~E~nvironments...", "~H~istory..."]
 
 
 def test_collection_reads_are_not_touched_by_the_dialog_before_ok(shop):
