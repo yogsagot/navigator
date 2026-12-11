@@ -34,6 +34,41 @@ def _previewable(editor: Any) -> bool
 
 Whether *editor*'s text is one the split preview renders.
 
+### `preview_option()`
+
+```python
+def preview_option(editor: Any) -> OptionItem
+```
+
+*Split preview*, a departure: shown only for a text it renders, lit
+while the preview is on.
+
+### `add_editor_option()`
+
+```python
+def add_editor_option(make: Any, *, owner: str='') -> Any
+```
+
+`make(editor)` asked for an item each time an editor window builds its
+strip -- None for none -- shown after the editor's own switches; the entry,
+for [`remove_editor_option()`](#remove_editor_option).
+
+### `remove_editor_option()`
+
+```python
+def remove_editor_option(entry: Any) -> None
+```
+
+Take back an [`add_editor_option()`](#add_editor_option); nothing if it is gone already.
+
+### `_added_options()`
+
+```python
+def _added_options(editor: Any) -> list[OptionItem]
+```
+
+What [`EDITOR_OPTIONS`](#editor_options) give *editor*; one that raises is reported and left out.
+
 ### `editor_items()`
 
 ```python
@@ -41,8 +76,8 @@ def editor_items(editor: Any) -> tuple[OptionItem, ...]
 ```
 
 The editor's: Insert/Overwrite, the block's kind, Autoindent, Auto wrap,
-AutoBrackets, Syntax highlight, Hidden characters, Split preview (for
-Markdown and HTML), and the file type.
+AutoBrackets, Syntax highlight, Hidden characters, what is added
+([`add_editor_option()`](#add_editor_option): Split preview, for Markdown and HTML), and the file type.
 
 The block's kind is the info line's `(↔)`/`(↕)` moved here, lit under
 *Vertical blocks*.  The info line shows it again while the strip is
@@ -159,3 +194,12 @@ PREVIEW = ('‖', icons.OPTION_PREVIEW)
 ```
 
 The editor's split preview: two columns side by side.
+
+### `EDITOR_OPTIONS`
+
+```python
+EDITOR_OPTIONS: list[tuple[Any, str]] = []
+```
+
+What else the editor's strip shows, after its own switches and before the
+file type: `(make, owner)`, `make(editor) -> OptionItem | None`.

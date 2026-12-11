@@ -37,11 +37,11 @@ def window(app):
     return app.shell.desktop.active_window
 
 
-RENDERED = Until(lambda app: window(app).rendered.layout is not None)
+RENDERED = Until(lambda app: window(app).pane_widget("preview").page is not None)
 
 
 def rendered_text(app) -> list[str]:
-    layout = window(app).rendered.layout
+    layout = window(app).pane_widget("preview").page
     return ["".join(cell[0] for cell in row.cells).rstrip() for row in layout.rows]
 
 
@@ -60,8 +60,8 @@ def test_markdown_is_rendered_beside_the_text_and_follows_edits(place):
     seen = {}
 
     def on(app):
-        window(app).switch_preview()
-        seen["layout"] = (window(app).editor.width, window(app).rendered.width)
+        window(app).toggle_pane("preview")
+        seen["layout"] = (window(app).editor.width, window(app).pane_widget("preview").width)
 
     def typed(app):
         window(app).editor.focus()
@@ -81,7 +81,7 @@ def test_markdown_is_rendered_beside_the_text_and_follows_edits(place):
 def test_html_is_rendered_too(place):
     app = navigator(place)
     seen = {}
-    run_app(app, [editing(place / "page.html"), IDLE, lambda a: window(a).switch_preview(), RENDERED,
+    run_app(app, [editing(place / "page.html"), IDLE, lambda a: window(a).toggle_pane("preview"), RENDERED,
                   lambda a: seen.update(text=rendered_text(a))])
     assert "Title" in seen["text"][0]
 
@@ -94,9 +94,9 @@ def test_the_preview_follows_the_texts_first_line(place):
         editor = window(app).editor
         editor.top = 60
 
-    run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).switch_preview(), RENDERED,
-                  scroll, IDLE, lambda a: seen.update(top=window(a).rendered.top,
-                                                      row=rendered_text(a)[window(a).rendered.top])])
+    run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).toggle_pane("preview"), RENDERED,
+                  scroll, IDLE, lambda a: seen.update(top=window(a).pane_widget("preview").top,
+                                                      row=rendered_text(a)[window(a).pane_widget("preview").top])])
     assert seen["top"] > 0
     assert seen["row"].startswith("Paragraph")
 
@@ -107,31 +107,31 @@ def test_the_divider_drags_and_a_double_click_halves_it(place):
 
     def drag(app):
         w = window(app)
-        seen["before"] = w.preview_columns()
+        seen["before"] = w.pane_columns()
         ox, oy = w.offset()
-        x, y = ox + w.x + w.preview_column(), oy + w.y + 5
+        x, y = ox + w.x + w.pane_column(), oy + w.y + 5
         app.post_event(MouseClickEvent(x, y, "left", "press"))
         app.post_event(MouseClickEvent(x - 10, y, "left", "move"))
         app.post_event(MouseClickEvent(x - 10, y, "left", "release"))
 
-    run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).switch_preview(), RENDERED,
-                  drag, IDLE, lambda a: seen.update(after=window(a).preview_columns())])
+    run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).toggle_pane("preview"), RENDERED,
+                  drag, IDLE, lambda a: seen.update(after=window(a).pane_columns())])
     assert seen["after"] == seen["before"] + 10
 
 
 def test_the_split_comes_back_with_the_file(place):
     SETTINGS.interface.track_editing = True
     app = navigator(place)
-    run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).switch_preview(),
-                  lambda a: setattr(window(a), "preview_width", 30),
+    run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).toggle_pane("preview"),
+                  lambda a: setattr(window(a), "pane_width", 30),
                   lambda a: window(a).request_close(), IDLE])
     record = EditRecord.find(place / "notes.md")
-    assert record.preview is True and record.preview_width == 30
+    assert record.pane == "preview" and record.pane_width == 30
 
     again = navigator(place)
     seen = {}
     run_app(again, [editing(place / "notes.md"), IDLE,
-                    lambda a: seen.update(on=window(a).preview, width=window(a).preview_columns())])
+                    lambda a: seen.update(on=window(a).pane == "preview", width=window(a).pane_columns())])
     assert seen == {"on": True, "width": 30}
 
 
@@ -154,7 +154,7 @@ def test_the_bottom_frame_toggles_the_split_for_markup_alone(place):
         app.post_event(MouseClickEvent(ox + strip.x + start + 1, oy + strip.y, "left", "release"))
 
     run_app(app, [editing(place / "notes.md"), IDLE, click, IDLE,
-                  lambda a: seen.update(on=window(a).preview),
+                  lambda a: seen.update(on=window(a).pane == "preview"),
                   lambda a: window(a).request_close(), IDLE,
                   editing(place / "plain.txt"), IDLE,
                   lambda a: seen.update(plain=item_of(a))])
@@ -176,7 +176,7 @@ def test_a_plugins_markup_format_is_rendered_in_the_preview_and_rst_too(place):
     seen = {}
 
     def on(app):
-        window(app).switch_preview()
+        window(app).toggle_pane("preview")
 
     run_app(app, [editing(place / "notes.shout"), IDLE, on, RENDERED,
                   lambda a: seen.update(shout=rendered_text(a)[0])])

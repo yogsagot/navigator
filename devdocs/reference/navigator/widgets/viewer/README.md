@@ -27,6 +27,7 @@ or through its own directory:
 - [`file_window`](file_window/README.md) -- F3: a file in a viewer window of its own.
 - [`filter_lines_dialog`](filter_lines_dialog/README.md) -- Ctrl+G in a viewer: the *Filter lines* dialog.
 - [`goto_dialog`](goto_dialog/README.md) -- F5 in a hex viewer: *Goto Address*.
+- [`layout_view`](layout_view/README.md) -- A rendered text painted as F3's Markup view paints it.
 - [`memo_dialog`](memo_dialog/README.md) -- The dBase viewer's *Memo view*: the memo in a viewer.
 - [`query_dialog`](query_dialog/README.md) -- F6 in the database window on a SQLite file: *Query*.
 - [`quick_viewer`](quick_viewer/README.md) -- Ctrl+Q: the passive panel becomes a view of the active panel's file.

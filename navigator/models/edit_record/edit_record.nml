@@ -89,10 +89,16 @@ EditRecord(FileRecord):
     #: *Soft wrap* (not DN's): None in a record from before it was kept.
     field soft_wrap: bool | None
     #: *Split preview* and its width in columns, 0 for half (not DN's):
-    #: None in a record from before it was kept.
+    #: None in a record from before it was kept.  Written no more: a record
+    #: from before panes is read with them (:attr:`pane`).
     field preview: bool | None
     #: The split preview's width in columns, 0 for half; None in a record from
-    #: before it was kept.
+    #: before it was kept.  Written no more, as :attr:`preview`.
     field preview_width: int | None
+    #: The pane shown beside the text (not DN's: ``navigator.widgets.editor.panes``),
+    #: "" for none; None in a record from before panes.
+    field pane: str | None
+    #: The pane's width in columns, 0 for half; None in a record from before panes.
+    field pane_width: int | None
     unique by_path: path
     index by_seq: seq

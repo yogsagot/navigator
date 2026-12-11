@@ -836,9 +836,9 @@ async def _editor_preview(app: Any) -> Any:
     pinned(path)
     window = await open_editor(app.shell.desktop, path)
     _placed(app, window, 80, 18)
-    window.switch_preview()
+    window.toggle_pane("preview")
     await asyncio.sleep(0.05)
-    await _until(lambda: window.rendered.layout is not None)
+    await _until(lambda: window.pane_widget("preview").page is not None)
     await _until(lambda: window.editor._lex_stop is None and window.editor._lexed > 0)
     return window
 

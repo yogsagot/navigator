@@ -89,23 +89,23 @@ property shows_text: True
 Whether there is a text to show: a project's window with no tab open
 shows none, and hides the editor and everything that reports on it.
 
-#### `EditWindow.preview`
+#### `EditWindow.pane`
 
 ```python
-property preview: False
+property pane: ""
 ```
 
-*Split preview* (a departure, asked for): a Markdown or HTML text
-rendered on the right, a divider between; its width in columns, 0
-for half (`EditWindow.preview_columns`).
+The pane shown right of the text, a divider between (not DN's;
+`navigator.widgets.editor.panes` -- the split preview's): its name,
+"" for none.
 
-#### `EditWindow.preview_width`
+#### `EditWindow.pane_width`
 
 ```python
-property preview_width: 0
+property pane_width: 0
 ```
 
-The split preview's width in columns; 0 for half the area.
+The pane's width in columns; 0 for half the area (`EditWindow.pane_columns`).
 
 #### `EditWindow.emits`
 
@@ -153,13 +153,13 @@ What a saved desktop keeps of an editor beside its place, markers and
 margins: `TFileEditor.Store`'s modes, then Navigator's own switches.
 Insert mode is not, `LoadFile` setting it again; nor the block.
 
-#### `EditWindow.MIN_PREVIEW`
+#### `EditWindow.MIN_PANE`
 
 ```python
-MIN_PREVIEW = 12
+MIN_PANE = 12
 ```
 
-The narrowest the text and the preview may be made by their divider.
+The narrowest the text and the pane may be made by their divider.
 
 #### `EditWindow._replace_all`
 
@@ -173,7 +173,6 @@ _replace_all = False
 
 - `gutter`: `LineGutter` -- *Line numbers* (a departure: DN numbered no lines), left of the text and as wide as the line count's digits and a blank; the editor is narrowed by it, so its own columns never change. Off, it is nothing.
 - `editor`: `FileEditor`
-- `rendered`: `PreviewView` -- *Split preview*: the text rendered, right of the divider and up to the scroll bar's frame column -- which still scrolls the text, the preview following it.
 - `find_bar`: `FindBar` -- Ctrl+F's Find bar and Ctrl+R's Replace bar (a departure): over the edit area's top-right corner, a cell short of the scroll bar, and hidden where the area is too narrow for it. Shown by `open`, never bound.
 - `vbar`: `ScrollBar` -- Its value is the cursor's line, as `VScroll` was `Delta.Y`. Shown only while there are more lines than the area holds (a departure, asked for, as the viewer's: DN's was always there).
 - `hbar`: `ScrollBar` -- From column 24 (counted from the edit area's start) to the corner, as `ChangeBounds` sized it -- or from after the line-ending and encoding markers, when they reach further (a departure, with them). With the option strip showing it ends a cell short of the strip instead, and narrower than its two arrows, thumb and a cell of track it is not shown at all. Shown only while a line on screen is wider than the area, or it is scrolled sideways, and its range is the widest of them (`FileEditor.row_span`) -- a departure, asked for, as the viewer's: DN's was always there and ran 0 to 255.
@@ -248,7 +247,7 @@ _replace_all = False
 | `SaveAll` | `root.spawn(root.save_all())` |
 | `LoadText` | `root.spawn(root.load_text())` |
 | `SaveTextAs` | `root.spawn(root.save_as())` |
-| `SwitchPreview` | `root.switch_preview()` |
+| `SwitchPreview` | `root.toggle_pane("preview")` |
 
 #### `EditWindow.__init__()`
 
@@ -506,56 +505,91 @@ A command given to the class from outside
 ([`navkit.commands.extend_class()`](../../../../navkit/commands.md#extend_class)) answers with its own refusal
 here, for an override that ends in `super().refusal(command)`.
 
-#### `EditWindow.can_preview()`
+#### `EditWindow.pane_refusal()`
 
 ```python
-def can_preview() -> bool
+def pane_refusal(name: str) -> str
 ```
 
-Whether the text is one *Split preview* renders: Markdown or HTML,
-by the masks F3's *Markup view* goes by.
+Why pane *name* cannot be shown beside this text now, or "" when it
+can (`navigator.widgets.editor.panes`).  A window with no text (a
+project's with no tab open) shows none whatever this says.
 
-#### `EditWindow.switch_preview()`
+#### `EditWindow.can_show_pane()`
 
 ```python
-def switch_preview() -> None
+def can_show_pane(name: str) -> bool
 ```
 
-Editor > Options > *Split preview*: the rendered text beside the text, or not.
+Whether pane *name* can be shown beside this text now.
 
-#### `EditWindow.preview_columns()`
+#### `EditWindow.toggle_pane()`
 
 ```python
-def preview_columns() -> int
+def toggle_pane(name: str) -> None
 ```
 
-The preview's width: none while it is off, else [`preview_width`](#editwindowpreview_width)
--- half the area while that is 0 -- kept so the text and the preview
-each have [`MIN_PREVIEW`](#editwindowmin_preview) columns, when there is room for both.
+Pane *name* shown beside the text in place of any other, or put away when it is the one shown.
 
-#### `EditWindow.preview_room()`
+#### `EditWindow.show_pane()`
 
 ```python
-def preview_room() -> int
+def show_pane(name: str) -> None
 ```
 
-The columns the preview and its divider take from the text.
+Pane *name* -- or the one that replaces that name -- shown, made the
+first time; "" or a pane that is not there puts any away.
 
-#### `EditWindow.preview_column()`
+#### `EditWindow.restore_pane()`
 
 ```python
-def preview_column() -> int
+def restore_pane(name: str) -> None
 ```
 
-The divider's column, in the window: just left of the preview.
+A kept pane back -- when it can still be shown beside this text.
 
-#### `EditWindow.preview_hit()`
+#### `EditWindow.pane_widget()`
 
 ```python
-def preview_hit(x: int, y: int) -> bool
+def pane_widget(name: str) -> Any
 ```
 
-Whether window cell (*x*, *y*) is on the split preview's divider.
+Pane *name*'s widget in this window, made and put right of the
+divider the first time; None for a pane not registered.
+
+#### `EditWindow.pane_columns()`
+
+```python
+def pane_columns() -> int
+```
+
+The pane's width: none while none is shown, else [`pane_width`](#editwindowpane_width)
+-- half the area while that is 0 -- kept so the text and the pane
+each have [`MIN_PANE`](#editwindowmin_pane) columns, when there is room for both.
+
+#### `EditWindow.pane_room()`
+
+```python
+def pane_room() -> int
+```
+
+The columns the pane and its divider take from the text.
+
+#### `EditWindow.pane_column()`
+
+```python
+def pane_column() -> int
+```
+
+The divider's column, in the window: just left of the pane.
+
+#### `EditWindow.pane_hit()`
+
+```python
+def pane_hit(x: int, y: int) -> bool
+```
+
+Whether window cell (*x*, *y*) is on the pane's divider.
 
 #### `EditWindow.tooltip_at()`
 
@@ -575,7 +609,7 @@ what a press there would do.
 async def dispatch_mouse(event: Any) -> bool
 ```
 
-The preview's divider before the text or the preview under it.
+The pane's divider before the text or the pane under it.
 
 #### `EditWindow.on_mouse_click()`
 
@@ -603,7 +637,7 @@ A double click on the title zooms, as in Turbo Vision.
 def render_after(surface: Any) -> None
 ```
 
-The preview's divider: a single line from the edit area's top to
+The pane's divider: a single line from the edit area's top to
 the bottom frame, joining the frame -- and a line above it, a project
 window's rule under its tabs, where they meet.  After the frame's
 own, which would paint over the joins.

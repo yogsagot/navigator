@@ -9,16 +9,6 @@ What the FileViewer's mixins share: module-level helpers of
 
 ## Functions
 
-### `_renderer()`
-
-```python
-def _renderer(format: str) -> Any
-```
-
-*format*'s renderer.  HTML's and ANSI art's are imported on first use:
-`html.parser` is a few milliseconds of every start, the quick view being
-in the file manager's markup whether or not it is ever shown.
-
 ### `_when_here()`
 
 ```python
@@ -59,17 +49,6 @@ def _picture(name: str, data: bytes | None, size: int, cols: int, rows: int, cel
 
 On the thread: the whole file read, as [`_lay_out()`](#_lay_out) reads it, and
 made a picture *cols* x *rows* cells at most ([`navigator.lib.viewer.image.decode()`](../../../lib/viewer/image.md#decode)).
-
-### `_laid_row()`
-
-```python
-def _laid_row(row: Any, width: int) -> tuple[list, list]
-```
-
-A rendered *row*'s cells as painted, and the cell each came from (None
-for padding): Hebrew and Arabic in reading order, and a right-to-left
-paragraph's row -- after its gutter or bullet -- set against the right
-edge of *width*.
 
 ## Data
 
@@ -165,7 +144,23 @@ The thread a Markdown or HTML file -- or a plugin's format -- is read and laid o
 ### `RENDERERS`
 
 ```python
-RENDERERS = {'markdown': markdown.render, 'html': None, 'ansi': None}
+RENDERERS = markup.RENDERERS
 ```
 
-How each format a file can be rendered as is laid out.
+How each format a file can be rendered as is laid out (`navigator.lib.viewer.markup`).
+
+### `_renderer`
+
+```python
+_renderer = markup.renderer
+```
+
+*format*'s renderer (`navigator.lib.viewer.markup.renderer`).
+
+### `_laid_row`
+
+```python
+_laid_row = markup.laid_row
+```
+
+A rendered row's cells as painted (`navigator.lib.viewer.markup.laid_row`).

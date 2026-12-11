@@ -45,7 +45,7 @@ from navml.background import Background, Outcome
 
 from navigator.lib.help import pages
 from navigator.lib.viewer import markdown
-from navigator.widgets.viewer.file_viewer.helpers import _laid_row
+from navigator.lib.viewer.markup import laid_row as _laid_row
 
 #: ``MaxUndo``: how many places Alt+F1 goes back through.
 HISTORY_LIMIT = 200

@@ -308,7 +308,8 @@ field preview: bool | None
 ```
 
 *Split preview* and its width in columns, 0 for half (not DN's):
-None in a record from before it was kept.
+None in a record from before it was kept.  Written no more: a record
+from before panes is read with them ([`pane`](#editrecordpane)).
 
 #### `EditRecord.preview_width`
 
@@ -317,7 +318,24 @@ field preview_width: int | None
 ```
 
 The split preview's width in columns, 0 for half; None in a record from
-before it was kept.
+before it was kept.  Written no more, as [`preview`](#editrecordpreview).
+
+#### `EditRecord.pane`
+
+```python
+field pane: str | None
+```
+
+The pane shown beside the text (not DN's: `navigator.widgets.editor.panes`),
+"" for none; None in a record from before panes.
+
+#### `EditRecord.pane_width`
+
+```python
+field pane_width: int | None
+```
+
+The pane's width in columns, 0 for half; None in a record from before panes.
 
 #### `EditRecord.by_path`
 

@@ -36,6 +36,7 @@ the way it does in a terminal.
 - [`layout`](layout.md) -- The rows a rendered document is painted from: what the viewer's Markdown and HTML readings ([`markdown`](markdown.md), [`html`](html.md)) have in common.
 - [`lines`](lines.md) -- View > *Filter lines* (Ctrl+G): only the lines of a file that match a pattern, each under its own number -- `grep` inside the viewer.
 - [`markdown`](markdown.md) -- The viewer's *Markdown* reading of a file: a departure, DN's viewer had none.
+- [`markup`](markup.md) -- F3's *Markup view* as a library: which format a file is rendered in, and rendering it.
 - [`registry`](registry.md) -- What plugins add to F3: a viewer of their own for some files, and formats Markup view renders (`navigator-plugins` skill).
 - [`sqlite`](sqlite.md) -- SQLite files for File > View > As DataBase: the dBase viewer's window (`TDBWindow`/`TDBViewer`, DBVIEW.PAS) on today's single-file database -- a departure, DN read dBase alone.
 - [`structured`](structured.md) -- F3's structured view: a JSON, YAML, TOML, XML or property-list file's data as a tree -- keys and indices as branches, scalars shown at their key.

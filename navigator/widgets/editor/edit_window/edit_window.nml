@@ -4,7 +4,6 @@ from navigator.widgets.manager.commands import Calculator, EditNamed
 from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchPreview, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, Complete, ParameterInfo, FormatText, RenameSymbol, CodeActions, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock
 from navigator.widgets.editor.file_editor import FileEditor, FormatMarks, InfoLine, LineGutter, gutter_width
 from navigator.widgets.editor.find_bar import FindBar
-from navigator.widgets.editor.preview_view import PreviewView
 from navigator.settings import SETTINGS
 from navml.commands import CloseWindow
 from navml.widgets.menu.commands import MainMenu
@@ -95,8 +94,8 @@ EditWindow(Window):
         SaveAll: root.spawn(root.save_all())
         LoadText: root.spawn(root.load_text())
         SaveTextAs: root.spawn(root.save_as())
-        SwitchPreview: root.switch_preview()
-            checked: root.preview
+        SwitchPreview: root.toggle_pane("preview")
+            checked: root.pane == "preview"
 
     first_focus: editor
 
@@ -110,12 +109,12 @@ EditWindow(Window):
     #: Whether there is a text to show: a project's window with no tab open
     #: shows none, and hides the editor and everything that reports on it.
     property shows_text: True
-    #: *Split preview* (a departure, asked for): a Markdown or HTML text
-    #: rendered on the right, a divider between; its width in columns, 0
-    #: for half (``EditWindow.preview_columns``).
-    property preview: False
-    #: The split preview's width in columns; 0 for half the area.
-    property preview_width: 0
+    #: The pane shown right of the text, a divider between (not DN's;
+    #: ``navigator.widgets.editor.panes`` -- the split preview's): its name,
+    #: "" for none.
+    property pane: ""
+    #: The pane's width in columns; 0 for half the area (``EditWindow.pane_columns``).
+    property pane_width: 0
 
     #: *Line numbers* (a departure: DN numbered no lines), left of the text
     #: and as wide as the line count's digits and a blank; the editor is
@@ -125,7 +124,7 @@ EditWindow(Window):
         target: editor
         visible: root.shows_text and editor.line_numbers
         x: root.area_left
-        width: min(gutter_width(editor.line_count), max(0, parent.width - 2 - root.area_left - root.preview_room())) if editor.line_numbers else 0
+        width: min(gutter_width(editor.line_count), max(0, parent.width - 2 - root.area_left - root.pane_room())) if editor.line_numbers else 0
         anchors:
             top: root.area_top
             bottom: 1
@@ -134,21 +133,7 @@ EditWindow(Window):
         id: editor
         visible: root.shows_text
         x: root.area_left + gutter.width
-        width: max(0, parent.width - 1 - root.area_left - gutter.width - root.preview_room())
-        anchors:
-            top: root.area_top
-            bottom: 1
-
-    #: *Split preview*: the text rendered, right of the divider and up to
-    #: the scroll bar's frame column -- which still scrolls the text, the
-    #: preview following it.
-    PreviewView:
-        id: rendered
-        target: editor
-        active: root.preview and root.shows_text
-        visible: root.preview and root.shows_text
-        x: max(0, parent.width - 1 - root.preview_columns())
-        width: root.preview_columns()
+        width: max(0, parent.width - 1 - root.area_left - gutter.width - root.pane_room())
         anchors:
             top: root.area_top
             bottom: 1

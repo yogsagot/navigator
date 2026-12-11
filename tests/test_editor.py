@@ -957,7 +957,8 @@ def marked(files, *keys):
 
     EditRecord.where(path=key_of(files / "text.txt")).delete()
     app = navigator(files)
-    run_app(app, [KeyEvent("end"), KeyEvent("f4"), IDLE, *keys])
+    # F4 reads the file on a thread: the window is there once it has.
+    run_app(app, [KeyEvent("end"), KeyEvent("f4"), IDLE, Until(lambda a: editor_window(a) is not None), *keys])
     return app, editor_window(app).editor
 
 

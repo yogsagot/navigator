@@ -149,9 +149,11 @@ def _plugin_registries():
     from navigator.lib.editor import extensions
     from navigator.widgets.drives.link_manager import link_manager
     from navigator.widgets.setup import added_pages
-    # Navigator's own editor extensions (the language servers) are given to
-    # the editor when it is first imported: before the registries are taken.
-    import navigator.widgets.editor.file_editor.file_editor  # noqa: F401
+    # Navigator's own editor extensions (the language servers) and its pane
+    # (the split preview) are given to the editor when it is first imported:
+    # before the registries are taken.
+    import navigator.widgets.editor.edit_window.edit_window  # noqa: F401
+    from navigator.widgets.editor import option_items, panes
 
     held = [
         commands.EXTENSIONS, commands._ADDED, desktop_state.KINDS, scheme.PLUGIN_SHEETS, scheme.SHEET_PROBLEMS,
@@ -160,7 +162,7 @@ def _plugin_registries():
         associations.LAYERS, registry.VIEWERS, registry.MARKUP_FORMATS, panel_extras.COLUMNS,
         panel_extras.DECORATIONS, panel_extras.SORTS, panel_extras.ANNOTATORS, context_menu.CONTRIBUTIONS, bookmarks.PLACE_PROVIDERS, usermenu.LAYERS,
         added_pages.ADDED_PAGES, link_manager.FAMILIES, link_manager.LIVE_PROVIDERS, openers.OPENERS,
-        extensions.EXTENSIONS, extensions.OWNERS,
+        extensions.EXTENSIONS, extensions.OWNERS, panes.PANES, option_items.EDITOR_OPTIONS,
     ]
     classes = dict(commands.CLASS_EXTENSIONS)
     # A level deeper where a registry holds containers of its own (``_ADDED``, ``LAYERS``).

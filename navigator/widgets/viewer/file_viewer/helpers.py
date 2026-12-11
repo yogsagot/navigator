@@ -8,12 +8,11 @@ import functools
 import threading
 from typing import Any, Callable, cast, TypeVar
 
-from navkit.bidi import order_cells
 
 from navml.background import Background
 
 from navigator.lib import highlight
-from navigator.lib.viewer import image, markdown, registry
+from navigator.lib.viewer import image, markup
 from navigator.lib.viewer.layout import Layout
 from navigator.lib.viewer import NotYet
 
@@ -51,28 +50,11 @@ HEAD = 256
 #: The thread a Markdown or HTML file -- or a plugin's format -- is read and laid out on.
 _RENDERER = Background("nav-view-render", workers=1)
 
-#: How each format a file can be rendered as is laid out.
-RENDERERS = {"markdown": markdown.render, "html": None, "ansi": None}
+#: How each format a file can be rendered as is laid out (``navigator.lib.viewer.markup``).
+RENDERERS = markup.RENDERERS
 
-
-def _renderer(format: str) -> Any:
-    """*format*'s renderer.  HTML's and ANSI art's are imported on first use:
-    ``html.parser`` is a few milliseconds of every start, the quick view being
-    in the file manager's markup whether or not it is ever shown."""
-    if format not in RENDERERS:
-        # A plugin's (``navigator.lib.viewer.registry``).
-        return registry.MARKUP_FORMATS[format].render
-    found = RENDERERS[format]
-    if found is None:
-        if format == "ansi":
-            from navigator.lib.viewer import ansi
-
-            found = RENDERERS[format] = ansi.render
-        else:
-            from navigator.lib.viewer import html
-
-            found = RENDERERS[format] = html.render
-    return found
+#: *format*'s renderer (``navigator.lib.viewer.markup.renderer``).
+_renderer = markup.renderer
 
 
 _Method = TypeVar("_Method", bound=Callable[..., Any])
@@ -153,22 +135,5 @@ def _picture(name: str, data: bytes | None, size: int, cols: int, rows: int,
 
 
 
-def _laid_row(row: Any, width: int) -> tuple[list, list]:
-    """A rendered *row*'s cells as painted, and the cell each came from (None
-    for padding): Hebrew and Arabic in reading order, and a right-to-left
-    paragraph's row -- after its gutter or bullet -- set against the right
-    edge of *width*."""
-    cells = row.cells
-    if not row.rtl:
-        order = order_cells([cell[0] for cell in cells])
-        if order is None:
-            return cells, list(range(len(cells)))
-        return [(shown, *cells[column][1:]) for column, shown in order], [column for column, _ in order]
-    lead, body = cells[: row.lead], cells[row.lead:]
-    order = order_cells([cell[0] for cell in body], True, detect=False)
-    picked = list(range(len(body))) if order is None else [column for column, _ in order]
-    laid = body if order is None else [(shown, *body[column][1:]) for column, shown in order]
-    pad = max(0, width - len(lead) - len(laid))
-    blank = (" ", body[0][1] if body else (), None)
-    return ([*lead, *[blank] * pad, *laid],
-            [*range(len(lead)), *[None] * pad, *(row.lead + column for column in picked)])
+#: A rendered row's cells as painted (``navigator.lib.viewer.markup.laid_row``).
+_laid_row = markup.laid_row

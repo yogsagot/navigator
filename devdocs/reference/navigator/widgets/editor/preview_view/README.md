@@ -12,6 +12,7 @@ The editor's split preview of a Markdown or HTML text.
 
 ## Exports
 
-- [`FORMATS`](preview_view.md#formats)
+- [`PANE`](preview_view.md#pane)
 - [`PreviewView`](preview_view.md#previewview)
+- [`install`](preview_view.md#install)
 - [`preview_format`](preview_view.md#preview_format)

@@ -27,11 +27,8 @@ View > Markup view: Markdown and HTML (and plugins' formats) rendered, pictures,
 def format_by_name(path: Path | str | None) -> str
 ```
 
-The format *path* is rendered in when it opens -- `image`,
-`html`, `ansi` or `markdown`, or a plugin's (the documents plugin's
-reStructuredText and PDF) -- or "" for none: its name one of
-`[viewer]`'s `image_masks`, `html_masks` or `markdown_masks`,
-that format's switch on, else a plugin format's masks.
+The format *path* is rendered in when it opens, or "" for none
+(`navigator.lib.viewer.markup.format_for`).
 
 #### `MarkupView.format_label()`
 

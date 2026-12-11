@@ -7,7 +7,6 @@ keys and the file are in ``file_viewer.py``.
 
 from __future__ import annotations
 
-import fnmatch
 import threading
 import unicodedata
 from pathlib import Path
@@ -20,9 +19,7 @@ from navkit.screen import Surface
 
 from navml.background import Outcome
 
-from navigator.settings import SETTINGS
-from navigator.lib.viewer import image, markdown, registry
-from navigator.lib.viewer.layout import RENDER_LIMIT
+from navigator.lib.viewer import image, markup
 from navigator.lib.viewer import WHOLE_LINE
 from navigator.widgets.viewer.file_viewer.helpers import _RENDERER, _lay_out, _picture, _when_here
 
@@ -41,36 +38,13 @@ class MarkupView(_Base):
 
     @staticmethod
     def format_by_name(path: Path | str | None) -> str:
-        """The format *path* is rendered in when it opens -- ``image``,
-        ``html``, ``ansi`` or ``markdown``, or a plugin's (the documents plugin's
-        reStructuredText and PDF) -- or "" for none: its name one of
-        ``[viewer]``'s ``image_masks``, ``html_masks`` or ``markdown_masks``,
-        that format's switch on, else a plugin format's masks."""
-        if path is None:
-            return ""
-        settings = SETTINGS.viewer
-        name = Path(path).name.lower()
-        for format, on, masks in (("image", settings.render_images, settings.image_masks),
-                                  ("html", settings.render_html, settings.html_masks),
-                                  ("ansi", settings.render_ansi, settings.ansi_masks),
-                                  ("markdown", settings.render_markdown, settings.markdown_masks)):
-            if on and any(fnmatch.fnmatchcase(name, mask.strip().lower())
-                          for mask in masks.split(";") if mask.strip()):
-                return format
-        # A plugin's, when none of ours takes it.
-        return registry.markup_format_for(name) if registry.MARKUP_FORMATS else ""
+        """The format *path* is rendered in when it opens, or "" for none
+        (``navigator.lib.viewer.markup.format_for``)."""
+        return markup.format_for(path)
 
     def format_label(self) -> str:
         """What the mark calls the format: *Image*, *HTML*, *Markdown*, or a plugin format's label."""
-        format = self.render_format
-        if format == "image":
-            return tr("Image")
-        if format == "html":
-            return tr("HTML")
-        if format == "ansi":
-            return tr("ANSI art")
-        added = registry.MARKUP_FORMATS.get(format)
-        return added.label if added is not None else tr("Markdown")
+        return markup.label_for(self.render_format)
 
     @property
     def can_render(self) -> bool:
@@ -81,9 +55,7 @@ class MarkupView(_Base):
         if format == "image":
             return (self.source is not None and self.size <= image.IMAGE_LIMIT
                     and image.can_show(self.source.path.name, self.graphics))
-        added = registry.MARKUP_FORMATS.get(format)
-        limit = added.limit if added is not None and added.limit else RENDER_LIMIT
-        return self.source is not None and self.size <= limit
+        return self.source is not None and self.size <= markup.limit_for(format)
 
     def render_refusal(self) -> str:
         """Why *Markup view* is greyed for this file, or "" when it is not."""

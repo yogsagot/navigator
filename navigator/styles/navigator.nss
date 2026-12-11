@@ -790,23 +790,23 @@ FileEditor::token.generic.subheading           { fg: $heading-fg; bold: true }
    viewer's ground differs from its editor's (dosshell's black viewer on a
    white editor), where a theme departs.  The quick view keeps the editor's:
    its ground is the editor's in every palette. */
-PreviewView::token.comment,
+LayoutView::token.comment,
 FileViewer::token.comment                      { fg: $viewer-comments-fg }
-PreviewView::token.operator,
+LayoutView::token.operator,
 FileViewer::token.operator,
-PreviewView::token.punctuation,
+LayoutView::token.punctuation,
 FileViewer::token.punctuation                  { fg: $viewer-symbols-fg }
-PreviewView::token.string,
+LayoutView::token.string,
 FileViewer::token.string                       { fg: $viewer-strings-fg }
-PreviewView::token.number,
+LayoutView::token.number,
 FileViewer::token.number                       { fg: $viewer-numbers-fg }
-PreviewView::token.keyword,
+LayoutView::token.keyword,
 FileViewer::token.keyword,
-PreviewView::token.operator.word,
+LayoutView::token.operator.word,
 FileViewer::token.operator.word                { fg: $viewer-keyword-fg }
-PreviewView::token.generic.heading,
+LayoutView::token.generic.heading,
 FileViewer::token.generic.heading,
-PreviewView::token.generic.subheading,
+LayoutView::token.generic.subheading,
 FileViewer::token.generic.subheading           { fg: $viewer-heading-fg; bold: true }
 QuickViewer FileViewer::token.comment          { fg: $editor-highlight-comments-fg }
 QuickViewer FileViewer::token.operator,
@@ -838,25 +838,25 @@ FileViewer::md.table,
 FileViewer::md.html                            { fg: $viewer-comments-fg }
 FileViewer::md.th                              { bold: true }
 
-/* A departure, asked for: the editor's split preview of Markdown and HTML
-   (PreviewView) -- exactly F3's Markup view: the viewer's ground, its rendered
+/* A rendered text outside F3 (LayoutView): the editor's split preview of
+   Markdown and HTML, a departure, asked for -- exactly F3's Markup view: the viewer's ground, its rendered
    parts' and its code tokens' colours (the editor's ground made some of them
    unreadable: dosshell's white headings on white). */
-PreviewView                                    { fg: $viewer-normal-text-fg; bg: $viewer-normal-text-bg; bold: $viewer-normal-text-bold; dim: $viewer-normal-text-dim; italic: $viewer-normal-text-italic; underline: $viewer-normal-text-underline; reverse: $viewer-normal-text-reverse }
-PreviewView::md.heading                        { fg: $viewer-heading-fg; bold: true }
-PreviewView::md.strong                         { fg: $viewer-symbols-fg; bold: true }
-PreviewView::md.emph                           { italic: true }
-PreviewView::md.strike                         { dim: true }
-PreviewView::md.code                           { fg: $viewer-strings-fg }
-PreviewView::md.code.block                     { fg: $viewer-normal-text-fg }
-PreviewView::md.link                           { fg: $viewer-links-fg; underline: true }
-PreviewView::md.image                          { fg: $viewer-numbers-fg }
-PreviewView::md.bullet                         { fg: $viewer-links-fg }
-PreviewView::md.quote                          { fg: $viewer-comments-fg; italic: true }
-PreviewView::md.rule,
-PreviewView::md.table,
-PreviewView::md.html                           { fg: $viewer-comments-fg }
-PreviewView::md.th                             { bold: true }
+LayoutView                                     { fg: $viewer-normal-text-fg; bg: $viewer-normal-text-bg; bold: $viewer-normal-text-bold; dim: $viewer-normal-text-dim; italic: $viewer-normal-text-italic; underline: $viewer-normal-text-underline; reverse: $viewer-normal-text-reverse }
+LayoutView::md.heading                         { fg: $viewer-heading-fg; bold: true }
+LayoutView::md.strong                          { fg: $viewer-symbols-fg; bold: true }
+LayoutView::md.emph                            { italic: true }
+LayoutView::md.strike                          { dim: true }
+LayoutView::md.code                            { fg: $viewer-strings-fg }
+LayoutView::md.code.block                      { fg: $viewer-normal-text-fg }
+LayoutView::md.link                            { fg: $viewer-links-fg; underline: true }
+LayoutView::md.image                           { fg: $viewer-numbers-fg }
+LayoutView::md.bullet                          { fg: $viewer-links-fg }
+LayoutView::md.quote                           { fg: $viewer-comments-fg; italic: true }
+LayoutView::md.rule,
+LayoutView::md.table,
+LayoutView::md.html                            { fg: $viewer-comments-fg }
+LayoutView::md.th                              { bold: true }
 
 /* The error box's traceback (ErrorDialog, TraceList) is code, so it is shown
    as the editor shows code: the editor's text and current line, and its

@@ -7,11 +7,11 @@ Source: [`navigator/widgets/editor/preview_view/preview_view.py`](https://github
 The editor's split preview: a Markdown or HTML text as F3's *Markup view* shows it.
 
 A departure, asked for: DOS Navigator's editor showed text and nothing else.
-*Editor > Options > Split preview* puts this beside the text, the window's
-divider between the two (`EditWindow`).  It renders what the editor holds
-now -- not the file on the disk -- with the viewer's renderers
-([`navigator.lib.viewer.markdown`](../../../lib/viewer/markdown.md), [`html`](../../../lib/viewer/html.md)), on a
-thread, a moment after the last change, and paints the layout as Help does.
+*Editor > Options > Split preview* shows this pane (`navigator.widgets.editor.panes`)
+beside the text, the window's divider between the two (`EditWindow`).  It
+renders what the editor holds now -- not the file on the disk -- as F3 renders
+it ([`navigator.lib.viewer.markup.render()`](../../../lib/viewer/markup.md#render)), on a thread, a moment after
+the last change, and paints the layout as F3 does ([`LayoutView`](../../viewer/layout_view/layout_view.md#layoutview)).
 
 **It follows the text**: whenever the editor's first line on screen moves,
 the preview's first row becomes the first row of the block that line is in
@@ -19,24 +19,18 @@ the preview's first row becomes the first row of the block that line is in
 wheel, or its keys while it has the keyboard -- it stays where it was put
 until the text's first line moves again.
 
-Only a file whose name the viewer renders as `markdown` or `html`
-([`MarkupView.format_by_name()`](../../viewer/file_viewer/markup_view.md#markupviewformat_by_name)) is shown; anything else is blank.
+Only a file whose name F3 renders as a text (`markdown`, `html`, `ansi` or
+a plugin's format, by [`format_for()`](../../../lib/viewer/markup.md#format_for)) is shown.
 
 ## Classes
 
 ### `PreviewView`
 
 ```python
-class PreviewView(Widget)
+class PreviewView(LayoutView)
 ```
 
 The rendered text of an editor's document, kept up with its edits.
-
-#### `PreviewView.can_focus`
-
-```python
-can_focus = True
-```
 
 #### `PreviewView.target`
 
@@ -53,42 +47,6 @@ active: bool = reactive(False)
 ```
 
 Whether it is shown at all: off, nothing is rendered.
-
-#### `PreviewView.layout`
-
-```python
-layout: Any = reactive(None)
-```
-
-The rendered layout, None until the first lands.
-
-#### `PreviewView.top`
-
-```python
-top: int = reactive(0)
-```
-
-The first row and column shown.
-
-#### `PreviewView.left`
-
-```python
-left: int = reactive(0)
-```
-
-#### `PreviewView.problem`
-
-```python
-problem: str = reactive('')
-```
-
-Why nothing is shown, when something stopped it.
-
-#### `PreviewView.parts`
-
-```python
-parts = ('md', 'token')
-```
 
 #### `PreviewView.__init__()`
 
@@ -160,64 +118,6 @@ def _place() -> None
 
 The first row: the block the editor's first line on screen is in.
 
-#### `PreviewView.scroll_by()`
-
-```python
-def scroll_by(rows: int) -> None
-```
-
-The view scrolled by *rows*, kept within the layout.
-
-#### `PreviewView.total`
-
-```python
-property total: int
-```
-
-The number of rows the rendered layout has, 0 before the first lands.
-
-#### `PreviewView.on_key()`
-
-```python
-async def on_key(event: KeyEvent) -> bool
-```
-
-*Documented on [`Widget.on_key`](../../../../navkit/widget.md#widgeton_key):*
-
-Handle a key press.  Return True to stop it propagating.
-
-#### `PreviewView.on_mouse_click()`
-
-```python
-async def on_mouse_click(event: MouseClickEvent) -> bool
-```
-
-*Documented on [`Widget.on_mouse_click`](../../../../navkit/widget.md#widgeton_mouse_click):*
-
-Handle a mouse action.  Return True to stop it propagating.
-
-#### `PreviewView.render()`
-
-```python
-def render(surface: Surface) -> None
-```
-
-*Documented on [`Widget.render`](../../../../navkit/widget.md#widgetrender):*
-
-Paint this widget -- but not its children -- into *surface*.
-
-*surface* covers exactly this widget, so paint from `0, 0`; there is
-no need to add [`x`](../../../../navkit/widget.md#widgetx) and [`y`](../../../../navkit/widget.md#widgety), and no way to reach a sibling.
-
-#### `PreviewView._look()`
-
-```python
-def _look(classes: tuple[str, ...], link: str | None) -> Any
-```
-
-F3's: a class's look under `PreviewView::md`, a code token's
-colour over its block's, a link the terminal's to open (OSC 8).
-
 ## Functions
 
 ### `preview_format()`
@@ -226,8 +126,8 @@ colour over its block's, a link the terminal's to open (OSC 8).
 def preview_format(path: Any) -> str
 ```
 
-The format the preview renders a file in -- one of [`FORMATS`](#formats) or a
-plugin's Markup format -- else "".
+The format the preview renders a file in -- one F3 lays a text out
+in (not a picture) -- else "".
 
 ### `_render()`
 
@@ -235,8 +135,15 @@ plugin's Markup format -- else "".
 def _render(format: str, data: bytes, width: int, unicode: bool) -> Any
 ```
 
-On a thread: *data* laid out *width* columns wide, by F3's Markup view's
-own renderer for *format* (`file_viewer.helpers._renderer`).
+On a thread: *data* laid out *width* columns wide in *format*.
+
+### `install()`
+
+```python
+def install() -> None
+```
+
+The split preview, a pane of the editor's (and its *Split* option).
 
 ## Data
 
@@ -256,12 +163,18 @@ SETTLE = 0.15
 
 Seconds after the last change before the text is rendered again.
 
-### `FORMATS`
+### `PANE`
 
 ```python
-FORMATS = ('markdown', 'html')
+PANE = 'preview'
 ```
 
-Navigator's formats a preview renders: text laid out from the text alone.
-Not `pdf` nor `image`, which want the file's bytes as written or the
-terminal's graphics.  A plugin's (`navigator.lib.viewer.registry`) too.
+The pane's name (`navigator.widgets.editor.panes`).
+
+### `_INSTALLED`
+
+```python
+_INSTALLED = False
+```
+
+Whether [`install()`](#install) has run.

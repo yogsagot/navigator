@@ -417,6 +417,32 @@ class Host:
         self.on_close(lambda: extensions.unregister(full))
         return full
 
+    def register_editor_pane(self, name: str, make: Callable[[Any], Any], *,
+                             refusal: Callable[[Any], str] | None = None, replaces: str = "") -> str:
+        """A pane editor windows can show right of their text, a divider
+        between (``navigator.widgets.editor.panes``): ``make(window)`` makes its
+        widget the first time a window shows it; ``refusal(editor)`` says why
+        it cannot be shown beside that text now ("" when it can).  Shown and
+        put away with ``window.toggle_pane(name)`` -- from the plugin's own
+        command -- and kept in the edit history and on a saved desktop.
+        *replaces*: an older name saved records may carry for it.  The pane's
+        name, :meth:`own` of (*name*)."""
+        from navigator.widgets.editor import panes
+
+        full = self.own(name)
+        panes.register_pane(full, make, refusal=refusal, replaces=replaces, owner=self.name)
+        self.on_close(lambda: panes.unregister_pane(full))
+        return full
+
+    def add_editor_option(self, make: Callable[[Any], Any]) -> None:
+        """``make(editor) -> navml OptionItem | None``: an item on every editor
+        window's option strip, after the editor's own switches, asked for when
+        the window is made."""
+        from navigator.widgets.editor import option_items
+
+        entry = option_items.add_editor_option(make, owner=self.name)
+        self.on_close(lambda: option_items.remove_editor_option(entry))
+
     def register_window_kind(self, name: str, cls: type, save: Callable[[Any], dict[str, Any] | None],
                              make: Callable[[Any, dict[str, Any]], Any]) -> None:
         """Windows of *cls* are kept on the saved desktop and made again with

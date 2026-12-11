@@ -616,29 +616,41 @@ description: The internal editor (F4, DN's MICROED.PAS) -- navigator/lib/editor/
   character's code (the table), the block indicator (stream/vertical); elsewhere the whole path.
 - Greyed block, clipboard and undo commands say why (`FileEditor.refusal`, `EditWindow.refusal`).
 
-## Split preview
+## Panes and the split preview
 
-A departure, asked for: *Editor > Options > Split preview* (`SwitchPreview`, Ctrl+Shift+P), off by default and
-greyed (`EditWindow.refusal`, `can_preview`) unless `preview_view.preview_format(path)` -- F3's
-`MarkupView.format_by_name`, its masks -- says `markdown` or `html`.
-- `PreviewView` (`navigator/widgets/editor/preview_view/`, Python only, id `rendered` in `edit_window.nml`) renders
-  the editor's *current* lines (joined with `\n`, UTF-8) with `navigator.lib.viewer.markdown`/`html` on
-  `Background("nav-edit-preview")`, `SETTLE` (0.15 s) after the last `revision`/path/width/glyph change, a
-  generation number dropping late answers; over `RENDER_LIMIT` it says *Too large to render*. Painting is Help's
-  (`_laid_row`), looks F3's `_render_look`; styles `PreviewView::md.*`, and `PreviewView::token.*` sharing F3's
-  `FileViewer::token.*` rules, on the viewer's ground: the editor's ground made dosshell's headings white on white.
-- **It follows the text**: `editor.top` → `layout.row_for(line_starts[top])`. Its own scrolling (wheel, keys when
+**Panes** (`navigator/widgets/editor/panes.py`, a departure): one widget at a time right of the text, a divider
+between. `register_pane(name, make, refusal=, replaces=)` (plugins: `Host.register_editor_pane`); `make(window)`
+builds the widget the first time `EditWindow.pane_widget(name)` is asked, which adds it in Python with *bound*
+`visible`/`x`/`width`/`y`/`height` and moves it under the find bar in `children`. `refusal(editor)` greys the
+registrant's toggle (`EditWindow.pane_refusal`); `replaces` lets an old saved name find it (the split preview's
+`preview` switch from before panes).
+- The window: properties `pane` (name, "" for none) and `pane_width` (0 = half); `toggle_pane`, `show_pane`,
+  `restore_pane` (only if it can still be shown), `pane_columns()`/`pane_room()` (each side keeps `MIN_PANE` = 12),
+  which the editor's and gutter's widths subtract. The divider is the window's (`pane_column`, `pane_hit`,
+  `_pane_grab`, `dispatch_mouse`/`on_mouse_click`/`on_double_click`, `render_after` -- which calls `super()` first, so
+  its joins are painted over the frame).
+- Kept per file in `EditRecord.pane`/`pane_width` and in `desktop_state()`; a record or desktop from before panes has
+  `preview`/`preview_width` instead, read once into the `preview` pane (the model keeps those fields for that).
+- In a project each tab keeps its own (`ProjectTab.pane`/`pane_width`, moved in `_park`/`_show`), and `clamp_tree`
+  leaves the pane room.
+- The option strip's added items: `option_items.add_editor_option(make)` (plugins: `Host.add_editor_option`), asked
+  when the window is made, shown before the file type.
+
+**Split preview** (asked for; still Navigator's own, the `preview` pane, until it becomes a plugin): *Editor >
+Options > Split preview* (`SwitchPreview`, Ctrl+Shift+P → `toggle_pane("preview")`), off by default and greyed
+unless `preview_view.preview_format(path)` -- `navigator.lib.viewer.markup.format_for`, F3's masks -- is a format F3
+lays a text out in (Markdown, HTML, ANSI, a plugin's). `preview_view.install()` registers the pane and its strip
+item (`Split`, `‖`, nf-fa-columns) from the bottom of `edit_window.py`.
+- `PreviewView` (`navigator/widgets/editor/preview_view/`) is a `LayoutView` (`navigator/widgets/viewer/layout_view/`,
+  the reusable painter of a `Layout`: `page`, `top`, `left`, `problem`, `scroll_by`, `show_offset`; **not**
+  `layout`, which would shadow `Widget.layout()`). It renders the editor's *current* lines (joined with `\n`, UTF-8)
+  with `markup.render` on `Background("nav-edit-preview")`, `SETTLE` (0.15 s) after the last `revision`/path/width/
+  glyph change, a generation number dropping late answers; over `markup.limit_for(format)` it says *Too large to
+  render*. Styles are `LayoutView::md.*` and `LayoutView::token.*` (sharing F3's `FileViewer::token.*` rules), on the
+  viewer's ground: the editor's ground made dosshell's headings white on white.
+- **It follows the text**: `editor.top` → `show_offset(line_starts[top])`. Its own scrolling (wheel, keys when
   focused) holds until the text's top line moves. The window's one vertical scroll bar stays on the frame and scrolls
   the text, the preview following.
-- The window: properties `preview` and `preview_width` (0 = half); `preview_columns()`/`preview_room()` (each side
-  keeps `MIN_PREVIEW` = 12), which the editor's and gutter's widths subtract. The divider is the window's
-  (`preview_column`, `preview_hit`, `_preview_grab`, `dispatch_mouse`/`on_mouse_click`/`on_double_click`,
-  `render_after` -- which calls `super()` first, so its joins are painted over the frame). Kept per file in
-  `EditRecord.preview`/`preview_width`, and in `desktop_state()`.
-- The option strip on the bottom frame has its toggle (`option_items.PREVIEW`: `Split`, `‖`, nf-fa-columns), shown
-  only for a text it renders, lit by the window's `checked: root.preview`.
-- In a project each tab keeps its own (`ProjectTab.preview`/`preview_width`, moved in `_park`/`_show`), and
-  `clamp_tree` leaves the preview room.
 
 ## Language servers
 

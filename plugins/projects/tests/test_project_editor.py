@@ -71,13 +71,13 @@ def test_in_a_project_each_tab_keeps_its_own_split(notes):
 
     def check(app):
         w = active(app)
-        seen["plain"] = w.preview
+        seen["plain"] = w.pane == "preview"
         w.select_tab(0)
-        seen["notes"] = w.preview
+        seen["notes"] = w.pane == "preview"
 
     run_app(app, [lambda a: a.shell.spawn(projects.open_project(a.shell.desktop, notes)),
                   Until(lambda a: hasattr(active(a), "project_tabs")), IDLE,
-                  open_two, IDLE, lambda a: active(a).switch_preview(),
+                  open_two, IDLE, lambda a: active(a).toggle_pane("preview"),
                   second, IDLE, check])
     assert seen == {"plain": False, "notes": True}
 

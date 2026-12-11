@@ -56,6 +56,7 @@ from navigator.widgets.editor.commands import (
 )
 from navigator.widgets.editor.file_type_menu import choose_file_type, fill_file_types
 from navigator.widgets.editor.format_menu import fill_encodings, fill_line_endings
+from navigator.widgets.editor import panes
 from navigator.widgets.editor.option_items import editor_items
 
 
@@ -134,8 +135,10 @@ class EditWindow(Window):
         #: Whether the last :meth:`_write` made the file, rather than
         #: writing over one: what :class:`FileSaved` says as ``created``.
         self._created = False
-        #: Where the preview's divider was taken hold of, while it is held.
-        self._preview_grab: int | None = None
+        #: Where the pane's divider was taken hold of, while it is held.
+        self._pane_grab: int | None = None
+        #: The panes made for this window, by name: kept while it lives.
+        self._panes: dict[str, Any] = {}
         if share is not None:
             # Window > *New view* (not DN's): *share*'s text, its undo history
             # and its save; the copy from another drive is the text's too.
@@ -242,8 +245,8 @@ class EditWindow(Window):
             insert_tabs=editor.insert_tabs,
             line_numbers=editor.line_numbers,
             soft_wrap=editor.soft_wrap,
-            preview=bool(self.preview),
-            preview_width=int(self.preview_width),
+            pane=self.pane or "",
+            pane_width=int(self.pane_width),
             left_margin=editor.margins[0],
             right_margin=editor.margins[1],
             paragraph=editor.margins[2],
@@ -288,9 +291,11 @@ class EditWindow(Window):
         if None not in margins:
             editor.margins = fix_margins(*margins)
         editor.restore_block_place(record.block, record.block_hidden)
-        if record.preview_width is not None:
-            self.preview_width = max(0, record.preview_width)
-        self.preview = bool(record.preview) and self.can_preview()
+        # A record from before panes has the split preview's switch instead.
+        width = record.pane_width if record.pane_width is not None else record.preview_width
+        if width is not None:
+            self.pane_width = max(0, width)
+        self.restore_pane(record.pane if record.pane is not None else ("preview" if record.preview else ""))
         if self.follows_file_place:
             place_window(self, record)
         self._put_place(record.line, record.col, record.top, record.left)
@@ -327,7 +332,7 @@ class EditWindow(Window):
             "file_type": editor.file_type,
         }
         state.update({name: bool(getattr(editor, name)) for name in self.DESKTOP_MODES})
-        state.update(preview=bool(self.preview), preview_width=int(self.preview_width))
+        state.update(pane=self.pane or "", pane_width=int(self.pane_width))
         return state
 
     def restore_desktop_state(self, state: dict[str, Any]) -> None:
@@ -345,10 +350,14 @@ class EditWindow(Window):
             editor.margins = fix_margins(*margins)
         if isinstance(state.get("marks"), str):
             editor.restore_markers(state["marks"])
-        if isinstance(state.get("preview_width"), int):
-            self.preview_width = max(0, state["preview_width"])
-        if isinstance(state.get("preview"), bool):
-            self.preview = state["preview"] and self.can_preview()
+        # A desktop saved before panes has the split preview's switch instead.
+        width = state.get("pane_width", state.get("preview_width"))
+        if isinstance(width, int):
+            self.pane_width = max(0, width)
+        if isinstance(state.get("pane"), str):
+            self.restore_pane(state["pane"])
+        elif isinstance(state.get("preview"), bool):
+            self.restore_pane("preview" if state["preview"] else "")
         place = [state.get(key) for key in ("line", "col", "top", "left")]
         if all(isinstance(value, int) for value in place):
             self._put_place(*place)
@@ -582,68 +591,111 @@ class EditWindow(Window):
             return "" if self.editor.has_block else tr("No block is marked")
         if isinstance(command, NewView) and self.smartpad:
             return tr("Not for SmartPad")
-        if isinstance(command, SwitchPreview) and not self.preview and not self.can_preview():
-            return tr("Only for Markdown and HTML files")
+        if isinstance(command, SwitchPreview) and self.pane != "preview":
+            return self.pane_refusal("preview")
         return super().refusal(command)
 
-    # -- Split preview (not DN's) ---------------------------------------------------------
+    # -- the pane beside the text (not DN's) ---------------------------------------------
 
-    #: The narrowest the text and the preview may be made by their divider.
-    MIN_PREVIEW = 12
+    #: The narrowest the text and the pane may be made by their divider.
+    MIN_PANE = 12
 
-    def can_preview(self) -> bool:
-        """Whether the text is one *Split preview* renders: Markdown or HTML,
-        by the masks F3's *Markup view* goes by."""
-        from navigator.widgets.editor.preview_view import preview_format
+    def pane_refusal(self, name: str) -> str:
+        """Why pane *name* cannot be shown beside this text now, or "" when it
+        can (``navigator.widgets.editor.panes``).  A window with no text (a
+        project's with no tab open) shows none whatever this says."""
+        return panes.refusal(name, self.editor)
 
-        return bool(preview_format(self.editor.path))
+    def can_show_pane(self, name: str) -> bool:
+        """Whether pane *name* can be shown beside this text now."""
+        return not self.pane_refusal(name)
 
-    def switch_preview(self) -> None:
-        """Editor > Options > *Split preview*: the rendered text beside the text, or not."""
-        self.preview = not self.preview and self.can_preview()
+    def toggle_pane(self, name: str) -> None:
+        """Pane *name* shown beside the text in place of any other, or put away when it is the one shown."""
+        if self.pane == name:
+            self.pane = ""
+        elif self.can_show_pane(name):
+            self.show_pane(name)
 
-    def preview_columns(self) -> int:
-        """The preview's width: none while it is off, else :attr:`preview_width`
-        -- half the area while that is 0 -- kept so the text and the preview
-        each have :data:`MIN_PREVIEW` columns, when there is room for both."""
-        if not (self.preview and self.shows_text):
+    def show_pane(self, name: str) -> None:
+        """Pane *name* -- or the one that replaces that name -- shown, made the
+        first time; "" or a pane that is not there puts any away."""
+        pane = panes.pane_named(name)
+        if pane is None:
+            self.pane = ""
+            return
+        self.pane_widget(pane.name)
+        self.pane = pane.name
+
+    def restore_pane(self, name: str) -> None:
+        """A kept pane back -- when it can still be shown beside this text."""
+        pane = panes.pane_named(name)
+        self.show_pane(pane.name if pane is not None and self.can_show_pane(pane.name) else "")
+
+    def pane_widget(self, name: str) -> Any:
+        """Pane *name*'s widget in this window, made and put right of the
+        divider the first time; None for a pane not registered."""
+        found = self._panes.get(name)
+        if found is not None:
+            return found
+        pane = panes.pane_named(name)
+        if pane is None:
+            return None
+        widget = pane.make(self)
+        widget.visible = bind(lambda _o, n=pane.name: self.pane == n and self.shows_text)
+        widget.x = bind(lambda _o: max(0, self.width - 1 - self.pane_columns()))
+        widget.width = bind(lambda _o: self.pane_columns())
+        widget.y = bind(lambda _o: self.area_top)
+        widget.height = bind(lambda _o: max(0, self.height - 1 - self.area_top))
+        self.add(widget)
+        # Under the find bar, which may stand over the edit area's corner.
+        self.children.remove(widget)
+        self.children.insert(self.children.index(self.find_bar), widget)
+        self._panes[pane.name] = widget
+        return widget
+
+    def pane_columns(self) -> int:
+        """The pane's width: none while none is shown, else :attr:`pane_width`
+        -- half the area while that is 0 -- kept so the text and the pane
+        each have :data:`MIN_PANE` columns, when there is room for both."""
+        if not (self.pane and self.shows_text):
             return 0
         room = self.width - 1 - self.area_left - 1
-        if room < 2 * self.MIN_PREVIEW:
+        if room < 2 * self.MIN_PANE:
             return max(0, room // 2)
-        wanted = self.preview_width or room // 2
-        return max(self.MIN_PREVIEW, min(room - self.MIN_PREVIEW, wanted))
+        wanted = self.pane_width or room // 2
+        return max(self.MIN_PANE, min(room - self.MIN_PANE, wanted))
 
-    def preview_room(self) -> int:
-        """The columns the preview and its divider take from the text."""
-        columns = self.preview_columns()
+    def pane_room(self) -> int:
+        """The columns the pane and its divider take from the text."""
+        columns = self.pane_columns()
         return columns + 1 if columns else 0
 
-    def preview_column(self) -> int:
-        """The divider's column, in the window: just left of the preview."""
-        return self.width - 2 - self.preview_columns()
+    def pane_column(self) -> int:
+        """The divider's column, in the window: just left of the pane."""
+        return self.width - 2 - self.pane_columns()
 
-    def preview_hit(self, x: int, y: int) -> bool:
-        """Whether window cell (*x*, *y*) is on the split preview's divider."""
-        return bool(self.preview_columns()) and x == self.preview_column() and self.area_top <= y < self.height - 1
+    def pane_hit(self, x: int, y: int) -> bool:
+        """Whether window cell (*x*, *y*) is on the pane's divider."""
+        return bool(self.pane_columns()) and x == self.pane_column() and self.area_top <= y < self.height - 1
 
     def tooltip_at(self, x: int, y: int) -> str:
-        if self.preview_hit(x, y):
+        if self.pane_hit(x, y):
             return "\n".join((tr("Drag to resize the preview"), tr("Double-click to split them evenly")))
         return super().tooltip_at(x, y)
 
     async def dispatch_mouse(self, event: Any) -> bool:
-        """The preview's divider before the text or the preview under it."""
+        """The pane's divider before the text or the pane under it."""
         local = event.translated(-self.x, -self.y)
         if (
             event.action == "press" and event.button == "left"
             and not isinstance(event, DoubleClickEvent)
-            and self.preview_hit(local.x, local.y)
+            and self.pane_hit(local.x, local.y)
         ):
             desktop = getattr(self, "desktop", None) or self.parent
             if desktop is not None and not self.active and hasattr(desktop, "activate"):
                 desktop.activate(self)
-            self._preview_grab = local.x - self.preview_column()
+            self._pane_grab = local.x - self.pane_column()
             app = self.application
             if app is not None:
                 app.capture_mouse(self)
@@ -652,35 +704,35 @@ class EditWindow(Window):
         return await super().dispatch_mouse(event)
 
     async def on_mouse_click(self, event: Any) -> bool:
-        if self._preview_grab is None:
+        if self._pane_grab is None:
             return await super().on_mouse_click(event)
         if event.action == "release":
-            self._preview_grab = None
+            self._pane_grab = None
             self.invalidate()
         elif event.action == "move":
-            # The divider at the pointer: the preview is what is right of it.
-            self.preview_width = max(1, self.width - 2 - (event.x - self._preview_grab))
+            # The divider at the pointer: the pane is what is right of it.
+            self.pane_width = max(1, self.width - 2 - (event.x - self._pane_grab))
         return True
 
     async def on_double_click(self, event: Any) -> bool:
-        if self._preview_grab is None:
+        if self._pane_grab is None:
             return await super().on_double_click(event)
-        self._preview_grab = None
+        self._pane_grab = None
         app = self.application
         if app is not None and app.mouse_capture is self:
             app.release_mouse()
-        self.preview_width = 0
+        self.pane_width = 0
         self.invalidate()
         return True
 
     def render_after(self, surface: Any) -> None:
-        """The preview's divider: a single line from the edit area's top to
+        """The pane's divider: a single line from the edit area's top to
         the bottom frame, joining the frame -- and a line above it, a project
         window's rule under its tabs, where they meet.  After the frame's
         own, which would paint over the joins."""
         super().render_after(surface)
-        if self.preview_columns():
-            column = self.preview_column()
+        if self.pane_columns():
+            column = self.pane_column()
             _, style = surface.get(column, 0)
             unicode = self.editor.glyphs >= GLYPHS_UNICODE
             for row in range(self.area_top, self.height - 1):
@@ -1373,3 +1425,10 @@ class EditWindow(Window):
         editor.buffer.seal()
         editor._go_column(editor.line, event.value)
         return True
+
+
+# The split preview (not DN's) is a pane, as a plugin's would be: registered
+# once the window that shows panes exists.
+from navigator.widgets.editor.preview_view import install as _install_preview  # noqa: E402
+
+_install_preview()

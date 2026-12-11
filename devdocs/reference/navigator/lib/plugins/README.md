@@ -295,6 +295,31 @@ instance a text, told of its edits, typing and saves, its marks
 underlined in the text.  Registered as [`own()`](#hostown) of (*name*), which
 is answered and is the class's `name`.
 
+#### `Host.register_editor_pane()`
+
+```python
+def register_editor_pane(name: str, make: Callable[[Any], Any], *, refusal: Callable[[Any], str] | None=None, replaces: str='') -> str
+```
+
+A pane editor windows can show right of their text, a divider
+between (`navigator.widgets.editor.panes`): `make(window)` makes its
+widget the first time a window shows it; `refusal(editor)` says why
+it cannot be shown beside that text now ("" when it can).  Shown and
+put away with `window.toggle_pane(name)` -- from the plugin's own
+command -- and kept in the edit history and on a saved desktop.
+*replaces*: an older name saved records may carry for it.  The pane's
+name, [`own()`](#hostown) of (*name*).
+
+#### `Host.add_editor_option()`
+
+```python
+def add_editor_option(make: Callable[[Any], Any]) -> None
+```
+
+`make(editor) -> navml OptionItem | None`: an item on every editor
+window's option strip, after the editor's own switches, asked for when
+the window is made.
+
 #### `Host.register_window_kind()`
 
 ```python

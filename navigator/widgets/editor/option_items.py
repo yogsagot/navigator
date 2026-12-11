@@ -81,10 +81,54 @@ def _previewable(editor: Any) -> bool:
     return bool(preview_format(editor.path))
 
 
+def preview_option(editor: Any) -> OptionItem:
+    """*Split preview*, a departure: shown only for a text it renders, lit
+    while the preview is on."""
+    return OptionItem(SwitchPreview,
+                      lambda: option_label(tr("Split"), PREVIEW, editor.glyphs) if _previewable(editor) else "",
+                      tooltip=lambda: tr("Show a Markdown or HTML text rendered beside itself"))
+
+
+#: What else the editor's strip shows, after its own switches and before the
+#: file type: ``(make, owner)``, ``make(editor) -> OptionItem | None``.
+EDITOR_OPTIONS: list[tuple[Any, str]] = []
+
+
+def add_editor_option(make: Any, *, owner: str = "") -> Any:
+    """``make(editor)`` asked for an item each time an editor window builds its
+    strip -- None for none -- shown after the editor's own switches; the entry,
+    for :func:`remove_editor_option`."""
+    entry = (make, owner)
+    EDITOR_OPTIONS.append(entry)
+    return entry
+
+
+def remove_editor_option(entry: Any) -> None:
+    """Take back an :func:`add_editor_option`; nothing if it is gone already."""
+    if entry in EDITOR_OPTIONS:
+        EDITOR_OPTIONS.remove(entry)
+
+
+def _added_options(editor: Any) -> list[OptionItem]:
+    """What :data:`EDITOR_OPTIONS` give *editor*; one that raises is reported and left out."""
+    from navkit.hooks import HOOKS
+
+    found = []
+    for make, owner in list(EDITOR_OPTIONS):
+        try:
+            item = make(editor)
+        except Exception as error:
+            HOOKS.report(error, f"editor option of {owner or 'Navigator'}")
+            continue
+        if item is not None:
+            found.append(item)
+    return found
+
+
 def editor_items(editor: Any) -> tuple[OptionItem, ...]:
     """The editor's: Insert/Overwrite, the block's kind, Autoindent, Auto wrap,
-    AutoBrackets, Syntax highlight, Hidden characters, Split preview (for
-    Markdown and HTML), and the file type.
+    AutoBrackets, Syntax highlight, Hidden characters, what is added
+    (:func:`add_editor_option`: Split preview, for Markdown and HTML), and the file type.
 
     The block's kind is the info line's ``(↔)``/``(↕)`` moved here, lit under
     *Vertical blocks*.  The info line shows it again while the strip is
@@ -110,11 +154,8 @@ def editor_items(editor: Any) -> tuple[OptionItem, ...]:
         switch(SwitchBrackets, lambda: tr("Brk"), BRACKETS, lambda: tr("Close brackets automatically")),
         switch(SwitchHighLight, lambda: tr("Hi"), HIGHLIGHT, lambda: tr("Highlight the syntax")),
         switch(SwitchHiddenChars, lambda: tr("Show"), HIDDEN, lambda: tr("Show hidden characters")),
-        # *Split preview*, a departure: shown only for a text it renders,
-        # lit while the preview is on.
-        OptionItem(SwitchPreview,
-                   lambda: option_label(tr("Split"), PREVIEW, editor.glyphs) if _previewable(editor) else "",
-                   tooltip=lambda: tr("Show a Markdown or HTML text rendered beside itself")),
+        # What is added (the split preview's *Split*, a departure).
+        *_added_options(editor),
         OptionItem(ChooseFileType, lambda: _type_label(editor), lit=lambda: False,
                    tooltip=lambda: tr("File type for highlighting")),
     )
