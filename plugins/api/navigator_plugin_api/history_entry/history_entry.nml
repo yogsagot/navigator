@@ -1,0 +1,33 @@
+from navkit.database import Model
+
+#: A request the API client sent, and what came back (not DN's): newest first
+#: in *History*, the oldest dropped past ``[plugin_api] history_limit``.  The
+#: request as ``.bru`` text with its variables as written, so it can be opened
+#: and sent again; the URL and headers as they went out, resolved.
+HistoryEntry(Model):
+    table: "plugin_api_history"
+    #: When it was sent, by ``time.time()``.
+    field sent: float
+    #: The collection's folder, "" for a request outside one.
+    field collection: str
+    #: The ``.bru`` file it was sent from, "" for one never saved.
+    field path: str
+    #: Its name, as its ``meta`` says.
+    field name: str
+    #: ``GET``, ``POST``...
+    field method: str
+    #: The URL as sent, variables filled in.
+    field url: str
+    #: The request as ``.bru`` text, as written.
+    field request: str
+    #: The status code, 0 for a request that got no answer.
+    field status: int
+    #: The reason phrase, or why there was no answer.
+    field reason: str
+    #: Seconds from sending to the last byte read.
+    field elapsed: float
+    #: The response's headers as JSON pairs.
+    field headers: str
+    #: The response's body, as much of it as was kept.
+    field body: bytes
+    index by_sent: sent

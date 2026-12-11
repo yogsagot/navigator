@@ -26,3 +26,5 @@ pyright>=1.1.414
 # PDF details (tests/test_mediainfo.py): Navigator's own dependencies until those formats became a plugin's.
 docutils>=0.18
 pypdf>=4
+# The api plugin's HTTP client (plugins/api/tests), which sends only to a server the tests start.
+httpx>=0.27
