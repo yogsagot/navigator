@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "irc"
+name = "IRC client"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_irc:IrcPlugin"
+description = "An IRC client in mIRC's manner: a window per network with a tab per channel and query, a nick list, SASL and NickServ, logs, and DCC file transfers."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/irc"
+license = "MIT"
+category = "productivity"
+tags = ["irc", "chat", "mirc", "dcc", "sasl"]
+
+# What "remove with its data" deletes: its settings, and its data directory (networks, logs).
+[data]
+settings = true
+tables = false
+keybindings = false
