@@ -40,7 +40,7 @@ from navigator_plugin_api.bru import BruFile, Entry
 from navigator_plugin_api.entry_pane import EntriesChanged
 from navigator_plugin_api.responses import human, response_name
 from navigator_plugin_api.request import AUTH_FIELDS, AUTH_MODES, BODY_KINDS, METHODS, TEXT_BODIES, Request, to_bru
-from navigator_plugin_api.settings import options, settings
+from navigator_plugin_api.settings import data_folder, options, settings
 
 
 class RequestWindow(Window, _Component):

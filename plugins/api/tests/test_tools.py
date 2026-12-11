@@ -219,6 +219,36 @@ def test_history_lists_filters_opens_and_deletes(shop, server):  # noqa: F811
     assert url == server + "/status/404" and status.startswith("404 Not Found") and path is None
 
 
+def test_clear_history_empties_it_when_yes_is_pressed(shop, server):  # noqa: F811
+    # The question's Yes answers True; the window took "yes" and never cleared.
+    from navkit.events import MouseClickEvent
+
+    from navigator_plugin_api.commands import ShowHistory
+    from navigator_plugin_api.history_window import HistoryWindow
+    from navigator_plugin_api.history_entry import HistoryEntry
+
+    app = navigator(shop)
+
+    def fill(app):
+        request = Request(name="One", url=server + "/echo")
+        prepared = send.prepare(request, None)
+        history.record(request, prepared, send.Sender(prepared).run())
+
+    def yes(app):
+        button = app.modal.ok
+        ox, oy = button.offset()
+        x, y = ox + button.x + 1, oy + button.y
+        app.post_event(MouseClickEvent(x=x, y=y, button="left", action="press"))
+        app.post_event(MouseClickEvent(x=x, y=y, button="left", action="release"))
+
+    run_app(app, [Until(started), fill, lambda a: a.spawn(a.run_command(ShowHistory())),
+                  Until(lambda a: isinstance(active(a), HistoryWindow), timeout=5.0), IDLE,
+                  lambda a: active(a).spawn(active(a).clear()),
+                  Until(lambda a: type(a.modal).__name__ == "Dialog", timeout=5.0), yes,
+                  Until(lambda a: a.modal is None and not active(a).all, timeout=5.0)])
+    assert HistoryEntry.count() == 0
+
+
 def test_history_is_emptied_with_navigator_s_histories(shop, server):  # noqa: F811
     from navkit.hooks import HOOKS
 

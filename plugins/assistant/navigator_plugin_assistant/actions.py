@@ -133,7 +133,13 @@ async def show_answer(app: Any, name: str, kind: str, answer: client.Answer) -> 
     from navigator_plugin_assistant import PLUGIN
 
     safe = re.sub(r"[^\w.-]+", "_", name)[:80] or "file"
-    path = Path(PLUGIN.cache_dir if PLUGIN is not None else ".") / "answers" / f"{safe}.{kind}.md"
+    if PLUGIN is not None:
+        cache = PLUGIN.cache_dir
+    else:  # the plugin's cache as Plugin.cache_dir names it -- never the working directory
+        from navigator.settings import cache_dir
+
+        cache = cache_dir() / "plugin-cache" / "assistant"
+    path = cache / "answers" / f"{safe}.{kind}.md"
     text = answer.text
     if answer.cut:
         text += "\n\n" + tr("*The answer was cut short.*")

@@ -42,7 +42,7 @@ from navigator_plugin_api.bru import BruFile, Entry
 from navigator_plugin_api.entry_pane import EntriesChanged
 from navigator_plugin_api.responses import human, response_name
 from navigator_plugin_api.request import AUTH_FIELDS, AUTH_MODES, BODY_KINDS, METHODS, TEXT_BODIES, Request, to_bru
-from navigator_plugin_api.settings import options, settings
+from navigator_plugin_api.settings import data_folder, options, settings
 
 #: Where requests are sent: each window's own, the newest kept.
 _SENDER = Background("nav-api-send", workers=2)
@@ -159,7 +159,9 @@ class RequestWindow(Window):
         return self.current_request() != self._saved
 
     def must_ask(self) -> bool:
-        return self.modified
+        """Changed since read or saved, or saved nowhere yet -- a pasted cURL, a request out of History:
+        closing would lose it."""
+        return self.modified or self.path is None
 
     async def ask_to_close(self) -> bool:
         app = self.application
@@ -167,9 +169,9 @@ class RequestWindow(Window):
             return True
         answer = await Dialog(title=tr("Request"), prompt=tr("The request has been changed. Save it?"),
                               buttons="yes-no-cancel").execute(app)
-        if answer == "yes":
+        if answer is True:  # Yes; No is False, Cancel None
             return await self.save()
-        return answer == "no"
+        return answer is False
 
     # -- what follows what -------------------------------------------------------------
 
@@ -386,7 +388,10 @@ class RequestWindow(Window):
         app, response = self.application, self.response
         if app is None or response is None:
             return False
-        folder = self.path.parent if self.path is not None else Path.cwd()
+        if self.path is not None:
+            folder = self.path.parent
+        else:
+            folder = await asyncio.to_thread(data_folder, "responses")
         box = EditLineDialog(str(folder / response_name(response)), history="plugin_api_response")
         box.title = tr("Save response as")
         chosen = await box.execute(app)
@@ -406,7 +411,7 @@ class RequestWindow(Window):
         if path is None:
             if app is None:
                 return False
-            folder = self.root or Path.cwd()
+            folder = self.root or await asyncio.to_thread(data_folder, "requests")
             box = EditLineDialog(str(folder / "request.bru"), history="plugin_api_request")
             box.title = tr("Save request as")
             chosen = await box.execute(app)

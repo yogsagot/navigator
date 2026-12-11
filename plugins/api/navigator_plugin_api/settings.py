@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import ClassVar, cast
 
 from navigator.settings import SETTINGS, Section, Setting
@@ -36,3 +37,15 @@ def options() -> Options:
     found = settings()
     return Options(timeout=float(found.timeout), follow_redirects=bool(found.follow_redirects),
                    verify_tls=bool(found.verify_tls), max_body=int(found.max_body))
+
+
+def data_folder(name: str) -> Path:
+    """*name* (``requests``, ``responses``) in the plugin's own data directory,
+    ``$XDG_DATA_HOME/navigator/plugin-data/api/`` -- what ``Plugin.data_dir``
+    is -- made if need be: where a request or response saved nowhere is offered
+    a place, never Navigator's working directory."""
+    from navigator.settings import data_dir
+
+    folder = data_dir() / "plugin-data" / "api" / name
+    folder.mkdir(parents=True, exist_ok=True)
+    return folder

@@ -7,7 +7,8 @@ import json
 import pytest
 
 from conftest import IDLE, PACKAGE, Until, plugin_app, run_app
-from navkit.events import KeyEvent
+from navigator.testing import Sandbox
+from navkit.events import KeyEvent, MouseClickEvent
 from test_send import server  # noqa: F401 -- the local server fixture
 
 from navigator_plugin_api import bru, history
@@ -210,6 +211,90 @@ def test_each_menu_entry_shows_its_box(shop, caption, box):
                   point("Plu~g~ins"), KeyEvent("enter"), IDLE, point("AP~I~ client"), KeyEvent("enter"), IDLE,
                   point(caption), KeyEvent("enter"),
                   Until(lambda a: type(a.modal).__name__ == box, timeout=5.0), lambda a: a.modal.close(None)])
+
+
+def click(widget):
+    """The mouse pressed and let go on *widget*, as a user clicks a button."""
+    def press(app):
+        ox, oy = widget(app).offset()
+        x, y = ox + widget(app).x + 1, oy + widget(app).y
+        app.post_event(MouseClickEvent(x=x, y=y, button="left", action="press"))
+        app.post_event(MouseClickEvent(x=x, y=y, button="left", action="release"))
+    return press
+
+
+@pytest.mark.parametrize("button, closes, saves", [("ok", True, True), ("no", True, False), ("cancel", False, False)])
+def test_closing_a_changed_request_does_what_the_answer_says(shop, button, closes, saves):
+    # The question's buttons answer True, False and None; the window took "yes"/"no" and stayed open on both.
+    path = shop / "users" / "list-users.bru"
+    before = path.read_text()
+    app = navigator(shop)
+    seen = {}
+
+    def change(app):
+        window(app).url.value = "{{baseUrl}}/users?page=2"
+
+    def asked(app):
+        return type(app.modal).__name__ == "Dialog"
+
+    run_app(app, opening(path) + [change, KeyEvent("escape"), Until(asked, timeout=5.0),
+                                  click(lambda a: getattr(a.modal, button)),
+                                  Until(lambda a: a.modal is None and (window(a) is None) == closes, timeout=5.0),
+                                  lambda a: seen.update(open=window(a) is not None)])
+    assert seen["open"] is not closes
+    assert ("page=2" in path.read_text()) is saves
+    if not saves:
+        assert path.read_text() == before
+
+
+def test_a_request_saved_nowhere_asks_before_it_closes(shop):
+    # A pasted cURL (or a request out of History) has no file: closed untouched, it was lost without a word.
+    from navigator_plugin_api.windows import open_curl
+
+    app = navigator(shop)
+    seen = {}
+    run_app(app, [Until(started), lambda a: a.shell.spawn(open_curl(a.shell.desktop, "curl http://example.org/x", shop)),
+                  Until(lambda a: window(a) is not None, timeout=5.0), IDLE, KeyEvent("escape"),
+                  Until(lambda a: type(a.modal).__name__ == "Dialog", timeout=5.0),
+                  lambda a: seen.update(asked=window(a) is not None and not window(a).modified),
+                  click(lambda a: a.modal.no), Until(lambda a: a.modal is None and window(a) is None, timeout=5.0)])
+    assert seen["asked"]
+
+
+def test_what_is_saved_nowhere_is_offered_the_plugin_s_data_directory(tmp_path):
+    # Outside any collection, Save request as and Save response as offered Navigator's working directory.
+    from navigator.settings import data_dir
+    from navigator.widgets.shell.edit_line_dialog import EditLineDialog
+    from navigator_plugin_api.send import Response
+    from navigator_plugin_api.windows import open_curl
+
+    loose = tmp_path / "loose"
+    loose.mkdir()
+    seen = {}
+
+    def offered(key):
+        def note(app):
+            seen[key] = app.modal.line.value
+            app.modal.close(None)
+        return note
+
+    def answered(app):
+        window(app).show_response(Response(status=200, reason="OK", http_version="HTTP/1.1",
+                                           headers=[("Content-Type", "application/json")], body=b"{}", truncated=False,
+                                           elapsed=0.01, url="http://example.org/x"))
+
+    with Sandbox(tmp_path / "sandbox"):
+        app = navigator(loose)
+        run_app(app, [Until(started), lambda a: a.shell.spawn(open_curl(a.shell.desktop, "curl http://example.org/x", None)),
+                      Until(lambda a: window(a) is not None, timeout=5.0), IDLE,
+                      KeyEvent("f2"), Until(lambda a: isinstance(a.modal, EditLineDialog), timeout=5.0), offered("request"),
+                      Until(lambda a: a.modal is None, timeout=5.0), answered, IDLE,
+                      KeyEvent("shift+f2"), Until(lambda a: isinstance(a.modal, EditLineDialog), timeout=5.0),
+                      offered("response"), Until(lambda a: a.modal is None, timeout=5.0)])
+        home = data_dir() / "plugin-data" / "api"
+    assert seen["request"] == str(home / "requests" / "request.bru")
+    assert seen["response"].startswith(str(home / "responses") + "/")
+    assert str(tmp_path / "sandbox") in str(home)
 
 
 def test_the_saved_desktop_keeps_a_request_window(shop):

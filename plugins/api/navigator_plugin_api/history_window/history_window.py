@@ -106,6 +106,6 @@ class HistoryWindow(Window):
             return
         answer = await Dialog(title=tr("API history"), prompt=tr("Delete every request kept in the history?"),
                               buttons="yes-no").execute(app)
-        if answer == "yes":
+        if answer is True:  # Yes; No is False
             history.clear()
             self.reload()
