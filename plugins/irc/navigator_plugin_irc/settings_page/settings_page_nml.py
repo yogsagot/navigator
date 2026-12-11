@@ -51,6 +51,9 @@ class IrcSettingsPage(SettingsPage, _Component):
     timestamp: Field    # settings_page.nml:53
     scrollback: MaskedField    # settings_page.nml:62
     switches: CheckBoxes    # settings_page.nml:73
+    download_dir: Field    # settings_page.nml:82
+    dcc_ports: Field    # settings_page.nml:91
+    dcc_address: Field    # settings_page.nml:100
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
@@ -61,6 +64,9 @@ class IrcSettingsPage(SettingsPage, _Component):
         self.timestamp = Field(parent=self)    # settings_page.nml:52
         self.scrollback = MaskedField(parent=self)    # settings_page.nml:61
         self.switches = CheckBoxes(parent=self)    # settings_page.nml:72
+        self.download_dir = Field(parent=self)    # settings_page.nml:81
+        self.dcc_ports = Field(parent=self)    # settings_page.nml:90
+        self.dcc_address = Field(parent=self)    # settings_page.nml:99
 
         self.nick.key = 'nick'    # settings_page.nml:18
         self.nick.x = 2    # settings_page.nml:19
@@ -130,5 +136,35 @@ class IrcSettingsPage(SettingsPage, _Component):
             lambda _o: [_tr('Show mIRC ~c~olours'), _tr('~B~ell on a highlight'), _tr('N~o~tify on a highlight'), _tr('~L~og each tab'), _tr('Connect at ~s~tart')],
             yielding=True,
         )
+
+        self.download_dir.key = 'download_dir'    # settings_page.nml:83
+        self.download_dir.x = 2    # settings_page.nml:84
+        self.download_dir.y = 14    # settings_page.nml:85
+        self.download_dir.width = 60    # settings_page.nml:86
+        self.download_dir.label_text = _bind(    # settings_page.nml:87
+            lambda _o: _tr('~D~ownload directory'),
+            yielding=True,
+        )
+        self.download_dir.label_width = 20    # settings_page.nml:88
+
+        self.dcc_ports.key = 'dcc_ports'    # settings_page.nml:92
+        self.dcc_ports.x = 2    # settings_page.nml:93
+        self.dcc_ports.y = 15    # settings_page.nml:94
+        self.dcc_ports.width = 34    # settings_page.nml:95
+        self.dcc_ports.label_text = _bind(    # settings_page.nml:96
+            lambda _o: _tr('DCC ~p~orts'),
+            yielding=True,
+        )
+        self.dcc_ports.label_width = 20    # settings_page.nml:97
+
+        self.dcc_address.key = 'dcc_address'    # settings_page.nml:101
+        self.dcc_address.x = 2    # settings_page.nml:102
+        self.dcc_address.y = 16    # settings_page.nml:103
+        self.dcc_address.width = 46    # settings_page.nml:104
+        self.dcc_address.label_text = _bind(    # settings_page.nml:105
+            lambda _o: _tr('DCC ~a~ddress'),
+            yielding=True,
+        )
+        self.dcc_address.label_width = 20    # settings_page.nml:106
 
         self._navml_built(__class__)

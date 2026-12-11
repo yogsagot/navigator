@@ -19,4 +19,7 @@ class IrcSettingsPage(SettingsPage, _Component):
     timestamp: Field
     scrollback: MaskedField
     switches: CheckBoxes
+    download_dir: Field
+    dcc_ports: Field
+    dcc_address: Field
     def __init__(self, **kwargs: _Any) -> None: ...

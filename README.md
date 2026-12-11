@@ -248,7 +248,7 @@ from *Options > Plugins > Catalogue*; it is there from the next start.
 | Viewer | `documents` (EPUB, Word, OpenDocument, FictionBook, notebooks, reStructuredText, PDF), `binaries` (ELF, PE, Mach-O), `preview` (the editor's split preview of Markdown and HTML) |
 | Development | `git` (log, commit, branches), `vcs` (Mercurial, Subversion, Jujutsu status), `projects` (File > Projects: a folder's tree beside the editor, its files in tabs), `lsp` (language servers in the editor: problems, go to definition, completion, rename), `api` (an HTTP API client in Bruno's manner: `.bru` collections, environments, history; Postman, OpenAPI and cURL imported) |
 | System | `processes` (process list, system monitor), `services` (systemd, OpenRC, runit, SysVinit), `cron` (cron jobs and timers), `player` (music through mpv) |
-| Other | `assistant` (Claude explains files and writes commands), games: `fifteen`, `snake`, `mines`, `sudoku`, `reversi`, `klondike` |
+| Other | `irc` (an IRC client in mIRC's manner: a tab for each channel, SASL, logs, DCC transfers), `assistant` (Claude explains files and writes commands), games: `fifteen`, `snake`, `mines`, `sudoku`, `reversi`, `klondike` |
 
 ## How it's built
 

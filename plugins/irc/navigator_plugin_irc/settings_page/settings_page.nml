@@ -77,3 +77,30 @@ IrcSettingsPage(SettingsPage):
         width: 50
         height: 5
         items: ["Show mIRC ~c~olours", "~B~ell on a highlight", "N~o~tify on a highlight", "~L~og each tab", "Connect at ~s~tart"]
+
+    Field:
+        id: download_dir
+        key: "download_dir"
+        x: 2
+        y: 14
+        width: 60
+        label_text: "~D~ownload directory"
+        label_width: 20
+
+    Field:
+        id: dcc_ports
+        key: "dcc_ports"
+        x: 2
+        y: 15
+        width: 34
+        label_text: "DCC ~p~orts"
+        label_width: 20
+
+    Field:
+        id: dcc_address
+        key: "dcc_address"
+        x: 2
+        y: 16
+        width: 46
+        label_text: "DCC ~a~ddress"
+        label_width: 20
