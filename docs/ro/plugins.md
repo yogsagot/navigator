@@ -21,7 +21,7 @@ pus ceva în el.
 
 O funcție care făcea parte din Navigator înainte să devină unul dintre [pluginurile proprii ale lui
 Navigator](#pluginurile-proprii-ale-lui-navigator) își păstrează vechiul loc: *Fișier > Proiecte*, *Fișier >
-Codificare > Criptare*, *Disc > Mărimi directoare* și intrările din *Utilitare > Legătură* și *Utilitare > Shell la
+Codificare > Criptare*, *Editare > Opțiuni > Previzualizare alăturată*, *Disc > Mărimi directoare* și intrările din *Utilitare > Legătură* și *Utilitare > Shell la
 distanță*.
 
 ## Pluginurile proprii ale lui Navigator
@@ -37,6 +37,7 @@ sfârșitul cuprinsului Ajutorului.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument și altele, afișate ca pagină de `F3` |
 | `encryption` | *Fișier > Codificare > Criptare*, cu GnuPG sau age |
 | `dirsizes` | *Disc > Mărimi directoare*: ce ocupă spațiul dintr-un director |
+| `preview` | *Editare > Opțiuni > Previzualizare alăturată*: Afișarea unui text Markdown sau HTML randat alături de el |
 | `projects` | *Fișier > Proiecte*: arborele unui dosar lângă editor, fișierele sale în file |
 | `processes`, `services` | Lista de procese și monitorul de sistem; serviciile sistemului |
 | `git`, `vcs` | Istoricul, commit-urile și ramurile git; litere de stare pentru git, Mercurial, Subversion și Jujutsu |

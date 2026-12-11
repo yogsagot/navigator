@@ -21,7 +21,7 @@ shtojcë ka vënë diçka në të.
 
 Një veçori që ishte pjesë e Navigator-it para se të bëhej një nga [shtojcat e vetë
 Navigator-it](#shtojcat-e-vetë-navigator-it) e ruan vendin e vjetër: *Skedari > Projektet*, *Skedari > Kodimi >
-Enkriptimi*, *Disku > Madhësia e dosjeve*, dhe zërat e *Mjetet > Lidhje* dhe të *Mjetet > Guaskë e largët*.
+Enkriptimi*, *Redaktuesi > Opsione > Parapamje anësore*, *Disku > Madhësia e dosjeve*, dhe zërat e *Mjetet > Lidhje* dhe të *Mjetet > Guaskë e largët*.
 
 ## Shtojcat e vetë Navigator-it
 
@@ -36,6 +36,7 @@ njërën nga [katalogu](#katalogu) ose me `nav plugin install ID`. Pasi instaloh
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument dhe të tjerë, të shfaqur si faqe nga `F3` |
 | `encryption` | *Skedari > Kodimi > Enkriptimi*, me GnuPG ose age |
 | `dirsizes` | *Disku > Madhësia e dosjeve*: çfarë e zë hapësirën nën një dosje |
+| `preview` | *Redaktuesi > Opsione > Parapamje anësore*: Shfaq një tekst Markdown ose HTML të përpunuar pranë tij |
 | `projects` | *Skedari > Projektet*: pema e një dosjeje pranë redaktorit, skedarët e saj në skeda |
 | `processes`, `services` | Lista e proceseve dhe monitori i sistemit; shërbimet e sistemit |
 | `git`, `vcs` | Regjistri, commit-et dhe degët e git; shkronja gjendjeje për git, Mercurial, Subversion dhe Jujutsu |

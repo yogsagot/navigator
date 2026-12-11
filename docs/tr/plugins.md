@@ -20,7 +20,7 @@ eklediğinin de o menünün *Eklentiler* alt menüsünde olması gibi. Her biri 
 koyduğunda görünür.
 
 [Navigator'ın kendi eklentilerinden](#navigatorın-kendi-eklentileri) biri olmadan önce Navigator'ın parçası olan
-bir özellik eski yerini korur: *Dosya > Projeler*, *Dosya > Kodlama > Şifreleme*, *Disk > Dizin boyutları* ve
+bir özellik eski yerini korur: *Dosya > Projeler*, *Dosya > Kodlama > Şifreleme*, *Editör > Ayarlar > Yan önizleme*, *Disk > Dizin boyutları* ve
 *Araçlar > Bağlantı* ile *Araçlar > Uzak kabuk* öğeleri.
 
 ## Navigator'ın kendi eklentileri
@@ -36,6 +36,7 @@ sonunda *Eklentiler* altında listelenir.
 | `documents` | `F3` ile sayfa olarak gösterilen reStructuredText, PDF, EPUB, Word, OpenDocument ve diğerleri |
 | `encryption` | GnuPG ya da age ile *Dosya > Kodlama > Şifreleme* |
 | `dirsizes` | *Disk > Dizin boyutları*: bir dizinin altında yeri neyin kapladığı |
+| `preview` | *Editör > Ayarlar > Yan önizleme*: Markdown ya da HTML metni yanında işlenmiş göster |
 | `projects` | *Dosya > Projeler*: düzenleyicinin yanında bir klasörün ağacı, dosyaları sekmelerde |
 | `processes`, `services` | Süreç listesi ve sistem izleyicisi; sistemin hizmetleri |
 | `git`, `vcs` | git'in günlüğü, commit'leri ve dalları; git, Mercurial, Subversion ve Jujutsu için durum harfleri |

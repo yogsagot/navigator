@@ -411,10 +411,6 @@ flag = "TH"
 "Soft ~w~rap" = "ตัดบรรทัดแบบนุ่ม(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
 "Show long lines wrapped at the edge, the text unchanged" = "แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
-# navigator/widgets/editor/edit_window/edit_window.nml:520
-"Split ~p~review" = "ดูตัวอย่างข้างกัน(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
-"Show a Markdown or HTML text rendered beside itself" = "แสดงข้อความ Markdown หรือ HTML แบบเรนเดอร์ไว้ข้างกัน"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "เลขบรรทัด(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
@@ -3653,8 +3649,6 @@ flag = "TH"
 "Tab characters" = "อักขระแท็บ"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "ตัดบรรทัดแบบนุ่ม"
-# navigator/widgets/editor/commands.py:479
-"Split preview" = "ดูตัวอย่างข้างกัน"
 # navigator/widgets/editor/commands.py:486
 "Optimal fill" = "เติมอย่างเหมาะสม"
 # navigator/widgets/editor/commands.py:492
@@ -3749,8 +3743,6 @@ flag = "TH"
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) บรรทัด {line} เขียนด้วย {encoding} ไม่ได้"
 # navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "ไม่ใช่สำหรับ SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:586
-"Only for Markdown and HTML files" = "สำหรับไฟล์ Markdown และ HTML เท่านั้น"
 # navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "ไม่มีชื่อ"
 # navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
@@ -3971,14 +3963,10 @@ flag = "TH"
 "Show the markup rendered" = "แสดงมาร์กอัปแบบเรนเดอร์"
 # navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:116
-"Split" = "แยก"
 # navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:141
-"Too large to render" = "ใหญ่เกินกว่าจะเรนเดอร์"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "แก้ไขรายการ ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64

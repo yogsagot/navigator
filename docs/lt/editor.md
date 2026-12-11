@@ -148,16 +148,6 @@ right_margin = 72
 Vienam langui *Redaguoti > Failo tipas* (`Ctrl+Shift+H`) parenka kitą kalbą, o *Redaguoti > Parinktys > Sintaksės
 paryškinimas* išjungia ir įjungia spalvinimą. Spalvos yra temos.
 
-## Padalyta peržiūra
-
-*Redaguoti > Parinktys > Padalyta peržiūra* (`Ctrl+Shift+P` arba `‖` apatiniame rėmelyje) rodo Markdown ar HTML failą
-atvaizduotą dešinėje nuo jo teksto, kaip jį rodo `F3` [žymėjimo vaizdas](viewer.md#ką-rodo-ypatingai), ir
-atnaujina pagal tai, ką renkate. Atvaizduota pusė seka tekstą: jos viršus yra ta dalis, kurioje yra pirma ekrane
-matoma teksto eilutė. Tempkite liniją tarp abiejų pusių, kad padarytumėte kurią nors platesnę; dukart spustelėjus
-jos vėl padalijamos po lygiai. Kitiems failams punktas pilkas. Failas vėl atsiveria su padalijimu, kaip jį palikote.
-
-![Redaktorius su Markdown failu: tekstas kairėje, tie patys užrašai atvaizduoti dešinėje](shots/editor-preview.svg)
-
 ## Kalbos serveriai
 
 Kalbos serveris yra programa, suprantanti vieną kalbą -- Python, C, Rust, Go, TypeScript ir kitas -- ir sakanti, kas

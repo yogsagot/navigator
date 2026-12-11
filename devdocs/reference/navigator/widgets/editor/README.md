@@ -30,5 +30,4 @@ or through its own directory:
 - [`margins_dialog`](margins_dialog/README.md) -- *Format Margins*: the editor's left and right margins and paragraph indent.
 - [`option_items`](option_items.md) -- What the editor's and the viewer's option strips show (`navml`'s `OptionStrip`).
 - [`panes`](panes.md) -- What a plugin may show beside the editor's text: panes.
-- [`preview_view`](preview_view/README.md) -- The editor's split preview of a Markdown or HTML text.
 - [`replace_query`](replace_query/README.md) -- *Replace this occurence?*: one replacement asked about.

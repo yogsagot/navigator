@@ -19,7 +19,7 @@ yerini tutur və Navigator-un öz oyunu birinci gəlir. Plaginin başqa menyuya 
 həmin menyunun *Plaginlər* alt menyusunda olduğu kimi. Hər biri yalnız hansısa plagin ora nəsə qoyanda görünür.
 
 [Navigator-un öz plaginlərindən](#navigator-un-öz-plaginləri) birinə çevrilməzdən əvvəl Navigator-un hissəsi olan
-imkan köhnə yerində qalır: *Fayl > Layihələr*, *Fayl > Kodlaşdırma > Şifrələmə*, *Disk > Qovluq ölçüləri*, həmçinin
+imkan köhnə yerində qalır: *Fayl > Layihələr*, *Fayl > Kodlaşdırma > Şifrələmə*, *Redaktor > Seçimlər > Bölünmüş önbaxış*, *Disk > Qovluq ölçüləri*, həmçinin
 *Utilitlər > Bağlantı* və *Utilitlər > Uzaq shell* bəndləri.
 
 ## Navigator-un öz plaginləri
@@ -35,6 +35,7 @@ məzmununun sonunda *Plaginlər* altında göstərilir.
 | `documents` | `F3`-ün səhifə kimi göstərdiyi reStructuredText, PDF, EPUB, Word, OpenDocument və başqaları |
 | `encryption` | GnuPG və ya age ilə *Fayl > Kodlaşdırma > Şifrələmə* |
 | `dirsizes` | *Disk > Qovluq ölçüləri*: qovluğun altında yeri nə tutur |
+| `preview` | *Redaktor > Seçimlər > Bölünmüş önbaxış*: Markdown və ya HTML mətnini yanında işlənmiş göstər |
 | `projects` | *Fayl > Layihələr*: redaktorun yanında qovluğun ağacı, faylları vərəqlərdə |
 | `processes`, `services` | Proseslərin siyahısı və sistem monitoru; sistemin xidmətləri |
 | `git`, `vcs` | git-in jurnalı, commit-ləri və budaqları; git, Mercurial, Subversion və Jujutsu üçün status hərfləri |

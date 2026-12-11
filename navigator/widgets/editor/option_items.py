@@ -30,7 +30,6 @@ from navigator.widgets.editor.commands import (
     SwitchHighLight,
     SwitchIndent,
     SwitchInsert,
-    SwitchPreview,
     SwitchSave,
     SwitchTabs,
 )
@@ -53,8 +52,6 @@ HTML = ("</>", icons.OPTION_HTML)
 #: ANSI art: shades of a block, as the art is drawn with.
 ANSI = ("▓▒", icons.OPTION_ANSI)
 IMAGE = ("Img", icons.OPTION_IMAGE)
-#: The editor's split preview: two columns side by side.
-PREVIEW = ("‖", icons.OPTION_PREVIEW)
 
 
 def _type_label(widget: Any) -> str:
@@ -71,22 +68,6 @@ def _type_label(widget: Any) -> str:
     else:
         icon = icons.icon_for(widget.path.name, False)
     return f"{icon} {label}"
-
-
-def _previewable(editor: Any) -> bool:
-    """Whether *editor*'s text is one the split preview renders."""
-    from navigator.widgets.editor.preview_view import preview_format
-
-    _ = editor.revision  # a Save as may give the text another name
-    return bool(preview_format(editor.path))
-
-
-def preview_option(editor: Any) -> OptionItem:
-    """*Split preview*, a departure: shown only for a text it renders, lit
-    while the preview is on."""
-    return OptionItem(SwitchPreview,
-                      lambda: option_label(tr("Split"), PREVIEW, editor.glyphs) if _previewable(editor) else "",
-                      tooltip=lambda: tr("Show a Markdown or HTML text rendered beside itself"))
 
 
 #: What else the editor's strip shows, after its own switches and before the
@@ -127,8 +108,8 @@ def _added_options(editor: Any) -> list[OptionItem]:
 
 def editor_items(editor: Any) -> tuple[OptionItem, ...]:
     """The editor's: Insert/Overwrite, the block's kind, Autoindent, Auto wrap,
-    AutoBrackets, Syntax highlight, Hidden characters, what is added
-    (:func:`add_editor_option`: Split preview, for Markdown and HTML), and the file type.
+    AutoBrackets, Syntax highlight, Hidden characters, what plugins add
+    (:func:`add_editor_option`: the preview plugin's *Split*), and the file type.
 
     The block's kind is the info line's ``(↔)``/``(↕)`` moved here, lit under
     *Vertical blocks*.  The info line shows it again while the strip is
@@ -154,7 +135,7 @@ def editor_items(editor: Any) -> tuple[OptionItem, ...]:
         switch(SwitchBrackets, lambda: tr("Brk"), BRACKETS, lambda: tr("Close brackets automatically")),
         switch(SwitchHighLight, lambda: tr("Hi"), HIGHLIGHT, lambda: tr("Highlight the syntax")),
         switch(SwitchHiddenChars, lambda: tr("Show"), HIDDEN, lambda: tr("Show hidden characters")),
-        # What is added (the split preview's *Split*, a departure).
+        # What plugins add (the preview plugin's *Split*).
         *_added_options(editor),
         OptionItem(ChooseFileType, lambda: _type_label(editor), lit=lambda: False,
                    tooltip=lambda: tr("File type for highlighting")),

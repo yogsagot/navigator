@@ -20,7 +20,7 @@ düwme bilen basylanda çykýan menýa goşýan zady hem şol menýunyň *Plagin
 diňe käbir plagin oňa bir zat goýanda görünýär.
 
 [Navigator-yň öz plaginleriniň](#navigator-yň-öz-plaginleri) birine öwrülmezden öň Navigator-yň bölegi bolan mümkinçilik
-öňki ýerinde galýar: *Faýl > Taslamalar*, *Faýl > Kodirowka > Şifrlemek*, *Disk > Bukjalaryň ölçegleri*, şeýle hem
+öňki ýerinde galýar: *Faýl > Taslamalar*, *Faýl > Kodirowka > Şifrlemek*, *Redaktor > Parametrler > Deslapky görnüş ýanynda*, *Disk > Bukjalaryň ölçegleri*, şeýle hem
 *Gurallar > Baglanyşyk* we *Gurallar > Uzak gabyk* elementleri.
 
 ## Navigator-yň öz plaginleri
@@ -36,6 +36,7 @@ mazmunynyň ahyrynda *Plaginler* aşagynda sanalýar.
 | `documents` | `F3`-iň sahypa hökmünde görkezýän reStructuredText, PDF, EPUB, Word, OpenDocument we beýleki faýllary |
 | `encryption` | *Faýl > Kodirowka > Şifrlemek*, GnuPG ýa-da age bilen |
 | `dirsizes` | *Disk > Bukjalaryň ölçegleri*: bukjanyň içinde ýeri näme tutýar |
+| `preview` | *Redaktor > Parametrler > Deslapky görnüş ýanynda*: Markdown ýa-da HTML tekstini işlenen görnüşde ýanynda görkezmek |
 | `projects` | *Faýl > Taslamalar*: redaktoryň ýanynda bukjanyň agajy, onuň faýllary goýmalarda |
 | `processes`, `services` | Prosesleriň sanawy we ulgam monitory; ulgamyň hyzmatlary |
 | `git`, `vcs` | git-iň žurnaly, commit-leri we şahalary; git, Mercurial, Subversion we Jujutsu üçin ýagdaý harplary |

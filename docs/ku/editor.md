@@ -124,12 +124,6 @@ right_margin = 72
 
 Ji bo paceyekê, *Edîtor > Cureyê pelê* (`Ctrl+Shift+H`) zimanekî din hildibijêre, û *Edîtor > Vebijark > Rengkirina hevoksaziyê* rengkirinê vedike û digire. Reng yên temayê ne.
 
-## Pêşdîtina parvekirî
-
-*Edîtor > Vebijark > Pêşdîtina parvekirî* (`Ctrl+Shift+P`, an `‖` li ser çarçoveya jêrîn) pelê Markdown an HTML li rastê nivîsa wî rendekirî nîşan dide, wekî [dîtina markupê](viewer.md#ya-ku-bi-taybetî-nîşan-dide) ya `F3` nîşan dide, û bi ya tu dinivîsî re nû dihêle. Aliyê rendekirî li pey nivîsê diçe: serê wî ew beş e ku rêza yekem a nivîsê ya li ser dîmenderê tê de ye. Rêza di navbera herduyan de bikişîne da ku yek ji wan fireh bike; du-tikandin dîsa wan wekhev parve dike. Ev tomar ji bo pelên din gewr e. Pel dîsa bi parvekirina ku te hiştibû vedibe.
-
-![Edîtor li ser pelekî Markdown: nivîs li çepê, heman nîşe rendekirî li rastê](shots/editor-preview.svg)
-
 ## Pêşkêşkarên zimên
 
 Pêşkêşkarê zimên bernameyek e ku zimanekî fam dike -- Python, C, Rust, Go, TypeScript û yên din -- û dibêje çi di nivîsekê de xelet e dema tê nivîsandin. Dema *Edîtor > Vebijark > Pêşkêşkarê zimên* vekirî be, edîtor nivîsê li ser pêşkêşkara wê cureyê pelê vedike, ya tu dinivîsî jê re dişîne, û tiştê pêşkêşkar radigihîne bin-xet dike. Dema *Hejmarên rêzan* vekirî be, nîşanek li kêleka hejmarê rêzê nîşan dide: çewtiyek, hişyariyek, an notek.

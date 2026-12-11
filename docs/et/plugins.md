@@ -20,7 +20,7 @@ paremklõpsu menüüsse lisab, on selle menüü alammenüüs *Pluginad*. Kumbki 
 sinna midagi pannud.
 
 Funktsioon, mis oli Navigatori osa enne, kui sellest sai üks [Navigatori enda lisamoodulitest](#navigatori-enda-lisamoodulid), säilitab oma
-vana koha: *Fail > Projektid*, *Fail > Kodeering > Krüpteerimine*, *Ketas > Kataloogide suurused* ning menüüde
+vana koha: *Fail > Projektid*, *Fail > Kodeering > Krüpteerimine*, *Redigeeri > Valikud > Jagatud eelvaade*, *Ketas > Kataloogide suurused* ning menüüde
 *Tööriistad > Ühendus* ja *Tööriistad > Kaugkest* kirjed.
 
 ## Navigatori enda lisamoodulid
@@ -36,6 +36,7 @@ Ka neid lisamooduleid kirjutavad Navigatori autorid, kuid need ei kuulu Navigato
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument ja teised, mida `F3` näitab lehena |
 | `encryption` | *Fail > Kodeering > Krüpteerimine*, GnuPG või age abil |
 | `dirsizes` | *Ketas > Kataloogide suurused*: mis kataloogi all ruumi võtab |
+| `preview` | *Redigeeri > Valikud > Jagatud eelvaade*: Näita Markdown- või HTML-teksti renderdatuna enda kõrval |
 | `projects` | *Fail > Projektid*: kausta puu redaktori kõrval, selle failid sakkidel |
 | `processes`, `services` | Protsesside loend ja süsteemimonitor; süsteemi teenused |
 | `git`, `vcs` | giti logi, kommitid ja harud; olekutähed giti, Mercuriali, Subversioni ja Jujutsu jaoks |

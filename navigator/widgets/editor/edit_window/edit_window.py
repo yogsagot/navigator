@@ -51,7 +51,6 @@ from navigator.widgets.editor.commands import (
     CloseFindBar,
     SetFileType,
     ShowFindBar,
-    SwitchPreview,
     ShowReplaceBar,
 )
 from navigator.widgets.editor.file_type_menu import choose_file_type, fill_file_types
@@ -591,8 +590,6 @@ class EditWindow(Window):
             return "" if self.editor.has_block else tr("No block is marked")
         if isinstance(command, NewView) and self.smartpad:
             return tr("Not for SmartPad")
-        if isinstance(command, SwitchPreview) and self.pane != "preview":
-            return self.pane_refusal("preview")
         return super().refusal(command)
 
     # -- the pane beside the text (not DN's) ---------------------------------------------
@@ -1426,9 +1423,3 @@ class EditWindow(Window):
         editor._go_column(editor.line, event.value)
         return True
 
-
-# The split preview (not DN's) is a pane, as a plugin's would be: registered
-# once the window that shows panes exists.
-from navigator.widgets.editor.preview_view import install as _install_preview  # noqa: E402
-
-_install_preview()

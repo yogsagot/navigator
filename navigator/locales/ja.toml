@@ -411,10 +411,6 @@ flag = "JP"
 "Soft ~w~rap" = "折り返し表示(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
 "Show long lines wrapped at the edge, the text unchanged" = "長い行を端で折り返して表示（テキストは変更しない）"
-# navigator/widgets/editor/edit_window/edit_window.nml:520
-"Split ~p~review" = "分割プレビュー(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
-"Show a Markdown or HTML text rendered beside itself" = "Markdown や HTML のテキストを、整形した表示と並べて表示します"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "行番号(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
@@ -3653,8 +3649,6 @@ flag = "JP"
 "Tab characters" = "タブ文字"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "折り返し表示"
-# navigator/widgets/editor/commands.py:479
-"Split preview" = "分割プレビュー"
 # navigator/widgets/editor/commands.py:486
 "Optimal fill" = "タブで最適化"
 # navigator/widgets/editor/commands.py:492
@@ -3749,8 +3743,6 @@ flag = "JP"
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line} 行目の {char} (U+{code:04X}) は {encoding} では書けません"
 # navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad では使えません"
-# navigator/widgets/editor/edit_window/edit_window.py:586
-"Only for Markdown and HTML files" = "Markdown と HTML ファイルのみ"
 # navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "無題"
 # navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
@@ -3971,14 +3963,10 @@ flag = "JP"
 "Show the markup rendered" = "マークアップを整形して表示"
 # navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "タブ"
-# navigator/widgets/editor/option_items.py:116
-"Split" = "分割"
 # navigator/widgets/editor/option_items.py:147
 "Hex" = "16進"
 # navigator/widgets/editor/option_items.py:147
 "Dump" = "ダンプ"
-# navigator/widgets/editor/preview_view/preview_view.py:141
-"Too large to render" = "大きすぎて整形できません"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL エントリの編集"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64

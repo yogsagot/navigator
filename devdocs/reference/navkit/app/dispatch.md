@@ -26,7 +26,7 @@ The event loop -- dispatch a batch, run its effects, paint -- and delivering the
 async def _paint() -> None
 ```
 
-`_render()`, where a failure always stops the application.
+[`_render()`](painting.md#painting_render), where a failure always stops the application.
 
 A widget's own `render` failing is caught in
 [`Widget.render_tree()`](../widget.md#widgetrender_tree) and reported without stopping anything; what
@@ -42,7 +42,7 @@ def _flush_effects() -> None
 Run the reactions this batch of events queued, before painting.
 
 Effects assign reactive attributes, so they belong here rather than
-inside `_render()`: whatever they change is part of the frame that
+inside [`_render()`](painting.md#painting_render): whatever they change is part of the frame that
 is about to be composed.  A failing reaction goes to [`fail()`](../application.md#applicationfail)
 the same way a failing event handler does.
 

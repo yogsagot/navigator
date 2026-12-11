@@ -20,7 +20,7 @@ przycisku, jest w podmenu *Wtyczki* tamtego menu. Każde z nich pojawia się tyl
 umieściła.
 
 Funkcja, która była częścią Navigatora, zanim stała się jedną z [własnych wtyczek Navigatora](#własne-wtyczki-navigatora), zachowuje swoje
-dawne miejsce: *Plik > Projekty*, *Plik > Kodowanie > Szyfrowanie*, *Dysk > Rozmiary katalogów* oraz pozycje
+dawne miejsce: *Plik > Projekty*, *Plik > Kodowanie > Szyfrowanie*, *Edytor > Opcje > Podgląd obok*, *Dysk > Rozmiary katalogów* oraz pozycje
 *Narzędzia > Połączenie* i *Narzędzia > Zdalna powłoka*.
 
 ## Własne wtyczki Navigatora
@@ -36,6 +36,7 @@ Te wtyczki również piszą autorzy Navigatora, ale nie wchodzą one w skład pa
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument i inne pokazywane przez `F3` jako strona |
 | `encryption` | *Plik > Kodowanie > Szyfrowanie*, za pomocą GnuPG lub age |
 | `dirsizes` | *Dysk > Rozmiary katalogów*: co zajmuje miejsce w katalogu |
+| `preview` | *Edytor > Opcje > Podgląd obok*: Pokaż tekst Markdown lub HTML wyrenderowany obok niego |
 | `projects` | *Plik > Projekty*: drzewo folderu obok edytora, jego pliki w kartach |
 | `processes`, `services` | Lista procesów i monitor systemu; usługi systemu |
 | `git`, `vcs` | Historia, commity i gałęzie gita; litery stanu dla gita, Mercuriala, Subversion i Jujutsu |

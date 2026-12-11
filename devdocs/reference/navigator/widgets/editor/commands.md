@@ -899,21 +899,6 @@ the area's edge, the text unchanged (`FileEditor.soft_wrap`).
 title = 'Soft wrap'
 ```
 
-### `SwitchPreview`
-
-```python
-class SwitchPreview(Command)
-```
-
-Editor > Options > *Split preview* (not DN's): a Markdown or HTML text
-rendered beside itself, as F3's *Markup view* shows it (`PreviewView`).
-
-#### `SwitchPreview.title`
-
-```python
-title = 'Split preview'
-```
-
 ### `SwitchFill`
 
 ```python

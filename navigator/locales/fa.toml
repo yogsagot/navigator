@@ -412,10 +412,6 @@ direction = "rtl"
 "Soft ~w~rap" = "شکستن ~ن~رم"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
 "Show long lines wrapped at the edge, the text unchanged" = "نمایش خط‌های بلند شکسته در لبه، بی‌تغییر در متن"
-# navigator/widgets/editor/edit_window/edit_window.nml:520
-"Split ~p~review" = "پیش‌نمایش ~ک~ناری"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
-"Show a Markdown or HTML text rendered beside itself" = "نمایش متن Markdown یا HTML پردازش‌شده در کنار خودش"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "ش~م~اره خط‌ها"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
@@ -3654,8 +3650,6 @@ direction = "rtl"
 "Tab characters" = "نویسه‌های تب"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "شکستن نرم"
-# navigator/widgets/editor/commands.py:479
-"Split preview" = "پیش‌نمایش کناری"
 # navigator/widgets/editor/commands.py:486
 "Optimal fill" = "پرکردن بهینه"
 # navigator/widgets/editor/commands.py:492
@@ -3750,8 +3744,6 @@ direction = "rtl"
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) در خط {line} با {encoding} نوشته نمی‌شود"
 # navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "برای SmartPad نیست"
-# navigator/widgets/editor/edit_window/edit_window.py:586
-"Only for Markdown and HTML files" = "فقط برای فایل‌های Markdown و HTML"
 # navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "بی‌نام"
 # navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
@@ -3972,14 +3964,10 @@ direction = "rtl"
 "Show the markup rendered" = "نمایش مارک‌آپ پردازش‌شده"
 # navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:116
-"Split" = "تقسیم"
 # navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:141
-"Too large to render" = "برای پردازش بیش از حد بزرگ است"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ویرایش مدخل ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64

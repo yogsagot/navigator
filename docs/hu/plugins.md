@@ -20,7 +20,7 @@ Bővítmények`), ahogy az is, amit egy jobbklikkes menühöz ad, annak a menün
 Mindegyik csak akkor jelenik meg, ha valamelyik bővítmény tett bele valamit.
 
 Az a funkció, amely a Navigator része volt, mielőtt [a Navigator saját bővítményeinek](#a-navigator-saját-bővítményei)
-egyike lett, megtartja régi helyét: *Fájl > Projektek*, *Fájl > Kódolás > Titkosítás*, *Lemez > Könyvtárméretek*,
+egyike lett, megtartja régi helyét: *Fájl > Projektek*, *Fájl > Kódolás > Titkosítás*, *Szerkesztés > Beállítások > Osztott előnézet*, *Lemez > Könyvtárméretek*,
 valamint az *Eszközök > Kapcsolat* és az *Eszközök > Távoli héj* bejegyzései.
 
 ## A Navigator saját bővítményei
@@ -36,6 +36,7 @@ tartalomjegyzékének végén, a *Bővítmények* alatt szerepel.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument és más fájlokat, amelyeket az `F3` oldalként jelenít meg |
 | `encryption` | *Fájl > Kódolás > Titkosítás*, GnuPG-vel vagy age-dzsel |
 | `dirsizes` | *Lemez > Könyvtárméretek*: mi foglalja a helyet egy könyvtár alatt |
+| `preview` | *Szerkesztés > Beállítások > Osztott előnézet*: Markdown- vagy HTML-szöveg megjelenítve önmaga mellett |
 | `projects` | *Fájl > Projektek*: egy mappa fája a szerkesztő mellett, fájljai füleken |
 | `processes`, `services` | A folyamatlistát és a rendszerfigyelőt; a rendszer szolgáltatásait |
 | `git`, `vcs` | A git naplóját, commitjait és ágait; állapotbetűket a git, a Mercurial, a Subversion és a Jujutsu számára |

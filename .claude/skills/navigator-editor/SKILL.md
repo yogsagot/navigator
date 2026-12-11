@@ -636,21 +636,19 @@ registrant's toggle (`EditWindow.pane_refusal`); `replaces` lets an old saved na
 - The option strip's added items: `option_items.add_editor_option(make)` (plugins: `Host.add_editor_option`), asked
   when the window is made, shown before the file type.
 
-**Split preview** (asked for; still Navigator's own, the `preview` pane, until it becomes a plugin): *Editor >
-Options > Split preview* (`SwitchPreview`, Ctrl+Shift+P → `toggle_pane("preview")`), off by default and greyed
-unless `preview_view.preview_format(path)` -- `navigator.lib.viewer.markup.format_for`, F3's masks -- is a format F3
-lays a text out in (Markdown, HTML, ANSI, a plugin's). `preview_view.install()` registers the pane and its strip
-item (`Split`, `‖`, nf-fa-columns) from the bottom of `edit_window.py`.
-- `PreviewView` (`navigator/widgets/editor/preview_view/`) is a `LayoutView` (`navigator/widgets/viewer/layout_view/`,
-  the reusable painter of a `Layout`: `page`, `top`, `left`, `problem`, `scroll_by`, `show_offset`; **not**
-  `layout`, which would shadow `Widget.layout()`). It renders the editor's *current* lines (joined with `\n`, UTF-8)
-  with `markup.render` on `Background("nav-edit-preview")`, `SETTLE` (0.15 s) after the last `revision`/path/width/
-  glyph change, a generation number dropping late answers; over `markup.limit_for(format)` it says *Too large to
-  render*. Styles are `LayoutView::md.*` and `LayoutView::token.*` (sharing F3's `FileViewer::token.*` rules), on the
-  viewer's ground: the editor's ground made dosshell's headings white on white.
-- **It follows the text**: `editor.top` → `show_offset(line_starts[top])`. Its own scrolling (wheel, keys when
-  focused) holds until the text's top line moves. The window's one vertical scroll bar stays on the frame and scrolls
-  the text, the preview following.
+**Split preview** is the `preview` plugin's since 2026-12-11 (`plugins/preview/`, its own README and tests): the
+pane `plugin_preview` (`replaces="preview"`, so a record or desktop from before finds it), `SwitchPreview` (name kept)
+run by `EditWindow` through `register_widget_command`, Ctrl+Shift+P by `register_keys(EditWindow)`, *Editor > Options >
+Split preview* added in place after *Soft wrap* by `each_window`, and *Split* on the strip by `add_editor_option`.
+`keybindings.MOVED_TO_PLUGINS` passes over an old `[edit_window] switch_preview` line without a warning.
+- `PreviewView` is a `LayoutView` (`navigator/widgets/viewer/layout_view/`, the reusable painter of a `Layout`:
+  `page`, `top`, `left`, `problem`, `scroll_by`, `show_offset`; **not** `layout`, which would shadow
+  `Widget.layout()`). It renders the editor's *current* lines (joined with `\n`, UTF-8) with `markup.render` on a
+  `Background`, `SETTLE` (0.15 s) after the last `revision`/path/width/glyph change, a generation number dropping
+  late answers; over `markup.limit_for(format)` it says *Too large to render*. Styles are the base's `LayoutView::md.*`
+  and `LayoutView::token.*` (sharing F3's `FileViewer::token.*` rules), on the viewer's ground.
+- **It follows the text**: `editor.top` → `show_offset(line_starts[top])`. Its own scrolling holds until the text's
+  top line moves.
 
 ## Language servers
 

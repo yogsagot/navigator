@@ -20,7 +20,7 @@ desnog klika u podizborniku *Dodaci* tog izbornika. Svaki se pojavljuje tek kad 
 
 Značajka koja je bila dio Navigatora prije nego što je postala jedan od [Navigatorovih vlastitih
 dodataka](#navigatorovi-vlastiti-dodaci) zadržava staro mjesto: *Datoteka > Projekti*, *Datoteka > Kodiranje >
-Šifriranje*, *Disk > Veličine mapa*, i stavke *Alati > Veza* i *Alati > Udaljena ljuska*.
+Šifriranje*, *Editor > Mogućnosti > Podijeljeni pregled*, *Disk > Veličine mapa*, i stavke *Alati > Veza* i *Alati > Udaljena ljuska*.
 
 ## Navigatorovi vlastiti dodaci
 
@@ -35,6 +35,7 @@ I ove dodatke pišu autori Navigatora, ali oni nisu dio paketa Navigatora: insta
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument i druge, koje `F3` prikazuje kao stranicu |
 | `encryption` | *Datoteka > Kodiranje > Šifriranje*, s GnuPG-om ili age-om |
 | `dirsizes` | *Disk > Veličine mapa*: što zauzima prostor u nekoj mapi |
+| `preview` | *Editor > Mogućnosti > Podijeljeni pregled*: Prikaži Markdown ili HTML tekst iscrtan pokraj samog sebe |
 | `projects` | *Datoteka > Projekti*: stablo mape pokraj uređivača, njezine datoteke u karticama |
 | `processes`, `services` | Popis procesa i nadzor sustava; usluge sustava |
 | `git`, `vcs` | Dnevnik, commitove i grane gita; slova stanja za git, Mercurial, Subversion i Jujutsu |

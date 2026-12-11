@@ -20,7 +20,7 @@ nào đó đặt gì vào trong.
 
 Một tính năng từng là một phần của Navigator trước khi trở thành một trong
 [các plugin của chính Navigator](#các-plugin-của-chính-navigator) vẫn giữ chỗ cũ: *Tệp > Dự án*, *Tệp > Mã hóa > Mật
-mã*, *Ổ đĩa > Dung lượng thư mục*, và các mục của *Tiện ích > Liên kết* và *Tiện ích > Shell từ xa*.
+mã*, *Soạn thảo > Tùy chọn > Xem trước song song*, *Ổ đĩa > Dung lượng thư mục*, và các mục của *Tiện ích > Liên kết* và *Tiện ích > Shell từ xa*.
 
 ## Các plugin của chính Navigator
 
@@ -35,6 +35,7 @@ dưới *Plugin* ở cuối mục lục của Trợ giúp.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument và các định dạng khác được `F3` hiển thị như một trang |
 | `encryption` | *Tệp > Mã hóa > Mật mã*, bằng GnuPG hoặc age |
 | `dirsizes` | *Ổ đĩa > Dung lượng thư mục*: thứ gì chiếm chỗ bên dưới một thư mục |
+| `preview` | *Soạn thảo > Tùy chọn > Xem trước song song*: Hiện văn bản Markdown hoặc HTML đã kết xuất bên cạnh |
 | `projects` | *Tệp > Dự án*: cây của một thư mục bên cạnh trình soạn thảo, các tệp của nó trong các thẻ |
 | `processes`, `services` | Danh sách tiến trình và trình theo dõi hệ thống; các dịch vụ của hệ thống |
 | `git`, `vcs` | Nhật ký, commit và nhánh của git; chữ cái trạng thái cho git, Mercurial, Subversion và Jujutsu |

@@ -9,7 +9,7 @@ from navml.component import Component as _Component
 from navkit.bidi import display_width
 from navigator.commands import NewView, PrintFile
 from navigator.widgets.manager.commands import Calculator, EditNamed
-from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchPreview, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, Complete, ParameterInfo, FormatText, RenameSymbol, CodeActions, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock
+from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, Complete, ParameterInfo, FormatText, RenameSymbol, CodeActions, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock
 from navigator.widgets.editor.file_editor import FileEditor, FormatMarks, InfoLine, LineGutter, gutter_width
 from navigator.widgets.editor.find_bar import FindBar
 from navigator.settings import SETTINGS
@@ -44,12 +44,11 @@ from navigator.lib.editor.save import marked_read_only, write_file
 from navigator.lib.config.file_history import place_window, window_values
 from navigator.lib.cut import cut_path
 from navigator.models.edit_record import EditRecord
-from navigator.widgets.editor.commands import Replace, StartSearch, BlockRead, BlockWrite, PrintBlock, ChooseEncoding, ChooseLineEnding, CloseFindBar, SetFileType, ShowFindBar, SwitchPreview, ShowReplaceBar
+from navigator.widgets.editor.commands import Replace, StartSearch, BlockRead, BlockWrite, PrintBlock, ChooseEncoding, ChooseLineEnding, CloseFindBar, SetFileType, ShowFindBar, ShowReplaceBar
 from navigator.widgets.editor.file_type_menu import choose_file_type, fill_file_types
 from navigator.widgets.editor.format_menu import fill_encodings, fill_line_endings
 from navigator.widgets.editor import panes
 from navigator.widgets.editor.option_items import editor_items
-from navigator.widgets.editor.preview_view import install as _install_preview
 
 
 class FileSaved(Event): ...
@@ -116,7 +115,6 @@ class EditWindow(Window, _Component):
     async def on_save_all(self, event: _Any) -> bool: ...
     async def on_load_text(self, event: _Any) -> bool: ...
     async def on_save_text_as(self, event: _Any) -> bool: ...
-    async def on_switch_preview(self, event: _Any) -> bool: ...
     def mounted(self) -> None: ...
     def _follow_bounds(self) -> None: ...
     def _follow_modified(self) -> None: ...

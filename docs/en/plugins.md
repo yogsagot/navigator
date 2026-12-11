@@ -18,7 +18,7 @@ submenu (`Utilities > Plugins`, `Disk > Plugins`), as what it adds to a right-cl
 submenu. Each appears only when some plugin has put something in it.
 
 A feature that was part of Navigator before it became one of [Navigator's own plugins](#navigators-own-plugins)
-keeps its old place: *File > Projects*, *File > Encoding > Encryption*, *Disk > Directory sizes*, and the entries of
+keeps its old place: *File > Projects*, *File > Encoding > Encryption*, *Editor > Options > Split preview*, *Disk > Directory sizes*, and the entries of
 *Utilities > Link* and *Utilities > Remote shell*.
 
 ## Navigator's own plugins
@@ -34,6 +34,7 @@ the end of Help's contents.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument and others shown as a page by `F3` |
 | `encryption` | *File > Encoding > Encryption*, with GnuPG or age |
 | `dirsizes` | *Disk > Directory sizes*: what takes the room under a directory |
+| `preview` | *Editor > Options > Split preview*: Markdown and HTML rendered beside the editor's text as you type |
 | `projects` | *File > Projects*: a folder's tree beside the editor, its files in tabs |
 | `processes`, `services` | The process list and the system monitor; the system's services |
 | `git`, `vcs` | git's log, commits and branches; status letters for git, Mercurial, Subversion and Jujutsu |

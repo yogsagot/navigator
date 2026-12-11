@@ -472,13 +472,6 @@ class SwitchSoftWrap(Command):
     title = "Soft wrap"
 
 
-class SwitchPreview(Command):
-    """Editor > Options > *Split preview* (not DN's): a Markdown or HTML text
-    rendered beside itself, as F3's *Markup view* shows it (``PreviewView``)."""
-
-    title = "Split preview"
-
-
 class SwitchFill(Command):
     """``cmSwitchFill``: Editor > Options > *Optimal fill* -- blanks written as tabs
     where they reach a tab stop (``OptimalFill``)."""
@@ -885,7 +878,6 @@ class GotoProblem(Command):
 
 
 __all__ = [
-    "SwitchPreview",
     "SelectMacro",
     "Clear",
     "ClipboardCopy",

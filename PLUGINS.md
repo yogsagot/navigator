@@ -392,8 +392,8 @@ for a new entry. The fifteen puzzle (`plugins/fifteen`) uses both. Import a mode
 
 ### The editor
 
-Everything here is what Navigator's own language server client and split preview are built on
-(`navigator/widgets/editor/language/`, `navigator/widgets/editor/preview_view/`); the programming guide
+Everything here is what Navigator's own language server client and the `preview` plugin's split preview are built
+on (`navigator/widgets/editor/language/`, [`plugins/preview`](plugins/preview/README.md)); the programming guide
 [Extending the editor and the viewer](devdocs/guides/en/17-editor-extensions.md) builds one of each.
 
 | Method | What it does |

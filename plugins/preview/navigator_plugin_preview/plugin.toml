@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "preview"
+name = "Split preview"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_preview:PreviewPlugin"
+description = "Editor > Options > Split preview: a Markdown or HTML text rendered beside itself as you type, as F3 renders it."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/preview"
+license = "MIT"
+category = "viewers"
+tags = ["editor", "markdown", "html", "preview"]
+
+# What "remove with its data" deletes: nothing of its own is kept.
+[data]
+settings = false
+tables = false
+keybindings = false

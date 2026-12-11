@@ -26,23 +26,6 @@ The file type in effect, with its icon before it at the Nerd tier: the
 file's own while the type is automatic, the chosen type's once one is
 picked from *File type* (a text file's for `plain`).
 
-### `_previewable()`
-
-```python
-def _previewable(editor: Any) -> bool
-```
-
-Whether *editor*'s text is one the split preview renders.
-
-### `preview_option()`
-
-```python
-def preview_option(editor: Any) -> OptionItem
-```
-
-*Split preview*, a departure: shown only for a text it renders, lit
-while the preview is on.
-
 ### `add_editor_option()`
 
 ```python
@@ -76,8 +59,8 @@ def editor_items(editor: Any) -> tuple[OptionItem, ...]
 ```
 
 The editor's: Insert/Overwrite, the block's kind, Autoindent, Auto wrap,
-AutoBrackets, Syntax highlight, Hidden characters, what is added
-([`add_editor_option()`](#add_editor_option): Split preview, for Markdown and HTML), and the file type.
+AutoBrackets, Syntax highlight, Hidden characters, what plugins add
+([`add_editor_option()`](#add_editor_option): the preview plugin's *Split*), and the file type.
 
 The block's kind is the info line's `(↔)`/`(↕)` moved here, lit under
 *Vertical blocks*.  The info line shows it again while the strip is
@@ -186,14 +169,6 @@ ANSI art: shades of a block, as the art is drawn with.
 ```python
 IMAGE = ('Img', icons.OPTION_IMAGE)
 ```
-
-### `PREVIEW`
-
-```python
-PREVIEW = ('‖', icons.OPTION_PREVIEW)
-```
-
-The editor's split preview: two columns side by side.
 
 ### `EDITOR_OPTIONS`
 

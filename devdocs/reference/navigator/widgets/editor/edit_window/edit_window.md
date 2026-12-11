@@ -218,7 +218,6 @@ _replace_all = False
 | `shift+f4` | `EditNamed` |
 | `ctrl+shift+h` | `ChooseFileType` |
 | `ctrl+shift+8` | `SwitchHiddenChars` |
-| `ctrl+shift+p` | `SwitchPreview` |
 | `f8` | `PrintFile` |
 | `shift+f8` | `PrintBlock` |
 
@@ -247,7 +246,6 @@ _replace_all = False
 | `SaveAll` | `root.spawn(root.save_all())` |
 | `LoadText` | `root.spawn(root.load_text())` |
 | `SaveTextAs` | `root.spawn(root.save_as())` |
-| `SwitchPreview` | `root.toggle_pane("preview")` |
 
 #### `EditWindow.__init__()`
 

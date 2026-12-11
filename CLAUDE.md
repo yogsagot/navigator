@@ -94,7 +94,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   and `processes` (Process list and System monitor) -- both Navigator's own until 2026-12-10, the Options > Settings >
   Tools page gone with them --, `projects` (File > Projects, in its old place; Navigator's own until 2026-12-10: an
   editor window with `keeps_files` gets go-to-definition's file in its own tab, and *Clear histories* fires
-  `history.cleared`), `dirsizes` (Disk > Directory
+  `history.cleared`), `preview` (the editor's Editor > Options > Split preview, a pane over the editor extension
+  API; Navigator's own until 2026-12-11, its menu item and command name kept), `dirsizes` (Disk > Directory
   sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place), `encryption` (File >
   Encoding > Encryption over gpg/age; Navigator's own until 2026-12-10, through the Manager's public operation
   helpers -- `run_in_box`, `ask_over_targets`, `writes_allowed`, `again_as_root`, `untag_done`, `say_errors`...),

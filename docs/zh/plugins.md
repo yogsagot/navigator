@@ -15,7 +15,7 @@
 菜单的 *插件* 子菜单中。只有当某个插件往里面放了东西时，这些子菜单才会出现。
 
 原本属于 Navigator、后来成为 [Navigator 自带的插件](#navigator-自带的插件) 的功能保留原来的位置：*文件 > 项目*、
-*文件 > 编码与加密 > 加密*、*磁盘 > 目录大小*，以及 *工具 > 链接* 和 *工具 > 远程 Shell* 中的条目。
+*文件 > 编码与加密 > 加密*、*编辑器 > 选项 > 分屏预览*、*磁盘 > 目录大小*，以及 *工具 > 链接* 和 *工具 > 远程 Shell* 中的条目。
 
 ## Navigator 自带的插件
 
@@ -29,6 +29,7 @@
 | `documents` | 用 `F3` 将 reStructuredText、PDF、EPUB、Word、OpenDocument 等显示为页面 |
 | `encryption` | *文件 > 编码与加密 > 加密*，使用 GnuPG 或 age |
 | `dirsizes` | *磁盘 > 目录大小*：目录下是什么占用了空间 |
+| `preview` | *编辑器 > 选项 > 分屏预览*: 在 Markdown 或 HTML 文本旁显示其渲染结果 |
 | `projects` | *文件 > 项目*：编辑器旁边的文件夹树，其文件以标签页打开 |
 | `processes`, `services` | 进程列表和系统监视器；系统的服务 |
 | `git`, `vcs` | git 的日志、提交和分支；git、Mercurial、Subversion 和 Jujutsu 的状态字母 |

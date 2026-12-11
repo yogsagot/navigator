@@ -1,7 +1,7 @@
 """A project's editor: what Navigator's editor does in a window that keeps its files together.
 
-Editor > Options > *Split preview* kept per tab, and the language server's go-to-definition and rename opening
-the other files in tabs of the same window (``FileEditor.editor_for`` reads the window's ``keeps_files``).  The
+A pane beside the text (the preview plugin's *Split preview*) kept per tab, and the language server's
+go-to-definition and rename opening the other files in tabs of the same window (``FileEditor.editor_for`` reads the window's ``keeps_files``).  The
 language server is the fake one Navigator's own tests talk to (``tests/lsp_fake_server.py`` beside its suite).
 """
 
@@ -57,7 +57,15 @@ def notes(tmp_path, monkeypatch):
     return tmp_path
 
 
-def test_in_a_project_each_tab_keeps_its_own_split(notes):
+def test_in_a_project_each_tab_keeps_its_own_pane(notes):
+    # A pane of the test's own: the preview plugin's is another plugin's.
+    from navkit.widget import Widget
+
+    from navigator.lib.plugins import Host
+
+    host = Host("pane_test")
+    pane = host.register_editor_pane(
+        "", lambda window: Widget(), refusal=lambda editor: "" if editor.path.suffix == ".md" else "Markdown only")
     app = navigator(notes)
     seen = {}
 
@@ -71,14 +79,17 @@ def test_in_a_project_each_tab_keeps_its_own_split(notes):
 
     def check(app):
         w = active(app)
-        seen["plain"] = w.pane == "preview"
+        seen["plain"] = w.pane == pane
         w.select_tab(0)
-        seen["notes"] = w.pane == "preview"
+        seen["notes"] = w.pane == pane
 
-    run_app(app, [lambda a: a.shell.spawn(projects.open_project(a.shell.desktop, notes)),
-                  Until(lambda a: hasattr(active(a), "project_tabs")), IDLE,
-                  open_two, IDLE, lambda a: active(a).toggle_pane("preview"),
-                  second, IDLE, check])
+    try:
+        run_app(app, [lambda a: a.shell.spawn(projects.open_project(a.shell.desktop, notes)),
+                      Until(lambda a: hasattr(active(a), "project_tabs")), IDLE,
+                      open_two, IDLE, lambda a: active(a).toggle_pane(pane),
+                      second, IDLE, check])
+    finally:
+        host.close()
     assert seen == {"plain": False, "notes": True}
 
 

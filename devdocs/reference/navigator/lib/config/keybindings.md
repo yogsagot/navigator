@@ -487,10 +487,10 @@ HEADER = ('Navigator key bindings.', "One line per command: its keys after the '
 
 What [`render()`](#render) writes above the sections of `keybindings.ini`.
 
-### `RETIRED_DEFAULTS`
+### `MOVED_TO_PLUGINS`
 
 ```python
-RETIRED_DEFAULTS: dict[tuple[str, str], tuple[tuple[str, ...], ...]] = {('editor', 'start_search'): (('ctrl+f',),), ('editor', 'replace'): (('ctrl+r...
+MOVED_TO_PLUGINS: frozenset[tuple[str, str]] = frozenset({('edit_window', 'switch_preview')})
 ```
 
 Defaults Navigator has since changed: section, command, and the keys it
@@ -500,3 +500,13 @@ exactly a retired default was never the user's choice and is read as no
 line at all -- the command takes today's default, and the key goes to the
 command that has it now.  Without this a default once written could never
 change: Ctrl+F stayed with `start_search` after it became the Find bar's.
+Commands of Navigator's own tables that became a plugin's: section and
+command.  The file was written whole on the first start, so it still names
+them; such a line is passed over without a word -- the plugin binds the key
+itself, if it is installed -- and the next write leaves it out.
+
+### `RETIRED_DEFAULTS`
+
+```python
+RETIRED_DEFAULTS: dict[tuple[str, str], tuple[tuple[str, ...], ...]] = {('editor', 'start_search'): (('ctrl+f',),), ('editor', 'replace'): (('ctrl+r...
+```

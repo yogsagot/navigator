@@ -21,7 +21,7 @@ apabila ada pemalam yang meletakkan sesuatu di dalamnya.
 
 Ciri yang dahulunya sebahagian daripada Navigator sebelum menjadi salah satu
 [pemalam Navigator sendiri](#pemalam-navigator-sendiri) kekal di tempat lamanya: *Fail > Projek*, *Fail >
-Pengekodan > Penyulitan*, *Cakera > Saiz direktori*, dan entri *Utiliti > Pautan* serta *Utiliti > Shell jauh*.
+Pengekodan > Penyulitan*, *Editor > Pilihan > Pratonton berpisah*, *Cakera > Saiz direktori*, dan entri *Utiliti > Pautan* serta *Utiliti > Shell jauh*.
 
 ## Pemalam Navigator sendiri
 
@@ -36,6 +36,7 @@ di hujung kandungan Bantuan.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument dan lain-lain dipaparkan sebagai halaman oleh `F3` |
 | `encryption` | *Fail > Pengekodan > Penyulitan*, dengan GnuPG atau age |
 | `dirsizes` | *Cakera > Saiz direktori*: apa yang mengambil ruang di bawah sesuatu direktori |
+| `preview` | *Editor > Pilihan > Pratonton berpisah*: Paparkan teks Markdown atau HTML dengan render di sebelahnya |
 | `projects` | *Fail > Projek*: pepohon sesuatu folder di sebelah editor, failnya dalam tab |
 | `processes`, `services` | Senarai proses dan pemantau sistem; perkhidmatan sistem |
 | `git`, `vcs` | Log, commit dan cabang git; huruf status untuk git, Mercurial, Subversion dan Jujutsu |

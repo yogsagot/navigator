@@ -411,10 +411,6 @@ flag = "CN"
 "Soft ~w~rap" = "软换行(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
 "Show long lines wrapped at the edge, the text unchanged" = "长行在边缘处折行显示，文本不变"
-# navigator/widgets/editor/edit_window/edit_window.nml:520
-"Split ~p~review" = "分屏预览(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
-"Show a Markdown or HTML text rendered beside itself" = "在 Markdown 或 HTML 文本旁显示其渲染结果"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "行号(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
@@ -3653,8 +3649,6 @@ flag = "CN"
 "Tab characters" = "制表符"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "软换行"
-# navigator/widgets/editor/commands.py:479
-"Split preview" = "分屏预览"
 # navigator/widgets/editor/commands.py:486
 "Optimal fill" = "最佳填充"
 # navigator/widgets/editor/commands.py:492
@@ -3749,8 +3743,6 @@ flag = "CN"
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "第 {line} 行的 {char} (U+{code:04X}) 无法以 {encoding} 写入"
 # navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad 不可用"
-# navigator/widgets/editor/edit_window/edit_window.py:586
-"Only for Markdown and HTML files" = "仅适用于 Markdown 和 HTML 文件"
 # navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "未命名"
 # navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
@@ -3971,14 +3963,10 @@ flag = "CN"
 "Show the markup rendered" = "显示渲染后的标记"
 # navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "制表符"
-# navigator/widgets/editor/option_items.py:116
-"Split" = "分栏"
 # navigator/widgets/editor/option_items.py:147
 "Hex" = "十六进制"
 # navigator/widgets/editor/option_items.py:147
 "Dump" = "转储"
-# navigator/widgets/editor/preview_view/preview_view.py:141
-"Too large to render" = "太大，无法渲染"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "编辑 ACL 条目"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64

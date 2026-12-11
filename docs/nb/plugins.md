@@ -20,7 +20,7 @@ en høyreklikkmeny, ligger i den menyens undermeny *Utvidelser*. Hver av dem vis
 noe i den.
 
 En funksjon som var en del av Navigator før den ble et av [Navigators egne programtillegg](#navigators-egne-programtillegg), beholder sin gamle
-plass: *Fil > Prosjekter*, *Fil > Koding > Kryptering*, *Disk > Mappestørrelser*, og oppføringene i *Verktøy >
+plass: *Fil > Prosjekter*, *Fil > Koding > Kryptering*, *Editor > Innstillinger > Delt forhåndsvisning*, *Disk > Mappestørrelser*, og oppføringene i *Verktøy >
 Kobling* og *Verktøy > Eksternt skall*.
 
 ## Navigators egne programtillegg
@@ -36,6 +36,7 @@ fra [katalogen](#katalogen) eller med `nav plugin install ID`. Når det er insta
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument og andre vist som en side av `F3` |
 | `encryption` | *Fil > Koding > Kryptering*, med GnuPG eller age |
 | `dirsizes` | *Disk > Mappestørrelser*: hva som tar plassen under en mappe |
+| `preview` | *Editor > Innstillinger > Delt forhåndsvisning*: Vis en Markdown- eller HTML-tekst gjengitt ved siden av seg selv |
 | `projects` | *Fil > Prosjekter*: treet til en mappe ved siden av redigereren, filene i faner |
 | `processes`, `services` | Prosesslisten og systemovervåkeren; systemets tjenester |
 | `git`, `vcs` | gits logg, innsjekkinger og grener; statusbokstaver for git, Mercurial, Subversion og Jujutsu |

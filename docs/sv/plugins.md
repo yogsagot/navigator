@@ -20,7 +20,7 @@ lägger till i en högerklicksmeny finns i den menyns undermeny *Insticksprogram
 tillägg har lagt något i den.
 
 En funktion som var en del av Navigator innan den blev ett av [Navigators egna tillägg](#navigators-egna-tillägg) behåller sin gamla
-plats: *Fil > Projekt*, *Fil > Kodning > Kryptering*, *Disk > Katalogstorlekar*, och posterna i *Verktyg > Länk* och
+plats: *Fil > Projekt*, *Fil > Kodning > Kryptering*, *Editor > Alternativ > Förhandsvisning bredvid*, *Disk > Katalogstorlekar*, och posterna i *Verktyg > Länk* och
 *Verktyg > Fjärrskal*.
 
 ## Navigators egna tillägg
@@ -36,6 +36,7 @@ Navigators upphovspersoner skriver också dessa tillägg, men de ingår inte i N
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument och andra visade som en sida av `F3` |
 | `encryption` | *Fil > Kodning > Kryptering*, med GnuPG eller age |
 | `dirsizes` | *Disk > Katalogstorlekar*: vad som tar plats under en katalog |
+| `preview` | *Editor > Alternativ > Förhandsvisning bredvid*: Visa en Markdown- eller HTML-text renderad bredvid sig själv |
 | `projects` | *Fil > Projekt*: en mapps träd bredvid redigeraren, dess filer i flikar |
 | `processes`, `services` | Processlistan och systemövervakaren; systemets tjänster |
 | `git`, `vcs` | gits logg, incheckningar och grenar; statusbokstäver för git, Mercurial, Subversion och Jujutsu |

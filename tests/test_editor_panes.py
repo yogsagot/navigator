@@ -19,7 +19,7 @@ from navigator.lib.viewer.markdown import render as markdown
 from navigator.models.edit_record import EditRecord
 from navigator.settings import SETTINGS
 from navigator.widgets.editor import panes
-from navigator.widgets.editor.commands import SwitchPreview
+from navkit.commands import Command
 from navigator.widgets.viewer.layout_view import LayoutView
 
 
@@ -43,6 +43,10 @@ def window(app):
     return app.shell.desktop.active_window
 
 
+class Shout(Command):
+    """A test's command."""
+
+
 class Outline(Widget):
     """A test's pane: says which editor it was made for."""
 
@@ -53,11 +57,12 @@ class Outline(Widget):
         self.made_for = window.editor
 
 
-def outline_host() -> tuple[Host, str]:
+def outline_host(replaces: str = "") -> tuple[Host, str]:
     host = Host("demo")
     name = host.register_editor_pane(
-        "outline", Outline,
+        "outline", Outline, replaces=replaces,
         refusal=lambda editor: "" if editor.path is not None and editor.path.suffix == ".md" else "Not here")
+    host.register_editor_pane("other", Outline)
     return host, name
 
 
@@ -81,8 +86,8 @@ def test_a_plugins_pane_is_shown_one_at_a_time_and_greyed_where_it_cannot_be(pla
         run_app(app, [editing(place / "notes.md"), IDLE,
                       lambda a: window(a).toggle_pane(name), IDLE, look("outline"),
                       lambda a: seen.update(made_for=window(a)._panes[name].made_for is window(a).editor),
-                      lambda a: window(a).toggle_pane("preview"), IDLE, look("preview"),
-                      lambda a: window(a).toggle_pane("preview"), IDLE, look("none"),
+                      lambda a: window(a).toggle_pane("plugin_demo_other"), IDLE, look("other"),
+                      lambda a: window(a).toggle_pane("plugin_demo_other"), IDLE, look("none"),
                       lambda a: window(a).request_close(), IDLE,
                       editing(place / "plain.txt"), IDLE,
                       lambda a: seen.update(why=window(a).pane_refusal(name)),
@@ -92,7 +97,7 @@ def test_a_plugins_pane_is_shown_one_at_a_time_and_greyed_where_it_cannot_be(pla
     pane, shown, columns, x = seen["outline"]
     assert (pane, shown) == (name, True) and columns >= 12 and x == 100 - 1 - columns
     assert seen["made_for"] is True
-    assert seen["preview"][0] == "preview" and seen["preview"][1] is False
+    assert seen["other"][0] == "plugin_demo_other" and seen["other"][1] is False  # the outline put away
     assert seen["none"][:3] == ("", False, 0)
     assert seen["why"] == "Not here" and seen["plain"] == ""
     assert name not in panes.PANES
@@ -118,8 +123,9 @@ def test_a_pane_comes_back_with_the_file_and_one_no_longer_there_does_not(place)
     assert seen["pane"] == ""
 
 
-def test_a_record_from_before_panes_brings_the_split_preview_back(place):
+def test_a_record_from_before_panes_brings_back_the_pane_that_replaces_the_split_preview(place):
     SETTINGS.interface.track_editing = True
+    host, name = outline_host(replaces="preview")
     app = navigator(place)
     run_app(app, [editing(place / "notes.md"), IDLE, lambda a: window(a).request_close(), IDLE])
     record = EditRecord.find(place / "notes.md")
@@ -127,12 +133,16 @@ def test_a_record_from_before_panes_brings_the_split_preview_back(place):
     record.save()
     again = navigator(place)
     seen = {}
-    run_app(again, [editing(place / "notes.md"), IDLE,
-                    lambda a: seen.update(pane=window(a).pane, width=window(a).pane_columns())])
-    assert seen == {"pane": "preview", "width": 30}
+    try:
+        run_app(again, [editing(place / "notes.md"), IDLE,
+                        lambda a: seen.update(pane=window(a).pane, width=window(a).pane_columns())])
+    finally:
+        host.close()
+    assert seen == {"pane": name, "width": 30}
 
 
-def test_a_desktop_from_before_panes_brings_the_split_preview_back(place):
+def test_a_desktop_from_before_panes_brings_back_the_pane_that_replaces_the_split_preview(place):
+    host, name = outline_host(replaces="preview")
     app = navigator(place)
     seen = {}
 
@@ -141,8 +151,11 @@ def test_a_desktop_from_before_panes_brings_the_split_preview_back(place):
         seen.update(pane=window(app).pane, width=window(app).pane_columns())
         seen["state"] = {key: window(app).desktop_state()[key] for key in ("pane", "pane_width")}
 
-    run_app(app, [editing(place / "notes.md"), IDLE, restore])
-    assert seen == {"pane": "preview", "width": 25, "state": {"pane": "preview", "pane_width": 25}}
+    try:
+        run_app(app, [editing(place / "notes.md"), IDLE, restore])
+    finally:
+        host.close()
+    assert seen == {"pane": name, "width": 25, "state": {"pane": name, "pane_width": 25}}
 
 
 def test_a_pane_named_twice_is_refused():
@@ -159,7 +172,7 @@ def test_a_pane_named_twice_is_refused():
 
 def test_a_plugins_option_is_on_the_strip_before_the_file_type(place):
     host = Host("demo")
-    host.add_editor_option(lambda editor: OptionItem(SwitchPreview, lambda: "Demo"))
+    host.add_editor_option(lambda editor: OptionItem(Shout, lambda: "Demo"))
     host.add_editor_option(lambda editor: None)
     app = navigator(place)
     seen = {}

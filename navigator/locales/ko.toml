@@ -411,10 +411,6 @@ flag = "KR"
 "Soft ~w~rap" = "화면 줄 바꿈(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
 "Show long lines wrapped at the edge, the text unchanged" = "긴 줄을 가장자리에서 줄 바꿈해 표시 (텍스트는 그대로)"
-# navigator/widgets/editor/edit_window/edit_window.nml:520
-"Split ~p~review" = "분할 미리 보기(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
-"Show a Markdown or HTML text rendered beside itself" = "Markdown 또는 HTML 텍스트를 렌더링하여 옆에 표시"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "줄 번호(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
@@ -3653,8 +3649,6 @@ flag = "KR"
 "Tab characters" = "탭 문자"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "화면 줄 바꿈"
-# navigator/widgets/editor/commands.py:479
-"Split preview" = "분할 미리 보기"
 # navigator/widgets/editor/commands.py:486
 "Optimal fill" = "최적 채우기"
 # navigator/widgets/editor/commands.py:492
@@ -3749,8 +3743,6 @@ flag = "KR"
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}번 줄의 {char} (U+{code:04X})는 {encoding}(으)로 쓸 수 없습니다"
 # navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad에서는 안 됩니다"
-# navigator/widgets/editor/edit_window/edit_window.py:586
-"Only for Markdown and HTML files" = "Markdown 및 HTML 파일 전용"
 # navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "제목 없음"
 # navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
@@ -3971,14 +3963,10 @@ flag = "KR"
 "Show the markup rendered" = "마크업을 렌더링해 표시"
 # navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "탭"
-# navigator/widgets/editor/option_items.py:116
-"Split" = "분할"
 # navigator/widgets/editor/option_items.py:147
 "Hex" = "16진"
 # navigator/widgets/editor/option_items.py:147
 "Dump" = "덤프"
-# navigator/widgets/editor/preview_view/preview_view.py:141
-"Too large to render" = "너무 커서 렌더링할 수 없음"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL 항목 편집"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64

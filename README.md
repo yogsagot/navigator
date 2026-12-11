@@ -165,8 +165,8 @@ laid-out pages, and JSON, YAML, TOML and XML as a collapsible data tree. dBase, 
 On kitty and sixel terminals it draws pictures as pictures.
 
 **[Editor](https://github.com/yogsagot/navigator/blob/master/docs/en/editor.md)** (`F4`): DOS Navigator's editor,
-with WordStar block keys, find and replace, margins, syntax highlighting for hundreds of languages, a live preview
-beside Markdown and HTML, and [macros](https://github.com/yogsagot/navigator/blob/master/docs/en/macros.md). Files
+with WordStar block keys, find and replace, margins, syntax highlighting for hundreds of languages, and
+[macros](https://github.com/yogsagot/navigator/blob/master/docs/en/macros.md). Files
 round-trip byte for byte.
 
 **[Console and command line](https://github.com/yogsagot/navigator/blob/master/docs/en/console.md)**: one shell lives
@@ -204,7 +204,7 @@ Hebrew, Arabic, Japanese, Chinese, German, French, Spanish, Portuguese, Italian,
 <table>
 <tr>
 <td width="50%"><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/miller.svg" alt="Miller columns with a preview of the file under the cursor"><br>Miller columns (<code>Alt+F12</code>)</td>
-<td width="50%"><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/editor-preview.svg" alt="The editor with a Markdown file and its live preview beside it"><br>The editor, with Markdown preview</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/editor.svg" alt="The editor on a Python file, the text coloured"><br>The editor (<code>F4</code>)</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/viewer.svg" alt="The viewer showing a text file"><br>The viewer (<code>F3</code>)</td>
@@ -245,7 +245,7 @@ from *Options > Plugins > Catalogue*; it is there from the next start.
 |---|---|
 | Places | `ftp` (FTP/FTPS), `smb` (Windows and Samba shares), `s3` (Amazon S3 and compatible), `rclone` (Google Drive, OneDrive, Dropbox and seventy more), `containers` (Docker, Podman, Android over adb), `k8s` (Kubernetes pods), `httpindex` (web directory listings), `backups` (restic, borg), `snapshots` (snapper, Timeshift, ZFS), `vaults` (gocryptfs, CryFS, VeraCrypt), `packages` (`pkg://`), `mail` (`.eml`, `.mbox`) |
 | Files | `encryption` (GnuPG, age), `dirsizes` (ncdu's directory sizes), `tags` (Dolphin's tags), `photos` (EXIF, rename by date), `music` (song tags), `pdftools` (merge, split, rotate PDFs), `share` (a web share with a QR code) |
-| Viewer | `documents` (EPUB, Word, OpenDocument, FictionBook, notebooks, reStructuredText, PDF), `binaries` (ELF, PE, Mach-O) |
+| Viewer | `documents` (EPUB, Word, OpenDocument, FictionBook, notebooks, reStructuredText, PDF), `binaries` (ELF, PE, Mach-O), `preview` (the editor's split preview of Markdown and HTML) |
 | Development | `git` (log, commit, branches), `vcs` (Mercurial, Subversion, Jujutsu status), `projects` (File > Projects: a folder's tree beside the editor, its files in tabs) |
 | System | `processes` (process list, system monitor), `services` (systemd, OpenRC, runit, SysVinit), `cron` (cron jobs and timers), `player` (music through mpv) |
 | Other | `assistant` (Claude explains files and writes commands), games: `fifteen`, `snake`, `mines`, `sudoku`, `reversi`, `klondike` |

@@ -21,7 +21,7 @@ connector hi ha posat alguna cosa.
 
 Una funció que formava part del Navigator abans de convertir-se en un dels [connectors propis del
 Navigator](#els-connectors-propis-del-navigator) conserva el seu lloc antic: *Fitxer > Projectes*, *Fitxer >
-Codificació > Xifratge*, *Disc > Mida dels directoris*, i les entrades d'*Utilitats > Enllaç* i d'*Utilitats >
+Codificació > Xifratge*, *Editor > Opcions > Visualització dividida*, *Disc > Mida dels directoris*, i les entrades d'*Utilitats > Enllaç* i d'*Utilitats >
 Intèrpret remot*.
 
 ## Els connectors propis del Navigator
@@ -37,6 +37,7 @@ apareix a *Connectors*, al final del sumari de l'Ajuda.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument i altres, mostrats com a pàgina amb `F3` |
 | `encryption` | *Fitxer > Codificació > Xifratge*, amb GnuPG o age |
 | `dirsizes` | *Disc > Mida dels directoris*: què ocupa l'espai dins d'un directori |
+| `preview` | *Editor > Opcions > Visualització dividida*: Mostra un text Markdown o HTML processat al seu costat |
 | `projects` | *Fitxer > Projectes*: l'arbre d'una carpeta al costat de l'editor, els seus fitxers en pestanyes |
 | `processes`, `services` | La llista de processos i el monitor del sistema; els serveis del sistema |
 | `git`, `vcs` | El registre, les comissions i les branques de git; lletres d'estat per a git, Mercurial, Subversion i Jujutsu |

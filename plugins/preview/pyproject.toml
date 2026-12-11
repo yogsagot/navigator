@@ -1,0 +1,28 @@
+# The preview plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-preview"
+version = "0.1.0"
+description = "Split preview for Navigator's editor: Markdown and HTML rendered beside the text"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  Nothing else is needed.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/preview"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+preview = "navigator_plugin_preview:PreviewPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_preview*"]
+
+# What is not Python: the manifest, catalogues, help.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "locales/*.toml", "docs/**/*.md", "docs/**/*.ans"]

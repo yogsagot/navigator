@@ -464,6 +464,14 @@ def _parse(file: Path) -> configparser.ConfigParser:
 #: line at all -- the command takes today's default, and the key goes to the
 #: command that has it now.  Without this a default once written could never
 #: change: Ctrl+F stayed with ``start_search`` after it became the Find bar's.
+#: Commands of Navigator's own tables that became a plugin's: section and
+#: command.  The file was written whole on the first start, so it still names
+#: them; such a line is passed over without a word -- the plugin binds the key
+#: itself, if it is installed -- and the next write leaves it out.
+MOVED_TO_PLUGINS: frozenset[tuple[str, str]] = frozenset({
+    ("edit_window", "switch_preview"),          # the preview plugin, 2026-12-11
+})
+
 RETIRED_DEFAULTS: dict[tuple[str, str], tuple[tuple[str, ...], ...]] = {
     # The Find bar took Ctrl+F and Ctrl+R from DN's dialogs (F7, Ctrl+F7 stay).
     ("editor", "start_search"): (("ctrl+f",),),
@@ -506,7 +514,8 @@ def read(file: Path, found: Iterable[Section], *,
         for option, text in parser.items(name):
             entry = section.entry(option)
             if entry is None:
-                warnings.append(f"{file}: [{name}] {option}: no such command")
+                if (name, option) not in MOVED_TO_PLUGINS:
+                    warnings.append(f"{file}: [{name}] {option}: no such command")
                 continue
             try:
                 keys = parse_keys(text)
@@ -610,15 +619,18 @@ def _unread(parser: configparser.ConfigParser | None) -> tuple[set[str], dict[st
         lines, defaults = parser.items(name), dict(shipped.items(name))
         if _lines_as_shipped(name, lines, defaults):
             same.add(name)
-        elif _lines_readable(lines, defaults):
+        elif _lines_readable(name, lines, defaults):
             later[name] = (title, where)
     return same, later
 
 
-def _lines_readable(lines: Iterable[tuple[str, str]], shipped: Mapping[str, str]) -> bool:
-    """Whether every line names a command the shipped set has, with keys
-    that parse: nothing :func:`read` would warn of but a clash."""
+def _lines_readable(name: str, lines: Iterable[tuple[str, str]], shipped: Mapping[str, str]) -> bool:
+    """Whether every line of section *name* names a command the shipped set
+    has (or one moved to a plugin), with keys that parse: nothing :func:`read`
+    would warn of but a clash."""
     for option, text in lines:
+        if (name, option) in MOVED_TO_PLUGINS:
+            continue
         if option not in shipped:
             return False
         try:
@@ -639,6 +651,8 @@ def _lines_as_shipped(name: str, lines: Iterable[tuple[str, str]], shipped: Mapp
     for its warning.
     """
     for option, text in lines:
+        if (name, option) in MOVED_TO_PLUGINS:
+            continue
         if option not in shipped:
             return False
         if text == shipped[option]:

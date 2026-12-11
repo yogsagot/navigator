@@ -20,7 +20,7 @@ přidá do nabídky pravého tlačítka, je v podnabídce *Zásuvné moduly* té
 zásuvný modul něco vložil.
 
 Funkce, která byla součástí Navigatoru, než se stala jedním z [vlastních zásuvných modulů Navigatoru](#vlastní-zásuvné-moduly-navigatoru), si
-ponechává své staré místo: *Soubor > Projekty*, *Soubor > Kódování > Šifrování*, *Disk > Velikosti adresářů* a
+ponechává své staré místo: *Soubor > Projekty*, *Soubor > Kódování > Šifrování*, *Editor > Nastavení > Rozdělený náhled*, *Disk > Velikosti adresářů* a
 položky *Nástroje > Spojení* a *Nástroje > Vzdálený shell*.
 
 ## Vlastní zásuvné moduly Navigatoru
@@ -36,6 +36,7 @@ moduly* na konci obsahu nápovědy.
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument a další zobrazené klávesou `F3` jako stránka |
 | `encryption` | *Soubor > Kódování > Šifrování*, pomocí GnuPG nebo age |
 | `dirsizes` | *Disk > Velikosti adresářů*: co zabírá místo pod adresářem |
+| `preview` | *Editor > Nastavení > Rozdělený náhled*: Zobrazit text Markdown nebo HTML vykreslený vedle sebe |
 | `projects` | *Soubor > Projekty*: strom složky vedle editoru, její soubory na kartách |
 | `processes`, `services` | Seznam procesů a monitor systému; služby systému |
 | `git`, `vcs` | Log, commity a větve gitu; stavová písmena pro git, Mercurial, Subversion a Jujutsu |

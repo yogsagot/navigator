@@ -20,7 +20,7 @@ hij aan een rechtsklikmenu toevoegt in het submenu *Plugins* van dat menu staat.
 plug-in er iets in heeft gezet.
 
 Een functie die bij Navigator hoorde voordat ze een van [de eigen plug-ins van Navigator](#de-eigen-plug-ins-van-navigator) werd, houdt haar oude
-plaats: *Bestand > Projecten*, *Bestand > Codering > Versleuteling*, *Schijf > Mapgroottes*, en de items van
+plaats: *Bestand > Projecten*, *Bestand > Codering > Versleuteling*, *Editor > Opties > Gesplitst voorbeeld*, *Schijf > Mapgroottes*, en de items van
 *Hulpmiddelen > Link* en *Hulpmiddelen > Externe shell*.
 
 ## De eigen plug-ins van Navigator
@@ -36,6 +36,7 @@ een uit [de catalogus](#de-catalogus) of met `nav plugin install ID`. Na install
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument en andere, door `F3` als pagina getoond |
 | `encryption` | *Bestand > Codering > Versleuteling*, met GnuPG of age |
 | `dirsizes` | *Schijf > Mapgroottes*: wat de ruimte onder een map inneemt |
+| `preview` | *Editor > Opties > Gesplitst voorbeeld*: Een Markdown- of HTML-tekst opgemaakt naast zichzelf tonen |
 | `projects` | *Bestand > Projecten*: de boom van een map naast de editor, de bestanden ervan in tabbladen |
 | `processes`, `services` | De proceslijst en de systeemmonitor; de services van het systeem |
 | `git`, `vcs` | Het log, de commits en de branches van git; statusletters voor git, Mercurial, Subversion en Jujutsu |

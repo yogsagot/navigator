@@ -3,8 +3,8 @@
 A plugin reaches into F4's editor in four ways: something that follows each text (an **extension**), **commands**
 the editor runs itself, a **pane** beside the text, and an item on the bottom frame's **option strip**. F3's Markup
 view lends its renderers and its painter to all of them. Navigator's own language server client
-(`navigator/widgets/editor/language/`) and split preview (`navigator/widgets/editor/preview_view/`) are built on
-nothing else, so they are the long examples. [PLUGINS.md](../../../PLUGINS.md) lists every call.
+(`navigator/widgets/editor/language/`) and the `preview` plugin's split preview
+([`plugins/preview`](../../../plugins/preview/README.md)) are built on nothing else, so they are the long examples. [PLUGINS.md](../../../PLUGINS.md) lists every call.
 
 ## An extension follows a text
 

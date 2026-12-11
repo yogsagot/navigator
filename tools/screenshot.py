@@ -828,21 +828,6 @@ async def _markup_view(app: Any) -> Any:
     return window
 
 
-async def _editor_preview(app: Any) -> Any:
-    from navigator.lib.config.file_history import open_editor
-
-    path = Path("notes.md")
-    path.write_text(NOTES_MD)
-    pinned(path)
-    window = await open_editor(app.shell.desktop, path)
-    _placed(app, window, 80, 18)
-    window.toggle_pane("preview")
-    await asyncio.sleep(0.05)
-    await _until(lambda: window.pane_widget("preview").page is not None)
-    await _until(lambda: window.editor._lex_stop is None and window.editor._lexed > 0)
-    return window
-
-
 async def _data_tree(app: Any) -> Any:
     from navigator.widgets.viewer.struct_window.struct_window import open_tree
 
@@ -1467,7 +1452,6 @@ SCENES: tuple[Scene, ...] = (
     Scene("viewer", _viewer),
     Scene("viewer-hex", _viewer_hex),
     Scene("editor", _editor),
-    Scene("editor-preview", _editor_preview, size=(84, 24)),
     Scene("tree-panel", _tree_panel),
     Scene("change-directory", _change_directory),
     Scene("synchronize", _synchronize),

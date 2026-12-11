@@ -240,12 +240,6 @@ OPTION_PDF = '\uf1c1'
 OPTION_IMAGE = '\uf1c5'
 ```
 
-### `OPTION_PREVIEW`
-
-```python
-OPTION_PREVIEW = '\uf0db'
-```
-
 ### `OPTION_HIDDEN_FILES`
 
 ```python

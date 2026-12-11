@@ -21,7 +21,7 @@ yang menaruh sesuatu di dalamnya.
 
 Fitur yang dulu menjadi bagian Navigator sebelum menjadi salah satu
 [plugin milik Navigator sendiri](#plugin-milik-navigator-sendiri) tetap di tempat lamanya: *Berkas > Proyek*,
-*Berkas > Enkode > Enkripsi*, *Disk > Ukuran direktori*, serta entri-entri *Utilitas > Tautan* dan *Utilitas > Shell
+*Berkas > Enkode > Enkripsi*, *Editor > Opsi > Pratinjau terpisah*, *Disk > Ukuran direktori*, serta entri-entri *Utilitas > Tautan* dan *Utilitas > Shell
 jarak jauh*.
 
 ## Plugin milik Navigator sendiri
@@ -37,6 +37,7 @@ pasang dari [katalog](#katalog) atau dengan `nav plugin install ID`. Setelah ter
 | `documents` | reStructuredText, PDF, EPUB, Word, OpenDocument, dan lainnya ditampilkan sebagai halaman oleh `F3` |
 | `encryption` | *Berkas > Enkode > Enkripsi*, dengan GnuPG atau age |
 | `dirsizes` | *Disk > Ukuran direktori*: apa yang memakan ruang di bawah sebuah direktori |
+| `preview` | *Editor > Opsi > Pratinjau terpisah*: Tampilkan teks Markdown atau HTML dengan render di sampingnya |
 | `projects` | *Berkas > Proyek*: pohon sebuah folder di samping editor, berkas-berkasnya dalam tab |
 | `processes`, `services` | Daftar proses dan monitor sistem; layanan-layanan sistem |
 | `git`, `vcs` | Log, commit, dan branch git; huruf status untuk git, Mercurial, Subversion, dan Jujutsu |

@@ -147,16 +147,6 @@ right_margin = 72
 Bir penjire üçin *Redaktor > Faýlyň görnüşi* (`Ctrl+Shift+H`) başga dil saýlaýar, *Redaktor > Parametrler > Sintaksisi
 bölmek* bolsa reňklemäni öçürýär we açýar. Reňkler temanyňkydyr.
 
-## Deslapky görnüş ýanynda
-
-*Redaktor > Parametrler > Deslapky görnüş ýanynda* (`Ctrl+Shift+P` ýa-da aşaky çarçuwadaky `‖`) Markdown ýa-da HTML faýlyny
-tekstiň sagynda işlenen görnüşde görkezýär, `F3`-iň [markup görnüşiniň](viewer.md#aýratyn-görkezilýän-zatlar) görkezişi
-ýaly, we ýazýan zatlaryňyz bilen yzarlaýar. Işlenen tarap tekste eýerýär: onuň ýokarsy tekstiň ekrandaky birinji
-setiriniň bar bolan bölegidir. Iki tarapyň aralygyndaky çyzygy süýräp, islendik tarapy giňeldip bolýar; goşa basyş olary
-ýene deň bölýär. Beýleki faýllar üçin element elýeterli däl. Faýl, bölünişi galdyran ýeriňiz ýaly gaýtadan açylýar.
-
-![Markdown faýlyndaky redaktor: çepde tekst, sagda şol bellikler işlenen görnüşde](shots/editor-preview.svg)
-
 ## Dil serwerleri
 
 Dil serweri, bir dili -- Python, C, Rust, Go, TypeScript we beýlekileri -- düşünýän we tekst ýazylýan wagty onda nämäniň

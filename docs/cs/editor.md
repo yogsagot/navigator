@@ -147,17 +147,6 @@ right_margin = 72
 Pro jedno okno vybere *Editor > Typ souboru* (`Ctrl+Shift+H`) jiný jazyk a *Editor > Nastavení > Zvýraznění
 syntaxe* obarvení vypíná a zapíná. Barvy jsou dány motivem.
 
-## Rozdělený náhled
-
-*Editor > Nastavení > Rozdělený náhled* (`Ctrl+Shift+P`, nebo `‖` na spodním rámu) zobrazí soubor Markdown nebo HTML
-vykreslený vpravo od jeho textu, tak jak jej zobrazuje [značkovací pohled](viewer.md#co-zobrazuje-zvláštním-způsobem)
-klávesy `F3`, a průběžně jej aktualizuje podle toho, co píšete. Vykreslená strana sleduje text: její horní okraj je
-ta část, ve které leží první řádek textu na obrazovce. Přetažením čáry mezi oběma stranami jednu z nich rozšíříte;
-poklepání je opět rozdělí rovnoměrně. U jiných souborů je položka zašedlá. Soubor se znovu otevře s rozdělením
-tak, jak jste je opustili.
-
-![Editor se souborem Markdown: text vlevo, tytéž poznámky vykreslené vpravo](shots/editor-preview.svg)
-
 ## Jazykové servery
 
 Jazykový server je program, který rozumí jednomu jazyku -- Pythonu, C, Rustu, Go, TypeScriptu a dalším -- a říká,

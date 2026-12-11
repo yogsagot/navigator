@@ -411,10 +411,6 @@ flag = "IN"
 "Soft ~w~rap" = "सॉफ़्ट रैप(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
 "Show long lines wrapped at the edge, the text unchanged" = "लंबी पंक्तियाँ किनारे पर रैप करके दिखाएँ, पाठ नहीं बदलता"
-# navigator/widgets/editor/edit_window/edit_window.nml:520
-"Split ~p~review" = "विभाजित पूर्वावलोकन(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
-"Show a Markdown or HTML text rendered beside itself" = "Markdown या HTML पाठ को उसके बगल में रेंडर करके दिखाएँ"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "पंक्ति संख्या(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
@@ -3653,8 +3649,6 @@ flag = "IN"
 "Tab characters" = "टैब वर्ण"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "सॉफ़्ट रैप"
-# navigator/widgets/editor/commands.py:479
-"Split preview" = "विभाजित पूर्वावलोकन"
 # navigator/widgets/editor/commands.py:486
 "Optimal fill" = "इष्टतम भराव"
 # navigator/widgets/editor/commands.py:492
@@ -3749,8 +3743,6 @@ flag = "IN"
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "पंक्ति {line} पर {char} (U+{code:04X}) {encoding} में नहीं लिखा जा सकता"
 # navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad के लिए नहीं"
-# navigator/widgets/editor/edit_window/edit_window.py:586
-"Only for Markdown and HTML files" = "केवल Markdown और HTML फ़ाइलों के लिए"
 # navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "बिना शीर्षक"
 # navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
@@ -3971,14 +3963,10 @@ flag = "IN"
 "Show the markup rendered" = "मार्कअप रेंडर करके दिखाएँ"
 # navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:116
-"Split" = "विभाजन"
 # navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:141
-"Too large to render" = "रेंडर करने के लिए बहुत बड़ा"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL प्रविष्टि संपादित करें"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
